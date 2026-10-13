@@ -12,8 +12,8 @@
     },
     {
       "path": "README.md",
-      "size": 5299,
-      "sha256": "0c0932ff3ab8146076388dde3d8b31fb685d1af0a97543a2181bb3f785c9fb3d"
+      "size": 5865,
+      "sha256": "7613a06d506d778e3db942906442531a4031a2de8bba1abdb493b6a8604901d3"
     },
     {
       "path": "Textures/fur2.dds",
@@ -117,8 +117,8 @@
     },
     {
       "path": "Validation.json",
-      "size": 8844,
-      "sha256": "f5b7049412e47f5b3a8d460c6e01512bf3f6df0c1efe45e84fdb32e140b517eb"
+      "size": 9238,
+      "sha256": "0942275f548216885adcb69815e7b432cda4282144922dec7cd413f06aba9e25"
     }
   ],
   "old_mod": "DISABLED_LumineMod, excluded by DISABLED*",
@@ -138,5 +138,6 @@
       "sha256_current": "535741e214c369d13812c4c67937bd6712869b3e1d1fb664ab9e032d11c72baf",
       "action": "preserved external edits; not modified by this task"
     }
-  ]
+  ],
+  "mouth_preparation": "editable project only; runtime facial animation pending"
 }

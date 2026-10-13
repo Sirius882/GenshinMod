@@ -255,5 +255,14 @@
       "state": "pending_user_retest",
       "details": "HeadStateValidation.json"
     }
-  ]
+  ],
+  "facial_animation": {
+    "source_mouth_morphs_restored": 57,
+    "source_mouth_vertices_mapped": 1108,
+    "editable_shape_values": 0,
+    "saved_file_reopen_check": "pass",
+    "runtime_bridge": "pending; current mouth is rigid head group 4",
+    "speech_and_jaw_game_acceptance": "not tested; not implemented",
+    "details": "../MouthAnimation.md (project product directory)"
+  }
 }
