@@ -153,11 +153,11 @@
     "F:\\GenshinMod\\Models\\deniaRed\\TEX\\fur2.png"
   ],
   "physics": "existing native Lumine hair, back ribbon, skirt palette mapping; source PMX rigid bodies absent",
-  "runtime_test": "v0.2 body accepted, head/face and sleeve fur failed; v0.3 retest pending",
+  "runtime_test": "v0.3 body and sleeve fur accepted; head/face failed. v0.4 pending.",
   "outfit_coverage": [
     {
       "target": "TravelerGirl / installed LumineMod target",
-      "state": "v0.2_body_pass_head_fur_failed_v0.3_pending"
+      "state": "v0.3_body_sleeve_pass_head_fail_v0.4_pending"
     },
     {
       "target": "LumineTPS",
@@ -203,7 +203,7 @@
     },
     "limitation": "Uses estimated editor pivots; this does not simulate game physics or validate actual game bone transforms."
   },
-  "candidate": "v0.3",
+  "candidate": "v0.4",
   "game_history": [
     {
       "candidate": "v0.1",
@@ -235,8 +235,25 @@
     {
       "candidate": "v0.3",
       "date": "2026-10-13",
+      "state": "body_and_sleeve_pass_head_failed",
+      "details": "HeadFurValidation.json",
+      "evidence": [
+        "C:\\Users\\qhd\\Videos\\Captures\\原神 2026_10_13 21_40_21.png",
+        "C:\\Users\\qhd\\Videos\\Captures\\原神 2026_10_13 21_40_32.png"
+      ],
+      "accepted_parts": [
+        "body",
+        "sleeve fur"
+      ],
+      "failed_parts": [
+        "head/face"
+      ]
+    },
+    {
+      "candidate": "v0.4",
+      "date": "2026-10-13",
       "state": "pending_user_retest",
-      "details": "HeadFurValidation.json"
+      "details": "HeadStateValidation.json"
     }
   ]
 }

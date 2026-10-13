@@ -1,6 +1,6 @@
-# Lumine → Denia Red（候选 v0.1）
+# Lumine → Denia Red（候选 v0.4）
 
-2026-10-13 制作。目标为原 `E:\GIMI\Mods\LumineMod` 使用的 TravelerGirl 资源；不覆盖 `LumineTPS`。
+2026-10-13 制作并修正渲染。目标为原 `E:\GIMI\Mods\LumineMod` 使用的 TravelerGirl 资源；不覆盖 `LumineTPS`。
 
 ## 当前交付
 
@@ -10,7 +10,7 @@
 - 源素材仍为 `F:\GenshinMod\Models\deniaRed\deniaRed.pmx`；没有修改源 PMX 或 TEX 文件。
 - `Binding.json` 保存 536 条实际参与蒙皮的源骨骼对应；`Validation.json` 保存离线检查与游戏验收状态；`Deployment.json` 保存文件部署哈希。
 
-旧包已在 `E:\GIMI\Mods\DISABLED_LumineMod`，由运行配置的 `exclude_recursive = DISABLED*` 排除。测试期间保持禁用。LumineTPS 的文件和启用状态保持原状。
+旧包已在 `E:\GIMI\Mods\DISABLED_LumineMod`，由运行配置的 `exclude_recursive = DISABLED*` 排除。测试期间保持禁用。本次修复保留现场的 `DISABLED_LumineTPS` 和 `LumineTPSMitaobin` 状态，未修改它们的配置。
 
 ## 绑定与模型处理
 
@@ -20,12 +20,12 @@
 
 原参考 TXT 提供顶点权重和骨骼组编号，没有完整骨骼矩阵。因此 Blender 中的骨架枢轴是由权重分布推定的编辑预览骨架，不能冒充提取到的原版完整骨架。运行时使用游戏自己的矩阵。长发、披风与裙摆的源骨骼比荧原有骨骼多，存在多对一绑定；独立摆动自由度不会超过原版骨骼的能力，实际摆动、幅度和穿模必须在游戏中确认。
 
-导出保留原 UV，按 26 个材质分段绘制。九张基础贴图转换为带 mipmap 的 BC7_UNORM_SRGB DDS。身体、皮肤和头发 LightMap 使用分类常量占位，法线使用平坦占位；尚未重建 AO、脸部 SDF 与专用材质反射。MMD 眼睛/头发重复高光层和表情贴片层没有导出，脸部 PMX 表情 morph 没有接入游戏。这些是当前候选的外观限制。
+导出保留原 UV，按 26 个材质分段绘制。九张基础贴图转换为带 mipmap 的 BC7_UNORM_SRGB DDS。基础贴图 Alpha 清零，TexFx 独立遮罩保存源透明度（v0.3 袖口 fur 改为 Alpha>=128 的裁切毛卡，Up 贴图仍使用原透明路径）；输入/输出 sRGB 处理保持一致，避免重复编码。LightMap 使用中性常量 `(0,128,0,0)`，去掉平坦 NormalMap，以 ORFix NNFix 分支绑定；尚未重建 AO、脸部 SDF 与专用材质反射。MMD 眼睛/头发重复高光层和表情贴片层没有导出，脸部 PMX 表情 morph 没有接入游戏。这些是当前候选的外观限制。
 
 ## 已完成的检查
 
 - 原目标哈希：Position `8239be13`、Blend `8772fa81`、Texcoord `8d2c7c7c`、绘制 VB `846ff19c`、IB `e7612ed8`。
-- 原段落 first index：Head `0`、Body `6915`、Dress `40413`，与旧 LumineMod 一致。
+- 原段落 first index：Head `0`、Body `6915`、Dress `40413`，与旧 LumineMod 一致；v0.3 前刘海从 Head 移到 Body，顶点/权重缓冲不变。
 - XXMI Tools 导出：78,588 个顶点、100,062 个三角形、26 个绘制段，R32 索引。
 - Position/Blend/Texcoord 长度与 40/32/20 字节步长一致；坐标为游戏 Y 向上。
 - 所有导出权重有限、非负、归一化，每顶点最多四个有效组；组编号在 `0..113` 内，实际使用 96 组。
@@ -33,7 +33,7 @@
 - 编辑骨架姿态联动检查通过：头发、披风、裙摆和手臂能被对应骨架驱动，姿态复位后回到原位置。此检查不模拟游戏物理。
 - 仓库与游戏部署目录逐文件 SHA256 一致。
 
-以上均为离线/部署证据，尚无游戏绘制成功或物理成功的验收记录。
+v0.1 已收到游戏反馈：面部丢失、部分物件过曝、颜色寡淡。v0.2 修复记录见 `RenderFix.md`，通道和 mip 检查见 `RenderValidation.json`。用户确认 v0.2 主体正常，但头脸与袖口绒毛失败；用户进一步确认 v0.3 袖口绒毛正常，头脸仍失败；v0.4 只调整头脸的顶点色、纹理状态和局部模板测试，详情见 `HeadStateFix.md`、`HeadStateValidation.json`。游戏复测待验收。
 
 ## 游戏验收
 
@@ -44,8 +44,8 @@
 3. 普攻、冲刺与抬手时，肩肘、手腕、手指和裙腿是否正常。
 4. 面部、毛边、双面披风及远近视角下的材质是否正常。
 
-不要求截图或帧抓取才能继续。按动作和部位记录用户观察即可；当前 `Validation.json` 中的游戏状态为待验收。不要把离线通过改写成游戏通过，也不要覆盖失败记录。
+不要求截图或帧抓取才能继续。按动作和部位记录用户观察即可；当前 `Validation.json` 保留 v0.1 失败记录和 v0.2 主体通过/头脸毛边失败与 v0.3 袖口通过/头脸失败与 v0.4 待复测状态。不要把离线通过改写成游戏通过，也版本由 Git 管理，用户不要求另留旧候选目录。
 
 ## 停用与恢复
 
-若候选出现问题，先将 `E:\GIMI\Mods\LumineDeniaRed` 改名为 `DISABLED_LumineDeniaRed` 保留失败包，然后将 `DISABLED_LumineMod` 恢复为 `LumineMod`，按 F10 重载。两套 TravelerGirl 全模型替换包不能同时启用。恢复时不要改动 LumineTPS。
+若候选出现问题，先将 `E:\GIMI\Mods\LumineDeniaRed` 改名为 `DISABLED_LumineDeniaRed` 暂时停用，然后将 `DISABLED_LumineMod` 恢复为 `LumineMod`，按 F10 重载。两套 TravelerGirl 全模型替换包不能同时启用。恢复时不要改动 LumineTPS。

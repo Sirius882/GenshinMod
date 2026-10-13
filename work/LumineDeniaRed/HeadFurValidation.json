@@ -1,7 +1,7 @@
 {
   "date": "2026-10-13",
   "candidate": "v0.3",
-  "status": "offline_pass_game_retest_pending",
+  "status": "body_sleeve_accepted_head_failed",
   "previous_candidate": {
     "version": "v0.2",
     "git": "b35fd8d",
@@ -52,5 +52,5 @@
     "Face/iris suppression and draw ordering are candidates, not runtime verified.",
     "No native expressions or face SDF integration."
   ],
-  "game_test": "pending user observation"
+  "game_test": "User accepted sleeve fur on 2026-10-13; head/face remains incorrect. See HeadStateValidation.json."
 }

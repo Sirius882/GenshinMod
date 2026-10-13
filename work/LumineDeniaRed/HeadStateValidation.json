@@ -1,0 +1,84 @@
+{
+  "date": "2026-10-13",
+  "candidate": "v0.4",
+  "status": "offline_pass_game_retest_pending",
+  "previous_version": {
+    "candidate": "v0.3",
+    "git": "0aa47ab",
+    "body": "accepted by user",
+    "sleeve_fur": "accepted by user",
+    "head_face": "failed; missing bangs, white eyes, face slab"
+  },
+  "evidence": [
+    {
+      "path": "C:\\Users\\qhd\\Videos\\Captures\\原神 2026_10_13 21_40_21.png",
+      "sha256": "38566c6aaacd43a78de28215d03b1025047ad4af73ea64ab22bed33b9256a6ee"
+    },
+    {
+      "path": "C:\\Users\\qhd\\Videos\\Captures\\原神 2026_10_13 21_40_32.png",
+      "sha256": "2697cd56cb383e7e323211056739e6fa0852164dc0a3b299a3a7c09d9759b082"
+    }
+  ],
+  "confirmed_export_issue": {
+    "old_color_bytes": [
+      255,
+      170,
+      188,
+      41
+    ],
+    "expected_calibration": "raw UNORM shader data; use color_srgb in Blender, not linear color setter",
+    "new_color_bytes": {
+      "face_eye": [
+        255,
+        128,
+        128,
+        0
+      ],
+      "bangs": [
+        255,
+        102,
+        128,
+        102
+      ]
+    },
+    "vertices_changed": 9280,
+    "unchanged_non_head_vertices": 69308,
+    "uv_unchanged": true
+  },
+  "pipeline_changes": {
+    "face_draws": 11,
+    "stencil": "disabled only inside 11 head/eye custom draws; depth_stencil_state_merge preserves depth function/write/reference",
+    "rasterizer": "Bangs and Iris explicitly merge and only change cull; accepted fur raster state unchanged",
+    "texture_slots": "native Body T0..T3 saved once, restored before each head material; NNFix retained per material",
+    "native_face_hook": "explicit checktextureoverride on asset-recorded VS3253ba6720db7979; only known Lumine face texture hashes can trigger skip; current game shader hash unconfirmed"
+  },
+  "unchanged_runtime_files": {
+    "TravelerGirlBlend.buf": "80940799cd9265f5b62ac64e6b945f65ee461c0292a60f8cfd0e5173a2445d9e",
+    "TravelerGirlBody.ib": "b4b5e00ebf2831466874d561aafd69b4a7eb80f21855f5cf7306cb60c7a39caa",
+    "TravelerGirlDress.ib": "6604366cf2a8b5451fc4e22ba2978a79ffd4f6c1fa52a79e297e75f8ec94736e",
+    "TravelerGirlHead.ib": "03f8fa660b297698e53c7777b4f2a53c7bdade0743b0c5fa79c8d63ac696442c",
+    "TravelerGirlPosition.buf": "c3b131d2ca1d94daed19dbce54497713e4a754964e5e8443d43775b08f02e793",
+    "Textures/fur2.dds": "7c98dcdb6dc1095f2501011148c1d9448661b61a918f9ea06c36d2d4ca4664a7",
+    "Textures/LightMapCloth.dds": "9a3a97ad83e039019d458ee64e762ba772bae936c8bfa2395ef32cb6bd7834e4",
+    "Textures/LightMapHair.dds": "9a3a97ad83e039019d458ee64e762ba772bae936c8bfa2395ef32cb6bd7834e4",
+    "Textures/LightMapSkin.dds": "9a3a97ad83e039019d458ee64e762ba772bae936c8bfa2395ef32cb6bd7834e4",
+    "Textures/TexFxFur.dds": "690f69ade63b5b98b431c95cd24e1e35bdaac613b3632230c40460ef27496245",
+    "Textures/TexFxUp.dds": "799a3e0befaf588105cd68ad956743747aa39296aa8dae7d027cb9781558e61c",
+    "Textures/T_R2T1DaniyaMd10011Bangs01_DH.dds": "6edfe9f68f7abf8ba9f6d4dcf5925e7620139a796d472cc38de332aebf30ab8e",
+    "Textures/T_R2T1DaniyaMd10011Cloth_D.dds": "66c1906ac3f86db48fcb498e79b8c99afb879599c419ff83b2bdc69a90138b6a",
+    "Textures/T_R2T1DaniyaMd10011Down01_D.dds": "9a4d1e2dbc2f2446956f4ac3d094efe6f45dfa47680ee68d92bfcb512df6ac18",
+    "Textures/T_R2T1DaniyaMd10011Eye1_D.dds": "0595ba4e177573f5e7291ef2236a6a4341917ff20541ff1b76cd19941c561cc5",
+    "Textures/T_R2T1DaniyaMd10011Face01_D.dds": "2bfe52cec33804b2c4c41db42ed98bb05504419754019f783511af7029a41d9e",
+    "Textures/T_R2T1DaniyaMd10011Fur_D2.dds": "eec91f5af464dd338e88c7bc0050fdcc0843b33ee97724739346f494e657af86",
+    "Textures/T_R2T1DaniyaMd10011Hair01_D.dds": "dcc13323f8b4c4ed802d92f084dca67ce103f10632d7afc7d663162f70478b75",
+    "Textures/T_R2T1DaniyaMd10011Up01_D.dds": "1892047cdeefb993ce5eeaf115828203033ace37fe9f7e847a10da2e77c77c13"
+  },
+  "limits": [
+    "Stencil rejection is a plausible cause, not confirmed by runtime state capture.",
+    "Source face shader hash from official asset data may differ from current game.",
+    "No source expressions or face SDF integration."
+  ],
+  "game_test": "pending user observation",
+  "offline_checks": "pass: all ranges/references; 9280 head-only COLOR changes; UV exact; accepted body/sleeve buffers and material blocks unchanged; full deployment hash equality",
+  "file_count": 23
+}

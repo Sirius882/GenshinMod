@@ -1,19 +1,19 @@
 {
   "date": "2026-10-13",
-  "candidate": "v0.3",
+  "candidate": "v0.4",
   "source": "F:\\GenshinMod\\work\\LumineDeniaRed\\Mod",
   "destination": "E:\\GIMI\\Mods\\LumineDeniaRed",
   "file_count": 23,
   "files": [
     {
       "path": "LumineDeniaRed.ini",
-      "size": 9199,
-      "sha256": "8aab0e63fb0747ad30f73f8c4d0ccd81ae0a8e3067870ac4e9278530cc088788"
+      "size": 11697,
+      "sha256": "dab2949c895a2e5ddba85f83c0005e447011ec264c6dd34ed0d572e7557968af"
     },
     {
       "path": "README.md",
-      "size": 4391,
-      "sha256": "6327e45bde4ed37405779b473f36c30c4c6ca6d25867984ca5d4e879a2d332d7"
+      "size": 5299,
+      "sha256": "0c0932ff3ab8146076388dde3d8b31fb685d1af0a97543a2181bb3f785c9fb3d"
     },
     {
       "path": "Textures/fur2.dds",
@@ -113,18 +113,18 @@
     {
       "path": "TravelerGirlTexcoord.buf",
       "size": 1571760,
-      "sha256": "034381ada7e2cfe0fbb642e177d2335d10b5de455e7e9c4ec789ac0d0ce86146"
+      "sha256": "d8d29dd8507fd85dc569ee9417a03d25be848066a81d6d75bd79d0390c4ae6d3"
     },
     {
       "path": "Validation.json",
-      "size": 7054,
-      "sha256": "073d8f7b71f6f962c2cd877dcac12e92aba2fbbb3578ff52ef8a7fe52907e281"
+      "size": 8844,
+      "sha256": "f5b7049412e47f5b3a8d460c6e01512bf3f6df0c1efe45e84fdb32e140b517eb"
     }
   ],
   "old_mod": "DISABLED_LumineMod, excluded by DISABLED*",
   "preserved_failed_candidate": "E:\\GIMI\\Mods\\DISABLED_LumineDeniaRed_v0.1_RenderFailed",
-  "game_test": "v0.2 body accepted; head and sleeve fur failed; v0.3 pending",
-  "version_storage": "Git; v0.2 commit b35fd8d; current deployed package overwritten",
+  "game_test": "v0.3 body/sleeve accepted, head failed; v0.4 pending",
+  "version_storage": "Git; previous candidate0aa47ab; deployed files overwritten",
   "failed_directory_cleanup": "requested by user; delete command blocked by automatic approval policy; directory still exists and is disabled",
   "external_ini_sha256_at_deployment": {
     "E:\\GIMI\\Mods\\DISABLED_LumineMod\\TravelerGirl.ini": "cd4e92f5dbc49485bbe669eec2c7f05c18fc6bffa826e3dcb1e337cf4009d003",

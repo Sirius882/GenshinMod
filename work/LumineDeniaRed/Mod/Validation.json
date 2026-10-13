@@ -1,21 +1,21 @@
 {
   "date": "2026-10-13",
-  "status": "offline_pass_game_test_pending",
+  "status": "offline_pass_game_retest_pending",
   "source_pmx": "F:\\GenshinMod\\Models\\deniaRed\\deniaRed.pmx",
   "vertices": 78588,
   "triangles": 100062,
   "draws": 26,
   "parts": {
     "Head": {
-      "indices": 77400,
-      "triangles": 25800,
-      "draws": 2,
+      "indices": 52638,
+      "triangles": 17546,
+      "draws": 1,
       "first_index": 0
     },
     "Body": {
-      "indices": 100308,
-      "triangles": 33436,
-      "draws": 17,
+      "indices": 125070,
+      "triangles": 41690,
+      "draws": 18,
       "first_index": 6915
     },
     "Dress": {
@@ -153,11 +153,11 @@
     "F:\\GenshinMod\\Models\\deniaRed\\TEX\\fur2.png"
   ],
   "physics": "existing native Lumine hair, back ribbon, skirt palette mapping; source PMX rigid bodies absent",
-  "runtime_test": "not performed",
+  "runtime_test": "v0.3 body and sleeve fur accepted; head/face failed. v0.4 pending.",
   "outfit_coverage": [
     {
       "target": "TravelerGirl / installed LumineMod target",
-      "state": "candidate_pending_user_observation"
+      "state": "v0.3_body_sleeve_pass_head_fail_v0.4_pending"
     },
     {
       "target": "LumineTPS",
@@ -202,5 +202,58 @@
       "TravelerGirlHead": 0.05637312535388632
     },
     "limitation": "Uses estimated editor pivots; this does not simulate game physics or validate actual game bone transforms."
-  }
+  },
+  "candidate": "v0.4",
+  "game_history": [
+    {
+      "candidate": "v0.1",
+      "date": "2026-10-13",
+      "state": "render_failed",
+      "reported_issues": [
+        "missing face",
+        "overexposure",
+        "washed-out colors"
+      ],
+      "evidence": "C:\\Users\\qhd\\Videos\\Captures\\二刺螈 - 文件资源管理器 2026_10_13 18_39_03.png",
+      "preserved_package": "E:\\GIMI\\Mods\\DISABLED_LumineDeniaRed_v0.1_RenderFailed",
+      "repository_commit": "38afcfa",
+      "version_storage": "Git commit 38afcfa; user requested deletion of old candidate directory; deletion blocked by automatic approval policy"
+    },
+    {
+      "candidate": "v0.2",
+      "date": "2026-10-13",
+      "state": "body_pass_head_fur_failed",
+      "details": "RenderValidation.json",
+      "evidence": "C:\\Users\\qhd\\Videos\\Captures\\原神 2026_10_13 19_20_29.png",
+      "reported_issues": [
+        "missing front hair",
+        "white eyes",
+        "sleeve fur white grid and purple pixels"
+      ],
+      "body": "accepted by user"
+    },
+    {
+      "candidate": "v0.3",
+      "date": "2026-10-13",
+      "state": "body_and_sleeve_pass_head_failed",
+      "details": "HeadFurValidation.json",
+      "evidence": [
+        "C:\\Users\\qhd\\Videos\\Captures\\原神 2026_10_13 21_40_21.png",
+        "C:\\Users\\qhd\\Videos\\Captures\\原神 2026_10_13 21_40_32.png"
+      ],
+      "accepted_parts": [
+        "body",
+        "sleeve fur"
+      ],
+      "failed_parts": [
+        "head/face"
+      ]
+    },
+    {
+      "candidate": "v0.4",
+      "date": "2026-10-13",
+      "state": "pending_user_retest",
+      "details": "HeadStateValidation.json"
+    }
+  ]
 }
