@@ -31,7 +31,7 @@ Codex 使用 `tools/BlenderMCP/.venv/Scripts/python.exe` 启动 `tools/BlenderMC
 
 脚本启动带界面的 Blender 进程供 MCP 使用，无需操作图形界面。检测到已有 Blender 进程时不会再启动实例；如果该进程没有提供 MCP，请在 Blender 的侧栏 **MCP for Blender** 中开启连接，或在保存工作后重新启动 Blender。只保留一个监听 9876 的 Blender 实例。
 
-本次已安装并保存插件启用状态，并实测自动连接。Codex 当前会话的原生工具列表尚未加入新服务器；重新启动 Codex 后再核对 `blender` 工具。当前会话也可直接使用已验证的标准 MCP 客户端入口：
+本次已安装并保存插件启用状态，并实测自动连接。2026-10-13 后续会话已提供原生 `blender` MCP 工具；重新启动 Blender 后，`get_addon_status` 确认协议 13 匹配、遥测关闭，`execute_blender_code` 确认 XXMITools 启用。优先使用原生工具；也可使用已验证的标准 MCP 客户端入口：
 
 ```powershell
 $python = 'F:\GenshinMod\tools\BlenderMCP\.venv\Scripts\python.exe'

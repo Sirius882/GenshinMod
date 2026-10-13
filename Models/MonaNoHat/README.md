@@ -2,6 +2,8 @@
 
 制作日期：2026-10-13。按 `Guides/CN_MonaWalkthrough.md` 的去帽教程实操，使用本机 Blender MCP、Blender 5.2.2 LTS 和 XXMI Tools 1.8.2 完成模型编辑和导出，使用 DirectXTex 完成 DDS 编码。
 
+**后续验收状态（2026-10-13）：用户在游戏内确认两套服装的帽子均仍存在。当前包的离线检查通过，但游戏效果未通过，不能视为当前游戏版本可用成品。** 排查见 [加载诊断](../../docs/莫娜去帽加载诊断.md)。
+
 ## 成品与工程
 
 - 本机 Mod 交付目录：`E:\GIMI\Mods\MonaNoHat`。
