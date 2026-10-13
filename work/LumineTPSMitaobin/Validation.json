@@ -1,7 +1,7 @@
 {
   "date": "2026-10-13",
-  "version": "0.1",
-  "status": "offline_pass_incomplete_native_cloth_physics_game_test_pending",
+  "version": "0.2",
+  "status": "render_fix_offline_pass_game_retest_pending",
   "target": "LumineTPS / original WarfareLumine target, separate from ordinary TravelerGirl",
   "source_pmx": "Models/mitaobin/mitaobin.pmx",
   "source_pmx_sha256": "adbff656b33a07d981ebc212b1baa535ba13391d61ec0ee560b086daf236ce2c",
@@ -320,7 +320,7 @@
       "reset_max_error": 0.0
     }
   ],
-  "runtime_test": "not_performed_pending_user_observation",
+  "runtime_test": "v0.1 drawn in game with rendering defects; v0.2 pending user retest",
   "outfit_coverage": [
     {
       "target": "LumineTPS Bangs/Body/Eyes",
@@ -341,8 +341,29 @@
     "Native skirt physics not implemented; skirt cloth presently follows pelvis/legs.",
     "Hair and accessory source chains map many-to-one to TPS chains; original pivots are estimated for preview only.",
     "PMX face morphs and expression/highlight overlays not connected to game.",
-    "LightMap category placeholders and flat normal; no baked AO, face SDF or full MMD shading.",
-    "Source double-sided materials and glass-pass suppression need in-game visual checking."
+    "Source double-sided materials and glass-pass suppression need in-game visual checking.",
+    "LightMaps are conservative matte constants; face SDF/AO still not reconstructed."
   ],
-  "additional_binary_checks": "unit normals, finite UV channels, complete INI resource references, independent eyes and left/right signs passed"
+  "additional_binary_checks": "unit normals, finite UV channels, complete INI resource references, independent eyes and left/right signs passed",
+  "render_fix": "RenderFix.json",
+  "game_feedback_history": [
+    {
+      "version": "0.1",
+      "date": "2026-10-13",
+      "result": "failed_rendering",
+      "screenshot": "C:\\Users\\qhd\\Videos\\Captures\\原神 2026_10_13 18_40_11.png",
+      "issues": [
+        "face detail missing",
+        "overexposure",
+        "pale colors"
+      ]
+    }
+  ],
+  "render_changes": [
+    "Color conversion with -srgb -sepalpha in lossless RGBA8 sRGB; source RGB and zero alpha preserved exactly.",
+    "Diffuse alpha zero; PMX opacity moved into independent TexFx red-channel masks.",
+    "Matte LightMap channels and head normal alpha revised, separate face map.",
+    "ORFix GIMI API kept once per draw; original ps-t0/1/2 saved/restored between materials.",
+    "TexFx t69/t70 and instance parameters cleared; Component draws only opacity batches."
+  ]
 }

@@ -1,7 +1,6 @@
-LumineTPS -> mitaobin 测试候选 v0.1，2026-10-13。
-部署目标：原 WarfareLumine / LumineTPS 的 Bangs、Body、Eyes；不是普通荧。
-已做独立 palette、解剖与头发链映射，完整原版物理未完成：裙布暂随骨盆/腿部。
-游戏绘制和物理效果待用户测试，按 F10 重载后观察旧 TPS 对象。
-原包保存在 E:\GIMI\Mods\DISABLED_LumineTPS，不能与本候选同时启用。
-出现问题时把本目录改名为 DISABLED_LumineTPSMitaobin，再恢复 DISABLED_LumineTPS 为 LumineTPS。
-详细绑定、未完成范围和验证见 F:\GenshinMod\work\LumineTPSMitaobin\README.md / Binding.json / Validation.json。
+LumineTPS → mitaobin v0.2，2026-10-13。
+修正贴图gamma和发光alpha；独立TexFx透明遮罩，ORFix分材质资源隔离。
+v0.1已在游戏显示模型但面部、过曝及颜色失败；v0.2需要按F10重载后复验。
+原TPS在DISABLED_LumineTPS；旧测试包在DISABLED_LumineTPSMitaobin_v0_1。
+骨骼和几何未修改，裙布原版物理仍未完成。
+详见仓库work/LumineTPSMitaobin/RenderFix.json和README.md。

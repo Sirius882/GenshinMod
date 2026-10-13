@@ -70,48 +70,68 @@
     },
     {
       "path": "LumineTPSMitaobin.ini",
-      "bytes": 15431,
-      "sha256": "e1df72abf6690af44638901096feb475c82ab411cd57e9e994e2206639284978"
+      "bytes": 27714,
+      "sha256": "535741e214c369d13812c4c67937bd6712869b3e1d1fb664ab9e032d11c72baf"
     },
     {
       "path": "README.md",
-      "bytes": 664,
-      "sha256": "5db2e39c9eba34c55275d3a65d85aa645b520fa087b4f2b7d21a47d7c694fa27"
+      "bytes": 445,
+      "sha256": "3f9693d00941890c2924edaa1947346748ea3e13859e5aaec1d8599230267bd3"
+    },
+    {
+      "path": "RenderFix.json",
+      "bytes": 7645,
+      "sha256": "30284107c638615c250a852d7a5d3fdf154969aea769b9b0ad8bd0594325ecdb"
     },
     {
       "path": "Textures/Alpha_D.dds",
-      "bytes": 5592580,
-      "sha256": "407c7ca3fcdb05dd50e42e0d36be27ed31b0fc8b4b3b2317df9c94c11fc246cd"
+      "bytes": 22369768,
+      "sha256": "ec3e403835404ee4555b778d536f9cd77028b3c05d5d3cfb572a6eefdac093c9"
+    },
+    {
+      "path": "Textures/Alpha_D_Opacity.dds",
+      "bytes": 22369748,
+      "sha256": "180c521a2941a53d75450b2f703d3eae80febe4ac4330ea57b7244dfe59517a3"
     },
     {
       "path": "Textures/Bangs_D.dds",
-      "bytes": 5592580,
-      "sha256": "0f545bf6a32772d1fbcd29e64412883a6b75bf2a86c3a85f69bf0453efd081d0"
+      "bytes": 22369768,
+      "sha256": "e6ad518c7661cc6a9ce6c8120695964f9b3afaacece645b39b3af3fe33d8c62c"
     },
     {
       "path": "Textures/Cloth_D.dds",
-      "bytes": 5592580,
-      "sha256": "fd68bdd3b60e2fca12803875b56f39d808bd316ba00e194c8e3a0b31151b7e65"
+      "bytes": 22369768,
+      "sha256": "b98655f3533664d420659a2af79bf383d87d007efd3126825250d53a0c51abea"
+    },
+    {
+      "path": "Textures/Cloth_D_Opacity.dds",
+      "bytes": 22369748,
+      "sha256": "85921c55acfce794ff9a6bb99ef50ef1807d86481e764702997f39ec345d9eb1"
     },
     {
       "path": "Textures/Down_D.dds",
-      "bytes": 5592580,
-      "sha256": "a7df8c197eaeaf3d942c97c8e77e1a5320e1df29905f10f3540a6b8830a051c3"
+      "bytes": 22369768,
+      "sha256": "6802ab6802ffcbbf3090085049bfca5abe7b46c2cb326ed40c17eeb883c62781"
     },
     {
       "path": "Textures/Down_Skin.dds",
-      "bytes": 5592580,
-      "sha256": "09fd74190050e470c356e52e5b32829d5ce946d9e3492bede6fcd3d54b2f9818"
+      "bytes": 22369768,
+      "sha256": "13b5a05a92600339ca04e6e0aff190498fc134628551b6a0e651706b71dff1f6"
+    },
+    {
+      "path": "Textures/Down_Skin_Opacity.dds",
+      "bytes": 22369748,
+      "sha256": "a9ba28a40c0d6464ff6ce011200ccb190a332f6c47263ff87109e725c3f6dacd"
     },
     {
       "path": "Textures/Eye_D.dds",
-      "bytes": 5592580,
-      "sha256": "0554b8fddb2f7698d8a97eead81075c42680f419a91cfb980fe4060b2d11d67d"
+      "bytes": 22369768,
+      "sha256": "217ac1a9b9231f2a688e4b81e186bae76bca861ce97494311d8fb39a83f5d06a"
     },
     {
       "path": "Textures/Face_D.dds",
-      "bytes": 5592580,
-      "sha256": "8c4ad74869616b9874899e24ff3b7139cc2cb3294d76efa3c359ef5f1bd65bcb"
+      "bytes": 22369768,
+      "sha256": "1b6c60b50a7a3bf64330b7ac4be4914650ac83d22907ecfcb57c5c20caf1151f"
     },
     {
       "path": "Textures/FlatNormal.dds",
@@ -119,43 +139,58 @@
       "sha256": "a715268aef4ec323a79e70a1dad587fad4a3a46d1d674dfe18c4486e7c19f415"
     },
     {
+      "path": "Textures/FlatNormalHead.dds",
+      "bytes": 21972,
+      "sha256": "0320aa3b163a23533ccf2d7a5a7081f0e25b5a95d9ff8d5f242d9fc3c48d6a74"
+    },
+    {
       "path": "Textures/Hair_D.dds",
-      "bytes": 5592580,
-      "sha256": "28a5277dbc17681ad1e3b898caa9a2c976da871dcb627ea728ace549320eb5c9"
+      "bytes": 22369768,
+      "sha256": "463015f5d755b4a74c319e6b547a5abfa96ed6733940e268c2d5396c43f5f648"
     },
     {
       "path": "Textures/LightMapCloth.dds",
-      "bytes": 5636,
-      "sha256": "9582a5b5dadd7a82d24503d7823a51f226e662ab57d251b2db926943b275a563"
+      "bytes": 21972,
+      "sha256": "d479ed5f3330fa4da6b2945e03c22537349cd3b95eee6b9d2e585b80aaf4abaa"
+    },
+    {
+      "path": "Textures/LightMapFace.dds",
+      "bytes": 21972,
+      "sha256": "d479ed5f3330fa4da6b2945e03c22537349cd3b95eee6b9d2e585b80aaf4abaa"
     },
     {
       "path": "Textures/LightMapHair.dds",
-      "bytes": 5636,
-      "sha256": "7625db09bd23b15a1fc91bc44afb8a03eaa8848ec76cfcaacf648e45c6c0d7f1"
+      "bytes": 21972,
+      "sha256": "d479ed5f3330fa4da6b2945e03c22537349cd3b95eee6b9d2e585b80aaf4abaa"
     },
     {
       "path": "Textures/LightMapSkin.dds",
-      "bytes": 5636,
-      "sha256": "bf90416c727d3affe4cb6a6af4181f4f19e9a5704f72b7b3680bb74a2e006315"
+      "bytes": 21972,
+      "sha256": "d479ed5f3330fa4da6b2945e03c22537349cd3b95eee6b9d2e585b80aaf4abaa"
     },
     {
       "path": "Textures/Up_D.dds",
-      "bytes": 5592580,
-      "sha256": "213298286c5e5c866b4cd8ec0c7f111d85fd2646b001e78fc6f394c17132b1a3"
+      "bytes": 22369768,
+      "sha256": "1b1b1e81afadc3aef76fa05f2d0b69644c6e1c903b5d47d2e3e3c61daee33bc4"
     },
     {
       "path": "Validation.json",
-      "bytes": 9665,
-      "sha256": "18be98f3060bd8ff6278fdf79b9ffbbeb084b0ff295382f1ee0db27cde4988ab"
+      "bytes": 10540,
+      "sha256": "13bd56451cd45912d72aa603f8ab6a0ad433165e5154fd5424e9fe7076b9c988"
     }
   ],
-  "file_count": 29,
+  "file_count": 35,
   "sha256_match": true,
   "disabled_original": "E:\\GIMI\\Mods\\DISABLED_LumineTPS",
   "original_all_file_hashes_unchanged": true,
   "ordinary_Lumine_projects_unchanged": true,
   "active_geometry_conflicts_before_deployment": [],
-  "game_test": "pending_user_observation",
+  "game_test": "v0.1 failed rendering, v0.2 pending user retest",
   "native_cloth_physics": "incomplete",
-  "status": "deployed_test_candidate"
+  "status": "deployed_render_fix_candidate",
+  "version": "0.2",
+  "previous_candidate": "E:\\GIMI\\Mods\\DISABLED_LumineTPSMitaobin_v0_1",
+  "previous_candidate_hashes_preserved": true,
+  "original_tps_hashes_preserved": true,
+  "offline_render_checks": "all nine source RGB arrays exact; all Diffuse alpha and mask G/B/A mip levels zero; 33 opaque + 7 TexFx batches"
 }

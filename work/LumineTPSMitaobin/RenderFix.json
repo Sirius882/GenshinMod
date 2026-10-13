@@ -1,0 +1,254 @@
+{
+  "date": "2026-10-13",
+  "version": "0.2",
+  "previous_version": "0.1",
+  "screenshot": "C:\\Users\\qhd\\Videos\\Captures\\原神 2026_10_13 18_40_11.png",
+  "screenshot_sha256": "a1a439c37d80f6448fb7db859712140de79d78629193292020f50f91179da474",
+  "feedback": "User reports missing facial detail, overexposed objects, pale colors; v0.1 rejected for rendering.",
+  "confirmed_findings": [
+    "Source PNG colors were gamma encoded again during conversion without -srgb input.",
+    "Opaque PMX diffuse alpha was carried into native shading controls; original TPS Diffuse alpha near zero.",
+    "Source and exported per-triangle UV correspondence verified."
+  ],
+  "changes": [
+    "Color conversion with -srgb -sepalpha in lossless RGBA8 sRGB; source RGB and zero alpha preserved exactly.",
+    "Diffuse alpha zero; PMX opacity moved into independent TexFx red-channel masks.",
+    "Matte LightMap channels and head normal alpha revised, separate face map.",
+    "ORFix GIMI API kept once per draw; original ps-t0/1/2 saved/restored between materials.",
+    "TexFx t69/t70 and instance parameters cleared; Component draws only opacity batches."
+  ],
+  "color_checks": [
+    {
+      "texture": "Alpha_D.dds",
+      "rgb_mae": 0.0,
+      "source_mean_rgb": [
+        194.5082483291626,
+        147.51736497879028,
+        153.59349179267883
+      ],
+      "old_mean_rgb": [
+        224.68208694458008,
+        189.29877710342407,
+        193.74573349952698
+      ],
+      "fixed_mean_rgb": [
+        194.5082483291626,
+        147.51736497879028,
+        153.59349179267883
+      ],
+      "diffuse_alpha": 0,
+      "format": "R8G8B8A8_UNORM_SRGB"
+    },
+    {
+      "texture": "Bangs_D.dds",
+      "rgb_mae": 0.0,
+      "source_mean_rgb": [
+        70.32685351371765,
+        67.01089382171631,
+        68.6761565208435
+      ],
+      "old_mean_rgb": [
+        142.43106985092163,
+        139.2489504814148,
+        140.78508591651917
+      ],
+      "fixed_mean_rgb": [
+        70.32685351371765,
+        67.01089382171631,
+        68.6761565208435
+      ],
+      "diffuse_alpha": 0,
+      "format": "R8G8B8A8_UNORM_SRGB"
+    },
+    {
+      "texture": "Cloth_D.dds",
+      "rgb_mae": 0.0,
+      "source_mean_rgb": [
+        29.543930768966675,
+        19.716337203979492,
+        22.056077480316162
+      ],
+      "old_mean_rgb": [
+        35.36812686920166,
+        29.16083073616028,
+        30.956281661987305
+      ],
+      "fixed_mean_rgb": [
+        29.543930768966675,
+        19.716337203979492,
+        22.056077480316162
+      ],
+      "diffuse_alpha": 0,
+      "format": "R8G8B8A8_UNORM_SRGB"
+    },
+    {
+      "texture": "Down_D.dds",
+      "rgb_mae": 0.0,
+      "source_mean_rgb": [
+        211.01402401924133,
+        162.0419521331787,
+        165.80716252326965
+      ],
+      "old_mean_rgb": [
+        233.63025498390198,
+        205.17571187019348,
+        208.7096984386444
+      ],
+      "fixed_mean_rgb": [
+        211.01402401924133,
+        162.0419521331787,
+        165.80716252326965
+      ],
+      "diffuse_alpha": 0,
+      "format": "R8G8B8A8_UNORM_SRGB"
+    },
+    {
+      "texture": "Down_Skin.dds",
+      "rgb_mae": 0.0,
+      "source_mean_rgb": [
+        224.34344816207886,
+        192.39800453186035,
+        192.1224069595337
+      ],
+      "old_mean_rgb": [
+        240.17330479621887,
+        222.3979721069336,
+        222.96905517578125
+      ],
+      "fixed_mean_rgb": [
+        224.34344816207886,
+        192.39800453186035,
+        192.1224069595337
+      ],
+      "diffuse_alpha": 0,
+      "format": "R8G8B8A8_UNORM_SRGB"
+    },
+    {
+      "texture": "Eye_D.dds",
+      "rgb_mae": 0.0,
+      "source_mean_rgb": [
+        139.5053083896637,
+        76.95889091491699,
+        87.7052812576294
+      ],
+      "old_mean_rgb": [
+        188.67835998535156,
+        123.85710787773132,
+        138.21893286705017
+      ],
+      "fixed_mean_rgb": [
+        139.5053083896637,
+        76.95889091491699,
+        87.7052812576294
+      ],
+      "diffuse_alpha": 0,
+      "format": "R8G8B8A8_UNORM_SRGB"
+    },
+    {
+      "texture": "Face_D.dds",
+      "rgb_mae": 0.0,
+      "source_mean_rgb": [
+        205.23161363601685,
+        167.14978551864624,
+        160.54725170135498
+      ],
+      "old_mean_rgb": [
+        223.22366333007812,
+        202.1615641117096,
+        198.88000464439392
+      ],
+      "fixed_mean_rgb": [
+        205.23161363601685,
+        167.14978551864624,
+        160.54725170135498
+      ],
+      "diffuse_alpha": 0,
+      "format": "R8G8B8A8_UNORM_SRGB"
+    },
+    {
+      "texture": "Hair_D.dds",
+      "rgb_mae": 0.0,
+      "source_mean_rgb": [
+        61.6264750957489,
+        56.109158515930176,
+        58.57644748687744
+      ],
+      "old_mean_rgb": [
+        132.16151881217957,
+        127.33021903038025,
+        129.70253801345825
+      ],
+      "fixed_mean_rgb": [
+        61.6264750957489,
+        56.109158515930176,
+        58.57644748687744
+      ],
+      "diffuse_alpha": 0,
+      "format": "R8G8B8A8_UNORM_SRGB"
+    },
+    {
+      "texture": "Up_D.dds",
+      "rgb_mae": 0.0,
+      "source_mean_rgb": [
+        217.5804407596588,
+        184.90814781188965,
+        185.3493332862854
+      ],
+      "old_mean_rgb": [
+        236.6205813884735,
+        218.82163643836975,
+        219.85671734809875
+      ],
+      "fixed_mean_rgb": [
+        217.5804407596588,
+        184.90814781188965,
+        185.3493332862854
+      ],
+      "diffuse_alpha": 0,
+      "format": "R8G8B8A8_UNORM_SRGB"
+    }
+  ],
+  "opacity_textures": [
+    "Alpha_D",
+    "Cloth_D",
+    "Down_Skin"
+  ],
+  "opaque_batches": 33,
+  "texfx_batches": 7,
+  "geometry_and_binding_byte_identical": true,
+  "format_tradeoff": "RGBA8 increases nine 2048x2048 Diffuse texture storage from roughly 48 MiB to 192 MiB including mips; eliminates block compression alpha and mask-channel drift.",
+  "runtime_dependencies": {
+    "ORFix": "E:\\GIMI\\Core\\GIMI\\Libraries\\ORFix.ini",
+    "TexFx": "E:\\GIMI\\Core\\GIMI\\Libraries\\TexFx\\Main.ini",
+    "installed_texfx_version": "1.0661",
+    "modified": false
+  },
+  "game_validation": "pending_user_retest",
+  "face_correction": "alpha/gamma/material state corrected; no runtime shader trace, final face appearance not confirmed",
+  "remaining_limits": [
+    "Full face SDF/AO not reconstructed.",
+    "Native skirt physics still incomplete.",
+    "RGBA8 Diffuse uses about 144 MiB more GPU texture storage than BC7 for this model.",
+    "TexFx pass ordering and partial transparency need game retest."
+  ],
+  "additional_checks": {
+    "base_rgb_mae_all_nine_textures": 0.0,
+    "diffuse_alpha_base_and_all_mips": 0,
+    "opacity_GBA_base_and_all_mips": 0,
+    "draw_batches": {
+      "opaque": 33,
+      "texfx": 7
+    },
+    "no_duplicate_ORFix_call": true,
+    "source_export_triangle_uv_max_error": 0.0,
+    "ordinary_lumine_game_files_untouched_since_snapshot": true,
+    "ordinary_lumine_repo_notes_changed_concurrently": "Other work changed Deployment/README/RenderValidation/Validation during this task; preserved."
+  },
+  "primary_sources": [
+    "https://github.com/leotorrez/LeoTools/blob/main/guides/ORFixGuide.md",
+    "https://github.com/SinsOfSeven/TexFx",
+    "https://github.com/SinsOfSeven/TexFx/blob/main/Main.ini",
+    "https://github.com/SinsOfSeven/TexFx/blob/main/hic_sunt_dracones/TransparencyDriver.ini",
+    "https://github.com/microsoft/DirectXTex/wiki/Texconv"
+  ]
+}

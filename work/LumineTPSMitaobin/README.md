@@ -1,8 +1,8 @@
-# LumineTPS → mitaobin 测试候选 v0.1
+# LumineTPS → mitaobin 渲染修正候选 v0.2
 
 制作日期：2026-10-13。目标是旧 `E:\GIMI\Mods\LumineTPS\WarfareLumine.ini` 覆盖的 Bangs / Body / Eyes 三套资源，不是普通荧 TravelerGirl。普通荧仍使用第一项目 LumineDeniaRed。
 
-**当前完成的是可供游戏测试的模型替换候选；完整原版物理尚未完成。** 身体、四肢、手指、眼睛及头发已按目标的独立局部编号绑定；裙布暂随骨盆/腿部，没有已验证的 TPS 原版裙摆物理链。游戏绘制、动作及头发摆动均待用户观察。
+**当前完成的是可供游戏测试的模型替换候选；完整原版物理尚未完成。** 身体、四肢、手指、眼睛及头发已按目标的独立局部编号绑定；裙布暂随骨盆/腿部，没有已验证的 TPS 原版裙摆物理链。v0.1 已在游戏显示模型，但用户报告面部细节缺失、局部过曝、颜色寡淡；v0.2 修正贴图与材质状态，最终外观、动作及头发摆动待复验。
 
 ## 文件
 
@@ -12,6 +12,7 @@
 - `Validation.json`：实际导出缓冲区检查及未完成范围。
 - `OriginalModBackup.json`：原 TPS 包所有文件的 SHA256 清单。
 - `Deployment.json`：部署文件、SHA256 一致性和冲突检查。
+- `RenderFix.json`：v0.1 失败反馈、v0.2 颜色/alpha 对比与渲染修正记录。
 - `Reference/LumineTPS/`：只读参考。Position/Blend 来自用户已安装的第三方包；hash.json 从其 INI 整理。这不是原版游戏骨架提取，也没有把第三方模型/贴图放进候选 Mod。
 - `Preview.png`：Blender 外观预览，不是游戏效果。
 
@@ -29,7 +30,7 @@
 
 未取得 TPS 原版骨骼矩阵。编辑骨架的枢轴根据参考权重分布推定，仅用于预览；游戏运行时仍使用游戏自身矩阵。源模型 660 根骨骼中的裙布链不能凭编号猜测。当前 260 个参与蒙皮的 Dress 源骨骼使用骨盆/腿部回退，**这只实现跟随动作，不等于实现裙摆物理**。后续需要可验证的 TPS 原模型权重/骨骼资料才能完成这一项；不以游戏截图或帧抓取作为继续工作的前提。
 
-原始 PMX 刚体、碰撞体、MMD 物理引擎未导入游戏。脸部 PMX 表情 morph 未接入游戏，Face+、Eye_+、Eye_Hi、Facial、Star 层未导出。九张基础贴图转成带 mipmap 的 BC7_UNORM_SRGB DDS；LightMap 使用皮肤/头发/衣物分类占位，法线为平坦占位，未还原 AO、脸部 SDF 或 MMD 球面/Toon 材质。双面裙布、饰物及原包玻璃 pass 抑制仍需在游戏检查。
+原始 PMX 刚体、碰撞体、MMD 物理引擎未导入游戏。脸部 PMX 表情 morph 未接入游戏，Face+、Eye_+、Eye_Hi、Facial、Star 层未导出。九张基础贴图在 v0.2 转为带 mipmap 的 RGBA8 sRGB DDS，以 `-srgb -sepalpha` 保留源 RGB 与零 alpha。原源 PNG 的透明度移到 TexFx 独立红通道遮罩，避免把 PMX 不透明 alpha 当作原模型的发光等着色控制。LightMap 使用保守哑光常量，不是原模型专用 AO/SDF 材质。双面裙布、饰物及原包玻璃 pass 抑制仍需在游戏检查。
 
 ## 已完成的检查
 
@@ -49,6 +50,17 @@
 4. 脸、透明边缘、裙布背面、花饰有无缺失、重叠、贴图错误。
 5. 单独记录裙布当前跟随与穿模；不能把腿部驱动误写为原版裙布物理成功。
 
-用户文字反馈即可，不要求截图或帧抓取。失败包保留，再修改或停用；游戏状态未验收。
+用户文字反馈即可，不要求截图或帧抓取。v0.1 游戏渲染失败已记录，完整失败包位于 `E:\GIMI\Mods\DISABLED_LumineTPSMitaobin_v0_1`；v0.2 游戏状态未验收。
 
 原包已移到 `E:\GIMI\Mods\DISABLED_LumineTPS`，由 d3dx.ini 的 `exclude_recursive = DISABLED*` 停用。若需恢复，先将候选 `LumineTPSMitaobin` 改名为 `DISABLED_LumineTPSMitaobin` 保留，再将 `DISABLED_LumineTPS` 恢复为 `LumineTPS`，按 F10 重载。不得同时启用这两套 TPS 覆盖。不需要改动 `DISABLED_LumineMod` 或 `LumineDeniaRed`。
+
+
+## v0.2 渲染修正
+
+- 经像素解码确认，v0.1 Bangs_D 源 RGB 均值约 70/67/69，DDS 却约 142/139/141；新转换保留输入色值。原 TPS 多张 Diffuse alpha 近零，v0.1 近全白；新 Diffuse alpha 精确为零。
+- 使用已加载的 GIMI ORFix API，每个材质调用一次 `SetTextures`。保存原绘制的 ps-t0/1/2，在各材质前恢复，防止 `unless_null` 继承上一材质的结果；Eyes 也提供独立 LightMap/NormalMap 引用，仍交由 ORFix 排槽，不猜未知 shader 顺序。
+- Alpha_D、Cloth_D 与 Down_Skin 的源透明度改为 TexFx 遮罩 R=255-alpha，G/B/A=0。每个透明材质设置独立 count/offset/base，再调用本机核心 `TexFx\Component`；该入口负责绘制，不能再加同一条 drawindexed。清理 t69/t70 和 TexFx 实例参数。
+- Diffuse、透明遮罩和新控制图使用 RGBA8，避免实测 BC7 把 alpha=0 压成 0..4 或污染遮罩控制通道。九张 2048² Diffuse 含 mip 的占用由约48 MiB增加到192 MiB。这是本测试版的明确显存代价。
+- 40 个材质绘制段及所有几何/权重缓冲字节保持不变。面部 SDF/AO、完整裙布物理未完成；透明层次与最终面部显示须游戏复验。
+
+资料、API 版本与离线检查见 [渲染修正说明](../../docs/LumineTPS渲染修正.md)。
