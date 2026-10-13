@@ -81,3 +81,9 @@ $client = 'F:\GenshinMod\tools\BlenderMCP\call_tool.py'
 - 上游项目：https://github.com/ahujasid/blender-mcp
 - 发布包：https://pypi.org/project/mcp-for-blender/2.1.9/
 - Codex MCP 文档：https://developers.openai.com/codex/mcp/
+
+## 2026-10-13 去帽示例验收
+
+主 agent 使用 Blender MCP 完成 Mona/MonaCN 索引分析与生成；当前仅索引版本部署到 `E:\GIMI\Mods\MonaNoHat` 后，用户游戏观察确认帽子已正确去除、头发阴影未处理，并认可示例任务完成。此前离线验证与完整缓冲区包失败记录仍按原范围保留，不能混同。
+
+操作与交付见 [莫娜去帽 MCP 实操](莫娜去帽MCP实操.md)，排错方法见 [Mod 加载避坑经验](Mod加载避坑经验.md)。
