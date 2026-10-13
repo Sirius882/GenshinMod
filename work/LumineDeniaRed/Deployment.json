@@ -1,13 +1,14 @@
 {
   "date": "2026-10-13",
+  "candidate": "v0.2",
   "source": "F:\\GenshinMod\\work\\LumineDeniaRed\\Mod",
   "destination": "E:\\GIMI\\Mods\\LumineDeniaRed",
-  "file_count": 22,
+  "file_count": 23,
   "files": [
     {
       "path": "LumineDeniaRed.ini",
-      "size": 9447,
-      "sha256": "73b5a10ab1cba7a746ea2ce5d482fbddf91880f84ba36a99a907fdfc737713fc"
+      "size": 8552,
+      "sha256": "7f09a86d9e97c45178ec863cfcc0ea0b639c853caa4221b6a374890eff9d5207"
     },
     {
       "path": "README.md",
@@ -15,69 +16,74 @@
       "sha256": "6327e45bde4ed37405779b473f36c30c4c6ca6d25867984ca5d4e879a2d332d7"
     },
     {
-      "path": "Textures/FlatNormal.dds",
-      "size": 5636,
-      "sha256": "a715268aef4ec323a79e70a1dad587fad4a3a46d1d674dfe18c4486e7c19f415"
-    },
-    {
       "path": "Textures/fur2.dds",
       "size": 349700,
-      "sha256": "d24181125e59bc529e527818442148e8da9a63033533f6ee430a6a1cd7d47988"
+      "sha256": "7c98dcdb6dc1095f2501011148c1d9448661b61a918f9ea06c36d2d4ca4664a7"
     },
     {
       "path": "Textures/LightMapCloth.dds",
       "size": 5636,
-      "sha256": "9582a5b5dadd7a82d24503d7823a51f226e662ab57d251b2db926943b275a563"
+      "sha256": "9a3a97ad83e039019d458ee64e762ba772bae936c8bfa2395ef32cb6bd7834e4"
     },
     {
       "path": "Textures/LightMapHair.dds",
       "size": 5636,
-      "sha256": "7625db09bd23b15a1fc91bc44afb8a03eaa8848ec76cfcaacf648e45c6c0d7f1"
+      "sha256": "9a3a97ad83e039019d458ee64e762ba772bae936c8bfa2395ef32cb6bd7834e4"
     },
     {
       "path": "Textures/LightMapSkin.dds",
       "size": 5636,
-      "sha256": "bf90416c727d3affe4cb6a6af4181f4f19e9a5704f72b7b3680bb74a2e006315"
+      "sha256": "9a3a97ad83e039019d458ee64e762ba772bae936c8bfa2395ef32cb6bd7834e4"
     },
     {
       "path": "Textures/T_R2T1DaniyaMd10011Bangs01_DH.dds",
       "size": 5592580,
-      "sha256": "8bbba779e384c0f51e6495ec66899dbb2f1256436db904406c800d0862ce9557"
+      "sha256": "6edfe9f68f7abf8ba9f6d4dcf5925e7620139a796d472cc38de332aebf30ab8e"
     },
     {
       "path": "Textures/T_R2T1DaniyaMd10011Cloth_D.dds",
       "size": 5592580,
-      "sha256": "2c923e5cdf560c336ccb33e38d0fa4f30dd5f9bac99c82ef0254a48831b6916c"
+      "sha256": "66c1906ac3f86db48fcb498e79b8c99afb879599c419ff83b2bdc69a90138b6a"
     },
     {
       "path": "Textures/T_R2T1DaniyaMd10011Down01_D.dds",
       "size": 5592580,
-      "sha256": "dbe290900f45d4ba375c50dd217d28ba95568f9e9f2f60e5f4d123bbd77c6550"
+      "sha256": "9a4d1e2dbc2f2446956f4ac3d094efe6f45dfa47680ee68d92bfcb512df6ac18"
     },
     {
       "path": "Textures/T_R2T1DaniyaMd10011Eye1_D.dds",
       "size": 5592580,
-      "sha256": "e4d0c2a1e273d8cde5aa319157c5a41ffddeb8cdcd64b6d47d2e3d83abf20fcc"
+      "sha256": "0595ba4e177573f5e7291ef2236a6a4341917ff20541ff1b76cd19941c561cc5"
     },
     {
       "path": "Textures/T_R2T1DaniyaMd10011Face01_D.dds",
       "size": 5592580,
-      "sha256": "ef19f7109f8ed480b5777953170a5d4f8e3c76d4cd2e1f22192ce31bbe1c7f87"
+      "sha256": "2bfe52cec33804b2c4c41db42ed98bb05504419754019f783511af7029a41d9e"
     },
     {
       "path": "Textures/T_R2T1DaniyaMd10011Fur_D2.dds",
       "size": 5592580,
-      "sha256": "ac3990ede27fd67bceb77f0a4a4df38ebad51fd9977e3de4105d78fe81f34dad"
+      "sha256": "eec91f5af464dd338e88c7bc0050fdcc0843b33ee97724739346f494e657af86"
     },
     {
       "path": "Textures/T_R2T1DaniyaMd10011Hair01_D.dds",
       "size": 5592580,
-      "sha256": "75e3cc5322848dffb3ce1d170dd2068d2edc5aabf7c0e2ea4fe50a71152a9057"
+      "sha256": "dcc13323f8b4c4ed802d92f084dca67ce103f10632d7afc7d663162f70478b75"
     },
     {
       "path": "Textures/T_R2T1DaniyaMd10011Up01_D.dds",
       "size": 5592580,
-      "sha256": "59d0232dfe5ff26ebe418bb16c3b3a74bb8a00bb9a73f2b97de2e6af31f8bc86"
+      "sha256": "1892047cdeefb993ce5eeaf115828203033ace37fe9f7e847a10da2e77c77c13"
+    },
+    {
+      "path": "Textures/TexFxFur.dds",
+      "size": 5592580,
+      "sha256": "efae770a41091f25ef249a6a098d95ee57f34bef540193de6e125a2013d49a5f"
+    },
+    {
+      "path": "Textures/TexFxUp.dds",
+      "size": 5592580,
+      "sha256": "799a3e0befaf588105cd68ad956743747aa39296aa8dae7d027cb9781558e61c"
     },
     {
       "path": "TravelerGirlBlend.buf",
@@ -116,7 +122,21 @@
     }
   ],
   "old_mod": "DISABLED_LumineMod, excluded by DISABLED*",
-  "active_geometry_conflicts_before_deploy": [],
-  "LumineTPS_ini_sha256_unchanged": "05dea3fe58a249c408f6d51a4bd4a9856c20d012b2cb565b10ae8078fc1335fd",
-  "game_test": "pending user observation"
+  "preserved_failed_candidate": "E:\\GIMI\\Mods\\DISABLED_LumineDeniaRed_v0.1_RenderFailed",
+  "game_test": "v0.1 render failed; v0.2 pending user observation",
+  "version_storage": "Git; prior candidate commit 38afcfa",
+  "failed_directory_cleanup": "requested by user; delete command blocked by automatic approval policy; directory still exists and is disabled",
+  "external_ini_sha256_at_deployment": {
+    "E:\\GIMI\\Mods\\DISABLED_LumineMod\\TravelerGirl.ini": "cd4e92f5dbc49485bbe669eec2c7f05c18fc6bffa826e3dcb1e337cf4009d003",
+    "E:\\GIMI\\Mods\\DISABLED_LumineTPS\\WarfareLumine.ini": "05dea3fe58a249c408f6d51a4bd4a9856c20d012b2cb565b10ae8078fc1335fd",
+    "E:\\GIMI\\Mods\\LumineTPSMitaobin\\LumineTPSMitaobin.ini": "e1df72abf6690af44638901096feb475c82ab411cd57e9e994e2206639284978"
+  },
+  "external_concurrent_changes": [
+    {
+      "path": "E:\\GIMI\\Mods\\LumineTPSMitaobin\\LumineTPSMitaobin.ini",
+      "sha256_before": "e1df72abf6690af44638901096feb475c82ab411cd57e9e994e2206639284978",
+      "sha256_current": "535741e214c369d13812c4c67937bd6712869b3e1d1fb664ab9e032d11c72baf",
+      "action": "preserved external edits; not modified by this task"
+    }
+  ]
 }

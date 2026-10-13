@@ -1,6 +1,6 @@
 {
   "date": "2026-10-13",
-  "status": "offline_pass_game_test_pending",
+  "status": "offline_pass_game_retest_pending",
   "source_pmx": "F:\\GenshinMod\\Models\\deniaRed\\deniaRed.pmx",
   "vertices": 78588,
   "triangles": 100062,
@@ -153,11 +153,11 @@
     "F:\\GenshinMod\\Models\\deniaRed\\TEX\\fur2.png"
   ],
   "physics": "existing native Lumine hair, back ribbon, skirt palette mapping; source PMX rigid bodies absent",
-  "runtime_test": "not performed",
+  "runtime_test": "v0.1 user observed missing face, overexposure and washed-out colors; v0.2 retest pending",
   "outfit_coverage": [
     {
       "target": "TravelerGirl / installed LumineMod target",
-      "state": "candidate_pending_user_observation"
+      "state": "v0.1_render_failed_v0.2_pending_user_observation"
     },
     {
       "target": "LumineTPS",
@@ -202,5 +202,28 @@
       "TravelerGirlHead": 0.05637312535388632
     },
     "limitation": "Uses estimated editor pivots; this does not simulate game physics or validate actual game bone transforms."
-  }
+  },
+  "candidate": "v0.2",
+  "game_history": [
+    {
+      "candidate": "v0.1",
+      "date": "2026-10-13",
+      "state": "render_failed",
+      "reported_issues": [
+        "missing face",
+        "overexposure",
+        "washed-out colors"
+      ],
+      "evidence": "C:\\Users\\qhd\\Videos\\Captures\\二刺螈 - 文件资源管理器 2026_10_13 18_39_03.png",
+      "preserved_package": "E:\\GIMI\\Mods\\DISABLED_LumineDeniaRed_v0.1_RenderFailed",
+      "repository_commit": "38afcfa",
+      "version_storage": "Git commit 38afcfa; user requested deletion of old candidate directory; deletion blocked by automatic approval policy"
+    },
+    {
+      "candidate": "v0.2",
+      "date": "2026-10-13",
+      "state": "pending_user_retest",
+      "details": "RenderValidation.json"
+    }
+  ]
 }

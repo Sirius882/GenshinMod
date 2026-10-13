@@ -1,0 +1,247 @@
+{
+  "date": "2026-10-13",
+  "candidate": "v0.2",
+  "status": "offline_pass_game_retest_pending",
+  "diffuse_checks": [
+    {
+      "file": "T_R2T1DaniyaMd10011Bangs01_DH.dds",
+      "source_alpha_range": [
+        255,
+        255
+      ],
+      "diffuse_alpha_all_mips": [
+        0,
+        0
+      ],
+      "mips": 12,
+      "rgb_mean_absolute_error": [
+        0.2081000804901123,
+        0.21410012245178223,
+        0.21686053276062012
+      ]
+    },
+    {
+      "file": "T_R2T1DaniyaMd10011Cloth_D.dds",
+      "source_alpha_range": [
+        255,
+        255
+      ],
+      "diffuse_alpha_all_mips": [
+        0,
+        0
+      ],
+      "mips": 12,
+      "rgb_mean_absolute_error": [
+        0.5399627685546875,
+        0.5271561145782471,
+        0.5613603591918945
+      ]
+    },
+    {
+      "file": "T_R2T1DaniyaMd10011Down01_D.dds",
+      "source_alpha_range": [
+        255,
+        255
+      ],
+      "diffuse_alpha_all_mips": [
+        0,
+        0
+      ],
+      "mips": 12,
+      "rgb_mean_absolute_error": [
+        0.4404575824737549,
+        0.41979432106018066,
+        0.45319271087646484
+      ]
+    },
+    {
+      "file": "T_R2T1DaniyaMd10011Eye1_D.dds",
+      "source_alpha_range": [
+        255,
+        255
+      ],
+      "diffuse_alpha_all_mips": [
+        0,
+        0
+      ],
+      "mips": 12,
+      "rgb_mean_absolute_error": [
+        0.3077511787414551,
+        0.2755563259124756,
+        0.3028700351715088
+      ]
+    },
+    {
+      "file": "T_R2T1DaniyaMd10011Face01_D.dds",
+      "source_alpha_range": [
+        255,
+        255
+      ],
+      "diffuse_alpha_all_mips": [
+        0,
+        0
+      ],
+      "mips": 12,
+      "rgb_mean_absolute_error": [
+        0.23314547538757324,
+        0.15201282501220703,
+        0.15508747100830078
+      ]
+    },
+    {
+      "file": "T_R2T1DaniyaMd10011Fur_D2.dds",
+      "source_alpha_range": [
+        0,
+        255
+      ],
+      "diffuse_alpha_all_mips": [
+        0,
+        0
+      ],
+      "mips": 12,
+      "rgb_mean_absolute_error": [
+        0.04420733451843262,
+        0.03372526168823242,
+        0.04420733451843262
+      ]
+    },
+    {
+      "file": "T_R2T1DaniyaMd10011Hair01_D.dds",
+      "source_alpha_range": [
+        255,
+        255
+      ],
+      "diffuse_alpha_all_mips": [
+        0,
+        0
+      ],
+      "mips": 12,
+      "rgb_mean_absolute_error": [
+        0.21019268035888672,
+        0.23481392860412598,
+        0.22397255897521973
+      ]
+    },
+    {
+      "file": "T_R2T1DaniyaMd10011Up01_D.dds",
+      "source_alpha_range": [
+        0,
+        255
+      ],
+      "diffuse_alpha_all_mips": [
+        0,
+        0
+      ],
+      "mips": 12,
+      "rgb_mean_absolute_error": [
+        0.4578728675842285,
+        0.18633198738098145,
+        0.22497892379760742
+      ]
+    },
+    {
+      "file": "fur2.dds",
+      "source_alpha_range": [
+        255,
+        255
+      ],
+      "diffuse_alpha_all_mips": [
+        0,
+        0
+      ],
+      "mips": 10,
+      "rgb_mean_absolute_error": [
+        0.07061386108398438,
+        0.06439590454101562,
+        0.07061386108398438
+      ]
+    }
+  ],
+  "mask_checks": [
+    {
+      "file": "TexFxFur.dds",
+      "channels": "R=255-source_opacity, G=B=A=0",
+      "format": "BC7_UNORM (linear)",
+      "red_mean_absolute_error": 0.1097111701965332
+    },
+    {
+      "file": "TexFxUp.dds",
+      "channels": "R=255-source_opacity, G=B=A=0",
+      "format": "BC7_UNORM (linear)",
+      "red_mean_absolute_error": 0.004046916961669922
+    }
+  ],
+  "neutral_lightmap_rgba": [
+    0,
+    128,
+    0,
+    0
+  ],
+  "native_face_suppression": {
+    "hash": "cdabcf6f",
+    "priority": 1,
+    "reason": "Denia face in Body; independent native face overlap suspected",
+    "game_verified": false
+  },
+  "ORFix": {
+    "version": "0.9.18",
+    "entry": "CommandList\\global\\ORFix\\NNFix",
+    "draws": 26
+  },
+  "TexFx": {
+    "version": "1.0661",
+    "entry": "CommandList\\TexFx\\Component",
+    "draws": 5,
+    "materials": [
+      20,
+      21,
+      22,
+      24,
+      29
+    ]
+  },
+  "geometry_sha256_unchanged": {
+    "TravelerGirlBlend.buf": "80940799cd9265f5b62ac64e6b945f65ee461c0292a60f8cfd0e5173a2445d9e",
+    "TravelerGirlBody.ib": "c906825a427d6b64d9b60d32268121070580a621e45938c20c29b9f763080327",
+    "TravelerGirlDress.ib": "6604366cf2a8b5451fc4e22ba2978a79ffd4f6c1fa52a79e297e75f8ec94736e",
+    "TravelerGirlHead.ib": "374da12d45da576b2efd7a1cb6a51058c7d6aca08533220c8cf3b04db6975df9",
+    "TravelerGirlPosition.buf": "c3b131d2ca1d94daed19dbce54497713e4a754964e5e8443d43775b08f02e793",
+    "TravelerGirlTexcoord.buf": "034381ada7e2cfe0fbb642e177d2335d10b5de455e7e9c4ec789ac0d0ce86146"
+  },
+  "source_textures_sha256_unchanged": {
+    "F:\\GenshinMod\\Models\\deniaRed\\TEX\\T_R2T1DaniyaMd10011Bangs01_DH.png": "7020c2fc42faf3a0b838f55df9a8730d86e740f76aaee9320f63eada737ba7e7",
+    "F:\\GenshinMod\\Models\\deniaRed\\TEX\\T_R2T1DaniyaMd10011Cloth_D.png": "8b8a11056f7f2d5f785b245d16022c9c070231ecbbde186e230575a80091c795",
+    "F:\\GenshinMod\\Models\\deniaRed\\TEX\\T_R2T1DaniyaMd10011Down01_D.png": "c77219bb754bbca2b81736e7a61173ad47add3f78ac7d395d09b924aec630cba",
+    "F:\\GenshinMod\\Models\\deniaRed\\TEX\\T_R2T1DaniyaMd10011Eye1_D.png": "f671e0d04e2a2c4cd12307cdcd39e1a252a078f5eeb49956cc9a7ee4dd422adc",
+    "F:\\GenshinMod\\Models\\deniaRed\\TEX\\T_R2T1DaniyaMd10011Face01_D.png": "2727d6093572e5f541fed46ba415d13b7969d5b8708803e634b914d27ec07f29",
+    "F:\\GenshinMod\\Models\\deniaRed\\TEX\\T_R2T1DaniyaMd10011Fur_D2.png": "2bc9b26afb681f101a511e85d1e9e25a79b3b7019ab3477a5afd601b978342f4",
+    "F:\\GenshinMod\\Models\\deniaRed\\TEX\\T_R2T1DaniyaMd10011Hair01_D.png": "3854f0fb36c08ebfb52e11f0739c105be4aeb2c107237f06419a182c30da2969",
+    "F:\\GenshinMod\\Models\\deniaRed\\TEX\\T_R2T1DaniyaMd10011Up01_D.png": "eb189bd8a21db399c92821f5755477d547df0c0ce217f3887548e55fe3668f36",
+    "F:\\GenshinMod\\Models\\deniaRed\\TEX\\fur2.png": "576db756b9b274a8045fa8c517b44d2b428916fc7e9f187a992ba0b7c49bc314"
+  },
+  "game_test": "pending user observation; no new screenshot/capture required",
+  "diffuse_conversion": {
+    "format": "BC7_UNORM_SRGB",
+    "flags": [
+      "-srgb",
+      "-sepalpha",
+      "-aw 1000",
+      "-m 0"
+    ],
+    "source_rgb": "unchanged before compression; decoded top-level mean absolute channel errors < 0.57/255",
+    "alpha": "exact zero at all DDS mip levels; BC7 GPU alpha error weighting increased to avoid residual emission"
+  },
+  "external_ini_sha256_at_deployment": {
+    "E:\\GIMI\\Mods\\DISABLED_LumineMod\\TravelerGirl.ini": "cd4e92f5dbc49485bbe669eec2c7f05c18fc6bffa826e3dcb1e337cf4009d003",
+    "E:\\GIMI\\Mods\\DISABLED_LumineTPS\\WarfareLumine.ini": "05dea3fe58a249c408f6d51a4bd4a9856c20d012b2cb565b10ae8078fc1335fd",
+    "E:\\GIMI\\Mods\\LumineTPSMitaobin\\LumineTPSMitaobin.ini": "e1df72abf6690af44638901096feb475c82ab411cd57e9e994e2206639284978"
+  },
+  "external_concurrent_changes": [
+    {
+      "path": "E:\\GIMI\\Mods\\LumineTPSMitaobin\\LumineTPSMitaobin.ini",
+      "sha256_before": "e1df72abf6690af44638901096feb475c82ab411cd57e9e994e2206639284978",
+      "sha256_current": "535741e214c369d13812c4c67937bd6712869b3e1d1fb664ab9e032d11c72baf",
+      "action": "preserved external edits; not modified by this task"
+    }
+  ]
+}
