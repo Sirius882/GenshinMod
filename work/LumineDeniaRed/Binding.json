@@ -3411,8 +3411,8 @@
       "diffuse_source": "F:\\GenshinMod\\work\\LumineDeniaRed\\..\\..\\Models\\deniaRed\\TEX\\T_R2T1DaniyaMd10011Hair01_D.png"
     },
     {
-      "object": "DeniaRed_Head_27",
-      "part": "Head",
+      "object": "DeniaRed_Body_27",
+      "part": "Body",
       "source_material": "前发",
       "vertices": 5876,
       "triangles": 8254,
@@ -3536,5 +3536,6 @@
     "Cheek"
   ],
   "rig_pivots": "estimated from mesh weight transitions and centroids; original bone transforms not supplied",
-  "runtime_physics": "Only existing Lumine hair/ribbon/skirt bones; no PMX rigid-body simulation."
+  "runtime_physics": "Only existing Lumine hair/ribbon/skirt bones; no PMX rigid-body simulation.",
+  "render_fix_candidate": "v0.3; front hair routed to Body, fur preview alpha cutout; numeric skinning unchanged."
 }

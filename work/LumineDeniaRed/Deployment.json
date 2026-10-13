@@ -1,14 +1,14 @@
 {
   "date": "2026-10-13",
-  "candidate": "v0.2",
+  "candidate": "v0.3",
   "source": "F:\\GenshinMod\\work\\LumineDeniaRed\\Mod",
   "destination": "E:\\GIMI\\Mods\\LumineDeniaRed",
   "file_count": 23,
   "files": [
     {
       "path": "LumineDeniaRed.ini",
-      "size": 8552,
-      "sha256": "7f09a86d9e97c45178ec863cfcc0ea0b639c853caa4221b6a374890eff9d5207"
+      "size": 9199,
+      "sha256": "8aab0e63fb0747ad30f73f8c4d0ccd81ae0a8e3067870ac4e9278530cc088788"
     },
     {
       "path": "README.md",
@@ -77,8 +77,8 @@
     },
     {
       "path": "Textures/TexFxFur.dds",
-      "size": 5592580,
-      "sha256": "efae770a41091f25ef249a6a098d95ee57f34bef540193de6e125a2013d49a5f"
+      "size": 22369768,
+      "sha256": "690f69ade63b5b98b431c95cd24e1e35bdaac613b3632230c40460ef27496245"
     },
     {
       "path": "Textures/TexFxUp.dds",
@@ -92,8 +92,8 @@
     },
     {
       "path": "TravelerGirlBody.ib",
-      "size": 401232,
-      "sha256": "c906825a427d6b64d9b60d32268121070580a621e45938c20c29b9f763080327"
+      "size": 500280,
+      "sha256": "b4b5e00ebf2831466874d561aafd69b4a7eb80f21855f5cf7306cb60c7a39caa"
     },
     {
       "path": "TravelerGirlDress.ib",
@@ -102,8 +102,8 @@
     },
     {
       "path": "TravelerGirlHead.ib",
-      "size": 309600,
-      "sha256": "374da12d45da576b2efd7a1cb6a51058c7d6aca08533220c8cf3b04db6975df9"
+      "size": 210552,
+      "sha256": "03f8fa660b297698e53c7777b4f2a53c7bdade0743b0c5fa79c8d63ac696442c"
     },
     {
       "path": "TravelerGirlPosition.buf",
@@ -123,8 +123,8 @@
   ],
   "old_mod": "DISABLED_LumineMod, excluded by DISABLED*",
   "preserved_failed_candidate": "E:\\GIMI\\Mods\\DISABLED_LumineDeniaRed_v0.1_RenderFailed",
-  "game_test": "v0.1 render failed; v0.2 pending user observation",
-  "version_storage": "Git; prior candidate commit 38afcfa",
+  "game_test": "v0.2 body accepted; head and sleeve fur failed; v0.3 pending",
+  "version_storage": "Git; v0.2 commit b35fd8d; current deployed package overwritten",
   "failed_directory_cleanup": "requested by user; delete command blocked by automatic approval policy; directory still exists and is disabled",
   "external_ini_sha256_at_deployment": {
     "E:\\GIMI\\Mods\\DISABLED_LumineMod\\TravelerGirl.ini": "cd4e92f5dbc49485bbe669eec2c7f05c18fc6bffa826e3dcb1e337cf4009d003",

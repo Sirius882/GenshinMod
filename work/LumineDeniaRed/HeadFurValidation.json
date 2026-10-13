@@ -1,0 +1,56 @@
+{
+  "date": "2026-10-13",
+  "candidate": "v0.3",
+  "status": "offline_pass_game_retest_pending",
+  "previous_candidate": {
+    "version": "v0.2",
+    "git": "b35fd8d",
+    "user_feedback": "body correct; front hair/face/eyes and sleeve fur incorrect"
+  },
+  "evidence": [
+    {
+      "path": "C:\\Users\\qhd\\Videos\\Captures\\原神 2026_10_13 19_20_29.png",
+      "sha256": "8311302ce264ccca6d23b25e50a2a7776becc80c45c40fbd96f79a7eed6a225e"
+    },
+    {
+      "path": "C:\\Users\\qhd\\Videos\\Captures\\原神 2026_10_13 19_20_29.jxr",
+      "sha256": "ccf635fa113797af06fb9eea49b36099c0447cbed7b2f38bfc7e09b458e0986f"
+    }
+  ],
+  "checks": {
+    "scene_to_buffer_uv_samples": "100% matched among sampled eye, face, hair and fur vertices; max UV error 0",
+    "bangs": "moved material27 from Head to Body; same index values, new offset100308",
+    "iris": "material0 drawn after white-eye and face layers; cull none",
+    "native_face": "added lightmap4e3376db and shadow3f396398 suppression with null IB; existing diffusecdabcf6f remains",
+    "fur": "single native draw, cull none, x70=0; binary mask A>=128 is opaque, others discarded; all mip levels rebuilt; no Component auxiliary draws for material24",
+    "unchanged": "all three vertex buffers, Dress IB, every diffuse and lightmap DDS and Up transparency mask"
+  },
+  "fur_mask": {
+    "format": "R8G8B8A8_UNORM",
+    "mips": 12,
+    "source_alpha_threshold": 128,
+    "red_values": [
+      0,
+      255
+    ],
+    "GBA": 0,
+    "size": [
+      2048,
+      2048
+    ]
+  },
+  "geometry_sha256": {
+    "TravelerGirlBlend.buf": "80940799cd9265f5b62ac64e6b945f65ee461c0292a60f8cfd0e5173a2445d9e",
+    "TravelerGirlBody.ib": "b4b5e00ebf2831466874d561aafd69b4a7eb80f21855f5cf7306cb60c7a39caa",
+    "TravelerGirlDress.ib": "6604366cf2a8b5451fc4e22ba2978a79ffd4f6c1fa52a79e297e75f8ec94736e",
+    "TravelerGirlHead.ib": "03f8fa660b297698e53c7777b4f2a53c7bdade0743b0c5fa79c8d63ac696442c",
+    "TravelerGirlPosition.buf": "c3b131d2ca1d94daed19dbce54497713e4a754964e5e8443d43775b08f02e793",
+    "TravelerGirlTexcoord.buf": "034381ada7e2cfe0fbb642e177d2335d10b5de455e7e9c4ec789ac0d0ce86146"
+  },
+  "rendering_limits": [
+    "Fur uses alpha cutout rather than fractional transparency; fine edges require visual test.",
+    "Face/iris suppression and draw ordering are candidates, not runtime verified.",
+    "No native expressions or face SDF integration."
+  ],
+  "game_test": "pending user observation"
+}

@@ -243,5 +243,6 @@
       "sha256_current": "535741e214c369d13812c4c67937bd6712869b3e1d1fb664ab9e032d11c72baf",
       "action": "preserved external edits; not modified by this task"
     }
-  ]
+  ],
+  "historical_record": "This file validates v0.2. Current v0.3 state is HeadFurValidation.json; geometry and fur DDS changed afterward."
 }
