@@ -1,0 +1,59 @@
+{
+  "files": [
+    {
+      "name": "Mona.ini",
+      "size": 2198,
+      "sha256": "6479c19d7a6de2435996f519527958ffaa73ab9cb20e5bd0a29e755c9319d937"
+    },
+    {
+      "name": "MonaBlend.buf",
+      "size": 415456,
+      "sha256": "470d8a5bd46d930b54fe4415dbaae64f6cc81e7d1116103d508eb582d379a6bd"
+    },
+    {
+      "name": "MonaBody.ib",
+      "size": 143256,
+      "sha256": "c5cbc66a3f8f0703b157108334887bdbde864c208f319358711087a273ad6459"
+    },
+    {
+      "name": "MonaBodyDiffuse.dds",
+      "size": 1048724,
+      "sha256": "9c237f6f2f9719456d2fd462f0dfe94fa12f266f63b8981a2340deea63f89323"
+    },
+    {
+      "name": "MonaBodyLightMap.dds",
+      "size": 1048724,
+      "sha256": "7318dff01528e882f8f974dc7de7062bdbaf114c7f47196bbd401bf20b34fcac"
+    },
+    {
+      "name": "MonaFaceHeadDiffuse.dds",
+      "size": 1048724,
+      "sha256": "92bd26b3d181a37984966c31d34f2522286430ad5b3a13065b9d0df483478ee2"
+    },
+    {
+      "name": "MonaHead.ib",
+      "size": 58608,
+      "sha256": "85c1ffb58f7301d04c0405c1dc6000c049df8f825e3d0679b496dd74f033172b"
+    },
+    {
+      "name": "MonaHeadDiffuse.dds",
+      "size": 1048724,
+      "sha256": "47445b2581de21e58958a326df012ee6f3e89d6c3e24f30fe28b605014302f6e"
+    },
+    {
+      "name": "MonaHeadLightMap.dds",
+      "size": 1398276,
+      "sha256": "54d1c7f3e0c148a2deab9c05491ea61d634382cfaaea6a27093f2eaf51b14816"
+    },
+    {
+      "name": "MonaPosition.buf",
+      "size": 519320,
+      "sha256": "380a65cbe68d6015fad53dfd254d9406808a81241b5488fdb5b17b5f79336999"
+    },
+    {
+      "name": "MonaTexcoord.buf",
+      "size": 155796,
+      "sha256": "c151eb35c84815ef49d25bf88aafc05195b424e23c4777001fe702b917bdcbcb"
+    }
+  ]
+}
