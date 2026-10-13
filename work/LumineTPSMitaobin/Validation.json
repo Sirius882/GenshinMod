@@ -1,0 +1,348 @@
+{
+  "date": "2026-10-13",
+  "version": "0.1",
+  "status": "offline_pass_incomplete_native_cloth_physics_game_test_pending",
+  "target": "LumineTPS / original WarfareLumine target, separate from ordinary TravelerGirl",
+  "source_pmx": "Models/mitaobin/mitaobin.pmx",
+  "source_pmx_sha256": "adbff656b33a07d981ebc212b1baa535ba13391d61ec0ee560b086daf236ce2c",
+  "vertices": 77715,
+  "triangles": 94854,
+  "draw_batches": 40,
+  "parts": {
+    "Bangs": {
+      "vertices": 4352,
+      "palette_size": 7,
+      "active_groups": {
+        "3": 1290,
+        "0": 1864,
+        "5": 795,
+        "6": 1251,
+        "2": 811
+      },
+      "weighted_group_totals": {
+        "3": 944.358461396303,
+        "0": 1045.6063787224703,
+        "5": 608.0732840434648,
+        "6": 1040.463864926016,
+        "2": 713.4980097524822
+      },
+      "texcoord_stride": 12,
+      "bounds_game_xyz": [
+        [
+          -0.07626908272504807,
+          0.09118969738483429
+        ],
+        [
+          1.3627122640609741,
+          1.5203584432601929
+        ],
+        [
+          0.04455127194523811,
+          0.12226146459579468
+        ]
+      ],
+      "subparts": {
+        "A": {
+          "indices": 13602,
+          "triangles": 4534,
+          "first_index": 0
+        }
+      }
+    },
+    "Body": {
+      "vertices": 73003,
+      "palette_size": 118,
+      "active_groups": {
+        "7": 14802,
+        "88": 2260,
+        "87": 9899,
+        "84": 2234,
+        "82": 4117,
+        "85": 5332,
+        "86": 807,
+        "92": 1642,
+        "83": 1723,
+        "79": 256,
+        "31": 2643,
+        "57": 8509,
+        "33": 1617,
+        "56": 9412,
+        "5": 601,
+        "1": 2390,
+        "6": 384,
+        "0": 2335,
+        "9": 1593,
+        "3": 2087,
+        "30": 3149,
+        "50": 1075,
+        "26": 2541,
+        "19": 454,
+        "55": 9347,
+        "51": 598,
+        "34": 224,
+        "47": 116,
+        "48": 150,
+        "46": 133,
+        "45": 161,
+        "44": 155,
+        "43": 198,
+        "42": 154,
+        "41": 120,
+        "40": 144,
+        "36": 180,
+        "35": 193,
+        "37": 149,
+        "39": 155,
+        "38": 126,
+        "27": 561,
+        "10": 208,
+        "23": 116,
+        "24": 150,
+        "22": 133,
+        "18": 154,
+        "17": 120,
+        "16": 144,
+        "12": 180,
+        "11": 193,
+        "13": 149,
+        "15": 155,
+        "14": 126,
+        "21": 161,
+        "20": 119,
+        "2": 11468,
+        "115": 1641,
+        "114": 1524,
+        "25": 4320,
+        "8": 1678,
+        "29": 2707,
+        "49": 3712,
+        "32": 1291,
+        "53": 2282
+      },
+      "weighted_group_totals": {
+        "7": 11119.186386700836,
+        "88": 1547.8114127288281,
+        "87": 8121.958278341219,
+        "84": 1979.2309782123193,
+        "82": 2363.2290336933265,
+        "85": 4041.7753696013533,
+        "86": 162.76724109007046,
+        "92": 1188.6540820688115,
+        "83": 578.7777606433374,
+        "79": 212.29094703495502,
+        "31": 1250.1746791733894,
+        "57": 4212.437866815715,
+        "33": 293.83165954146534,
+        "56": 1401.0564694893546,
+        "5": 269.9291539871483,
+        "1": 771.6920070239576,
+        "6": 150.78311012062477,
+        "0": 755.9719756669365,
+        "9": 293.53606168937404,
+        "3": 942.7119404680561,
+        "30": 2397.2712733627995,
+        "50": 894.8870954923332,
+        "26": 2270.8338370164856,
+        "19": 372.80684889666736,
+        "55": 6868.67896507727,
+        "51": 319.5210670251399,
+        "34": 61.7890045135282,
+        "47": 68.67579585313797,
+        "48": 124.12161612510681,
+        "46": 78.93066981621087,
+        "45": 130.9674307149835,
+        "44": 69.45895028114319,
+        "43": 116.29380889050663,
+        "42": 133.03111469745636,
+        "41": 67.91228675842285,
+        "40": 80.73881741147488,
+        "36": 149.4403692483902,
+        "35": 101.68255259888247,
+        "37": 83.58201182819903,
+        "39": 123.63580098561943,
+        "38": 68.62634915113449,
+        "27": 318.8775935736485,
+        "10": 61.340770644601434,
+        "23": 68.67579585313797,
+        "24": 124.12161612510681,
+        "22": 78.93066981621087,
+        "18": 133.03111469745636,
+        "17": 67.91228675842285,
+        "16": 80.73881741147488,
+        "12": 149.4403692483902,
+        "11": 101.68255259888247,
+        "13": 83.58201182819903,
+        "15": 123.63580098561943,
+        "14": 68.62634915113449,
+        "21": 130.9674307149835,
+        "20": 68.94591015577316,
+        "2": 4238.751644004369,
+        "115": 848.2895922418684,
+        "114": 732.2514352174476,
+        "25": 2263.542809665203,
+        "8": 1257.3788501285017,
+        "29": 1474.8322398662567,
+        "49": 1918.053321838379,
+        "32": 909.5970043241978,
+        "53": 1459.10194170475
+      },
+      "texcoord_stride": 36,
+      "bounds_game_xyz": [
+        [
+          -0.4029545485973358,
+          0.4029546082019806
+        ],
+        [
+          -0.0037339257542043924,
+          1.558426856994629
+        ],
+        [
+          -0.17698664963245392,
+          0.17066967487335205
+        ]
+      ],
+      "subparts": {
+        "A": {
+          "indices": 13494,
+          "triangles": 4498,
+          "first_index": 0
+        },
+        "B": {
+          "indices": 256386,
+          "triangles": 85462,
+          "first_index": 39984
+        }
+      }
+    },
+    "Eyes": {
+      "vertices": 360,
+      "palette_size": 2,
+      "active_groups": {
+        "0": 183,
+        "1": 177
+      },
+      "weighted_group_totals": {
+        "0": 183.0,
+        "1": 177.0
+      },
+      "texcoord_stride": 12,
+      "bounds_game_xyz": [
+        [
+          -0.04245946928858757,
+          0.042461056262254715
+        ],
+        [
+          1.391546368598938,
+          1.4099596738815308
+        ],
+        [
+          0.07753130793571472,
+          0.08463515341281891
+        ]
+      ],
+      "subparts": {
+        "A": {
+          "indices": 1080,
+          "triangles": 360,
+          "first_index": 0
+        }
+      }
+    }
+  },
+  "binary_validation": "finite normalized weights, independent local palettes, stride/length/index ranges and complete texture references passed",
+  "pose_checks": [
+    {
+      "rig": "TPS_Body_NumericRig",
+      "bone": "3",
+      "rotation_radians": 0.2,
+      "moved_vertices": 7985,
+      "objects": {
+        "Mitaobin_BodyB_16": 49,
+        "Mitaobin_BodyB_19": 1078,
+        "Mitaobin_BodyB_21": 2441,
+        "Mitaobin_BodyB_25": 2849,
+        "Mitaobin_BodyB_26": 153,
+        "Mitaobin_BodyB_39": 55,
+        "Mitaobin_BodyB_40": 1360
+      },
+      "max_displacement": 0.05212972179070487,
+      "reset_max_error": 0.0
+    },
+    {
+      "rig": "TPS_Body_NumericRig",
+      "bone": "114",
+      "rotation_radians": 0.15,
+      "moved_vertices": 6387,
+      "objects": {
+        "Mitaobin_BodyB_27": 304,
+        "Mitaobin_BodyB_28": 79,
+        "Mitaobin_BodyB_29": 1800,
+        "Mitaobin_BodyB_31": 579,
+        "Mitaobin_BodyB_34": 436,
+        "Mitaobin_BodyB_35": 3039,
+        "Mitaobin_BodyB_36": 150
+      },
+      "max_displacement": 0.020470717989907367,
+      "reset_max_error": 0.0
+    },
+    {
+      "rig": "TPS_Body_NumericRig",
+      "bone": "82",
+      "rotation_radians": 0.22,
+      "moved_vertices": 4081,
+      "objects": {
+        "LumineTPSBodyB": 3354,
+        "Mitaobin_BodyB_24": 727
+      },
+      "max_displacement": 0.02759688754723367,
+      "reset_max_error": 0.0
+    },
+    {
+      "rig": "TPS_Bangs_NumericRig",
+      "bone": "2",
+      "rotation_radians": 0.2,
+      "moved_vertices": 811,
+      "objects": {
+        "LumineTPSBangsA": 811
+      },
+      "max_displacement": 0.005596497947459977,
+      "reset_max_error": 0.0
+    },
+    {
+      "rig": "TPS_Eyes_NumericRig",
+      "bone": "0",
+      "rotation_radians": 0.1,
+      "moved_vertices": 145,
+      "objects": {
+        "LumineTPSEyesA": 145
+      },
+      "max_displacement": 0.0017416730388678389,
+      "reset_max_error": 0.0
+    }
+  ],
+  "runtime_test": "not_performed_pending_user_observation",
+  "outfit_coverage": [
+    {
+      "target": "LumineTPS Bangs/Body/Eyes",
+      "state": "candidate_pending_user_observation"
+    },
+    {
+      "target": "ordinary Lumine / LumineDeniaRed",
+      "state": "outside_scope_unchanged"
+    }
+  ],
+  "native_physics": {
+    "hair": "existing TPS local hair/bangs palette mapped; actual motion untested",
+    "cloth": "incomplete: no verified original TPS skirt palette; pelvis/leg follow only",
+    "source_mmd_simulation": "not exported"
+  },
+  "known_limits": [
+    "Target reference is installed third-party mod skinning, not original skeleton matrices.",
+    "Native skirt physics not implemented; skirt cloth presently follows pelvis/legs.",
+    "Hair and accessory source chains map many-to-one to TPS chains; original pivots are estimated for preview only.",
+    "PMX face morphs and expression/highlight overlays not connected to game.",
+    "LightMap category placeholders and flat normal; no baked AO, face SDF or full MMD shading.",
+    "Source double-sided materials and glass-pass suppression need in-game visual checking."
+  ],
+  "additional_binary_checks": "unit normals, finite UV channels, complete INI resource references, independent eyes and left/right signs passed"
+}

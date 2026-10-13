@@ -1,0 +1,179 @@
+{
+  "date": "2026-10-13",
+  "original": "E:\\GIMI\\Mods\\LumineTPS",
+  "disabled": "E:\\GIMI\\Mods\\DISABLED_LumineTPS",
+  "reason": "Temporarily disable while developing LumineTPSMitaobin",
+  "exclude_rule": "DISABLED*",
+  "files": [
+    {
+      "file": "WarfareLumine.ini",
+      "sha256": "05DEA3FE58A249C408F6D51A4BD4A9856C20D012B2CB565B10AE8078FC1335FD",
+      "bytes": 6895
+    },
+    {
+      "file": "Buf\\LumineTPSBangsA.ib",
+      "sha256": "19BAE08C8D78E9CEBF7B33BF1E911C85002B3052B59107758D148C91DC6858E1",
+      "bytes": 36384
+    },
+    {
+      "file": "Buf\\LumineTPSBangsBlend.buf",
+      "sha256": "E8DBBD3F9F051DE2246F7DBE8155AA3358793E41C24F72B1C9D064DC91E960BD",
+      "bytes": 89216
+    },
+    {
+      "file": "Buf\\LumineTPSBangsIB.buf",
+      "sha256": "19BAE08C8D78E9CEBF7B33BF1E911C85002B3052B59107758D148C91DC6858E1",
+      "bytes": 36384
+    },
+    {
+      "file": "Buf\\LumineTPSBangsPosition.buf",
+      "sha256": "D6F710870439DB8FD754C906A8D752133EDF71A5637801A8C5630DEFB322A8E6",
+      "bytes": 111520
+    },
+    {
+      "file": "Buf\\LumineTPSBangsTexCoord.buf",
+      "sha256": "05DD18E2B8751962E66AF6959F417F51F917E88230B7B4BA9D923B62FEFF0D21",
+      "bytes": 33456
+    },
+    {
+      "file": "Buf\\LumineTPSBodyA.ib",
+      "sha256": "D70491EA4D3812AE3C1076FED524EBA1401F2A889CB5EB7A4136E0AA1284A8DA",
+      "bytes": 61140
+    },
+    {
+      "file": "Buf\\LumineTPSBodyB.ib",
+      "sha256": "C0BB8E03767BC42C1BFE82D44CD9FA4BBC507361D9EB2A0B762EF382641C8046",
+      "bytes": 1166928
+    },
+    {
+      "file": "Buf\\LumineTPSBodyBlend.buf",
+      "sha256": "C7C3C011954E5E93548B3513315CF712F99CF66BCE5526B8BF55807848191550",
+      "bytes": 2748192
+    },
+    {
+      "file": "Buf\\LumineTPSBodyIB.buf",
+      "sha256": "0CBA62374CBA6A3A89EBCE1392DF0291E7462BB9C774EC5922CB229C107AF94C",
+      "bytes": 1228068
+    },
+    {
+      "file": "Buf\\LumineTPSBodyPosition.buf",
+      "sha256": "7510030C095A7B7AA4701E5E68F6DECEDC4326E2145D7526698C43750355E85A",
+      "bytes": 3435240
+    },
+    {
+      "file": "Buf\\LumineTPSBodyTexCoord.buf",
+      "sha256": "801BBEED8EA33A69253805E92C6474B1CC10E58E47D098AA7B54FDA2F1C4B7DB",
+      "bytes": 3091716
+    },
+    {
+      "file": "Buf\\LumineTPSEyesA.ib",
+      "sha256": "CC808B928DD15179F6EB200EEC3833A52601F76F3CBA2D387F1A40252F1441CA",
+      "bytes": 2880
+    },
+    {
+      "file": "Buf\\LumineTPSEyesBlend.buf",
+      "sha256": "5D43BAA9C7000C0DDE440DBE6EDC407B77226FA4539EA70308852630307582D8",
+      "bytes": 7872
+    },
+    {
+      "file": "Buf\\LumineTPSEyesIB.buf",
+      "sha256": "CC808B928DD15179F6EB200EEC3833A52601F76F3CBA2D387F1A40252F1441CA",
+      "bytes": 2880
+    },
+    {
+      "file": "Buf\\LumineTPSEyesPosition.buf",
+      "sha256": "61E86C8DF6CB460537EC46B715DB873FCC917843640D6C0548799EB3049F417C",
+      "bytes": 9840
+    },
+    {
+      "file": "Buf\\LumineTPSEyesTexCoord.buf",
+      "sha256": "B9282BD30619E411C94B110F239F614E96F7F464060C55BD3399C86059BB0C5B",
+      "bytes": 2952
+    },
+    {
+      "file": "tex\\BodyD.dds",
+      "sha256": "373FD2D2AC9946CA52D6EBBF311257D2F1432B0A1049EFA018A0F62A4FAD1D41",
+      "bytes": 37748884
+    },
+    {
+      "file": "tex\\BodyL.dds",
+      "sha256": "13C6FC48DD0B3A62C322AFD6664160E16748D47210B213D0A619CFD79FCC87AD",
+      "bytes": 37748884
+    },
+    {
+      "file": "tex\\BodyN.dds",
+      "sha256": "BD41AFBF42F35BA77824079B92242A99DA7210392841B2765E637E255440527D",
+      "bytes": 37748884
+    },
+    {
+      "file": "tex\\LumineTPSBangsADiffuse.dds",
+      "sha256": "EF679576910FDD9EC322F6500D1CD4B2091D30F5CE198A3957813407C0423DD5",
+      "bytes": 1048724
+    },
+    {
+      "file": "tex\\LumineTPSBangsALightMap.dds",
+      "sha256": "A3A9B4015B31334E8168BE95905DA56C2ED2B10B0CF0F881A62FA85AC39EF98C",
+      "bytes": 1048724
+    },
+    {
+      "file": "tex\\LumineTPSBangsANormalMap.dds",
+      "sha256": "10123B8036C5C913A447DD677737D8907BFD9960A7901A6A89A83D948BD56EBA",
+      "bytes": 1048724
+    },
+    {
+      "file": "tex\\LumineTPSBodyADiffuse.dds",
+      "sha256": "EF679576910FDD9EC322F6500D1CD4B2091D30F5CE198A3957813407C0423DD5",
+      "bytes": 1048724
+    },
+    {
+      "file": "tex\\LumineTPSBodyALightMap.dds",
+      "sha256": "A3A9B4015B31334E8168BE95905DA56C2ED2B10B0CF0F881A62FA85AC39EF98C",
+      "bytes": 1048724
+    },
+    {
+      "file": "tex\\LumineTPSBodyANormalMap.dds",
+      "sha256": "10123B8036C5C913A447DD677737D8907BFD9960A7901A6A89A83D948BD56EBA",
+      "bytes": 1048724
+    },
+    {
+      "file": "tex\\LumineTPSBodyBDiffuse.dds",
+      "sha256": "2B295187B1C1741A918E94620ACFB597008EEE4CF3EB23182B585A9B2F2F1E1E",
+      "bytes": 1048724
+    },
+    {
+      "file": "tex\\LumineTPSBodyBLightMap.dds",
+      "sha256": "03B55597C28349C2162A00F38C72AE0BAC72FB09BFAC6111AEDAE63E020D2A0C",
+      "bytes": 1048724
+    },
+    {
+      "file": "tex\\LumineTPSBodyBNormalMap.dds",
+      "sha256": "075AE5773BC05177AB7EBC248F33FF7B0AB3E7E5BC70BB56A28E6FF135C49D14",
+      "bytes": 1048724
+    },
+    {
+      "file": "tex\\LumineTPSBodyCDiffuse.dds",
+      "sha256": "EF679576910FDD9EC322F6500D1CD4B2091D30F5CE198A3957813407C0423DD5",
+      "bytes": 1048724
+    },
+    {
+      "file": "tex\\LumineTPSBodyCLightMap.dds",
+      "sha256": "A3A9B4015B31334E8168BE95905DA56C2ED2B10B0CF0F881A62FA85AC39EF98C",
+      "bytes": 1048724
+    },
+    {
+      "file": "tex\\LumineTPSBodyCNormalMap.dds",
+      "sha256": "10123B8036C5C913A447DD677737D8907BFD9960A7901A6A89A83D948BD56EBA",
+      "bytes": 1048724
+    },
+    {
+      "file": "tex\\LumineTPSEyesADiffuse.dds",
+      "sha256": "68A41D552AAD4C3CBF55F6DC45F5B32A83DB8E87112F92DCE43D05CDA860B111",
+      "bytes": 65684
+    },
+    {
+      "file": "tex\\Vis.dds",
+      "sha256": "F401E54ACEAD41FB08CB0CB6601AA447F3CD08A2E91B81D69F816D5BB9429567",
+      "bytes": 37748884
+    }
+  ]
+}

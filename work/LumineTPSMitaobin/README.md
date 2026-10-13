@@ -1,0 +1,54 @@
+# LumineTPS → mitaobin 测试候选 v0.1
+
+制作日期：2026-10-13。目标是旧 `E:\GIMI\Mods\LumineTPS\WarfareLumine.ini` 覆盖的 Bangs / Body / Eyes 三套资源，不是普通荧 TravelerGirl。普通荧仍使用第一项目 LumineDeniaRed。
+
+**当前完成的是可供游戏测试的模型替换候选；完整原版物理尚未完成。** 身体、四肢、手指、眼睛及头发已按目标的独立局部编号绑定；裙布暂随骨盆/腿部，没有已验证的 TPS 原版裙摆物理链。游戏绘制、动作及头发摆动均待用户观察。
+
+## 文件
+
+- `LumineTPSMitaobin_Bound.blend`：主 agent 通过 Blender MCP 制作的可编辑工程；源 PMX 网格、原源骨架和贴图保留在工程内并隐藏，导出网格使用三套独立数字骨架。
+- `Mod/`：部署候选，完整副本放在 `E:\GIMI\Mods\LumineTPSMitaobin`。
+- `Binding.json`：498 条骨骼对应记录、40 个材质网格和五项姿态检查。
+- `Validation.json`：实际导出缓冲区检查及未完成范围。
+- `OriginalModBackup.json`：原 TPS 包所有文件的 SHA256 清单。
+- `Deployment.json`：部署文件、SHA256 一致性和冲突检查。
+- `Reference/LumineTPS/`：只读参考。Position/Blend 来自用户已安装的第三方包；hash.json 从其 INI 整理。这不是原版游戏骨架提取，也没有把第三方模型/贴图放进候选 Mod。
+- `Preview.png`：Blender 外观预览，不是游戏效果。
+
+## 绑定与导出
+
+| 组件 | Position | Blend | Texcoord | 绘制 VB | IB | Palette |
+| --- | --- | --- | --- | --- | --- | --- |
+| Bangs | b6f1e92d | 2a86c210 | 5e3aa550 | bbab787c | 59ce21c6 | 0..6 |
+| Body | 7d932efc | b0ad3b83 | a431544c | b6f55748 | 6f94c5c0 | 0..117 |
+| Eyes | 088d69c3 | 55f71eef | 2f19fb2a | cf21b035 | 36f018fc | 0..1 |
+
+保留 Body 的 first index 0/39984、36 字节 Texcoord；Bangs/Eyes 的 Texcoord 为 12 字节。Position/Blend 步长为 40/32 字节。模型在 Blender 中为 Z 向上，导出数据为游戏 Y 向上。左右身体组根据 TPS 实际参考位置对应，禁止用普通荧的 114 组表套用。
+
+主体在源骨骼权重基础上调整到 TPS 身高与手臂姿态，再按解剖部位映射肩、上臂、扭转、肘、腕、手指、躯干、髋、膝和踝。刘海使用 Bangs 独立 0..6，双眼使用 Eyes 0/1，后发映射 Body 已有头发链。多个源发骨合并到有限的游戏骨骼，实际摆动幅度与穿模待验。
+
+未取得 TPS 原版骨骼矩阵。编辑骨架的枢轴根据参考权重分布推定，仅用于预览；游戏运行时仍使用游戏自身矩阵。源模型 660 根骨骼中的裙布链不能凭编号猜测。当前 260 个参与蒙皮的 Dress 源骨骼使用骨盆/腿部回退，**这只实现跟随动作，不等于实现裙摆物理**。后续需要可验证的 TPS 原模型权重/骨骼资料才能完成这一项；不以游戏截图或帧抓取作为继续工作的前提。
+
+原始 PMX 刚体、碰撞体、MMD 物理引擎未导入游戏。脸部 PMX 表情 morph 未接入游戏，Face+、Eye_+、Eye_Hi、Facial、Star 层未导出。九张基础贴图转成带 mipmap 的 BC7_UNORM_SRGB DDS；LightMap 使用皮肤/头发/衣物分类占位，法线为平坦占位，未还原 AO、脸部 SDF 或 MMD 球面/Toon 材质。双面裙布、饰物及原包玻璃 pass 抑制仍需在游戏检查。
+
+## 已完成的检查
+
+- 77,715 个导出顶点、94,854 个三角形、40 个绘制段，R32 索引。
+- 独立 palette、有限非负归一化权重、最多四个有效影响、40/32/12或36 的缓冲区长度一致。
+- 所有 IB 索引有效，材质区间连续，INI 资源引用和 DDS 文件头有效。
+- 右臂、右腿、后发、刘海、单眼的预览骨架联动；复位后顶点偏差为零。不是游戏骨骼矩阵或物理模拟验证。
+- 仓库与游戏目录逐文件 SHA256 核对；原 TPS 包全部文件保留。
+
+## 游戏验收与恢复
+
+通过现有 XXMI Launcher 管理的 GIMI 启动游戏，按 F10 重载，观察**旧 LumineTPS 对象**：
+
+1. 是否出现 mitaobin 全身；普通荧是否仍为第一项目模型。
+2. 待机、走跑、急停、转身、跳跃时，刘海和后发有无摆动、拉长或甩飞。
+3. 肩、肘、手指、髋、膝、脚踝有无错位或左右反转；眼睛是否正常。
+4. 脸、透明边缘、裙布背面、花饰有无缺失、重叠、贴图错误。
+5. 单独记录裙布当前跟随与穿模；不能把腿部驱动误写为原版裙布物理成功。
+
+用户文字反馈即可，不要求截图或帧抓取。失败包保留，再修改或停用；游戏状态未验收。
+
+原包已移到 `E:\GIMI\Mods\DISABLED_LumineTPS`，由 d3dx.ini 的 `exclude_recursive = DISABLED*` 停用。若需恢复，先将候选 `LumineTPSMitaobin` 改名为 `DISABLED_LumineTPSMitaobin` 保留，再将 `DISABLED_LumineTPS` 恢复为 `LumineTPS`，按 F10 重载。不得同时启用这两套 TPS 覆盖。不需要改动 `DISABLED_LumineMod` 或 `LumineDeniaRed`。

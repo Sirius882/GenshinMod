@@ -1,0 +1,3991 @@
+{
+  "target": "LumineTPS, installed WarfareLumine hashes",
+  "source": "Models/mitaobin/mitaobin.pmx",
+  "reference": "Installed third-party mod skinning buffers, not extracted original game mesh",
+  "palettes": {
+    "Bangs": 7,
+    "Body": 118,
+    "Eyes": 2
+  },
+  "mapping": [
+    {
+      "source_bone": "上半身2",
+      "target_part": "Body",
+      "target_group": 57,
+      "method": "anatomical",
+      "dominant_material": "Cloth_Les"
+    },
+    {
+      "source_bone": "肩.L",
+      "target_part": "Body",
+      "target_group": 33,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "上半身1",
+      "target_part": "Body",
+      "target_group": 56,
+      "method": "anatomical",
+      "dominant_material": "Cloth_Les"
+    },
+    {
+      "source_bone": "腕捩1.L",
+      "target_part": "Body",
+      "target_group": 5,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "Bone_Chest001_L",
+      "target_part": "Body",
+      "target_group": 1,
+      "method": "anatomical",
+      "dominant_material": "Up_"
+    },
+    {
+      "source_bone": "Bone_Chest002_L",
+      "target_part": "Body",
+      "target_group": 1,
+      "method": "anatomical",
+      "dominant_material": "Up_Bow"
+    },
+    {
+      "source_bone": "腕捩2.L",
+      "target_part": "Body",
+      "target_group": 6,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "Bone_Chest001_R",
+      "target_part": "Body",
+      "target_group": 0,
+      "method": "anatomical",
+      "dominant_material": "Up_"
+    },
+    {
+      "source_bone": "肩.R",
+      "target_part": "Body",
+      "target_group": 9,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "腕捩1.R",
+      "target_part": "Body",
+      "target_group": 3,
+      "method": "anatomical",
+      "dominant_material": "Cloth_Sleeve"
+    },
+    {
+      "source_bone": "Bone_Chest002_R",
+      "target_part": "Body",
+      "target_group": 0,
+      "method": "anatomical",
+      "dominant_material": "Up_Bow"
+    },
+    {
+      "source_bone": "腕捩2.R",
+      "target_part": "Body",
+      "target_group": 30,
+      "method": "anatomical",
+      "dominant_material": "Up_Flower"
+    },
+    {
+      "source_bone": "足首D.R",
+      "target_part": "Body",
+      "target_group": 25,
+      "method": "anatomical",
+      "dominant_material": "Down_Belt"
+    },
+    {
+      "source_bone": "足先EX.R",
+      "target_part": "Body",
+      "target_group": 29,
+      "method": "anatomical",
+      "dominant_material": "Down_Skin"
+    },
+    {
+      "source_bone": "足首D.L",
+      "target_part": "Body",
+      "target_group": 49,
+      "method": "anatomical",
+      "dominant_material": "Down_Belt"
+    },
+    {
+      "source_bone": "足先EX.L",
+      "target_part": "Body",
+      "target_group": 53,
+      "method": "anatomical",
+      "dominant_material": "Down_Skin"
+    },
+    {
+      "source_bone": "頭",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "anatomical",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "下半身",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "anatomical",
+      "dominant_material": "Down_Skin"
+    },
+    {
+      "source_bone": "上半身",
+      "target_part": "Body",
+      "target_group": 55,
+      "method": "anatomical",
+      "dominant_material": "Down_Flower"
+    },
+    {
+      "source_bone": "Leg_F.L",
+      "target_part": "Body",
+      "target_group": 115,
+      "method": "anatomical",
+      "dominant_material": "Down_Skin"
+    },
+    {
+      "source_bone": "Leg_M.L",
+      "target_part": "Body",
+      "target_group": 115,
+      "method": "anatomical",
+      "dominant_material": "Down_Skin"
+    },
+    {
+      "source_bone": "足D.L",
+      "target_part": "Body",
+      "target_group": 115,
+      "method": "anatomical",
+      "dominant_material": "Down_Skin"
+    },
+    {
+      "source_bone": "足D.R",
+      "target_part": "Body",
+      "target_group": 114,
+      "method": "anatomical",
+      "dominant_material": "Down_Skin"
+    },
+    {
+      "source_bone": "Leg_B.L",
+      "target_part": "Body",
+      "target_group": 115,
+      "method": "anatomical",
+      "dominant_material": "Down_Skin"
+    },
+    {
+      "source_bone": "Leg_F.R",
+      "target_part": "Body",
+      "target_group": 114,
+      "method": "anatomical",
+      "dominant_material": "Down_Skin"
+    },
+    {
+      "source_bone": "Leg_M.R",
+      "target_part": "Body",
+      "target_group": 114,
+      "method": "anatomical",
+      "dominant_material": "Down_Skin"
+    },
+    {
+      "source_bone": "Leg_B.R",
+      "target_part": "Body",
+      "target_group": 114,
+      "method": "anatomical",
+      "dominant_material": "Down_Skin"
+    },
+    {
+      "source_bone": "Ring_01",
+      "target_part": "Body",
+      "target_group": 55,
+      "method": "anatomical_ancestor",
+      "dominant_material": "Down_Flower"
+    },
+    {
+      "source_bone": "ひざD.R",
+      "target_part": "Body",
+      "target_group": 8,
+      "method": "anatomical",
+      "dominant_material": "Down_Belt"
+    },
+    {
+      "source_bone": "ひざD.L",
+      "target_part": "Body",
+      "target_group": 32,
+      "method": "anatomical",
+      "dominant_material": "Down_Skin"
+    },
+    {
+      "source_bone": "手捩.L",
+      "target_part": "Body",
+      "target_group": 50,
+      "method": "anatomical",
+      "dominant_material": "Up_ArmRing"
+    },
+    {
+      "source_bone": "手捩3.L",
+      "target_part": "Body",
+      "target_group": 50,
+      "method": "anatomical",
+      "dominant_material": "Up_ArmRing"
+    },
+    {
+      "source_bone": "親指０.L",
+      "target_part": "Body",
+      "target_group": 34,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "Tail_C_10.L",
+      "target_part": "Body",
+      "target_group": 88,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_C_08.L",
+      "target_part": "Body",
+      "target_group": 87,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_C_09.L",
+      "target_part": "Body",
+      "target_group": 87,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_C_06.L",
+      "target_part": "Body",
+      "target_group": 87,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_C_07.L",
+      "target_part": "Body",
+      "target_group": 87,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_C_04.L",
+      "target_part": "Body",
+      "target_group": 87,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_C_03.L",
+      "target_part": "Body",
+      "target_group": 87,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_C_02.L",
+      "target_part": "Body",
+      "target_group": 87,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_C_05.L",
+      "target_part": "Body",
+      "target_group": 87,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_06.L",
+      "target_part": "Body",
+      "target_group": 87,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_C_01.L",
+      "target_part": "Body",
+      "target_group": 87,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_04.L",
+      "target_part": "Body",
+      "target_group": 87,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_05.L",
+      "target_part": "Body",
+      "target_group": 87,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_B_09.L",
+      "target_part": "Body",
+      "target_group": 88,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_B_08.L",
+      "target_part": "Body",
+      "target_group": 88,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_B_06.L",
+      "target_part": "Body",
+      "target_group": 87,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_B_04.L",
+      "target_part": "Body",
+      "target_group": 87,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_B_07.L",
+      "target_part": "Body",
+      "target_group": 87,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_B_05.L",
+      "target_part": "Body",
+      "target_group": 87,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_B_02.L",
+      "target_part": "Body",
+      "target_group": 87,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_B_03.L",
+      "target_part": "Body",
+      "target_group": 87,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_B_10.L",
+      "target_part": "Body",
+      "target_group": 88,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_B_01.L",
+      "target_part": "Body",
+      "target_group": 87,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_B_10.R",
+      "target_part": "Body",
+      "target_group": 84,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_B_08.R",
+      "target_part": "Body",
+      "target_group": 84,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_B_03.R",
+      "target_part": "Body",
+      "target_group": 84,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_B_02.R",
+      "target_part": "Body",
+      "target_group": 84,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_B_05.R",
+      "target_part": "Body",
+      "target_group": 84,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_B_04.R",
+      "target_part": "Body",
+      "target_group": 84,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_06.R",
+      "target_part": "Body",
+      "target_group": 82,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_B_01.R",
+      "target_part": "Body",
+      "target_group": 85,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_B_07.R",
+      "target_part": "Body",
+      "target_group": 84,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_B_06.R",
+      "target_part": "Body",
+      "target_group": 84,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_04.R",
+      "target_part": "Body",
+      "target_group": 85,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_05.R",
+      "target_part": "Body",
+      "target_group": 85,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_B_09.R",
+      "target_part": "Body",
+      "target_group": 84,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_03.L",
+      "target_part": "Body",
+      "target_group": 87,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_02.L",
+      "target_part": "Body",
+      "target_group": 87,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_01.L",
+      "target_part": "Body",
+      "target_group": 86,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_A_10.L",
+      "target_part": "Body",
+      "target_group": 88,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_A_08.L",
+      "target_part": "Body",
+      "target_group": 88,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_A_10.R",
+      "target_part": "Body",
+      "target_group": 92,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_A_08.R",
+      "target_part": "Body",
+      "target_group": 92,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_01.R",
+      "target_part": "Body",
+      "target_group": 83,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_03.R",
+      "target_part": "Body",
+      "target_group": 85,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_02.R",
+      "target_part": "Body",
+      "target_group": 85,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_A_09.L",
+      "target_part": "Body",
+      "target_group": 88,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_A_06.L",
+      "target_part": "Body",
+      "target_group": 87,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_A_01.L",
+      "target_part": "Body",
+      "target_group": 87,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_A_03.L",
+      "target_part": "Body",
+      "target_group": 87,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_A_02.L",
+      "target_part": "Body",
+      "target_group": 87,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_A_05.L",
+      "target_part": "Body",
+      "target_group": 87,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_A_04.L",
+      "target_part": "Body",
+      "target_group": 87,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_A_07.L",
+      "target_part": "Body",
+      "target_group": 87,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "SHair_012",
+      "target_part": "Body",
+      "target_group": 79,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "SHair_011",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "SHair_010",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "SHair_008",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "SHair_009",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "SHair_006",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "native_hair_chain",
+      "dominant_material": "Up_Flower"
+    },
+    {
+      "source_bone": "SHair_007",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "native_hair_chain",
+      "dominant_material": "Up_Flower"
+    },
+    {
+      "source_bone": "SHair_003",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "SHair_002",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "native_hair_chain",
+      "dominant_material": "Up_Flower"
+    },
+    {
+      "source_bone": "SHair_005",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "native_hair_chain",
+      "dominant_material": "Up_Flower"
+    },
+    {
+      "source_bone": "SHair_004",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "native_hair_chain",
+      "dominant_material": "Up_Flower"
+    },
+    {
+      "source_bone": "SHair_001",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "首",
+      "target_part": "Body",
+      "target_group": 31,
+      "method": "anatomical",
+      "dominant_material": "Up_Flower"
+    },
+    {
+      "source_bone": "Tail_A_09.R",
+      "target_part": "Body",
+      "target_group": 92,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_A_06.R",
+      "target_part": "Body",
+      "target_group": 92,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_A_07.R",
+      "target_part": "Body",
+      "target_group": 82,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_A_04.R",
+      "target_part": "Body",
+      "target_group": 82,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_A_05.R",
+      "target_part": "Body",
+      "target_group": 82,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_A_01.R",
+      "target_part": "Body",
+      "target_group": 82,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_A_03.R",
+      "target_part": "Body",
+      "target_group": 82,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_A_02.R",
+      "target_part": "Body",
+      "target_group": 82,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_C_09.R",
+      "target_part": "Body",
+      "target_group": 84,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_C_08.R",
+      "target_part": "Body",
+      "target_group": 84,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_C_06.R",
+      "target_part": "Body",
+      "target_group": 84,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_C_04.R",
+      "target_part": "Body",
+      "target_group": 84,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_C_07.R",
+      "target_part": "Body",
+      "target_group": 84,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_C_05.R",
+      "target_part": "Body",
+      "target_group": 84,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_C_02.R",
+      "target_part": "Body",
+      "target_group": 84,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_C_03.R",
+      "target_part": "Body",
+      "target_group": 84,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_C_10.R",
+      "target_part": "Body",
+      "target_group": 84,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Tail_C_01.R",
+      "target_part": "Body",
+      "target_group": 82,
+      "method": "native_hair_chain",
+      "dominant_material": "Hair_Back"
+    },
+    {
+      "source_bone": "Dress_1_7",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Down_Bow"
+    },
+    {
+      "source_bone": "Dress_1_6",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Down_Bow"
+    },
+    {
+      "source_bone": "Dress_0_7",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Down_Bow"
+    },
+    {
+      "source_bone": "Dress_0_6",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Down_Bow"
+    },
+    {
+      "source_bone": "Dress_0_8",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Down_Bow"
+    },
+    {
+      "source_bone": "Dress_1_8",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Down_Bow"
+    },
+    {
+      "source_bone": "Dress_2_6",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_2_7",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Down_Bow"
+    },
+    {
+      "source_bone": "Dress_3_6",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Down_Bow"
+    },
+    {
+      "source_bone": "Dress_3_7",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Down_Bow"
+    },
+    {
+      "source_bone": "Dress_5_7",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Down_Bow"
+    },
+    {
+      "source_bone": "Dress_6_7",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Down_Bow"
+    },
+    {
+      "source_bone": "Dress_5_6",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Down_Bow"
+    },
+    {
+      "source_bone": "Dress_6_6",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Down_Bow"
+    },
+    {
+      "source_bone": "Dress_6_8",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Down_Bow"
+    },
+    {
+      "source_bone": "Dress_5_8",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Down_Bow"
+    },
+    {
+      "source_bone": "Dress_4_7",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Down_Bow"
+    },
+    {
+      "source_bone": "Dress_4_6",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Down_Bow"
+    },
+    {
+      "source_bone": "Dress_4_8",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Down_Bow"
+    },
+    {
+      "source_bone": "Dress_3_8",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Down_Bow"
+    },
+    {
+      "source_bone": "Dress_2_8",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Down_Bow"
+    },
+    {
+      "source_bone": "Dress_7_7",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Down_Bow"
+    },
+    {
+      "source_bone": "Dress_7_8",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Down_Bow"
+    },
+    {
+      "source_bone": "Dress_8_8",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Down_Bow"
+    },
+    {
+      "source_bone": "Dress_8_7",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Down_Bow"
+    },
+    {
+      "source_bone": "Dress_9_7",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Down_Bow"
+    },
+    {
+      "source_bone": "Dress_9_8",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Down_Bow"
+    },
+    {
+      "source_bone": "Dress_7_9",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_6_9",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_5_9",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_0_9",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Down_Bow"
+    },
+    {
+      "source_bone": "Dress_1_9",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Down_Bow"
+    },
+    {
+      "source_bone": "Dress_4_9",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_3_9",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_2_9",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "腕捩3.R",
+      "target_part": "Body",
+      "target_group": 30,
+      "method": "anatomical",
+      "dominant_material": "Cloth_Sleeve"
+    },
+    {
+      "source_bone": "Elbow_F.R",
+      "target_part": "Body",
+      "target_group": 26,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "腕捩.R",
+      "target_part": "Body",
+      "target_group": 30,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "腕.R",
+      "target_part": "Body",
+      "target_group": 3,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "FHair_B_03",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "body_head_accessory",
+      "dominant_material": "Hair_Bangs"
+    },
+    {
+      "source_bone": "FHair_B_02",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "body_head_accessory",
+      "dominant_material": "Hair_Bangs"
+    },
+    {
+      "source_bone": "FHair_B_01",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "body_head_accessory",
+      "dominant_material": "Hair_Bangs"
+    },
+    {
+      "source_bone": "FHair_E_03",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "body_head_accessory",
+      "dominant_material": "Hair_Bangs"
+    },
+    {
+      "source_bone": "FHair_E_02",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "body_head_accessory",
+      "dominant_material": "Hair_Bangs"
+    },
+    {
+      "source_bone": "FHair_E_01",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "body_head_accessory",
+      "dominant_material": "Hair_Bangs"
+    },
+    {
+      "source_bone": "FHair_G_01",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "body_head_accessory",
+      "dominant_material": "Hair_Bangs"
+    },
+    {
+      "source_bone": "FHair_G_02",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "body_head_accessory",
+      "dominant_material": "Hair_Bangs"
+    },
+    {
+      "source_bone": "FHair_G_03",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "body_head_accessory",
+      "dominant_material": "Hair_Bangs"
+    },
+    {
+      "source_bone": "FHair_G_04",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "body_head_accessory",
+      "dominant_material": "Hair_Bangs"
+    },
+    {
+      "source_bone": "FHair_G_05",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "body_head_accessory",
+      "dominant_material": "Hair_Bangs"
+    },
+    {
+      "source_bone": "FHair_G_06",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "body_head_accessory",
+      "dominant_material": "Hair_Bangs"
+    },
+    {
+      "source_bone": "FHair_G_07",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "body_head_accessory",
+      "dominant_material": "Hair_Bangs"
+    },
+    {
+      "source_bone": "FHair_A_01",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "body_head_accessory",
+      "dominant_material": "Hair_Bangs"
+    },
+    {
+      "source_bone": "FHair_A_02",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "body_head_accessory",
+      "dominant_material": "Hair_Bangs"
+    },
+    {
+      "source_bone": "FHair_A_03",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "body_head_accessory",
+      "dominant_material": "Hair_Bangs"
+    },
+    {
+      "source_bone": "FHair_A_04",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "body_head_accessory",
+      "dominant_material": "Hair_Bangs"
+    },
+    {
+      "source_bone": "FHair_C_02",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "body_head_accessory",
+      "dominant_material": "Hair_Bangs"
+    },
+    {
+      "source_bone": "FHair_C_01",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "body_head_accessory",
+      "dominant_material": "Hair_Bangs"
+    },
+    {
+      "source_bone": "FHair_C_03",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "body_head_accessory",
+      "dominant_material": "Hair_Bangs"
+    },
+    {
+      "source_bone": "FHair_D_01",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "body_head_accessory",
+      "dominant_material": "Hair_Bangs"
+    },
+    {
+      "source_bone": "FHair_D_02",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "body_head_accessory",
+      "dominant_material": "Hair_Bangs"
+    },
+    {
+      "source_bone": "FHair_D_03",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "body_head_accessory",
+      "dominant_material": "Hair_Bangs"
+    },
+    {
+      "source_bone": "FHair_F_01",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "body_head_accessory",
+      "dominant_material": "Hair_Bangs"
+    },
+    {
+      "source_bone": "FHair_F_02",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "body_head_accessory",
+      "dominant_material": "Hair_Bangs"
+    },
+    {
+      "source_bone": "FHair_F_03",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "body_head_accessory",
+      "dominant_material": "Hair_Bangs"
+    },
+    {
+      "source_bone": "HairBand_03",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "native_hair_chain",
+      "dominant_material": "Up_Belt"
+    },
+    {
+      "source_bone": "HairBand_08",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "native_hair_chain",
+      "dominant_material": "Up_Belt"
+    },
+    {
+      "source_bone": "HairBand_09",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "native_hair_chain",
+      "dominant_material": "Up_Belt"
+    },
+    {
+      "source_bone": "HairBand_10",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "native_hair_chain",
+      "dominant_material": "Up_Belt"
+    },
+    {
+      "source_bone": "HairBand_04",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "native_hair_chain",
+      "dominant_material": "Up_Belt"
+    },
+    {
+      "source_bone": "HairBand_01",
+      "target_part": "Body",
+      "target_group": 83,
+      "method": "native_hair_chain",
+      "dominant_material": "Up_Flower"
+    },
+    {
+      "source_bone": "HairBand_02",
+      "target_part": "Body",
+      "target_group": 83,
+      "method": "native_hair_chain",
+      "dominant_material": "Up_Belt"
+    },
+    {
+      "source_bone": "HairBand_05",
+      "target_part": "Body",
+      "target_group": 83,
+      "method": "native_hair_chain",
+      "dominant_material": "Up_Belt"
+    },
+    {
+      "source_bone": "HairBand_06",
+      "target_part": "Body",
+      "target_group": 83,
+      "method": "native_hair_chain",
+      "dominant_material": "Up_Belt"
+    },
+    {
+      "source_bone": "HairBand_07",
+      "target_part": "Body",
+      "target_group": 83,
+      "method": "native_hair_chain",
+      "dominant_material": "Up_Belt"
+    },
+    {
+      "source_bone": "手捩1.R",
+      "target_part": "Body",
+      "target_group": 26,
+      "method": "anatomical",
+      "dominant_material": "Up_Belt"
+    },
+    {
+      "source_bone": "手捩2.R",
+      "target_part": "Body",
+      "target_group": 26,
+      "method": "anatomical",
+      "dominant_material": "Up_Belt"
+    },
+    {
+      "source_bone": "手捩.R",
+      "target_part": "Body",
+      "target_group": 26,
+      "method": "anatomical",
+      "dominant_material": "Up_Flower"
+    },
+    {
+      "source_bone": "手捩3.R",
+      "target_part": "Body",
+      "target_group": 26,
+      "method": "anatomical",
+      "dominant_material": "Up_Flower"
+    },
+    {
+      "source_bone": "薬指１.R",
+      "target_part": "Body",
+      "target_group": 19,
+      "method": "anatomical",
+      "dominant_material": "Up_Flower"
+    },
+    {
+      "source_bone": "Dress_7_0",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_7_1",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_8_0",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_8_27",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_8_1",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_7_27",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_6_0",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_6_27",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_6_1",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_5_0",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_5_27",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_5_1",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_4_0",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_4_1",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_4_27",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_7_2",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_6_2",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_5_2",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_3_27",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_3_0",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_2_27",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_2_0",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_4_2",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_3_1",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_2_1",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_3_2",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_2_2",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_1_1",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_1_0",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_1_27",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_0_27",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_0_0",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_1_26",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_0_26",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_5_26",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_4_26",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_3_26",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_2_26",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_0_1",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_0_25",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_1_25",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_2_25",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_0_2",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_1_2",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_3_25",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_4_25",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_5_25",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_6_26",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_6_25",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_7_26",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_7_25",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_8_26",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_9_27",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_9_0",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_9_26",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_2_24",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_3_24",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_1_24",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_1_23",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_1_22",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_2_23",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_4_24",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_5_24",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_0_24",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_0_23",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_0_22",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_2_22",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_1_21",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_2_21",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_0_21",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_3_23",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_3_22",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_4_23",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_4_22",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_0_20",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_5_23",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_5_22",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_6_23",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_6_22",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_6_24",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_7_23",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_7_22",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_7_24",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_4_21",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_3_21",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_5_21",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_5_20",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_2_20",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_3_20",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_2_19",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_3_19",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_4_20",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_4_19",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_1_19",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_1_20",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_5_19",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_6_20",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_6_19",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_6_21",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_0_19",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_3_18",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_4_18",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_2_18",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_1_18",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_1_17",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_0_18",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_0_17",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_0_16",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_1_16",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_2_17",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_2_16",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_3_17",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_5_18",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_5_17",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_6_18",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_6_17",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_3_16",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_7_18",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_7_17",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_7_19",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_8_18",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_8_19",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_9_18",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_9_19",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_9_17",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_8_17",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_8_20",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_7_20",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_8_16",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_7_16",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_7_21",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_8_21",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_8_22",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_0_15",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_5_16",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_6_16",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_8_25",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_9_25",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_8_24",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_9_24",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_8_23",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_9_16",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_8_15",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_9_15",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_6_15",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_7_15",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_5_15",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_6_14",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_7_14",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_5_14",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_8_14",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_9_14",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_8_13",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_9_13",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_9_23",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_9_22",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_2_15",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_1_15",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_3_15",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_3_10",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_5_10",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_4_10",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_6_10",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_7_10",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_2_10",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_1_10",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_0_10",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Down_Bow"
+    },
+    {
+      "source_bone": "Dress_7_6",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_8_9",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_8_10",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_9_12",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_8_12",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_6_13",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_7_13",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_1_14",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_2_14",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_3_14",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_1_13",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_2_13",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_0_14",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_0_13",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_0_11",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_0_12",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_1_11",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_1_12",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_2_11",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_3_11",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_2_12",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_3_12",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_5_12",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_5_13",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_6_12",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_3_13",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_7_12",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_5_11",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_6_11",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_7_11",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_8_11",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_4_12",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_4_13",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_4_17",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_4_16",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_4_15",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_4_14",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_4_11",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_5_3",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_4_3",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_3_3",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_2_3",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_1_3",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_0_3",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_0_4",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_0_5",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Down_Bow"
+    },
+    {
+      "source_bone": "Dress_1_4",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_2_4",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_1_5",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Down_Bow"
+    },
+    {
+      "source_bone": "Dress_2_5",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_3_5",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_3_4",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_4_5",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_4_4",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_5_4",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_5_5",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_6_5",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "Dress_6_4",
+      "target_part": "Body",
+      "target_group": 2,
+      "method": "cloth_anatomical_fallback",
+      "dominant_material": "Cloth"
+    },
+    {
+      "source_bone": "目.R",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "anatomical_ancestor",
+      "dominant_material": "Facial"
+    },
+    {
+      "source_bone": "目.L",
+      "target_part": "Body",
+      "target_group": 7,
+      "method": "anatomical_ancestor",
+      "dominant_material": "Facial"
+    },
+    {
+      "source_bone": "小指３.L",
+      "target_part": "Body",
+      "target_group": 48,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "親指２.L",
+      "target_part": "Body",
+      "target_group": 36,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "薬指３.L",
+      "target_part": "Body",
+      "target_group": 45,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "中指３.L",
+      "target_part": "Body",
+      "target_group": 42,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "人指３.L",
+      "target_part": "Body",
+      "target_group": 39,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "小指３.R",
+      "target_part": "Body",
+      "target_group": 24,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "親指２.R",
+      "target_part": "Body",
+      "target_group": 12,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "中指３.R",
+      "target_part": "Body",
+      "target_group": 18,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "人指３.R",
+      "target_part": "Body",
+      "target_group": 15,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "薬指３.R",
+      "target_part": "Body",
+      "target_group": 21,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "ひじ.R",
+      "target_part": "Body",
+      "target_group": 26,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "Elbow_B.R",
+      "target_part": "Body",
+      "target_group": 26,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "腕.L",
+      "target_part": "Body",
+      "target_group": 5,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "腕捩3.L",
+      "target_part": "Body",
+      "target_group": 6,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "手首.L",
+      "target_part": "Body",
+      "target_group": 51,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "小指２.L",
+      "target_part": "Body",
+      "target_group": 47,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "小指１.L",
+      "target_part": "Body",
+      "target_group": 46,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "薬指２.L",
+      "target_part": "Body",
+      "target_group": 44,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "薬指１.L",
+      "target_part": "Body",
+      "target_group": 43,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "中指２.L",
+      "target_part": "Body",
+      "target_group": 41,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "中指１.L",
+      "target_part": "Body",
+      "target_group": 40,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "親指１.L",
+      "target_part": "Body",
+      "target_group": 35,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "人指１.L",
+      "target_part": "Body",
+      "target_group": 37,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "人指２.L",
+      "target_part": "Body",
+      "target_group": 38,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "手首.R",
+      "target_part": "Body",
+      "target_group": 27,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "親指０.R",
+      "target_part": "Body",
+      "target_group": 10,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "小指２.R",
+      "target_part": "Body",
+      "target_group": 23,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "小指１.R",
+      "target_part": "Body",
+      "target_group": 22,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "中指２.R",
+      "target_part": "Body",
+      "target_group": 17,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "中指１.R",
+      "target_part": "Body",
+      "target_group": 16,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "親指１.R",
+      "target_part": "Body",
+      "target_group": 11,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "人指１.R",
+      "target_part": "Body",
+      "target_group": 13,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "人指２.R",
+      "target_part": "Body",
+      "target_group": 14,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "腕捩.L",
+      "target_part": "Body",
+      "target_group": 6,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "Elbow_F.L",
+      "target_part": "Body",
+      "target_group": 50,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "ひじ.L",
+      "target_part": "Body",
+      "target_group": 50,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "Elbow_B.L",
+      "target_part": "Body",
+      "target_group": 50,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "手捩1.L",
+      "target_part": "Body",
+      "target_group": 50,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "手捩2.L",
+      "target_part": "Body",
+      "target_group": 50,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "薬指２.R",
+      "target_part": "Body",
+      "target_group": 20,
+      "method": "anatomical",
+      "dominant_material": "Up_Skin"
+    },
+    {
+      "source_bone": "Knee_B.L",
+      "target_part": "Body",
+      "target_group": 32,
+      "method": "anatomical",
+      "dominant_material": "Down_Skin"
+    },
+    {
+      "source_bone": "Knee_F.L",
+      "target_part": "Body",
+      "target_group": 32,
+      "method": "anatomical",
+      "dominant_material": "Down_Skin"
+    },
+    {
+      "source_bone": "Knee_B.R",
+      "target_part": "Body",
+      "target_group": 8,
+      "method": "anatomical",
+      "dominant_material": "Down_Skin"
+    },
+    {
+      "source_bone": "Knee_F.R",
+      "target_part": "Body",
+      "target_group": 8,
+      "method": "anatomical",
+      "dominant_material": "Down_Skin"
+    },
+    {
+      "source_bone": "頭",
+      "target_part": "Bangs",
+      "target_group": 0,
+      "method": "bangs_head"
+    },
+    {
+      "source_bone": "FHair_B_03",
+      "target_part": "Bangs",
+      "target_group": 3,
+      "method": "native_bangs_chain"
+    },
+    {
+      "source_bone": "FHair_B_02",
+      "target_part": "Bangs",
+      "target_group": 3,
+      "method": "native_bangs_chain"
+    },
+    {
+      "source_bone": "FHair_B_01",
+      "target_part": "Bangs",
+      "target_group": 3,
+      "method": "native_bangs_chain"
+    },
+    {
+      "source_bone": "FHair_E_03",
+      "target_part": "Bangs",
+      "target_group": 5,
+      "method": "native_bangs_chain"
+    },
+    {
+      "source_bone": "FHair_E_02",
+      "target_part": "Bangs",
+      "target_group": 5,
+      "method": "native_bangs_chain"
+    },
+    {
+      "source_bone": "FHair_E_01",
+      "target_part": "Bangs",
+      "target_group": 0,
+      "method": "native_bangs_chain"
+    },
+    {
+      "source_bone": "FHair_G_01",
+      "target_part": "Bangs",
+      "target_group": 0,
+      "method": "native_bangs_chain"
+    },
+    {
+      "source_bone": "FHair_G_02",
+      "target_part": "Bangs",
+      "target_group": 0,
+      "method": "native_bangs_chain"
+    },
+    {
+      "source_bone": "FHair_G_03",
+      "target_part": "Bangs",
+      "target_group": 6,
+      "method": "native_bangs_chain"
+    },
+    {
+      "source_bone": "FHair_G_04",
+      "target_part": "Bangs",
+      "target_group": 6,
+      "method": "native_bangs_chain"
+    },
+    {
+      "source_bone": "FHair_G_05",
+      "target_part": "Bangs",
+      "target_group": 0,
+      "method": "native_bangs_chain"
+    },
+    {
+      "source_bone": "FHair_G_06",
+      "target_part": "Bangs",
+      "target_group": 6,
+      "method": "native_bangs_chain"
+    },
+    {
+      "source_bone": "FHair_G_07",
+      "target_part": "Bangs",
+      "target_group": 6,
+      "method": "native_bangs_chain"
+    },
+    {
+      "source_bone": "FHair_A_01",
+      "target_part": "Bangs",
+      "target_group": 0,
+      "method": "native_bangs_chain"
+    },
+    {
+      "source_bone": "FHair_A_02",
+      "target_part": "Bangs",
+      "target_group": 3,
+      "method": "native_bangs_chain"
+    },
+    {
+      "source_bone": "FHair_A_03",
+      "target_part": "Bangs",
+      "target_group": 2,
+      "method": "native_bangs_chain"
+    },
+    {
+      "source_bone": "FHair_A_04",
+      "target_part": "Bangs",
+      "target_group": 2,
+      "method": "native_bangs_chain"
+    },
+    {
+      "source_bone": "FHair_C_02",
+      "target_part": "Bangs",
+      "target_group": 3,
+      "method": "native_bangs_chain"
+    },
+    {
+      "source_bone": "FHair_C_01",
+      "target_part": "Bangs",
+      "target_group": 3,
+      "method": "native_bangs_chain"
+    },
+    {
+      "source_bone": "FHair_C_03",
+      "target_part": "Bangs",
+      "target_group": 3,
+      "method": "native_bangs_chain"
+    },
+    {
+      "source_bone": "FHair_D_01",
+      "target_part": "Bangs",
+      "target_group": 3,
+      "method": "native_bangs_chain"
+    },
+    {
+      "source_bone": "FHair_D_02",
+      "target_part": "Bangs",
+      "target_group": 3,
+      "method": "native_bangs_chain"
+    },
+    {
+      "source_bone": "FHair_D_03",
+      "target_part": "Bangs",
+      "target_group": 3,
+      "method": "native_bangs_chain"
+    },
+    {
+      "source_bone": "FHair_F_01",
+      "target_part": "Bangs",
+      "target_group": 0,
+      "method": "native_bangs_chain"
+    },
+    {
+      "source_bone": "FHair_F_02",
+      "target_part": "Bangs",
+      "target_group": 0,
+      "method": "native_bangs_chain"
+    },
+    {
+      "source_bone": "FHair_F_03",
+      "target_part": "Bangs",
+      "target_group": 5,
+      "method": "native_bangs_chain"
+    },
+    {
+      "source_bone": "目.R",
+      "target_part": "Eyes",
+      "target_group": 0,
+      "method": "independent_eye_palette"
+    },
+    {
+      "source_bone": "目.L",
+      "target_part": "Eyes",
+      "target_group": 1,
+      "method": "independent_eye_palette"
+    }
+  ],
+  "objects": [
+    {
+      "object": "LumineTPSBodyA",
+      "part": "Body",
+      "sub": "A",
+      "fullname": "LumineTPSBodyA",
+      "material_index": 0,
+      "source_material": "Face_",
+      "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Face_D.png",
+      "vertices": 1229,
+      "triangles": 2114
+    },
+    {
+      "object": "Mitaobin_BodyA_02",
+      "part": "Body",
+      "sub": "A",
+      "fullname": "LumineTPSBodyA",
+      "material_index": 2,
+      "source_material": "Face_Mouthin",
+      "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Face_D.png",
+      "vertices": 122,
+      "triangles": 208
+    },
+    {
+      "object": "Mitaobin_BodyA_03",
+      "part": "Body",
+      "sub": "A",
+      "fullname": "LumineTPSBodyA",
+      "material_index": 3,
+      "source_material": "Face_Mouthtongue",
+      "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Face_D.png",
+      "vertices": 161,
+      "triangles": 266
+    },
+    {
+      "object": "Mitaobin_BodyA_04",
+      "part": "Body",
+      "sub": "A",
+      "fullname": "LumineTPSBodyA",
+      "material_index": 4,
+      "source_material": "Face_Mouthline",
+      "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Face_D.png",
+      "vertices": 68,
+      "triangles": 68
+    },
+    {
+      "object": "Mitaobin_BodyA_05",
+      "part": "Body",
+      "sub": "A",
+      "fullname": "LumineTPSBodyA",
+      "material_index": 5,
+      "source_material": "Face_Mouthtooth",
+      "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Face_D.png",
+      "vertices": 112,
+      "triangles": 156
+    },
+    {
+      "object": "Mitaobin_BodyA_06",
+      "part": "Body",
+      "sub": "A",
+      "fullname": "LumineTPSBodyA",
+      "material_index": 6,
+      "source_material": "Face_Eyebrow",
+      "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Face_D.png",
+      "vertices": 236,
+      "triangles": 264
+    },
+    {
+      "object": "Mitaobin_BodyA_07",
+      "part": "Body",
+      "sub": "A",
+      "fullname": "LumineTPSBodyA",
+      "material_index": 7,
+      "source_material": "Face_Eyelash",
+      "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Face_D.png",
+      "vertices": 1038,
+      "triangles": 1278
+    },
+    {
+      "object": "Mitaobin_BodyA_08",
+      "part": "Body",
+      "sub": "A",
+      "fullname": "LumineTPSBodyA",
+      "material_index": 8,
+      "source_material": "Face_Eyewhite",
+      "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Face_D.png",
+      "vertices": 110,
+      "triangles": 112
+    },
+    {
+      "object": "Mitaobin_BodyA_09",
+      "part": "Body",
+      "sub": "A",
+      "fullname": "LumineTPSBodyA",
+      "material_index": 9,
+      "source_material": "Face_Noseline",
+      "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Face_D.png",
+      "vertices": 19,
+      "triangles": 20
+    },
+    {
+      "object": "Mitaobin_BodyA_10",
+      "part": "Body",
+      "sub": "A",
+      "fullname": "LumineTPSBodyA",
+      "material_index": 10,
+      "source_material": "Face_Nevus",
+      "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Face_D.png",
+      "vertices": 13,
+      "triangles": 12
+    },
+    {
+      "object": "LumineTPSEyesA",
+      "part": "Eyes",
+      "sub": "A",
+      "fullname": "LumineTPSEyesA",
+      "material_index": 11,
+      "source_material": "Eye_",
+      "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Eye_D.png",
+      "vertices": 290,
+      "triangles": 360
+    },
+    {
+      "object": "LumineTPSBangsA",
+      "part": "Bangs",
+      "sub": "A",
+      "fullname": "LumineTPSBangsA",
+      "material_index": 14,
+      "source_material": "Hair_Bangs",
+      "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Bangs_D.png",
+      "vertices": 4352,
+      "triangles": 4534
+    },
+    {
+      "object": "LumineTPSBodyB",
+      "part": "Body",
+      "sub": "B",
+      "fullname": "LumineTPSBodyB",
+      "material_index": 15,
+      "source_material": "Hair_Back",
+      "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Hair_D.png",
+      "vertices": 20622,
+      "triangles": 21408
+    },
+    {
+      "object": "Mitaobin_BodyB_16",
+      "part": "Body",
+      "sub": "B",
+      "fullname": "LumineTPSBodyB",
+      "material_index": 16,
+      "source_material": "Up_",
+      "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Up_D.png",
+      "vertices": 954,
+      "triangles": 1474
+    },
+    {
+      "object": "Mitaobin_BodyB_17",
+      "part": "Body",
+      "sub": "B",
+      "fullname": "LumineTPSBodyB",
+      "material_index": 17,
+      "source_material": "Up_ArmRing",
+      "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Up_D.png",
+      "vertices": 400,
+      "triangles": 384
+    },
+    {
+      "object": "Mitaobin_BodyB_18",
+      "part": "Body",
+      "sub": "B",
+      "fullname": "LumineTPSBodyB",
+      "material_index": 18,
+      "source_material": "Up_Band",
+      "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Up_D.png",
+      "vertices": 83,
+      "triangles": 100
+    },
+    {
+      "object": "Mitaobin_BodyB_19",
+      "part": "Body",
+      "sub": "B",
+      "fullname": "LumineTPSBodyB",
+      "material_index": 19,
+      "source_material": "Up_Belt",
+      "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Up_D.png",
+      "vertices": 3496,
+      "triangles": 3291
+    },
+    {
+      "object": "Mitaobin_BodyB_20",
+      "part": "Body",
+      "sub": "B",
+      "fullname": "LumineTPSBodyB",
+      "material_index": 20,
+      "source_material": "Up_Bow",
+      "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Up_D.png",
+      "vertices": 1525,
+      "triangles": 1552
+    },
+    {
+      "object": "Mitaobin_BodyB_21",
+      "part": "Body",
+      "sub": "B",
+      "fullname": "LumineTPSBodyB",
+      "material_index": 21,
+      "source_material": "Up_Flower",
+      "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Up_D.png",
+      "vertices": 6362,
+      "triangles": 6427
+    },
+    {
+      "object": "Mitaobin_BodyB_22",
+      "part": "Body",
+      "sub": "B",
+      "fullname": "LumineTPSBodyB",
+      "material_index": 22,
+      "source_material": "Up_Hat",
+      "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Up_D.png",
+      "vertices": 588,
+      "triangles": 996
+    },
+    {
+      "object": "Mitaobin_BodyB_23",
+      "part": "Body",
+      "sub": "B",
+      "fullname": "LumineTPSBodyB",
+      "material_index": 23,
+      "source_material": "Up_Hairband",
+      "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Up_D.png",
+      "vertices": 115,
+      "triangles": 105
+    },
+    {
+      "object": "Mitaobin_BodyB_24",
+      "part": "Body",
+      "sub": "B",
+      "fullname": "LumineTPSBodyB",
+      "material_index": 24,
+      "source_material": "Up_Metal",
+      "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Up_D.png",
+      "vertices": 2492,
+      "triangles": 2104
+    },
+    {
+      "object": "Mitaobin_BodyB_25",
+      "part": "Body",
+      "sub": "B",
+      "fullname": "LumineTPSBodyB",
+      "material_index": 25,
+      "source_material": "Up_Skin",
+      "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Up_D.png",
+      "vertices": 7101,
+      "triangles": 12396
+    },
+    {
+      "object": "Mitaobin_BodyB_26",
+      "part": "Body",
+      "sub": "B",
+      "fullname": "LumineTPSBodyB",
+      "material_index": 26,
+      "source_material": "Up_Nail",
+      "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Up_D.png",
+      "vertices": 306,
+      "triangles": 316
+    },
+    {
+      "object": "Mitaobin_BodyB_27",
+      "part": "Body",
+      "sub": "B",
+      "fullname": "LumineTPSBodyB",
+      "material_index": 27,
+      "source_material": "Down_Pants",
+      "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Down_D.png",
+      "vertices": 835,
+      "triangles": 1472
+    },
+    {
+      "object": "Mitaobin_BodyB_28",
+      "part": "Body",
+      "sub": "B",
+      "fullname": "LumineTPSBodyB",
+      "material_index": 28,
+      "source_material": "Down_Band",
+      "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Down_D.png",
+      "vertices": 79,
+      "triangles": 80
+    },
+    {
+      "object": "Mitaobin_BodyB_29",
+      "part": "Body",
+      "sub": "B",
+      "fullname": "LumineTPSBodyB",
+      "material_index": 29,
+      "source_material": "Down_Belt",
+      "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Down_D.png",
+      "vertices": 3829,
+      "triangles": 3740
+    },
+    {
+      "object": "Mitaobin_BodyB_30",
+      "part": "Body",
+      "sub": "B",
+      "fullname": "LumineTPSBodyB",
+      "material_index": 30,
+      "source_material": "Down_Bow",
+      "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Down_D.png",
+      "vertices": 1821,
+      "triangles": 2202
+    },
+    {
+      "object": "Mitaobin_BodyB_31",
+      "part": "Body",
+      "sub": "B",
+      "fullname": "LumineTPSBodyB",
+      "material_index": 31,
+      "source_material": "Down_Flower",
+      "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Down_D.png",
+      "vertices": 5305,
+      "triangles": 4964
+    },
+    {
+      "object": "Mitaobin_BodyB_32",
+      "part": "Body",
+      "sub": "B",
+      "fullname": "LumineTPSBodyB",
+      "material_index": 32,
+      "source_material": "Down_LegBand",
+      "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Down_D.png",
+      "vertices": 48,
+      "triangles": 46
+    },
+    {
+      "object": "Mitaobin_BodyB_33",
+      "part": "Body",
+      "sub": "B",
+      "fullname": "LumineTPSBodyB",
+      "material_index": 33,
+      "source_material": "Down_Metal",
+      "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Down_D.png",
+      "vertices": 489,
+      "triangles": 389
+    },
+    {
+      "object": "Mitaobin_BodyB_34",
+      "part": "Body",
+      "sub": "B",
+      "fullname": "LumineTPSBodyB",
+      "material_index": 34,
+      "source_material": "Down_Shoe",
+      "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Down_D.png",
+      "vertices": 872,
+      "triangles": 840
+    },
+    {
+      "object": "Mitaobin_BodyB_35",
+      "part": "Body",
+      "sub": "B",
+      "fullname": "LumineTPSBodyB",
+      "material_index": 35,
+      "source_material": "Down_Skin",
+      "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Down_Skin.png",
+      "vertices": 6384,
+      "triangles": 11258
+    },
+    {
+      "object": "Mitaobin_BodyB_36",
+      "part": "Body",
+      "sub": "B",
+      "fullname": "LumineTPSBodyB",
+      "material_index": 36,
+      "source_material": "Down_Nail",
+      "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Down_D.png",
+      "vertices": 300,
+      "triangles": 346
+    },
+    {
+      "object": "Mitaobin_BodyB_37",
+      "part": "Body",
+      "sub": "B",
+      "fullname": "LumineTPSBodyB",
+      "material_index": 37,
+      "source_material": "Cloth",
+      "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Alpha_D.png",
+      "vertices": 2456,
+      "triangles": 4400
+    },
+    {
+      "object": "Mitaobin_BodyB_38",
+      "part": "Body",
+      "sub": "B",
+      "fullname": "LumineTPSBodyB",
+      "material_index": 38,
+      "source_material": "Cloth_Belt",
+      "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Alpha_D.png",
+      "vertices": 25,
+      "triangles": 32
+    },
+    {
+      "object": "Mitaobin_BodyB_39",
+      "part": "Body",
+      "sub": "B",
+      "fullname": "LumineTPSBodyB",
+      "material_index": 39,
+      "source_material": "Cloth_Les",
+      "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Alpha_D.png",
+      "vertices": 1759,
+      "triangles": 2564
+    },
+    {
+      "object": "Mitaobin_BodyB_40",
+      "part": "Body",
+      "sub": "B",
+      "fullname": "LumineTPSBodyB",
+      "material_index": 40,
+      "source_material": "Cloth_Sleeve",
+      "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Alpha_D.png",
+      "vertices": 1360,
+      "triangles": 2396
+    },
+    {
+      "object": "Mitaobin_BodyB_41",
+      "part": "Body",
+      "sub": "B",
+      "fullname": "LumineTPSBodyB",
+      "material_index": 41,
+      "source_material": "Cloth_ArmRing",
+      "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Cloth_D.png",
+      "vertices": 96,
+      "triangles": 138
+    },
+    {
+      "object": "Mitaobin_BodyB_42",
+      "part": "Body",
+      "sub": "B",
+      "fullname": "LumineTPSBodyB",
+      "material_index": 42,
+      "source_material": "Cloth_LegRing",
+      "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Cloth_D.png",
+      "vertices": 44,
+      "triangles": 42
+    }
+  ],
+  "excluded_mmd_layers": [
+    "Face+",
+    "Eye_+",
+    "Eye_Hi",
+    "Facial",
+    "Star"
+  ],
+  "rig_pivots": "weighted mesh centroids, approximate preview only",
+  "physics": "Verified local indices retained; hair chains mapped. TPS skirt physics chain unavailable; long cloth follows pelvis/legs pending better reference.",
+  "original_bone_matrices_available": false,
+  "pose_checks": [
+    {
+      "rig": "TPS_Body_NumericRig",
+      "bone": "3",
+      "rotation_radians": 0.2,
+      "moved_vertices": 7985,
+      "objects": {
+        "Mitaobin_BodyB_16": 49,
+        "Mitaobin_BodyB_19": 1078,
+        "Mitaobin_BodyB_21": 2441,
+        "Mitaobin_BodyB_25": 2849,
+        "Mitaobin_BodyB_26": 153,
+        "Mitaobin_BodyB_39": 55,
+        "Mitaobin_BodyB_40": 1360
+      },
+      "max_displacement": 0.05212972179070487,
+      "reset_max_error": 0.0
+    },
+    {
+      "rig": "TPS_Body_NumericRig",
+      "bone": "114",
+      "rotation_radians": 0.15,
+      "moved_vertices": 6387,
+      "objects": {
+        "Mitaobin_BodyB_27": 304,
+        "Mitaobin_BodyB_28": 79,
+        "Mitaobin_BodyB_29": 1800,
+        "Mitaobin_BodyB_31": 579,
+        "Mitaobin_BodyB_34": 436,
+        "Mitaobin_BodyB_35": 3039,
+        "Mitaobin_BodyB_36": 150
+      },
+      "max_displacement": 0.020470717989907367,
+      "reset_max_error": 0.0
+    },
+    {
+      "rig": "TPS_Body_NumericRig",
+      "bone": "82",
+      "rotation_radians": 0.22,
+      "moved_vertices": 4081,
+      "objects": {
+        "LumineTPSBodyB": 3354,
+        "Mitaobin_BodyB_24": 727
+      },
+      "max_displacement": 0.02759688754723367,
+      "reset_max_error": 0.0
+    },
+    {
+      "rig": "TPS_Bangs_NumericRig",
+      "bone": "2",
+      "rotation_radians": 0.2,
+      "moved_vertices": 811,
+      "objects": {
+        "LumineTPSBangsA": 811
+      },
+      "max_displacement": 0.005596497947459977,
+      "reset_max_error": 0.0
+    },
+    {
+      "rig": "TPS_Eyes_NumericRig",
+      "bone": "0",
+      "rotation_radians": 0.1,
+      "moved_vertices": 145,
+      "objects": {
+        "LumineTPSEyesA": 145
+      },
+      "max_displacement": 0.0017416730388678389,
+      "reset_max_error": 0.0
+    }
+  ]
+}

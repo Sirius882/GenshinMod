@@ -1,0 +1,59 @@
+[
+  {
+    "component_name": "Bangs",
+    "root_vs": "",
+    "draw_vb": "bbab787c",
+    "position_vb": "b6f1e92d",
+    "blend_vb": "2a86c210",
+    "texcoord_vb": "5e3aa550",
+    "ib": "59ce21c6",
+    "object_indexes": [
+      0
+    ],
+    "object_classifications": [
+      "A"
+    ],
+    "texture_hashes": [
+      []
+    ]
+  },
+  {
+    "component_name": "Body",
+    "root_vs": "",
+    "draw_vb": "b6f55748",
+    "position_vb": "7d932efc",
+    "blend_vb": "b0ad3b83",
+    "texcoord_vb": "a431544c",
+    "ib": "6f94c5c0",
+    "object_indexes": [
+      0,
+      39984
+    ],
+    "object_classifications": [
+      "A",
+      "B"
+    ],
+    "texture_hashes": [
+      [],
+      []
+    ]
+  },
+  {
+    "component_name": "Eyes",
+    "root_vs": "",
+    "draw_vb": "cf21b035",
+    "position_vb": "088d69c3",
+    "blend_vb": "55f71eef",
+    "texcoord_vb": "2f19fb2a",
+    "ib": "36f018fc",
+    "object_indexes": [
+      0
+    ],
+    "object_classifications": [
+      "A"
+    ],
+    "texture_hashes": [
+      []
+    ]
+  }
+]
