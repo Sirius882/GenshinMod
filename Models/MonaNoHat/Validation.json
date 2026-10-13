@@ -112,5 +112,12 @@
   "project_reload": "PASS",
   "game_runtime_tested": false,
   "delivery_verified": true,
-  "deployed_files": 11
+  "deployed_files": 11,
+  "validation_scope": "OFFLINE_AUTHORING_EXPORT_AND_DEPLOYMENT_ONLY",
+  "runtime_validation": {
+    "status": "FAILED_USER_REPORT",
+    "date": "2026-10-13",
+    "observation": "Both outfits still have hats",
+    "root_cause_confirmed": false
+  }
 }
