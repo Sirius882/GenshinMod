@@ -1,0 +1,51 @@
+# Lumine → Denia Red（候选 v0.1）
+
+2026-10-13 制作。目标为原 `E:\GIMI\Mods\LumineMod` 使用的 TravelerGirl 资源；不覆盖 `LumineTPS`。
+
+## 当前交付
+
+- 游戏包：`E:\GIMI\Mods\LumineDeniaRed`。
+- 仓库副本：`F:\GenshinMod\work\LumineDeniaRed\Mod`。
+- 可编辑工程：`LumineDeniaRed_Bound.blend`，内嵌九张预览贴图，包含分材质网格、114 组数字绑定骨架和隐藏的原版参考网格。
+- 源素材仍为 `F:\GenshinMod\Models\deniaRed\deniaRed.pmx`；没有修改源 PMX 或 TEX 文件。
+- `Binding.json` 保存 536 条实际参与蒙皮的源骨骼对应；`Validation.json` 保存离线检查与游戏验收状态；`Deployment.json` 保存文件部署哈希。
+
+旧包已在 `E:\GIMI\Mods\DISABLED_LumineMod`，由运行配置的 `exclude_recursive = DISABLED*` 排除。测试期间保持禁用。LumineTPS 的文件和启用状态保持原状。
+
+## 绑定与模型处理
+
+主 agent 通过 Blender MCP 导入源 PMX 和 TravelerGirl 参考网格，保留源模型的身体与手指蒙皮结构，将身体关节、手臂角度、腿部与脚部位置对齐到原网格的权重过渡区域，再把蒙皮换为荧的数字骨骼组。
+
+身体和手指使用语义对应；扭转辅助骨与其对应的原版组关联。头发绑定到荧原有头发链，披风与后缎带绑定到原有背部飘带链，裙摆及前链条绑定到原有裙摆链。没有把源 PMX 刚体、碰撞体或 MMD 物理引擎导入游戏。
+
+原参考 TXT 提供顶点权重和骨骼组编号，没有完整骨骼矩阵。因此 Blender 中的骨架枢轴是由权重分布推定的编辑预览骨架，不能冒充提取到的原版完整骨架。运行时使用游戏自己的矩阵。长发、披风与裙摆的源骨骼比荧原有骨骼多，存在多对一绑定；独立摆动自由度不会超过原版骨骼的能力，实际摆动、幅度和穿模必须在游戏中确认。
+
+导出保留原 UV，按 26 个材质分段绘制。九张基础贴图转换为带 mipmap 的 BC7_UNORM_SRGB DDS。身体、皮肤和头发 LightMap 使用分类常量占位，法线使用平坦占位；尚未重建 AO、脸部 SDF 与专用材质反射。MMD 眼睛/头发重复高光层和表情贴片层没有导出，脸部 PMX 表情 morph 没有接入游戏。这些是当前候选的外观限制。
+
+## 已完成的检查
+
+- 原目标哈希：Position `8239be13`、Blend `8772fa81`、Texcoord `8d2c7c7c`、绘制 VB `846ff19c`、IB `e7612ed8`。
+- 原段落 first index：Head `0`、Body `6915`、Dress `40413`，与旧 LumineMod 一致。
+- XXMI Tools 导出：78,588 个顶点、100,062 个三角形、26 个绘制段，R32 索引。
+- Position/Blend/Texcoord 长度与 40/32/20 字节步长一致；坐标为游戏 Y 向上。
+- 所有导出权重有限、非负、归一化，每顶点最多四个有效组；组编号在 `0..113` 内，实际使用 96 组。
+- 全部 IB 索引有效，材质绘制区间连续；所有 INI 文件引用存在，DDS 文件头和尺寸有效。
+- 编辑骨架姿态联动检查通过：头发、披风、裙摆和手臂能被对应骨架驱动，姿态复位后回到原位置。此检查不模拟游戏物理。
+- 仓库与游戏部署目录逐文件 SHA256 一致。
+
+以上均为离线/部署证据，尚无游戏绘制成功或物理成功的验收记录。
+
+## 游戏验收
+
+通过现有 XXMI Launcher 管理的 GIMI 启动游戏，在对应原 LumineMod 的普通荧模型上按 F10 重载。先观察是否完整替换、有无旧模型重叠或贴图错位，再检查：
+
+1. 待机、走跑及急停时，长发、后披风和裙摆是否自然摆动。
+2. 跳跃、落地与转身时是否拉伸、甩飞或严重穿模。
+3. 普攻、冲刺与抬手时，肩肘、手腕、手指和裙腿是否正常。
+4. 面部、毛边、双面披风及远近视角下的材质是否正常。
+
+不要求截图或帧抓取才能继续。按动作和部位记录用户观察即可；当前 `Validation.json` 中的游戏状态为待验收。不要把离线通过改写成游戏通过，也不要覆盖失败记录。
+
+## 停用与恢复
+
+若候选出现问题，先将 `E:\GIMI\Mods\LumineDeniaRed` 改名为 `DISABLED_LumineDeniaRed` 保留失败包，然后将 `DISABLED_LumineMod` 恢复为 `LumineMod`，按 F10 重载。两套 TravelerGirl 全模型替换包不能同时启用。恢复时不要改动 LumineTPS。

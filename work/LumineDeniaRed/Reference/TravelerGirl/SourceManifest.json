@@ -1,0 +1,44 @@
+[
+  {
+    "Name": "hash.json",
+    "Bytes": 1432,
+    "SHA256": "56387e30ccaa22d89087ab7d9320662e02dd6d568adffffb986a1b6bc1e088ac",
+    "Source": "https://raw.githubusercontent.com/SilentNightSound/GI-Model-Importer-Assets/main/PlayerCharacterData/TravelerGirl/hash.json"
+  },
+  {
+    "Name": "TravelerGirlHead-vb0=8239be13.txt",
+    "Bytes": 5159536,
+    "SHA256": "8e7159ab42155365d3373e51a2ab1a7532d46bc096e6ab4360ed9dfe6a5e1f0d",
+    "Source": "https://raw.githubusercontent.com/SilentNightSound/GI-Model-Importer-Assets/main/PlayerCharacterData/TravelerGirl/TravelerGirlHead-vb0=8239be13.txt"
+  },
+  {
+    "Name": "TravelerGirlHead-ib=dfb54407.txt",
+    "Bytes": 0,
+    "SHA256": "8e7159ab42155365d3373e51a2ab1a7532d46bc096e6ab4360ed9dfe6a5e1f0d",
+    "Source": "https://raw.githubusercontent.com/SilentNightSound/GI-Model-Importer-Assets/main/PlayerCharacterData/TravelerGirl/TravelerGirlHead-ib=dfb54407.txt"
+  },
+  {
+    "Name": "TravelerGirlBody-vb0=8239be13.txt",
+    "Bytes": 5159536,
+    "SHA256": "8e7159ab42155365d3373e51a2ab1a7532d46bc096e6ab4360ed9dfe6a5e1f0d",
+    "Source": "https://raw.githubusercontent.com/SilentNightSound/GI-Model-Importer-Assets/main/PlayerCharacterData/TravelerGirl/TravelerGirlBody-vb0=8239be13.txt"
+  },
+  {
+    "Name": "TravelerGirlBody-ib=dfb54407.txt",
+    "Bytes": 171329,
+    "SHA256": "73e6e26baf6f267994fc15c08ec13cec78a748c2f86749531a4dbbf3cf94f8d0",
+    "Source": "https://raw.githubusercontent.com/SilentNightSound/GI-Model-Importer-Assets/main/PlayerCharacterData/TravelerGirl/TravelerGirlBody-ib=dfb54407.txt"
+  },
+  {
+    "Name": "TravelerGirlDress-vb0=8239be13.txt",
+    "Bytes": 5159536,
+    "SHA256": "8e7159ab42155365d3373e51a2ab1a7532d46bc096e6ab4360ed9dfe6a5e1f0d",
+    "Source": "https://raw.githubusercontent.com/SilentNightSound/GI-Model-Importer-Assets/main/PlayerCharacterData/TravelerGirl/TravelerGirlDress-vb0=8239be13.txt"
+  },
+  {
+    "Name": "TravelerGirlDress-ib=dfb54407.txt",
+    "Bytes": 21093,
+    "SHA256": "8820c3f66bc3da4001627535bc471a797e8c396c72bf3cdbb6ba122ae47bca87",
+    "Source": "https://raw.githubusercontent.com/SilentNightSound/GI-Model-Importer-Assets/main/PlayerCharacterData/TravelerGirl/TravelerGirlDress-ib=dfb54407.txt"
+  }
+]

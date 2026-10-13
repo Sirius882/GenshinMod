@@ -1,0 +1,122 @@
+{
+  "date": "2026-10-13",
+  "source": "F:\\GenshinMod\\work\\LumineDeniaRed\\Mod",
+  "destination": "E:\\GIMI\\Mods\\LumineDeniaRed",
+  "file_count": 22,
+  "files": [
+    {
+      "path": "LumineDeniaRed.ini",
+      "size": 9447,
+      "sha256": "73b5a10ab1cba7a746ea2ce5d482fbddf91880f84ba36a99a907fdfc737713fc"
+    },
+    {
+      "path": "README.md",
+      "size": 4391,
+      "sha256": "6327e45bde4ed37405779b473f36c30c4c6ca6d25867984ca5d4e879a2d332d7"
+    },
+    {
+      "path": "Textures/FlatNormal.dds",
+      "size": 5636,
+      "sha256": "a715268aef4ec323a79e70a1dad587fad4a3a46d1d674dfe18c4486e7c19f415"
+    },
+    {
+      "path": "Textures/fur2.dds",
+      "size": 349700,
+      "sha256": "d24181125e59bc529e527818442148e8da9a63033533f6ee430a6a1cd7d47988"
+    },
+    {
+      "path": "Textures/LightMapCloth.dds",
+      "size": 5636,
+      "sha256": "9582a5b5dadd7a82d24503d7823a51f226e662ab57d251b2db926943b275a563"
+    },
+    {
+      "path": "Textures/LightMapHair.dds",
+      "size": 5636,
+      "sha256": "7625db09bd23b15a1fc91bc44afb8a03eaa8848ec76cfcaacf648e45c6c0d7f1"
+    },
+    {
+      "path": "Textures/LightMapSkin.dds",
+      "size": 5636,
+      "sha256": "bf90416c727d3affe4cb6a6af4181f4f19e9a5704f72b7b3680bb74a2e006315"
+    },
+    {
+      "path": "Textures/T_R2T1DaniyaMd10011Bangs01_DH.dds",
+      "size": 5592580,
+      "sha256": "8bbba779e384c0f51e6495ec66899dbb2f1256436db904406c800d0862ce9557"
+    },
+    {
+      "path": "Textures/T_R2T1DaniyaMd10011Cloth_D.dds",
+      "size": 5592580,
+      "sha256": "2c923e5cdf560c336ccb33e38d0fa4f30dd5f9bac99c82ef0254a48831b6916c"
+    },
+    {
+      "path": "Textures/T_R2T1DaniyaMd10011Down01_D.dds",
+      "size": 5592580,
+      "sha256": "dbe290900f45d4ba375c50dd217d28ba95568f9e9f2f60e5f4d123bbd77c6550"
+    },
+    {
+      "path": "Textures/T_R2T1DaniyaMd10011Eye1_D.dds",
+      "size": 5592580,
+      "sha256": "e4d0c2a1e273d8cde5aa319157c5a41ffddeb8cdcd64b6d47d2e3d83abf20fcc"
+    },
+    {
+      "path": "Textures/T_R2T1DaniyaMd10011Face01_D.dds",
+      "size": 5592580,
+      "sha256": "ef19f7109f8ed480b5777953170a5d4f8e3c76d4cd2e1f22192ce31bbe1c7f87"
+    },
+    {
+      "path": "Textures/T_R2T1DaniyaMd10011Fur_D2.dds",
+      "size": 5592580,
+      "sha256": "ac3990ede27fd67bceb77f0a4a4df38ebad51fd9977e3de4105d78fe81f34dad"
+    },
+    {
+      "path": "Textures/T_R2T1DaniyaMd10011Hair01_D.dds",
+      "size": 5592580,
+      "sha256": "75e3cc5322848dffb3ce1d170dd2068d2edc5aabf7c0e2ea4fe50a71152a9057"
+    },
+    {
+      "path": "Textures/T_R2T1DaniyaMd10011Up01_D.dds",
+      "size": 5592580,
+      "sha256": "59d0232dfe5ff26ebe418bb16c3b3a74bb8a00bb9a73f2b97de2e6af31f8bc86"
+    },
+    {
+      "path": "TravelerGirlBlend.buf",
+      "size": 2514816,
+      "sha256": "80940799cd9265f5b62ac64e6b945f65ee461c0292a60f8cfd0e5173a2445d9e"
+    },
+    {
+      "path": "TravelerGirlBody.ib",
+      "size": 401232,
+      "sha256": "c906825a427d6b64d9b60d32268121070580a621e45938c20c29b9f763080327"
+    },
+    {
+      "path": "TravelerGirlDress.ib",
+      "size": 489912,
+      "sha256": "6604366cf2a8b5451fc4e22ba2978a79ffd4f6c1fa52a79e297e75f8ec94736e"
+    },
+    {
+      "path": "TravelerGirlHead.ib",
+      "size": 309600,
+      "sha256": "374da12d45da576b2efd7a1cb6a51058c7d6aca08533220c8cf3b04db6975df9"
+    },
+    {
+      "path": "TravelerGirlPosition.buf",
+      "size": 3143520,
+      "sha256": "c3b131d2ca1d94daed19dbce54497713e4a754964e5e8443d43775b08f02e793"
+    },
+    {
+      "path": "TravelerGirlTexcoord.buf",
+      "size": 1571760,
+      "sha256": "034381ada7e2cfe0fbb642e177d2335d10b5de455e7e9c4ec789ac0d0ce86146"
+    },
+    {
+      "path": "Validation.json",
+      "size": 7054,
+      "sha256": "073d8f7b71f6f962c2cd877dcac12e92aba2fbbb3578ff52ef8a7fe52907e281"
+    }
+  ],
+  "old_mod": "DISABLED_LumineMod, excluded by DISABLED*",
+  "active_geometry_conflicts_before_deploy": [],
+  "LumineTPS_ini_sha256_unchanged": "05dea3fe58a249c408f6d51a4bd4a9856c20d012b2cb565b10ae8078fc1335fd",
+  "game_test": "pending user observation"
+}
