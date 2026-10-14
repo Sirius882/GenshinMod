@@ -1,19 +1,34 @@
 {
   "date": "2026-10-14",
-  "candidate": "v0.6",
+  "candidate": "v0.7",
   "source": "F:\\GenshinMod\\work\\LumineDeniaRed\\Mod",
   "destination": "E:\\GIMI\\Mods\\LumineDeniaRed",
-  "file_count": 23,
+  "file_count": 24,
   "files": [
     {
       "path": "LumineDeniaRed.ini",
-      "size": 9241,
-      "sha256": "80bf68995a3cae4b78fe5621d22c050a26d903d038084ed90784ce8cb63b1056"
+      "size": 7373,
+      "sha256": "3e6d995ba9e2fec932f491285764cd0f1b4feb4b38dde97189c0a8462be59c18"
     },
     {
       "path": "README.md",
-      "size": 6296,
-      "sha256": "3ed82b4e88484d6a2d40eadb9e6a958e76babd9365fff89d5d40a5ac6f2a06aa"
+      "size": 7029,
+      "sha256": "e65923b1065cd13f0ad25082f060a4a19b59af23ed2333f120ba082c663d57a6"
+    },
+    {
+      "path": "Textures/DeniaNativeFaceDiffuse.dds",
+      "size": 1398276,
+      "sha256": "a6d5817e7267d5be957125c4918a523bf91df64f6d9724f704bd13ca353571d3"
+    },
+    {
+      "path": "Textures/DeniaNativeIrisDiffuse.dds",
+      "size": 1398276,
+      "sha256": "2e3c48d2c4874352643ad3f7e5e9a421d66156daf81e4aff3f679057d162aec8"
+    },
+    {
+      "path": "Textures/DeniaNativeIrisLightMap.dds",
+      "size": 1048724,
+      "sha256": "6eb3f783bc883e4d1f35ebc6205b4c24966c6053a2f8fdd975c0d2abb7c7f4c1"
     },
     {
       "path": "Textures/fur2.dds",
@@ -51,16 +66,6 @@
       "sha256": "9a4d1e2dbc2f2446956f4ac3d094efe6f45dfa47680ee68d92bfcb512df6ac18"
     },
     {
-      "path": "Textures/T_R2T1DaniyaMd10011Eye1_D.dds",
-      "size": 5592580,
-      "sha256": "0595ba4e177573f5e7291ef2236a6a4341917ff20541ff1b76cd19941c561cc5"
-    },
-    {
-      "path": "Textures/T_R2T1DaniyaMd10011Face01_D.dds",
-      "size": 5592580,
-      "sha256": "2bfe52cec33804b2c4c41db42ed98bb05504419754019f783511af7029a41d9e"
-    },
-    {
       "path": "Textures/T_R2T1DaniyaMd10011Fur_D2.dds",
       "size": 5592580,
       "sha256": "eec91f5af464dd338e88c7bc0050fdcc0843b33ee97724739346f494e657af86"
@@ -88,7 +93,7 @@
     {
       "path": "TravelerGirlBlend.buf",
       "size": 2514816,
-      "sha256": "80940799cd9265f5b62ac64e6b945f65ee461c0292a60f8cfd0e5173a2445d9e"
+      "sha256": "53dda1bdb9e34ecd03b49139a6955b94fe97d620530cf0f86aad287be1666f66"
     },
     {
       "path": "TravelerGirlBody.ib",
@@ -102,28 +107,28 @@
     },
     {
       "path": "TravelerGirlHead.ib",
-      "size": 210552,
-      "sha256": "03f8fa660b297698e53c7777b4f2a53c7bdade0743b0c5fa79c8d63ac696442c"
+      "size": 213336,
+      "sha256": "df9a2895ecb4395fceefc7151e523df1037c14e0015536da4ce484a13a9f452a"
     },
     {
       "path": "TravelerGirlPosition.buf",
       "size": 3143520,
-      "sha256": "c3b131d2ca1d94daed19dbce54497713e4a754964e5e8443d43775b08f02e793"
+      "sha256": "6d83fc43ccce741961cb42d872e35f79f1c25d0e66d44a1c1a61eb6fa35be4e8"
     },
     {
       "path": "TravelerGirlTexcoord.buf",
       "size": 1571760,
-      "sha256": "034381ada7e2cfe0fbb642e177d2335d10b5de455e7e9c4ec789ac0d0ce86146"
+      "sha256": "6ed2b7caefc23f3847d8cbc9c55ea037c636590d39386169bb4a5b4add6b8a64"
     },
     {
       "path": "Validation.json",
-      "size": 10091,
-      "sha256": "5950a912cb85ca0dcf8ca497a8eb6f839004e123b8b3e8eacc47750a141fd5e3"
+      "size": 12327,
+      "sha256": "31e219cb14677a1bd3954be19801a8eff1ab707094fd15020ff01925d2658e8a"
     }
   ],
   "old_mod": "DISABLED_LumineMod, excluded by DISABLED*",
-  "game_test": "v0.3 body/sleeve accepted; v0.4 head regression failed; v0.5 partially removed native face; v0.6 deployed and pending user retest",
-  "version_storage": "Git; v0.6 package files overwrite the live candidate; prior versions are tracked in Git",
+  "game_test": "v0.3 body/sleeves accepted; v0.4 front-face regression failed; v0.5 partial removal; v0.6 dark shell remained (failed); v0.7 native animated face awaiting user observation.",
+  "version_storage": "Git; previous failed v0.6 commit8cecf02; live candidate replaced in place",
   "external_ini_sha256_at_deployment": {
     "E:\\GIMI\\Mods\\DISABLED_LumineMod\\TravelerGirl.ini": "cd4e92f5dbc49485bbe669eec2c7f05c18fc6bffa826e3dcb1e337cf4009d003",
     "E:\\GIMI\\Mods\\DISABLED_LumineTPS\\WarfareLumine.ini": "05dea3fe58a249c408f6d51a4bd4a9856c20d012b2cb565b10ae8078fc1335fd",
@@ -137,7 +142,7 @@
       "action": "preserved external edits; not modified by this task"
     }
   ],
-  "mouth_preparation": "editable project only; runtime facial animation pending",
+  "mouth_preparation": "native Lumine facial animation path retained; Denia source morphs archived in editor",
   "finalized_date": "2026-10-14",
-  "current_fix": "cdabcf6f is nulled at match_priority 2 to override the Texture++ Base_4X rule at priority -1"
+  "current_fix": "native animated face retained; duplicate Denia face draws removed; native iris restored"
 }

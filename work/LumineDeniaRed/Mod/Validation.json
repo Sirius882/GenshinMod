@@ -3,20 +3,23 @@
   "status": "offline_pass_game_retest_pending",
   "source_pmx": "F:\\GenshinMod\\Models\\deniaRed\\deniaRed.pmx",
   "vertices": 78588,
-  "triangles": 100062,
-  "draws": 26,
+  "triangles": 95468,
+  "draws": 17,
   "parts": {
     "Head": {
-      "indices": 52638,
-      "triangles": 17546,
-      "draws": 1,
-      "first_index": 0
+      "indices": 53334,
+      "triangles": 17778,
+      "draws": 2,
+      "first_index": 0,
+      "native_iris_indices": 696
     },
     "Body": {
       "indices": 125070,
-      "triangles": 41690,
-      "draws": 18,
-      "first_index": 6915
+      "triangles": 36864,
+      "draws": 8,
+      "first_index": 6915,
+      "drawn_indices": 110592,
+      "unused_face_indices": 14478
     },
     "Dress": {
       "indices": 122478,
@@ -42,9 +45,9 @@
   ],
   "weights": "finite, nonnegative, normalized, at most four per exported vertex",
   "palette_size": 114,
-  "active_groups": 96,
+  "active_groups": 98,
   "weighted_group_totals": {
-    "4": 13799.603612425737,
+    "4": 10398.603612425737,
     "22": 641.3652723024134,
     "14": 697.687172943959,
     "3": 921.2401934813242,
@@ -56,6 +59,8 @@
     "8": 907.8074369756505,
     "20": 773.8859032234177,
     "9": 773.8824363648891,
+    "6": 123.0,
+    "5": 128.0,
     "48": 497.9748094030656,
     "49": 1331.0251906514168,
     "110": 1135.5168945863843,
@@ -145,19 +150,19 @@
     "F:\\GenshinMod\\Models\\deniaRed\\TEX\\T_R2T1DaniyaMd10011Bangs01_DH.png",
     "F:\\GenshinMod\\Models\\deniaRed\\TEX\\T_R2T1DaniyaMd10011Cloth_D.png",
     "F:\\GenshinMod\\Models\\deniaRed\\TEX\\T_R2T1DaniyaMd10011Down01_D.png",
-    "F:\\GenshinMod\\Models\\deniaRed\\TEX\\T_R2T1DaniyaMd10011Eye1_D.png",
-    "F:\\GenshinMod\\Models\\deniaRed\\TEX\\T_R2T1DaniyaMd10011Face01_D.png",
     "F:\\GenshinMod\\Models\\deniaRed\\TEX\\T_R2T1DaniyaMd10011Fur_D2.png",
     "F:\\GenshinMod\\Models\\deniaRed\\TEX\\T_R2T1DaniyaMd10011Hair01_D.png",
     "F:\\GenshinMod\\Models\\deniaRed\\TEX\\T_R2T1DaniyaMd10011Up01_D.png",
-    "F:\\GenshinMod\\Models\\deniaRed\\TEX\\fur2.png"
+    "F:\\GenshinMod\\Models\\deniaRed\\TEX\\fur2.png",
+    "F:\\GenshinMod\\work\\LumineDeniaRed\\NativeFace\\DeniaNativeFaceDiffuse.png",
+    "F:\\GenshinMod\\work\\LumineDeniaRed\\NativeFace\\DeniaNativeIrisDiffuse.png"
   ],
   "physics": "existing native Lumine hair, back ribbon, skirt palette mapping; source PMX rigid bodies absent",
-  "runtime_test": "v0.3 body/sleeves accepted; replacement face visible but occluded by extra face. v0.4 face regression failed. v0.5 partially removed the native face; v0.6 applies the confirmed Texture++ face-texture collision fix and awaits retest.",
+  "runtime_test": "v0.3 body/sleeves accepted; v0.4 front-face regression failed; v0.5 partial removal; v0.6 dark shell remained (failed); v0.7 native animated face awaiting user observation.",
   "outfit_coverage": [
     {
       "target": "TravelerGirl / installed LumineMod target",
-      "state": "v0.3_body_sleeve_pass_v0.4_head_regression_v0.5_pending"
+      "state": "v0.3_body_sleeve_pass_v0.6_head_failed_v0.7_native_face_pending"
     },
     {
       "target": "LumineTPS",
@@ -203,7 +208,7 @@
     },
     "limitation": "Uses estimated editor pivots; this does not simulate game physics or validate actual game bone transforms."
   },
-  "candidate": "v0.6",
+  "candidate": "v0.7",
   "game_history": [
     {
       "candidate": "v0.1",
@@ -264,8 +269,28 @@
     {
       "candidate": "v0.5",
       "date": "2026-10-13",
+      "state": "partial_native_face_removal_failed",
+      "details": "FaceHideValidation.json",
+      "evidence": "C:\\Users\\qhd\\Videos\\Captures\\ChatGPT 2026_10_13 23_38_28.png",
+      "reported_issues": [
+        "residual face shell remained"
+      ],
+      "repository_commit": "977e878"
+    },
+    {
+      "candidate": "v0.6",
+      "date": "2026-10-14",
+      "state": "head_failed_dark_native_face_shell",
+      "evidence": "C:\\Users\\qhd\\Videos\\Captures\\原神 2026_10_14 8_49_56.png",
+      "sha256": "7e2590be2c247c37d498bd6b6f3ee4bc623c5daef0abc1718d1e4cbc6da2e4c4",
+      "repository_commit": "8cecf02"
+    },
+    {
+      "candidate": "v0.7",
+      "date": "2026-10-14",
       "state": "pending_user_retest",
-      "details": "FaceHideValidation.json"
+      "details": "FaceHideValidation.json",
+      "approach": "native animated face with adapted Denia textures"
     }
   ],
   "facial_animation": {
@@ -273,9 +298,46 @@
     "source_mouth_vertices_mapped": 1108,
     "editable_shape_values": 0,
     "saved_file_reopen_check": "pass",
-    "runtime_bridge": "pending; current mouth is rigid head group 4",
-    "speech_and_jaw_game_acceptance": "not tested; not implemented",
-    "details": "../MouthAnimation.md (project product directory)"
+    "runtime_bridge": "v0.7 preserves game-owned Lumine face/mouth/jaw; no cross-topology transfer needed for active native face.",
+    "speech_and_jaw_game_acceptance": "native path retained; pending user observation",
+    "details": "../MouthAnimation.md (project product directory)",
+    "source_morph_runtime_state": "57 Denia morphs archived in editor source collection, not drawn by v0.7",
+    "face_shape": "native Lumine",
+    "native_eye_groups": [
+      5,
+      6
+    ]
   },
-  "face_hide_fix": "FaceHideValidation.json; v0.6 nulls cdabcf6f at match_priority 2 after d3d11_log confirmed Texture++ claims the same resource at priority -1."
+  "face_hide_fix": "FaceHideValidation.json; v0.7 preserves native animated face; custom duplicate face draws removed; native iris restored.",
+  "drawn_vertices": 75438,
+  "offline_native_face": {
+    "candidate": "v0.7",
+    "status": "offline_pass_game_retest_pending",
+    "allocated_vertices": 78588,
+    "drawn_vertices": 75438,
+    "drawn_triangles": 95468,
+    "draws": 17,
+    "removed_duplicate_face_draws": 10,
+    "removed_face_indices": 14478,
+    "native_iris": {
+      "vertices": 251,
+      "indices": 696,
+      "native_groups": [
+        5,
+        6
+      ],
+      "source_position_normal_tangent_weight_uv_correspondence": "pass"
+    },
+    "retained_body_hair_dress_vertices_byte_equality": "pass",
+    "retained_body_dress_ib_byte_equality": "pass",
+    "retained_head_ib_prefix_byte_equality": "pass",
+    "retained_body_dress_draws_and_fix_calls_equality": "pass",
+    "resource_references": "pass",
+    "face_alpha_semantics": "native alpha preserved",
+    "index_and_weight_ranges": "pass",
+    "old_mod_disabled": true,
+    "external_inis_unchanged": true,
+    "game_rendering_and_speech": "not observed by agent; awaiting user observation"
+  },
+  "stored_index_triangles": 100294
 }

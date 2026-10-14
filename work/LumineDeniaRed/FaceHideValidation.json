@@ -1,62 +1,178 @@
 {
   "date": "2026-10-14",
-  "candidate": "v0.6",
+  "candidate": "v0.7",
   "status": "offline_pass_game_retest_pending",
-  "previous_version": {
-    "candidate": "v0.5",
-    "game_test": "partial native-face removal; residual face slab remained in the user screenshot"
+  "strategy": "Follow original LumineMod: preserve native animated face; adapt textures; retain native iris positions/UV/eye bones in replaced Head mesh.",
+  "original_mod_comparison": {
+    "path": "E:\\GIMI\\Mods\\DISABLED_LumineMod\\TravelerGirl.ini",
+    "sha256": "cd4e92f5dbc49485bbe669eec2c7f05c18fc6bffa826e3dcb1e337cf4009d003",
+    "face_section": "TextureOverrideTravelerGirlFaceHeadDiffuse",
+    "hash": "cdabcf6f",
+    "geometry": "native face retained; no face VB/IB replacement",
+    "textures": "original replaces ps-t0; v0.7 uses this to address the actual matched slot",
+    "ORFix": "original Head/Body/Dress only; no ORFix or NNFix under independent face texture override",
+    "mouth_and_jaw": "native game facial vertices/animation retained"
   },
-  "feedback": {
-    "date": "2026-10-13",
-    "evidence": "C:\\Users\\qhd\\Videos\\Captures\\ChatGPT 2026_10_13 23_38_28.png",
-    "sha256": "evidence supplied by user; runtime screenshot",
-    "user_feedback": "v0.5 successfully removed part of the erroneous native face, but did not remove it completely"
+  "previous_version": {
+    "candidate": "v0.6",
+    "repository_commit": "8cecf02",
+    "game_test": "failed; dark face shell still covers forehead/jaw",
+    "evidence": "C:\\Users\\qhd\\Videos\\Captures\\原神 2026_10_14 8_49_56.png",
+    "sha256": "7e2590be2c247c37d498bd6b6f3ee4bc623c5daef0abc1718d1e4cbc6da2e4c4"
   },
   "changes": {
-    "baseline": "v0.3 INI head draw behavior and Texcoord bytes restored; v0.4 stencil overrides, slot snapshots and face VS hook removed",
-    "native_face_geometry_hashes": {
-      "character_screen": "1362b4b6",
-      "alternate": "a09508d6"
-    },
-    "hash_source": "https://docs.google.com/spreadsheets/d/1lUKLg92a3_pmPSIPCCrjYYum3kodA6W_UiLj6CYO7Ac/edit",
-    "unique_face_diffuse": "cdabcf6f retained as an additional skip; no ORFix/NNFix call in face TextureOverrides",
-    "color_records_restored": 9280,
-    "uv_unchanged": true,
-    "other_vertex_records_unchanged": true,
-    "editor_mouth_shapes_weights_unchanged": true,
-    "auxiliary_texture_skip_removed": [
-      "4e3376db",
-      "3f396398"
+    "native_face_skips_removed": [
+      "cdabcf6f",
+      "1362b4b6",
+      "a09508d6"
     ],
-    "texture_collision_fix": {
-      "hash": "cdabcf6f",
-      "previous": "match_priority 1 + handling = skip",
-      "current": "match_priority 2 + this = null + handling = skip",
-      "reason": "d3d11_log confirmed Texture++ Base_4X also claims cdabcf6f at match_priority -1"
-    }
-  },
-  "fix_dependencies": {
-    "ORFix": "0.9.18; installed code equals upstream after newline normalization",
-    "ORFixAPI": "installed code equals upstream after newline normalization",
-    "TexFx": "existing sleeve and Up paths unchanged; no new global copy"
+    "denia_duplicate_face_materials_not_drawn": [
+      0,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "duplicate_face_indices_not_drawn": 14478,
+    "native_face_diffuse": "native UV and alpha preserved; Denia skin/brow palette",
+    "native_iris": "251 native reference vertices, 696 indices; exact source position/normal/tangent/UV/weights, eye groups5/6",
+    "iris_artwork": "Denia pupil texture adapted to native eye UV; native reference LightMap",
+    "body_hair_dress_and_sleeves": "retained vertex bytes, Body/Dress IB bytes and retained draw/Fix blocks unchanged",
+    "editor": "10 source face objects/mouth morphs archived outside export collections; original geometry/weight/shape fingerprints preserved"
   },
   "verification": {
-    "vertices": 78588,
-    "triangles": 100062,
-    "logical_draws": 26,
-    "all_other_runtime_binary_files_unchanged": true,
+    "candidate": "v0.7",
+    "status": "offline_pass_game_retest_pending",
+    "allocated_vertices": 78588,
+    "drawn_vertices": 75438,
+    "drawn_triangles": 95468,
+    "draws": 17,
+    "removed_duplicate_face_draws": 10,
+    "removed_face_indices": 14478,
+    "native_iris": {
+      "vertices": 251,
+      "indices": 696,
+      "native_groups": [
+        5,
+        6
+      ],
+      "source_position_normal_tangent_weight_uv_correspondence": "pass"
+    },
+    "retained_body_hair_dress_vertices_byte_equality": "pass",
+    "retained_body_dress_ib_byte_equality": "pass",
+    "retained_head_ib_prefix_byte_equality": "pass",
+    "retained_body_dress_draws_and_fix_calls_equality": "pass",
     "resource_references": "pass",
-    "index_ranges": "pass",
-    "deployment_sha256": "23 files equal",
-    "ORFix_upstream_normalized_equality": "pass",
-    "editor_rollback": "11 meshes; geometry/weights/shapes fingerprint unchanged",
-    "editor_saved_file_reopen": "pass; all 11 geometry/weight/shape fingerprints and v0.3 COLOR preserved",
-    "runtime_log": "pass; current d3d11_log contains both Texture++ and DeniaOriginalFace matches for cdabcf6f, and the deployed INI now nulls the resource at higher priority"
+    "face_alpha_semantics": "native alpha preserved",
+    "index_and_weight_ranges": "pass",
+    "old_mod_disabled": true,
+    "external_inis_unchanged": true,
+    "game_rendering_and_speech": "not observed by agent; awaiting user observation",
+    "deployment_sha256": "24 files equal"
+  },
+  "editor_verification": {
+    "candidate": "v0.7",
+    "retained_mesh_weight_shape_fingerprints": {
+      "3": "18e1d602d919ba747bb4cc38b01f1c0c725d4a05a1cd467409b697267fe78309",
+      "4": "1e01e57c908d97f333c8e3adfd9e8d6cbeaef4856ea39fdd738758f0769168f6",
+      "5": "bdbdc44e58d7cdc2804f39d6a735f630ca6844495395f3d419aac2c08add9a81",
+      "6": "ffebaab31efbab944f9eaf9270b677bbda35c4b90e82a0e664d89d15fbb65e57",
+      "7": "28ca5547a0b5cb4a657df10a346d83df5cae2fd1fd9b0d54b14cf7df058bb2ff",
+      "8": "47151ee86998a72575eb7bebcc36983b5510a2a6c050bdd5c1475eb9c0ea6d9f",
+      "9": "6eba8b7ded050e62854af770da2d2199640369922fbf631fb18604877fbebb23",
+      "10": "275d900791ab64a08555bf9713cf5e005676fadc12387e56907214d8e3956339",
+      "11": "2c509cd3206b0f10ce07b9fdcf651f5a124195518b05fdfc4add94ba25a1bfa4",
+      "15": "bfae6b2ca467392ec021685ef9104bc25e1e0e96955d69f3053c0a95c1620cd0",
+      "20": "c010a1d838bcb8a41f39e99402e435c753e7c9e091af12228fced41dd22095cf",
+      "21": "c7990b75783cf469fb2972d455c00e3733e5a9d97dcb40bff557b79e9bce853c",
+      "22": "78c90767b1bf8e45e79efe62c373e07543e431eba1435d5a107caeb81b1eb32b",
+      "23": "a26b743014a0c10115f42bfd3cc6a3d446d0262cebcd9f9b2c43e958d5660cd5",
+      "24": "bfb4749dc607428b30a62f50ed020be7c55dff4b82e198e688483254152c7e8a",
+      "27": "73f7f969f730d46ea4ca02e30a1fc28b75c36421a911a29defa20c5f17ff2734",
+      "29": "1e42387ae291ed22a0c73adc5bc8b00d9b47498eac7e05536d255d2ced2b1f9e",
+      "13": "c4c3749de3f8e5b6ec0eaf5f7222bdfb6cc93a67d3f2582359b17820f9269102",
+      "14": "111970ff85dae8da1115ab4ecebcac499aff10d1d2764994d14495cedcdcd28d",
+      "16": "791bfdfe2182d0d5b77476c027e0ffef32408e61caf63916e9296ff2bf2f579c",
+      "17": "f75a88a17e06f88ce2486431657cc120fab074c6da31f9e9a0585b4d5a301e00",
+      "18": "9b8ff565a94fa041b0c04ae4905ca3cc764e5cf5efcf3ba94fd032d9c0042733",
+      "19": "6eacfc1ddc5a14eb22674b8070c205209e7ed274adc3ccd15b5ad23599af3e13",
+      "0": "fc9742e5b2f857541bbdb6a2621b12daaf049f4c4920fd3c84790ff27520c251",
+      "12": "215f92a9c311d19324e5acc1cad9f6064c2bdeba36b796ab7c9d580ac3875213",
+      "25": "d2af0e37fc17dce2c72cfc8d634e3bfb436833aef6f2e3648bade5c7a929d78e"
+    },
+    "all_existing_geometry_weights_shapes_unchanged": true,
+    "source_face_meshes_archived": [
+      {
+        "previous_name": "DeniaRed_Body_03",
+        "name": "DeniaRed_Body_03",
+        "material": 3
+      },
+      {
+        "previous_name": "DeniaRed_Body_04",
+        "name": "DeniaRed_Body_04",
+        "material": 4
+      },
+      {
+        "previous_name": "DeniaRed_Body_05",
+        "name": "DeniaRed_Body_05",
+        "material": 5
+      },
+      {
+        "previous_name": "DeniaRed_Body_06",
+        "name": "DeniaRed_Body_06",
+        "material": 6
+      },
+      {
+        "previous_name": "DeniaRed_Body_07",
+        "name": "DeniaRed_Body_07",
+        "material": 7
+      },
+      {
+        "previous_name": "DeniaRed_Body_08",
+        "name": "DeniaRed_Body_08",
+        "material": 8
+      },
+      {
+        "previous_name": "DeniaRed_Body_09",
+        "name": "DeniaRed_Body_09",
+        "material": 9
+      },
+      {
+        "previous_name": "DeniaRed_Body_10",
+        "name": "DeniaRed_Body_10",
+        "material": 10
+      },
+      {
+        "previous_name": "DeniaRed_Body_11",
+        "name": "DeniaRed_Body_11",
+        "material": 11
+      },
+      {
+        "previous_name": "TravelerGirlBody",
+        "name": "SOURCE_DeniaFace_00",
+        "material": 0
+      }
+    ],
+    "body_primary": "TravelerGirlBody (previous DeniaRed_Body_15)",
+    "native_iris_vertices": 251,
+    "native_iris_triangles": 232,
+    "native_iris_groups": [
+      5,
+      6
+    ],
+    "native_face_geometry": "game-owned; not imported or modified",
+    "saved_file_reopen": "pass",
+    "source_face_archive_excluded_from_export_collections": true
   },
   "limits": [
-    "The v0.6 nulling rule is based on the current runtime log; the resulting in-game disappearance still requires user retest.",
-    "No verified native Lumine Mouth/Brows VBs in that table; retained unique Diffuse skip for these draws.",
-    "Runtime Denia speech/jaw deformation remains unimplemented."
+    "Uses Lumine native face shape, not Denia PMX face geometry.",
+    "Game-owned mouth/jaw vertices remain intact; actual rendering, blinking and speech await user observation.",
+    "The independent animated face is absent from editor reference data; this is a preview limitation."
   ],
-  "game_test": "pending user observation after v0.6 F10 reload"
+  "game_test": "pending user observation after v0.7 reload"
 }

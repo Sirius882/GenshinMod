@@ -1,12 +1,12 @@
 {
   "date": "2026-10-13",
-  "status": "source_mouth_morphs_restored_runtime_bridge_pending",
+  "status": "source_mouth_morphs_archived_native_face_active",
   "source_pmx": "Models/deniaRed/deniaRed.pmx",
   "source_scale": 0.08,
   "axis_mapping": "PMX dx,dy,dz -> editor .08dx,.08dy,-.08dz; editor local Y is game up",
   "mouth_morph_count": 57,
   "source_mouth_vertices": 1108,
-  "runtime_binding": "native head group 4; no verified native jaw/viseme input",
+  "runtime_binding": "v0.7 game-owned native Lumine mouth/jaw and animation; archived Denia PMX face not drawn",
   "objects": [
     {
       "object": "DeniaRed_Body_04",
@@ -137021,8 +137021,11 @@
     "weights_unchanged": true,
     "all_shape_values_zero": true,
     "max_delta_error_below_m": 2e-07,
-    "runtime_mod_files_unchanged": true,
+    "runtime_mod_files_unchanged": "Historical mouth-preparation check (v0.4); v0.7 separately changes face strategy.",
     "saved_blend_reopened_and_keys_verified": true,
     "editor_open_A_preview_inspected": true
-  }
+  },
+  "candidate": "v0.7",
+  "source_morph_collection": "SOURCE_DeniaFaceMorphs_NotExported",
+  "game_test": "pending user native facial animation observation"
 }
