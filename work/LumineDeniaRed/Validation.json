@@ -3,23 +3,22 @@
   "status": "offline_pass_game_retest_pending",
   "source_pmx": "F:\\GenshinMod\\Models\\deniaRed\\deniaRed.pmx",
   "vertices": 78588,
-  "triangles": 95468,
-  "draws": 17,
+  "triangles": 100062,
+  "draws": 26,
   "parts": {
     "Head": {
-      "indices": 53334,
-      "triangles": 17778,
-      "draws": 2,
-      "first_index": 0,
-      "native_iris_indices": 696
+      "indices": 52638,
+      "triangles": 17546,
+      "draws": 1,
+      "first_index": 0
     },
     "Body": {
       "indices": 125070,
-      "triangles": 36864,
-      "draws": 8,
+      "drawn_indices": 125070,
+      "triangles": 41690,
+      "draws": 18,
       "first_index": 6915,
-      "drawn_indices": 110592,
-      "unused_face_indices": 14478
+      "face_indices": 14478
     },
     "Dress": {
       "indices": 122478,
@@ -45,9 +44,9 @@
   ],
   "weights": "finite, nonnegative, normalized, at most four per exported vertex",
   "palette_size": 114,
-  "active_groups": 98,
+  "active_groups": 96,
   "weighted_group_totals": {
-    "4": 10398.603612425737,
+    "4": 13799.603612425737,
     "22": 641.3652723024134,
     "14": 697.687172943959,
     "3": 921.2401934813242,
@@ -59,8 +58,6 @@
     "8": 907.8074369756505,
     "20": 773.8859032234177,
     "9": 773.8824363648891,
-    "6": 123.0,
-    "5": 128.0,
     "48": 497.9748094030656,
     "49": 1331.0251906514168,
     "110": 1135.5168945863843,
@@ -150,19 +147,19 @@
     "F:\\GenshinMod\\Models\\deniaRed\\TEX\\T_R2T1DaniyaMd10011Bangs01_DH.png",
     "F:\\GenshinMod\\Models\\deniaRed\\TEX\\T_R2T1DaniyaMd10011Cloth_D.png",
     "F:\\GenshinMod\\Models\\deniaRed\\TEX\\T_R2T1DaniyaMd10011Down01_D.png",
+    "F:\\GenshinMod\\Models\\deniaRed\\TEX\\T_R2T1DaniyaMd10011Eye1_D.png",
+    "F:\\GenshinMod\\Models\\deniaRed\\TEX\\T_R2T1DaniyaMd10011Face01_D.png",
     "F:\\GenshinMod\\Models\\deniaRed\\TEX\\T_R2T1DaniyaMd10011Fur_D2.png",
     "F:\\GenshinMod\\Models\\deniaRed\\TEX\\T_R2T1DaniyaMd10011Hair01_D.png",
     "F:\\GenshinMod\\Models\\deniaRed\\TEX\\T_R2T1DaniyaMd10011Up01_D.png",
-    "F:\\GenshinMod\\Models\\deniaRed\\TEX\\fur2.png",
-    "F:\\GenshinMod\\work\\LumineDeniaRed\\NativeFace\\DeniaNativeFaceDiffuse.png",
-    "F:\\GenshinMod\\work\\LumineDeniaRed\\NativeFace\\DeniaNativeIrisDiffuse.png"
+    "F:\\GenshinMod\\Models\\deniaRed\\TEX\\fur2.png"
   ],
   "physics": "existing native Lumine hair, back ribbon, skirt palette mapping; source PMX rigid bodies absent",
-  "runtime_test": "v0.3 body/sleeves accepted; v0.4 front-face regression failed; v0.5 partial removal; v0.6 dark shell remained (failed); v0.7 native animated face awaiting user observation.",
+  "runtime_test": "v0.3 body/sleeves accepted; v0.4-v0.6 face failed; v0.7 native face rejected (wrong shape and overlap); v0.8 actual Denia face restored, native-face suppression awaiting user observation.",
   "outfit_coverage": [
     {
       "target": "TravelerGirl / installed LumineMod target",
-      "state": "v0.3_body_sleeve_pass_v0.6_head_failed_v0.7_native_face_pending"
+      "state": "v0.3_body_sleeve_pass_v0.7_face_failed_v0.8_Denia_face_pending"
     },
     {
       "target": "LumineTPS",
@@ -172,8 +169,9 @@
   "known_limits": [
     "Rig pivots estimated from reference mesh; no extracted game bone transforms.",
     "Denia long hair and cape have more source bones than native Lumine; mappings are many-to-one.",
-    "MMD highlight/morph overlay layers omitted; facial expression morphs are not exported.",
-    "LightMaps are constant per category placeholders, not a baked AO/SDF reconstruction."
+    "LightMaps are constant per category placeholders, not a baked AO/SDF reconstruction.",
+    "Actual Denia face is restored; native speech, jaw, blink and gaze deformation are not connected to Denia topology.",
+    "Stable original-face suppression is a source-checked candidate; no game draw execution has been observed."
   ],
   "editor_pose_check": {
     "state": "pass",
@@ -208,7 +206,7 @@
     },
     "limitation": "Uses estimated editor pivots; this does not simulate game physics or validate actual game bone transforms."
   },
-  "candidate": "v0.7",
+  "candidate": "v0.8",
   "game_history": [
     {
       "candidate": "v0.1",
@@ -288,9 +286,31 @@
     {
       "candidate": "v0.7",
       "date": "2026-10-14",
+      "state": "face_failed_wrong_shape_and_native_forehead_overlap",
+      "details": "FaceHideValidation.json",
+      "approach": "native animated face with adapted Denia textures",
+      "repository_commit": "b723d51",
+      "evidence": [
+        {
+          "path": "C:\\Users\\qhd\\Videos\\Captures\\原神 2026_10_14 12_00_03.png",
+          "sha256": "accfd4c1300d712e369fb39f1994259bd78254d55b0d0799a8fa46f9d7cc54b0"
+        },
+        {
+          "path": "C:\\Users\\qhd\\Videos\\Captures\\原神 2026_10_14 12_00_06.png",
+          "sha256": "2f3969d2505a23d864d52bb7dce0e829dfc0d5ddae6b15c01a12cd40e492b745"
+        }
+      ],
+      "reported_issues": [
+        "Native Lumine face shape substituted instead of requested Denia face",
+        "Bald forehead/face protrudes through Denia bangs"
+      ]
+    },
+    {
+      "candidate": "v0.8",
+      "date": "2026-10-14",
       "state": "pending_user_retest",
       "details": "FaceHideValidation.json",
-      "approach": "native animated face with adapted Denia textures"
+      "approach": "Actual Denia PMX face geometry; preserve original resource identity while suppressing native draws"
     }
   ],
   "facial_animation": {
@@ -298,46 +318,40 @@
     "source_mouth_vertices_mapped": 1108,
     "editable_shape_values": 0,
     "saved_file_reopen_check": "pass",
-    "runtime_bridge": "v0.7 preserves game-owned Lumine face/mouth/jaw; no cross-topology transfer needed for active native face.",
-    "speech_and_jaw_game_acceptance": "native path retained; pending user observation",
+    "runtime_bridge": "not implemented; Denia mouth still follows rigid head group 4; no native per-frame facial deltas connected",
+    "speech_and_jaw_game_acceptance": "not implemented; not passed",
     "details": "../MouthAnimation.md (project product directory)",
-    "source_morph_runtime_state": "57 Denia morphs archived in editor source collection, not drawn by v0.7",
-    "face_shape": "native Lumine",
-    "native_eye_groups": [
-      5,
-      6
-    ]
+    "source_morph_runtime_state": "57 source morphs preserved on five Denia face meshes; only rest geometry exported",
+    "source_morph_collection": "TravelerGirlBody",
+    "face_shape": "actual DeniaRed PMX geometry"
   },
-  "face_hide_fix": "FaceHideValidation.json; v0.7 preserves native animated face; custom duplicate face draws removed; native iris restored.",
-  "drawn_vertices": 75438,
-  "offline_native_face": {
-    "candidate": "v0.7",
+  "face_hide_fix": "FaceHideValidation.json; capture native cdabcf6f before Texture++, restore same resource before skipping each original draw.",
+  "drawn_vertices": 78588,
+  "stored_index_triangles": 100062,
+  "offline_Denia_face": {
+    "candidate": "v0.8",
     "status": "offline_pass_game_retest_pending",
-    "allocated_vertices": 78588,
-    "drawn_vertices": 75438,
-    "drawn_triangles": 95468,
-    "draws": 17,
-    "removed_duplicate_face_draws": 10,
-    "removed_face_indices": 14478,
-    "native_iris": {
-      "vertices": 251,
-      "indices": 696,
-      "native_groups": [
-        5,
-        6
-      ],
-      "source_position_normal_tangent_weight_uv_correspondence": "pass"
-    },
-    "retained_body_hair_dress_vertices_byte_equality": "pass",
-    "retained_body_dress_ib_byte_equality": "pass",
-    "retained_head_ib_prefix_byte_equality": "pass",
-    "retained_body_dress_draws_and_fix_calls_equality": "pass",
-    "resource_references": "pass",
-    "face_alpha_semantics": "native alpha preserved",
-    "index_and_weight_ranges": "pass",
-    "old_mod_disabled": true,
-    "external_inis_unchanged": true,
-    "game_rendering_and_speech": "not observed by agent; awaiting user observation"
-  },
-  "stored_index_triangles": 100294
+    "face_shape": "actual DeniaRed PMX geometry",
+    "allocated_and_drawn_vertices": 78588,
+    "drawn_triangles": 100062,
+    "draws": 26,
+    "face_indices": 14478,
+    "face_exported_vertices": 3401,
+    "all_six_buffers_equal_to_Denia_face_v0_6": "pass",
+    "all_14_DDS_equal_to_v0_6": "pass",
+    "body_hair_dress_sleeve_material_blocks_unchanged": "pass",
+    "resource_files_and_index_weight_ranges": "pass",
+    "native_resource_capture_restore_order": [
+      -2,
+      -1,
+      2
+    ],
+    "native_draw_reuse_regression_model": "pass; 15 consecutive draws with/without Texture++ and rebinding",
+    "unrelated_hash_regression_model": "pass",
+    "regression_test_limit": "Source-based command model only; no game draw execution observed",
+    "native_face_suppression": "candidate; user in-game observation pending",
+    "speech_and_jaw": "not connected to native per-frame deformation; source shapes alone do not provide game speech",
+    "external_ini_files_unchanged": true,
+    "old_mod_disabled": true
+  }
 }

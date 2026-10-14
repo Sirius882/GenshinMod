@@ -1,17 +1,29 @@
-# v0.7 沿用原 mod 的原生脸与表情
+# v0.8 恢复 DeniaRed 脸型与原生脸屏蔽候选
 
-2026-10-14，按用户要求改用原 LumineMod 的做法：保留游戏原生脸部网格与动画，仅换脸 Diffuse。原 mod 独立脸段没有 ORFix；ORFix 只用于 Head/Body/Dress。
+2026-10-14。用户最新 12:00:03 与 12:00:06 游戏图表明 v0.7 的荧原生脸前额穿出 Denia 刘海；同时该版脸型与用户所需 DeniaRed 不符，标为失败。原 LumineMod 只保留原生脸换贴图，无法满足本次几何要求。
 
-- 删除 Body 源材质 0、3–11 的 10 个重复脸/眼白/口腔绘制段，14,478 个旧脸索引不再调用；前刘海保持原有绘制。
-- 撤下原生脸 Diffuse 和两套 FaceEyes VB 的 skip，脸贴图不再置空。cdabcf6f 以优先级 2 替换 this，即实际匹配的槽位；覆盖 Texture++ 优先级 -1。独立脸无 VB/IB 替换、无 ORFix/NNFix 调用；Face LightMap/Shadow 继续由游戏绑定。
-- 荧瞳孔属于普通 Head 网格。恢复官方参考的 251 个顶点、232 个三角形、原 UV 和眼球组 5/6，添加到 Head IB；Denia 图案适配到原版瞳孔 UV，采用原版 LightMap。
-- 脸 PNG 保留荧 UV 与 Alpha 语义，适配 Denia 肤色及眉色。未复制他人 mod 的纹理素材。
-- 只复用不再引用的旧脸顶点槽位；保留身体/头发/裙装的顶点字节、Body/Dress IB、绘制段与 TexFx/ORFix 调用一致。
-- Blender MCP 将原 Denia 脸及嘴部 morph 移到不导出的源集合，并新增原生瞳孔。保存重开后的网格、权重与形态指纹检查通过。
+## 当前改动
 
-此方案使用荧原生脸型，保留嘴唇、下巴和口腔原生顶点与动态路径，不做 Denia 跨拓扑脸部变形传递。离线索引/权重/资源引用和原生眼顶点对应检查通过；游戏头脸、眨眼、说话和下巴效果仍待用户验收。工程的独立原生动态脸参考缺失，仅影响编辑预览。
+- 恢复 Denia PMX 实际脸、眼睛、眼皮、嘴唇及口腔的 10 个材质绘制，14,478 个索引、3,401 个导出顶点。六个网格缓冲与 Denia 脸版本 8cecf02 完全一致；没有采用 v0.4 的 stencil/COLOR 改动。
+- 删除 v0.7 原生虹膜的 696 个附加索引，归还被占用的 251 个 Denia 脸顶点槽位。恢复 Denia Face01_D/Eye1_D，删除原生适配 DDS 与不再使用的 NativeFace/ 产物。
+- 原生脸 diffuse cdabcf6f 的低优先级 -2 段保存 ResourceDeniaNativeFaceOriginal = ref this；高优先级 2 段在 Texture++ 的 -1 替换之后执行 this = ref ResourceDeniaNativeFaceOriginal 与 handling = skip。恢复发生在同一次 pre 检查内，不依赖重新查找已换资源的 post。
+- 不再把原生 Diffuse 置空，也不使用角色独占性不足的共享 VB skip。使用原资源引用可让后续复用绑定的绘制继续匹配原哈希。
+- 身体、头发、裙装、袖口的几何、材质绘制、ORFix NNFix 与 TexFx 配置保持原样。原 LumineMod 保持禁用，TPS 和其他角色配置未改。
+- 主 agent 通过 Blender MCP 恢复十个源脸网格到导出集合，移除原生瞳孔，保留全部权重、形态和源顶点对应，保存重开后复核通过。
 
-原 mod 继续禁用，LumineTPS 配置保持现场状态。资源来源和对应见 NativeFace/Sources.json，本次检查见 FaceHideValidation.json。下文历史描述不代表 v0.7 当前行为。
+## 依据与验证边界
+
+XXMI DLL v1.2.2 的 CheckTextureOverrideCommand::run 在一次检查开始时建立匹配列表，再顺序执行；TextureOverrideLess 按 match_priority 升序排列；ref this 保存实际资源及视图。这支持 -2 保存、-1 外部替换、2 恢复再 skip 的顺序。
+
+旧规则在资源被置空/替换后，若下一绘制不重新绑定原资源，就可能不再触发 cdabcf6f 匹配。连续十五次绘制的状态模拟覆盖 Texture++ 开/关、有/无重新绑定及其他资源不受影响的情况，检查通过。这只是源码支持的失效机制，尚未证明是游戏剩余脸壳的唯一原因。INI 资源检查和离线模拟不等于运行时执行。
+
+编辑器正面与侧面预览确认显示 Denia 自己的脸型；游戏重叠屏蔽、脸部光照尚待用户观察。嘴部源形态键已保留，原生跨拓扑嘴部/下巴驱动仍未完成，见 MouthAnimation.md。
+
+F10 重载并切换角色后，观察额头、鼻唇、下巴和刘海是否还出现第二层；必要时重启游戏清理旧资源绑定。用户观察即可，不以新增截图或帧抓取作为继续工作的前提。
+
+## v0.7 失败记录
+
+Git b723d51 保存完整失败包。该版把 Denia 脸移出导出集合，保留原生荧脸并适配 Denia 皮肤/瞳孔图案；虽然保留原生动画路径，但没有满足 Denia 脸型要求，游戏仍有前额遮挡。当前已撤回。旧 NativeFace/ 文件可从该提交恢复，不是当前使用的资源。
 
 ---
 
