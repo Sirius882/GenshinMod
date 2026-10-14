@@ -1,7 +1,7 @@
 {
   "date": "2026-10-13",
   "candidate": "v0.4",
-  "status": "offline_pass_game_retest_pending",
+  "status": "game_failed_front_face_regression",
   "previous_version": {
     "candidate": "v0.3",
     "git": "0aa47ab",
@@ -78,7 +78,14 @@
     "Source face shader hash from official asset data may differ from current game.",
     "No source expressions or face SDF integration."
   ],
-  "game_test": "pending user observation",
+  "game_test": "v0.3 replacement face was visible behind an incorrect extra face; v0.4 also removed the replacement front face",
   "offline_checks": "pass: all ranges/references; 9280 head-only COLOR changes; UV exact; accepted body/sleeve buffers and material blocks unchanged; full deployment hash equality",
-  "file_count": 23
+  "file_count": 23,
+  "regression_feedback": {
+    "date": "2026-10-13",
+    "evidence": "C:\\Users\\qhd\\Videos\\Captures\\Screenshot 2026_10_13 22_40_39.png",
+    "sha256": "0f941ddb8f799a99db7744e5bc33d7a1ae45f888d1a4af56a2ce811c7562c729",
+    "user_feedback": "v0.3 replacement face was visible behind an incorrect extra face; v0.4 also removed the replacement front face"
+  },
+  "superseded_by": "v0.5 restores v0.3 head-state/color and adds native face VB skips"
 }

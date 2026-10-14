@@ -1,0 +1,56 @@
+{
+  "date": "2026-10-13",
+  "candidate": "v0.5",
+  "status": "offline_pass_game_retest_pending",
+  "previous_version": {
+    "candidate": "v0.4",
+    "git": "2b7e8a4",
+    "game_test": "failed; replacement front face regressed"
+  },
+  "feedback": {
+    "date": "2026-10-13",
+    "evidence": "C:\\Users\\qhd\\Videos\\Captures\\Screenshot 2026_10_13 22_40_39.png",
+    "sha256": "0f941ddb8f799a99db7744e5bc33d7a1ae45f888d1a4af56a2ce811c7562c729",
+    "user_feedback": "v0.3 replacement face was visible behind an incorrect extra face; v0.4 also removed the replacement front face"
+  },
+  "changes": {
+    "baseline": "v0.3 INI head draw behavior and Texcoord bytes restored; v0.4 stencil overrides, slot snapshots and face VS hook removed",
+    "native_face_geometry_hashes": {
+      "character_screen": "1362b4b6",
+      "alternate": "a09508d6"
+    },
+    "hash_source": "https://docs.google.com/spreadsheets/d/1lUKLg92a3_pmPSIPCCrjYYum3kodA6W_UiLj6CYO7Ac/edit",
+    "unique_face_diffuse": "cdabcf6f retained as an additional skip; no ORFix/NNFix call in face TextureOverrides",
+    "color_records_restored": 9280,
+    "uv_unchanged": true,
+    "other_vertex_records_unchanged": true,
+    "editor_mouth_shapes_weights_unchanged": true,
+    "auxiliary_texture_skip_removed": [
+      "4e3376db",
+      "3f396398"
+    ]
+  },
+  "fix_dependencies": {
+    "ORFix": "0.9.18; installed code equals upstream after newline normalization",
+    "ORFixAPI": "installed code equals upstream after newline normalization",
+    "TexFx": "existing sleeve and Up paths unchanged; no new global copy"
+  },
+  "verification": {
+    "vertices": 78588,
+    "triangles": 100062,
+    "logical_draws": 26,
+    "all_other_runtime_binary_files_unchanged": true,
+    "resource_references": "pass",
+    "index_ranges": "pass",
+    "deployment_sha256": "23 files equal",
+    "ORFix_upstream_normalized_equality": "pass",
+    "editor_rollback": "11 meshes; geometry/weights/shapes fingerprint unchanged",
+    "editor_saved_file_reopen": "pass; all 11 geometry/weight/shape fingerprints and v0.3 COLOR preserved"
+  },
+  "limits": [
+    "Native VB hashes are from the face tutorial table, not yet verified by user game retest.",
+    "No verified native Lumine Mouth/Brows VBs in that table; retained unique Diffuse skip for these draws.",
+    "Runtime Denia speech/jaw deformation remains unimplemented."
+  ],
+  "game_test": "pending user observation"
+}

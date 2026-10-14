@@ -153,11 +153,11 @@
     "F:\\GenshinMod\\Models\\deniaRed\\TEX\\fur2.png"
   ],
   "physics": "existing native Lumine hair, back ribbon, skirt palette mapping; source PMX rigid bodies absent",
-  "runtime_test": "v0.3 body and sleeve fur accepted; head/face failed. v0.4 pending.",
+  "runtime_test": "v0.3 body/sleeves accepted; replacement face visible but occluded by extra face. v0.4 face regression failed. v0.5 pending user retest.",
   "outfit_coverage": [
     {
       "target": "TravelerGirl / installed LumineMod target",
-      "state": "v0.3_body_sleeve_pass_head_fail_v0.4_pending"
+      "state": "v0.3_body_sleeve_pass_v0.4_head_regression_v0.5_pending"
     },
     {
       "target": "LumineTPS",
@@ -203,7 +203,7 @@
     },
     "limitation": "Uses estimated editor pivots; this does not simulate game physics or validate actual game bone transforms."
   },
-  "candidate": "v0.4",
+  "candidate": "v0.5",
   "game_history": [
     {
       "candidate": "v0.1",
@@ -247,13 +247,25 @@
       ],
       "failed_parts": [
         "head/face"
-      ]
+      ],
+      "head_clarification": "replacement face visible but occluded by extra erroneous face; clarified by user after v0.4"
     },
     {
       "candidate": "v0.4",
       "date": "2026-10-13",
+      "state": "head_failed_front_face_regression",
+      "details": "HeadStateValidation.json",
+      "evidence": "C:\\Users\\qhd\\Videos\\Captures\\Screenshot 2026_10_13 22_40_39.png",
+      "reported_issues": [
+        "incorrect extra face remains",
+        "replacement front face disappeared"
+      ]
+    },
+    {
+      "candidate": "v0.5",
+      "date": "2026-10-13",
       "state": "pending_user_retest",
-      "details": "HeadStateValidation.json"
+      "details": "FaceHideValidation.json"
     }
   ],
   "facial_animation": {
@@ -264,5 +276,6 @@
     "runtime_bridge": "pending; current mouth is rigid head group 4",
     "speech_and_jaw_game_acceptance": "not tested; not implemented",
     "details": "../MouthAnimation.md (project product directory)"
-  }
+  },
+  "face_hide_fix": "FaceHideValidation.json"
 }

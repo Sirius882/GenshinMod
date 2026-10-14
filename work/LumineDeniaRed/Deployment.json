@@ -1,24 +1,19 @@
 {
   "date": "2026-10-13",
-  "candidate": "v0.4",
+  "candidate": "v0.5",
   "source": "F:\\GenshinMod\\work\\LumineDeniaRed\\Mod",
   "destination": "E:\\GIMI\\Mods\\LumineDeniaRed",
   "file_count": 23,
   "files": [
     {
       "path": "LumineDeniaRed.ini",
-      "size": 11697,
-      "sha256": "dab2949c895a2e5ddba85f83c0005e447011ec264c6dd34ed0d572e7557968af"
+      "size": 9486,
+      "sha256": "742706c7db028ce1a1a07ea684d0020564eefefe66e3875da0963c1ab32a51c5"
     },
     {
       "path": "README.md",
-      "size": 5865,
-      "sha256": "7613a06d506d778e3db942906442531a4031a2de8bba1abdb493b6a8604901d3"
-    },
-    {
-      "path": "Textures/fur2.dds",
-      "size": 349700,
-      "sha256": "7c98dcdb6dc1095f2501011148c1d9448661b61a918f9ea06c36d2d4ca4664a7"
+      "size": 6170,
+      "sha256": "df5af2f24c55f1b208c3538873e22c9c1d04e8618f9b06f33a903af87a5214a2"
     },
     {
       "path": "Textures/LightMapCloth.dds",
@@ -86,6 +81,11 @@
       "sha256": "799a3e0befaf588105cd68ad956743747aa39296aa8dae7d027cb9781558e61c"
     },
     {
+      "path": "Textures/fur2.dds",
+      "size": 349700,
+      "sha256": "7c98dcdb6dc1095f2501011148c1d9448661b61a918f9ea06c36d2d4ca4664a7"
+    },
+    {
       "path": "TravelerGirlBlend.buf",
       "size": 2514816,
       "sha256": "80940799cd9265f5b62ac64e6b945f65ee461c0292a60f8cfd0e5173a2445d9e"
@@ -113,23 +113,23 @@
     {
       "path": "TravelerGirlTexcoord.buf",
       "size": 1571760,
-      "sha256": "d8d29dd8507fd85dc569ee9417a03d25be848066a81d6d75bd79d0390c4ae6d3"
+      "sha256": "034381ada7e2cfe0fbb642e177d2335d10b5de455e7e9c4ec789ac0d0ce86146"
     },
     {
       "path": "Validation.json",
-      "size": 9238,
-      "sha256": "0942275f548216885adcb69815e7b432cda4282144922dec7cd413f06aba9e25"
+      "size": 9876,
+      "sha256": "6cea8752c427d5450874105d1c11a2d466ca894b333bdf7d6e98153bf7e34583"
     }
   ],
   "old_mod": "DISABLED_LumineMod, excluded by DISABLED*",
   "preserved_failed_candidate": "E:\\GIMI\\Mods\\DISABLED_LumineDeniaRed_v0.1_RenderFailed",
-  "game_test": "v0.3 body/sleeve accepted, head failed; v0.4 pending",
-  "version_storage": "Git; previous candidate0aa47ab; deployed files overwritten",
+  "game_test": "v0.3 body/sleeve accepted; v0.4 head regression failed; v0.5 pending user retest",
+  "version_storage": "Git; previous candidate 2b7e8a4; deployed files overwritten",
   "failed_directory_cleanup": "requested by user; delete command blocked by automatic approval policy; directory still exists and is disabled",
   "external_ini_sha256_at_deployment": {
     "E:\\GIMI\\Mods\\DISABLED_LumineMod\\TravelerGirl.ini": "cd4e92f5dbc49485bbe669eec2c7f05c18fc6bffa826e3dcb1e337cf4009d003",
     "E:\\GIMI\\Mods\\DISABLED_LumineTPS\\WarfareLumine.ini": "05dea3fe58a249c408f6d51a4bd4a9856c20d012b2cb565b10ae8078fc1335fd",
-    "E:\\GIMI\\Mods\\LumineTPSMitaobin\\LumineTPSMitaobin.ini": "e1df72abf6690af44638901096feb475c82ab411cd57e9e994e2206639284978"
+    "E:\\GIMI\\Mods\\LumineTPSMitaobin\\LumineTPSMitaobin.ini": "535741e214c369d13812c4c67937bd6712869b3e1d1fb664ab9e032d11c72baf"
   },
   "external_concurrent_changes": [
     {
@@ -139,5 +139,6 @@
       "action": "preserved external edits; not modified by this task"
     }
   ],
-  "mouth_preparation": "editable project only; runtime facial animation pending"
+  "mouth_preparation": "editable project only; runtime facial animation pending",
+  "finalized_date": "2026-10-14"
 }

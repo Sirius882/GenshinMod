@@ -3538,5 +3538,5 @@
   "rig_pivots": "estimated from mesh weight transitions and centroids; original bone transforms not supplied",
   "runtime_physics": "Only existing Lumine hair/ribbon/skirt bones; no PMX rigid-body simulation.",
   "render_fix_candidate": "v0.3; front hair routed to Body, fur preview alpha cutout; numeric skinning unchanged.",
-  "render_state_candidate": "v0.4: head COLOR raw byte calibration corrected; numeric binding unchanged"
+  "render_state_candidate": "v0.5: head COLOR restored to v0.3 bytes; geometry, numeric binding and source mouth morphs unchanged"
 }
