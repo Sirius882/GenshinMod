@@ -1,7 +1,7 @@
 {
-  "date": "2026-10-13",
-  "version": "0.2",
-  "status": "render_fix_offline_pass_game_retest_pending",
+  "date": "2026-10-14",
+  "version": "0.3",
+  "status": "native_face_overlap_candidate_offline_pass_game_retest_pending",
   "target": "LumineTPS / original WarfareLumine target, separate from ordinary TravelerGirl",
   "source_pmx": "Models/mitaobin/mitaobin.pmx",
   "source_pmx_sha256": "adbff656b33a07d981ebc212b1baa535ba13391d61ec0ee560b086daf236ce2c",
@@ -320,7 +320,7 @@
       "reset_max_error": 0.0
     }
   ],
-  "runtime_test": "v0.1 drawn in game with rendering defects; v0.2 pending user retest",
+  "runtime_test": "v0.2 user reports native face overlap; v0.3 pending user retest",
   "outfit_coverage": [
     {
       "target": "LumineTPS Bangs/Body/Eyes",
@@ -342,7 +342,8 @@
     "Hair and accessory source chains map many-to-one to TPS chains; original pivots are estimated for preview only.",
     "PMX face morphs and expression/highlight overlays not connected to game.",
     "Source double-sided materials and glass-pass suppression need in-game visual checking.",
-    "LightMaps are conservative matte constants; face SDF/AO still not reconstructed."
+    "LightMaps are conservative matte constants; face SDF/AO still not reconstructed.",
+    "v0.3 skin face hash association is a guarded candidate awaiting user game feedback."
   ],
   "additional_binary_checks": "unit normals, finite UV channels, complete INI resource references, independent eyes and left/right signs passed",
   "render_fix": "RenderFix.json",
@@ -357,6 +358,12 @@
         "overexposure",
         "pale colors"
       ]
+    },
+    {
+      "version": "0.2",
+      "date": "2026-10-14",
+      "result": "failed_native_face_overlap",
+      "feedback": "原生脸遮挡或出现双层脸"
     }
   ],
   "render_changes": [
@@ -365,5 +372,6 @@
     "Matte LightMap channels and head normal alpha revised, separate face map.",
     "ORFix GIMI API kept once per draw; original ps-t0/1/2 saved/restored between materials.",
     "TexFx t69/t70 and instance parameters cleared; Component draws only opacity batches."
-  ]
+  ],
+  "head_face_validation": "HeadFaceValidation.json"
 }

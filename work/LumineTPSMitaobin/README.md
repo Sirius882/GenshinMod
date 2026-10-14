@@ -1,12 +1,15 @@
-# LumineTPS → mitaobin 渲染修正候选 v0.2
+# LumineTPS → mitaobin 头脸遮挡修正候选 v0.3
 
 制作日期：2026-10-13。目标是旧 `E:\GIMI\Mods\LumineTPS\WarfareLumine.ini` 覆盖的 Bangs / Body / Eyes 三套资源，不是普通荧 TravelerGirl。普通荧仍使用第一项目 LumineDeniaRed。
 
-**当前完成的是可供游戏测试的模型替换候选；完整原版物理尚未完成。** 身体、四肢、手指、眼睛及头发已按目标的独立局部编号绑定；裙布暂随骨盆/腿部，没有已验证的 TPS 原版裙摆物理链。v0.1 已在游戏显示模型，但用户报告面部细节缺失、局部过曝、颜色寡淡；v0.2 修正贴图与材质状态，最终外观、动作及头发摆动待复验。
+**当前完成的是可供游戏测试的模型替换候选；完整原版物理尚未完成。** 身体、四肢、手指、眼睛及头发已按目标的独立局部编号绑定；裙布暂随骨盆/腿部，没有已验证的 TPS 原版裙摆物理链。v0.1 已在游戏显示模型，但用户报告面部细节缺失、局部过曝、颜色寡淡；v0.2 修正贴图与材质状态，但用户在2026-10-14确认仍有原生脸遮挡/双层脸；v0.3屏蔽独立原生脸的候选配置待游戏复验。
 
 ## 文件
 
 - `LumineTPSMitaobin_Bound.blend`：主 agent 通过 Blender MCP 制作的可编辑工程；源 PMX 网格、原源骨架和贴图保留在工程内并隐藏，导出网格使用三套独立数字骨架。
+- `LumineTPSMitaobin_HeadFace.blend`：本次独立工程，使用独立 Blender 进程/MCP9877，保留 mitaobin 的实际脸型。
+- `HeadFaceValidation.json`：原生脸遮挡修正、目录来源、连续绘制模拟与游戏待验状态。
+- `HeadFacePreview.png`：独立 Blender 头脸预览，不是游戏效果。
 - `Mod/`：部署候选，完整副本放在 `E:\GIMI\Mods\LumineTPSMitaobin`。
 - `Binding.json`：498 条骨骼对应记录、40 个材质网格和五项姿态检查。
 - `Validation.json`：实际导出缓冲区检查及未完成范围。
@@ -50,7 +53,7 @@
 4. 脸、透明边缘、裙布背面、花饰有无缺失、重叠、贴图错误。
 5. 单独记录裙布当前跟随与穿模；不能把腿部驱动误写为原版裙布物理成功。
 
-用户文字反馈即可，不要求截图或帧抓取。v0.1 游戏渲染失败已记录，完整失败包位于 `E:\GIMI\Mods\DISABLED_LumineTPSMitaobin_v0_1`；v0.2 游戏状态未验收。
+用户文字反馈即可，不要求截图或帧抓取。v0.1 游戏渲染失败已记录，完整失败包位于 `E:\GIMI\Mods\DISABLED_LumineTPSMitaobin_v0_1`；v0.2 的原生脸遮挡已由用户确认，保留包位于 `E:\GIMI\Mods\DISABLED_LumineTPSMitaobin_v0_2`；当前 v0.3 未验收。
 
 原包已移到 `E:\GIMI\Mods\DISABLED_LumineTPS`，由 d3dx.ini 的 `exclude_recursive = DISABLED*` 停用。若需恢复，先将候选 `LumineTPSMitaobin` 改名为 `DISABLED_LumineTPSMitaobin` 保留，再将 `DISABLED_LumineTPS` 恢复为 `LumineTPS`，按 F10 重载。不得同时启用这两套 TPS 覆盖。不需要改动 `DISABLED_LumineMod` 或 `LumineDeniaRed`。
 
@@ -64,3 +67,16 @@
 - 40 个材质绘制段及所有几何/权重缓冲字节保持不变。面部 SDF/AO、完整裙布物理未完成；透明层次与最终面部显示须游戏复验。
 
 资料、API 版本与离线检查见 [渲染修正说明](../../docs/LumineTPS渲染修正.md)。
+
+
+## v0.3 原生脸遮挡修正
+
+依据新必读踩坑经验，保留 mitaobin PMX 的实际脸型、嘴部、眼白与虹膜。脸部十个 Body 材质有13,494个索引、3,131个导出顶点，独立虹膜1,080个索引，刘海13,602个索引。所有 BUF/IB/DDS 字节与 v0.2 相同，没有改 UV、COLOR、stencil、骨骼和顶点数。
+
+皮肤原生脸候选 `1e92b57a` 来自本机 Texture++ 的 `Character_Girl_Sword_PlayerGirlCostumeCWXR_Tex_Face`，其替换优先级为 -1；它和 TPS 当前残留脸的对应仍未在游戏绘制中确认。**不把目录名称当作已验证的 TPS draw 身份。** 候选仅在当前或上一帧检测到 TPS Position 时启用，避免无条件屏蔽未知角色或借用普通荧 `cdabcf6f`。
+
+匹配列表按 -2 保存原资源引用、-1 外部替换、2 恢复原引用并 skip。未启用隐藏时保留外部贴图的当次显示，在同一已匹配命令列表的 post 恢复原资源，保证后来复用绑定时仍有原哈希；没有 post 重新查找已替换资源。上一帧活动标志用于覆盖脸先于身体绘制的顺序，首次出现可能有一帧尚未隐藏。8种组合、64个连续帧的状态模拟通过，只证明配置机制。
+
+F10重载后切换对象再切回，检查额头、眼鼻、下巴的额外脸壳是否消失；必要时重启清理旧绑定。文字反馈即可。若无效，需要重新核实TPS独立脸身份，不能因此删除 mitaobin 的脸或扩大为共享脸 shader/VB skip。
+
+独立工程：`LumineTPSMitaobin_HeadFace.blend`，Blender进程40800/MCP9877；另一agent端口9876未操作。`LumineTPSMitaobin_Bound.blend`保留，原第三方TPS仍禁用。当前源PMX表情不等于游戏口型、眨眼、SDF/AO或完整裙布物理已经实现。

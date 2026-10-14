@@ -1,8 +1,13 @@
 {
-  "date": "2026-10-13",
+  "date": "2026-10-14",
   "source": "F:\\GenshinMod\\work\\LumineTPSMitaobin\\Mod",
   "destination": "E:\\GIMI\\Mods\\LumineTPSMitaobin",
   "files": [
+    {
+      "path": "HeadFaceValidation.json",
+      "bytes": 9034,
+      "sha256": "77fb0fc3de6693d5ec1accb649bf55420100387aede93c9c19fe803382229469"
+    },
     {
       "path": "LumineTPSBangsA.ib",
       "bytes": 54408,
@@ -70,13 +75,13 @@
     },
     {
       "path": "LumineTPSMitaobin.ini",
-      "bytes": 27714,
-      "sha256": "535741e214c369d13812c4c67937bd6712869b3e1d1fb664ab9e032d11c72baf"
+      "bytes": 28439,
+      "sha256": "3d549683cbd6276e2ad6d7a596c530c656f2290c43ad6996cbde87937419bfa8"
     },
     {
       "path": "README.md",
-      "bytes": 445,
-      "sha256": "3f9693d00941890c2924edaa1947346748ea3e13859e5aaec1d8599230267bd3"
+      "bytes": 616,
+      "sha256": "8851a921da8e09b31fc54763827ecf05f629530dfdbb36d32ea4d59beb79b807"
     },
     {
       "path": "RenderFix.json",
@@ -175,22 +180,23 @@
     },
     {
       "path": "Validation.json",
-      "bytes": 10540,
-      "sha256": "13bd56451cd45912d72aa603f8ab6a0ad433165e5154fd5424e9fe7076b9c988"
+      "bytes": 10872,
+      "sha256": "1da949ec60bfa6b0da3470b9557e39b7008b0c060433738c15195057c0670260"
     }
   ],
-  "file_count": 35,
+  "file_count": 36,
   "sha256_match": true,
   "disabled_original": "E:\\GIMI\\Mods\\DISABLED_LumineTPS",
   "original_all_file_hashes_unchanged": true,
   "ordinary_Lumine_projects_unchanged": true,
   "active_geometry_conflicts_before_deployment": [],
-  "game_test": "v0.1 failed rendering, v0.2 pending user retest",
+  "game_test": "v0.2 native face overlap failed; v0.3 user retest pending",
   "native_cloth_physics": "incomplete",
-  "status": "deployed_render_fix_candidate",
-  "version": "0.2",
-  "previous_candidate": "E:\\GIMI\\Mods\\DISABLED_LumineTPSMitaobin_v0_1",
+  "status": "deployed_native_face_overlap_candidate",
+  "version": "0.3",
+  "previous_candidate": "E:\\GIMI\\Mods\\DISABLED_LumineTPSMitaobin_v0_2",
   "previous_candidate_hashes_preserved": true,
   "original_tps_hashes_preserved": true,
-  "offline_render_checks": "all nine source RGB arrays exact; all Diffuse alpha and mask G/B/A mip levels zero; 33 opaque + 7 TexFx batches"
+  "offline_render_checks": "all nine source RGB arrays exact; all Diffuse alpha and mask G/B/A mip levels zero; 33 opaque + 7 TexFx batches",
+  "head_face_validation": "HeadFaceValidation.json"
 }

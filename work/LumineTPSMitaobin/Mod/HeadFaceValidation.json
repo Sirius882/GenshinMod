@@ -1,0 +1,296 @@
+{
+  "date": "2026-10-14",
+  "version": "0.3",
+  "previous_version": "0.2",
+  "user_feedback": "原生脸遮挡或出现双层脸",
+  "required_reading": "docs/LumineDeniaRed必读踩坑经验.md",
+  "change": "Capture original face ref at priority -2, restore ref and skip at 2 after Texture++ priority -1. Gate hide on current/previous TPS frame activity.",
+  "native_face_candidate": {
+    "hash": "1e92b57a",
+    "catalog_name": "Character_Girl_Sword_PlayerGirlCostumeCWXR_Tex_Face",
+    "source": "E:\\GIMI\\Mods\\Texture++ Core 4K\\Base_4X\\Base_4X.ini",
+    "source_ini_sha256": "00c869337d32ec47e45020a0c8c629f50104d6c5462cbcece92b1e941496c2e7",
+    "TPS_draw_association": "candidate_from_installed_skin_face_catalog_not_runtime_confirmed"
+  },
+  "identity_simulation": {
+    "cases": [
+      {
+        "external_texture": false,
+        "rebind": false,
+        "face_before_body": false,
+        "frames": 8,
+        "pass": true
+      },
+      {
+        "external_texture": false,
+        "rebind": false,
+        "face_before_body": true,
+        "frames": 8,
+        "pass": true
+      },
+      {
+        "external_texture": false,
+        "rebind": true,
+        "face_before_body": false,
+        "frames": 8,
+        "pass": true
+      },
+      {
+        "external_texture": false,
+        "rebind": true,
+        "face_before_body": true,
+        "frames": 8,
+        "pass": true
+      },
+      {
+        "external_texture": true,
+        "rebind": false,
+        "face_before_body": false,
+        "frames": 8,
+        "pass": true
+      },
+      {
+        "external_texture": true,
+        "rebind": false,
+        "face_before_body": true,
+        "frames": 8,
+        "pass": true
+      },
+      {
+        "external_texture": true,
+        "rebind": true,
+        "face_before_body": false,
+        "frames": 8,
+        "pass": true
+      },
+      {
+        "external_texture": true,
+        "rebind": true,
+        "face_before_body": true,
+        "frames": 8,
+        "pass": true
+      }
+    ],
+    "unmatched_resources_unchanged": true,
+    "inactive_external_texture_rendering_preserved": true,
+    "post_restore": "same matched list only while hide is inactive; hiding always restores pre"
+  },
+  "blender": {
+    "pid": 40800,
+    "port": 9877,
+    "project": "F:\\GenshinMod\\work\\LumineTPSMitaobin\\LumineTPSMitaobin_HeadFace.blend",
+    "blender_version": "5.2.2 LTS",
+    "head_materials": [
+      {
+        "part": "Bangs",
+        "fullname": "LumineTPSBangsA",
+        "first_index": 0,
+        "name": "LumineTPSBangsA",
+        "material_index": 14,
+        "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Bangs_D.png",
+        "vertex_count": 4352,
+        "index_count": 13602,
+        "index_offset": 0,
+        "mesh_vertices": 4352,
+        "active_groups": [
+          "0",
+          "2",
+          "3",
+          "5",
+          "6"
+        ]
+      },
+      {
+        "part": "Body",
+        "fullname": "LumineTPSBodyA",
+        "first_index": 0,
+        "name": "LumineTPSBodyA",
+        "material_index": 0,
+        "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Face_D.png",
+        "vertex_count": 1229,
+        "index_count": 6342,
+        "index_offset": 0,
+        "mesh_vertices": 1229,
+        "active_groups": [
+          "7"
+        ]
+      },
+      {
+        "part": "Body",
+        "fullname": "LumineTPSBodyA",
+        "first_index": 0,
+        "name": "Mitaobin_BodyA_02",
+        "material_index": 2,
+        "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Face_D.png",
+        "vertex_count": 139,
+        "index_count": 624,
+        "index_offset": 6342,
+        "mesh_vertices": 122,
+        "active_groups": [
+          "7"
+        ]
+      },
+      {
+        "part": "Body",
+        "fullname": "LumineTPSBodyA",
+        "first_index": 0,
+        "name": "Mitaobin_BodyA_03",
+        "material_index": 3,
+        "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Face_D.png",
+        "vertex_count": 161,
+        "index_count": 798,
+        "index_offset": 6966,
+        "mesh_vertices": 161,
+        "active_groups": [
+          "7"
+        ]
+      },
+      {
+        "part": "Body",
+        "fullname": "LumineTPSBodyA",
+        "first_index": 0,
+        "name": "Mitaobin_BodyA_04",
+        "material_index": 4,
+        "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Face_D.png",
+        "vertex_count": 68,
+        "index_count": 204,
+        "index_offset": 7764,
+        "mesh_vertices": 68,
+        "active_groups": [
+          "7"
+        ]
+      },
+      {
+        "part": "Body",
+        "fullname": "LumineTPSBodyA",
+        "first_index": 0,
+        "name": "Mitaobin_BodyA_05",
+        "material_index": 5,
+        "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Face_D.png",
+        "vertex_count": 112,
+        "index_count": 468,
+        "index_offset": 7968,
+        "mesh_vertices": 112,
+        "active_groups": [
+          "7"
+        ]
+      },
+      {
+        "part": "Body",
+        "fullname": "LumineTPSBodyA",
+        "first_index": 0,
+        "name": "Mitaobin_BodyA_06",
+        "material_index": 6,
+        "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Face_D.png",
+        "vertex_count": 236,
+        "index_count": 792,
+        "index_offset": 8436,
+        "mesh_vertices": 236,
+        "active_groups": [
+          "7"
+        ]
+      },
+      {
+        "part": "Body",
+        "fullname": "LumineTPSBodyA",
+        "first_index": 0,
+        "name": "Mitaobin_BodyA_07",
+        "material_index": 7,
+        "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Face_D.png",
+        "vertex_count": 1044,
+        "index_count": 3834,
+        "index_offset": 9228,
+        "mesh_vertices": 1038,
+        "active_groups": [
+          "7"
+        ]
+      },
+      {
+        "part": "Body",
+        "fullname": "LumineTPSBodyA",
+        "first_index": 0,
+        "name": "Mitaobin_BodyA_08",
+        "material_index": 8,
+        "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Face_D.png",
+        "vertex_count": 110,
+        "index_count": 336,
+        "index_offset": 13062,
+        "mesh_vertices": 110,
+        "active_groups": [
+          "7"
+        ]
+      },
+      {
+        "part": "Body",
+        "fullname": "LumineTPSBodyA",
+        "first_index": 0,
+        "name": "Mitaobin_BodyA_09",
+        "material_index": 9,
+        "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Face_D.png",
+        "vertex_count": 19,
+        "index_count": 60,
+        "index_offset": 13398,
+        "mesh_vertices": 19,
+        "active_groups": [
+          "7"
+        ]
+      },
+      {
+        "part": "Body",
+        "fullname": "LumineTPSBodyA",
+        "first_index": 0,
+        "name": "Mitaobin_BodyA_10",
+        "material_index": 10,
+        "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Face_D.png",
+        "vertex_count": 13,
+        "index_count": 36,
+        "index_offset": 13458,
+        "mesh_vertices": 13,
+        "active_groups": [
+          "7"
+        ]
+      },
+      {
+        "part": "Eyes",
+        "fullname": "LumineTPSEyesA",
+        "first_index": 0,
+        "name": "LumineTPSEyesA",
+        "material_index": 11,
+        "diffuse_source": "F:\\GenshinMod\\Models\\mitaobin\\textures\\Eye_D.png",
+        "vertex_count": 360,
+        "index_count": 1080,
+        "index_offset": 0,
+        "mesh_vertices": 290,
+        "active_groups": [
+          "0",
+          "1"
+        ]
+      }
+    ],
+    "face_body_indices": 13494,
+    "face_body_export_vertices": 3131,
+    "iris_indices": 1080,
+    "bangs_indices": 13602,
+    "geometry_edit": false,
+    "shared_blender_port_used": false,
+    "saved_reopened_and_materials_checked": true
+  },
+  "independent_project_sha256": "9282ee7002e30aecf45f912b3ebdb25cceb53f6d2e8f1a3bd61668942f8c0874",
+  "geometry_uv_binding_color_and_DDS_byte_identical": true,
+  "draw_batches_unchanged": {
+    "opaque": 33,
+    "texfx": 7,
+    "total": 40
+  },
+  "ordinary_lumine_hashes_not_added": true,
+  "shader_or_stencil_suppression_added": false,
+  "game_validation": "pending_user_retest",
+  "limits": [
+    "Skin face hash is a guarded candidate, not yet confirmed to be the remaining TPS native face draw.",
+    "The first face-first frame may draw native face before TPS activity is known; the next frame is covered.",
+    "Precisely animated mouth/blinking, face SDF/AO and complete native skirt physics remain incomplete."
+  ],
+  "head_preview_sha256": "7119abdf8c9252c754ab4c13473dbc2ab66b195b1dd485bc2f5513a95318cf1a",
+  "previous_bound_project_unchanged": true,
+  "previous_candidate_backup_all_hashes_match": true
+}
