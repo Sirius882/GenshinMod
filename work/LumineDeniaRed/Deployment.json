@@ -1,19 +1,24 @@
 {
-  "date": "2026-10-13",
-  "candidate": "v0.5",
+  "date": "2026-10-14",
+  "candidate": "v0.6",
   "source": "F:\\GenshinMod\\work\\LumineDeniaRed\\Mod",
   "destination": "E:\\GIMI\\Mods\\LumineDeniaRed",
   "file_count": 23,
   "files": [
     {
       "path": "LumineDeniaRed.ini",
-      "size": 9486,
-      "sha256": "742706c7db028ce1a1a07ea684d0020564eefefe66e3875da0963c1ab32a51c5"
+      "size": 9241,
+      "sha256": "80bf68995a3cae4b78fe5621d22c050a26d903d038084ed90784ce8cb63b1056"
     },
     {
       "path": "README.md",
-      "size": 6170,
-      "sha256": "df5af2f24c55f1b208c3538873e22c9c1d04e8618f9b06f33a903af87a5214a2"
+      "size": 6296,
+      "sha256": "3ed82b4e88484d6a2d40eadb9e6a958e76babd9365fff89d5d40a5ac6f2a06aa"
+    },
+    {
+      "path": "Textures/fur2.dds",
+      "size": 349700,
+      "sha256": "7c98dcdb6dc1095f2501011148c1d9448661b61a918f9ea06c36d2d4ca4664a7"
     },
     {
       "path": "Textures/LightMapCloth.dds",
@@ -81,11 +86,6 @@
       "sha256": "799a3e0befaf588105cd68ad956743747aa39296aa8dae7d027cb9781558e61c"
     },
     {
-      "path": "Textures/fur2.dds",
-      "size": 349700,
-      "sha256": "7c98dcdb6dc1095f2501011148c1d9448661b61a918f9ea06c36d2d4ca4664a7"
-    },
-    {
       "path": "TravelerGirlBlend.buf",
       "size": 2514816,
       "sha256": "80940799cd9265f5b62ac64e6b945f65ee461c0292a60f8cfd0e5173a2445d9e"
@@ -117,15 +117,13 @@
     },
     {
       "path": "Validation.json",
-      "size": 9876,
-      "sha256": "6cea8752c427d5450874105d1c11a2d466ca894b333bdf7d6e98153bf7e34583"
+      "size": 10091,
+      "sha256": "5950a912cb85ca0dcf8ca497a8eb6f839004e123b8b3e8eacc47750a141fd5e3"
     }
   ],
   "old_mod": "DISABLED_LumineMod, excluded by DISABLED*",
-  "preserved_failed_candidate": "E:\\GIMI\\Mods\\DISABLED_LumineDeniaRed_v0.1_RenderFailed",
-  "game_test": "v0.3 body/sleeve accepted; v0.4 head regression failed; v0.5 pending user retest",
-  "version_storage": "Git; previous candidate 2b7e8a4; deployed files overwritten",
-  "failed_directory_cleanup": "requested by user; delete command blocked by automatic approval policy; directory still exists and is disabled",
+  "game_test": "v0.3 body/sleeve accepted; v0.4 head regression failed; v0.5 partially removed native face; v0.6 deployed and pending user retest",
+  "version_storage": "Git; v0.6 package files overwrite the live candidate; prior versions are tracked in Git",
   "external_ini_sha256_at_deployment": {
     "E:\\GIMI\\Mods\\DISABLED_LumineMod\\TravelerGirl.ini": "cd4e92f5dbc49485bbe669eec2c7f05c18fc6bffa826e3dcb1e337cf4009d003",
     "E:\\GIMI\\Mods\\DISABLED_LumineTPS\\WarfareLumine.ini": "05dea3fe58a249c408f6d51a4bd4a9856c20d012b2cb565b10ae8078fc1335fd",
@@ -140,5 +138,6 @@
     }
   ],
   "mouth_preparation": "editable project only; runtime facial animation pending",
-  "finalized_date": "2026-10-14"
+  "finalized_date": "2026-10-14",
+  "current_fix": "cdabcf6f is nulled at match_priority 2 to override the Texture++ Base_4X rule at priority -1"
 }

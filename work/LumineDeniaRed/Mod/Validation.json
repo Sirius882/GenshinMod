@@ -1,5 +1,5 @@
 {
-  "date": "2026-10-13",
+  "date": "2026-10-14",
   "status": "offline_pass_game_retest_pending",
   "source_pmx": "F:\\GenshinMod\\Models\\deniaRed\\deniaRed.pmx",
   "vertices": 78588,
@@ -153,7 +153,7 @@
     "F:\\GenshinMod\\Models\\deniaRed\\TEX\\fur2.png"
   ],
   "physics": "existing native Lumine hair, back ribbon, skirt palette mapping; source PMX rigid bodies absent",
-  "runtime_test": "v0.3 body/sleeves accepted; replacement face visible but occluded by extra face. v0.4 face regression failed. v0.5 pending user retest.",
+  "runtime_test": "v0.3 body/sleeves accepted; replacement face visible but occluded by extra face. v0.4 face regression failed. v0.5 partially removed the native face; v0.6 applies the confirmed Texture++ face-texture collision fix and awaits retest.",
   "outfit_coverage": [
     {
       "target": "TravelerGirl / installed LumineMod target",
@@ -203,7 +203,7 @@
     },
     "limitation": "Uses estimated editor pivots; this does not simulate game physics or validate actual game bone transforms."
   },
-  "candidate": "v0.5",
+  "candidate": "v0.6",
   "game_history": [
     {
       "candidate": "v0.1",
@@ -277,5 +277,5 @@
     "speech_and_jaw_game_acceptance": "not tested; not implemented",
     "details": "../MouthAnimation.md (project product directory)"
   },
-  "face_hide_fix": "FaceHideValidation.json"
+  "face_hide_fix": "FaceHideValidation.json; v0.6 nulls cdabcf6f at match_priority 2 after d3d11_log confirmed Texture++ claims the same resource at priority -1."
 }

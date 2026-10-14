@@ -1,7 +1,15 @@
-# v0.5 原生脸网格隐藏与 v0.4 回归撤回
+# v0.6 原生脸贴图冲突修复（保留 v0.5 网格隐藏）
 
 2026-10-13，用户通过 `Screenshot 2026_10_13 22_40_39.png` 明确澄清：v0.3 替换模型的脸能够显示，但被另一块错误脸模遮住；v0.4 连替换前脸也不显示。v0.4 已标为游戏验收失败，不能继续将它记录为“待复测”。
 
+
+## v0.6 改动
+
+2026-10-14，用户反馈 v0.5 已成功去除一部分错误脸，但仍有一块脸壳残留。读取本次实际加载日志后，确认 `cdabcf6f` 同时命中 Texture++ 的 `Character_Girl_Sword_PlayerGirl_Tex_Face` 和本包的 `DeniaOriginalFace`；Texture++ 的规则是 `match_priority = -1`，而原规则只有 `handling = skip`，没有覆盖已经换入的资源。
+
+本版将 `DeniaOriginalFace` 提升到 `match_priority = 2`，加入 `this = null`，并保留 `handling = skip`。这样只清除普通荧原生脸贴图，不改 Denia 的 Body 脸绘制、Position/Blend、三个 IB、袖口 TexFx 或 LumineTPS。
+
+这是一处针对已确认资源冲突的最小修复；尚未把没有当前帧证据的动态 Face shader 统一 skip，避免再次误删替换模型前脸。
 ## 当前改动
 
 - 恢复 v0.3（`0aa47ab`）的头脸提交方式与整份 Texcoord 缓冲。9280 个头脸顶点仅回退 COLOR 四字节，UV 不变。撤回 v0.4 的 11 个 stencil override、Body 槽位快照和历史脸部 VS 检查。未查明这组变化中的哪一项单独造成回归，不把先前的推测写为已证实原因。
