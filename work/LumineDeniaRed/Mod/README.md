@@ -1,3 +1,5 @@
+> 2026-10-14：用户已确认 v0.8 头脸“可以了”。DeniaRed 原脸型和原生脸遮挡修复通过；下文 v0.8 交付时的“待观察”状态已由本条取代。嘴部/下巴驱动未实现；小熊与颈胸背饰品穿模进入独立修复。必读经验见 docs/LumineDeniaRed必读踩坑经验.md。
+
 # Lumine → Denia Red（候选 v0.8）
 
 2026-10-14 制作并修正渲染。目标为原 `E:\GIMI\Mods\LumineMod` 使用的 TravelerGirl 资源；不覆盖 `LumineTPS`。

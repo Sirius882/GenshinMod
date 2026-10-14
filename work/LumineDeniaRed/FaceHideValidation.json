@@ -1,7 +1,7 @@
 {
   "date": "2026-10-14",
   "candidate": "v0.8",
-  "status": "offline_pass_game_retest_pending",
+  "status": "game_face_geometry_and_rendering_accepted",
   "strategy": "Restore actual Denia PMX face geometry and source UV; original resource reference captured before Texture++ and restored before skipping original face draws.",
   "previous_version": {
     "candidate": "v0.7",
@@ -53,7 +53,7 @@
     "native_draw_reuse_regression_model": "pass; 15 consecutive draws with/without Texture++ and rebinding",
     "unrelated_hash_regression_model": "pass",
     "regression_test_limit": "Source-based command model only; no game draw execution observed",
-    "native_face_suppression": "candidate; user in-game observation pending",
+    "native_face_suppression": "accepted by user on 2026-10-14",
     "speech_and_jaw": "not connected to native per-frame deformation; source shapes alone do not provide game speech",
     "external_ini_files_unchanged": true,
     "old_mod_disabled": true,
@@ -149,8 +149,24 @@
     "editor_material_preview": "front and three-quarter reviewed via Blender MCP; Denia face shape visible with bangs"
   },
   "limits": [
-    "Actual Denia source face geometry is present; in-game head overlap removal still awaits user observation.",
-    "Native mouth/jaw/eyelid animation has not been transferred to Denia topology; restored source morphs alone do not animate speech."
+    "Game acceptance is for visible face/rendering scope; speech/jaw transfer remains unimplemented.",
+    "Resource capture/restore plus native skip is the accepted configuration; single-cause diagnosis is not proven by frame-level trace."
   ],
-  "game_test": "pending user observation after v0.8 reload"
+  "game_test": {
+    "date": "2026-10-14",
+    "candidate": "v0.8",
+    "repository_commit": "dda7e50",
+    "state": "accepted_by_user_for_face_geometry_and_rendering",
+    "user_feedback": "可以了。",
+    "evidence": {
+      "path": "C:\\Users\\qhd\\Videos\\Captures\\原神 2026_10_14 13_56_46.png",
+      "sha256": "6ef5274273521597590e37d6ebf14b5095118e9bf20e44152f197a4a6c032102"
+    },
+    "accepted_scope": "DeniaRed face shape, removal of obstructing native face, retained body/sleeve rendering",
+    "outstanding_scope": [
+      "bear and neck/chest/back ornament clipping (new task)",
+      "native speech/jaw deformation transfer remains unimplemented"
+    ],
+    "evidence_boundary": "User game observation; no claim of all-motion collision or speech acceptance"
+  }
 }

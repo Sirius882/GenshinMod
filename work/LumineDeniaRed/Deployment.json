@@ -12,8 +12,8 @@
     },
     {
       "path": "README.md",
-      "size": 7235,
-      "sha256": "5f7d7d8cf80b42b7de6b4eb68b25cd992307290335997a8f79f71aab4bbe4573"
+      "size": 7557,
+      "sha256": "7959b11039c25aa44c8d5eb66df77f7023e8e76f33089a518fc1fc24a9e3f689"
     },
     {
       "path": "Textures/fur2.dds",
@@ -117,12 +117,12 @@
     },
     {
       "path": "Validation.json",
-      "size": 13476,
-      "sha256": "876d18d1885d7fdf8891fb420dabf5826c89aa77d1038ab005c82f6f96851aa5"
+      "size": 13899,
+      "sha256": "aebc35c529bdf688901d435cc5c7c6057f0f38f0751999bb8fee3e7f4b8986c0"
     }
   ],
   "old_mod": "DISABLED_LumineMod, excluded by DISABLED*",
-  "game_test": "v0.3 body/sleeves accepted; v0.4-v0.6 face failed; v0.7 native face rejected (wrong shape and overlap); v0.8 actual Denia face restored, native-face suppression awaiting user observation.",
+  "game_test": "v0.8 DeniaRed face geometry/rendering and native-face removal accepted by user on 2026-10-14; bear/necklace clipping newly requested; native speech/jaw transfer not implemented.",
   "version_storage": "Git; failed v0.7 retained at b723d51; current candidate replaces same live directory",
   "external_ini_sha256_at_deployment": {
     "E:\\GIMI\\Core\\Debugger\\Debugger.ini": "1eef00cacaa067b2b634d52f4a8d4a2ad0c6fad1747e729dbdc87c44bda4a47b",
@@ -182,5 +182,22 @@
   ],
   "mouth_preparation": "Denia source geometry, 57 mouth morphs and source IDs restored; native speech/jaw transfer not implemented",
   "finalized_date": "2026-10-14",
-  "current_fix": "actual Denia face geometry; stable original-resource capture/restore and native-face skip candidate"
+  "current_fix": "actual Denia face geometry; stable original-resource capture/restore and native-face skip candidate",
+  "face_acceptance": {
+    "date": "2026-10-14",
+    "candidate": "v0.8",
+    "repository_commit": "dda7e50",
+    "state": "accepted_by_user_for_face_geometry_and_rendering",
+    "user_feedback": "可以了。",
+    "evidence": {
+      "path": "C:\\Users\\qhd\\Videos\\Captures\\原神 2026_10_14 13_56_46.png",
+      "sha256": "6ef5274273521597590e37d6ebf14b5095118e9bf20e44152f197a4a6c032102"
+    },
+    "accepted_scope": "DeniaRed face shape, removal of obstructing native face, retained body/sleeve rendering",
+    "outstanding_scope": [
+      "bear and neck/chest/back ornament clipping (new task)",
+      "native speech/jaw deformation transfer remains unimplemented"
+    ],
+    "evidence_boundary": "User game observation; no claim of all-motion collision or speech acceptance"
+  }
 }

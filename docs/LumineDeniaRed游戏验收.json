@@ -1,0 +1,17 @@
+{
+  "date": "2026-10-14",
+  "candidate": "v0.8",
+  "repository_commit": "dda7e50",
+  "state": "accepted_by_user_for_face_geometry_and_rendering",
+  "user_feedback": "可以了。",
+  "evidence": {
+    "path": "C:\\Users\\qhd\\Videos\\Captures\\原神 2026_10_14 13_56_46.png",
+    "sha256": "6ef5274273521597590e37d6ebf14b5095118e9bf20e44152f197a4a6c032102"
+  },
+  "accepted_scope": "DeniaRed face shape, removal of obstructing native face, retained body/sleeve rendering",
+  "outstanding_scope": [
+    "bear and neck/chest/back ornament clipping (new task)",
+    "native speech/jaw deformation transfer remains unimplemented"
+  ],
+  "evidence_boundary": "User game observation; no claim of all-motion collision or speech acceptance"
+}

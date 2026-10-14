@@ -1,6 +1,6 @@
 {
   "date": "2026-10-14",
-  "status": "offline_pass_game_retest_pending",
+  "status": "face_rendering_accepted_accessory_fit_pending",
   "source_pmx": "F:\\GenshinMod\\Models\\deniaRed\\deniaRed.pmx",
   "vertices": 78588,
   "triangles": 100062,
@@ -155,11 +155,11 @@
     "F:\\GenshinMod\\Models\\deniaRed\\TEX\\fur2.png"
   ],
   "physics": "existing native Lumine hair, back ribbon, skirt palette mapping; source PMX rigid bodies absent",
-  "runtime_test": "v0.3 body/sleeves accepted; v0.4-v0.6 face failed; v0.7 native face rejected (wrong shape and overlap); v0.8 actual Denia face restored, native-face suppression awaiting user observation.",
+  "runtime_test": "v0.8 DeniaRed face geometry/rendering and native-face removal accepted by user on 2026-10-14; bear/necklace clipping newly requested; native speech/jaw transfer not implemented.",
   "outfit_coverage": [
     {
       "target": "TravelerGirl / installed LumineMod target",
-      "state": "v0.3_body_sleeve_pass_v0.7_face_failed_v0.8_Denia_face_pending"
+      "state": "v0.8_face_body_sleeves_accepted_accessory_fit_pending"
     },
     {
       "target": "LumineTPS",
@@ -308,9 +308,19 @@
     {
       "candidate": "v0.8",
       "date": "2026-10-14",
-      "state": "pending_user_retest",
+      "state": "face_geometry_and_rendering_accepted",
       "details": "FaceHideValidation.json",
-      "approach": "Actual Denia PMX face geometry; preserve original resource identity while suppressing native draws"
+      "approach": "Actual Denia PMX face geometry; preserve original resource identity while suppressing native draws",
+      "repository_commit": "dda7e50",
+      "user_feedback": "可以了。",
+      "evidence": {
+        "path": "C:\\Users\\qhd\\Videos\\Captures\\原神 2026_10_14 13_56_46.png",
+        "sha256": "6ef5274273521597590e37d6ebf14b5095118e9bf20e44152f197a4a6c032102"
+      },
+      "remaining_issues": [
+        "bear clipping into dress",
+        "neck/chest/back ornament clipping into skin"
+      ]
     }
   ],
   "facial_animation": {
