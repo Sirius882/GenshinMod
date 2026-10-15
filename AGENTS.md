@@ -15,6 +15,11 @@ https://gamebanana.com/tuts/games/8552 是重要的各方面问题教程来源�
 
 Blender 操作优先使用 MCP，参阅 [Blender MCP 说明](docs/BlenderMCP说明.md)。所有用 blender 的操作必须由主 agent 完成，不可委派给 subagent
 
+## Git 分支
+
+- 所有 Mod 统一在主分支 `master` 管理，不按 Mod 或任务单独创建分支。
+- 如需区分开发与稳定版本，最多额外保留一个共用 `dev` 分支。
+
 ## 执行与验收
 
 - 交付目录为 `E:\GIMI\Mods`，这里使用 XXMI Launcher 管理的 GIMI；不可用旧独立包覆盖加载器。交付的mod文件也要在本仓库中留一份，以便git管理。
