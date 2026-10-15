@@ -11,7 +11,7 @@ https://gamebanana.com/tuts/games/8552 是重要的各方面问题教程来源�
 - [模型素材](Models/)仅保存用户提供的源素材；制作产物放 [work/](work/)。
 - [去帽实操与游戏验收](docs/莫娜去帽MCP实操.md)
 - [加载排错与避坑经验](docs/Mod加载避坑经验.md)
-- [LumineDeniaRed 必读踩坑经验](docs/LumineDeniaRed必读踩坑经验.md)（模型替换、头脸与饰品修复前必读）
+- [必读踩坑经验](docs/LumineDeniaRed必读踩坑经验.md)（模型替换、头脸与饰品修复前必读）
 
 Blender 操作优先使用 MCP，参阅 [Blender MCP 说明](docs/BlenderMCP说明.md)。所有用 blender 的操作必须由主 agent 完成，不可委派给 subagent
 

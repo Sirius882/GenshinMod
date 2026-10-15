@@ -1,0 +1,56 @@
+{
+  "status": "GAME_VALIDATED_USER_ACCEPTED",
+  "geometry": [
+    {
+      "outfit": "Mona",
+      "original_vertices": 13529,
+      "head_triangles": 5896,
+      "removed_hat_triangles": 1012,
+      "visible_triangles": 4884,
+      "index_count_preserved": 17688,
+      "index_format": "R16_UINT",
+      "source_index_order_matches_mcp_mesh": true,
+      "non_hat_triangle_bytes_unchanged": true
+    },
+    {
+      "outfit": "MonaCN",
+      "original_vertices": 13333,
+      "head_triangles": 5896,
+      "removed_hat_triangles": 1012,
+      "visible_triangles": 4884,
+      "index_count_preserved": 17688,
+      "index_format": "R16_UINT",
+      "source_index_order_matches_mcp_mesh": true,
+      "non_hat_triangle_bytes_unchanged": true
+    }
+  ],
+  "anchor_log_confirmed": {
+    "Mona": "8991360f creation match only; not draw execution proof",
+    "MonaCN": "c814ad67 from source metadata; no runtime match verified"
+  },
+  "files": {
+    "MonaCNHeadMasked.ib": "641d8ed966b0d2531c5ce17c13746c1197f36338677e16bf0788342b814d31b7",
+    "MonaHeadMasked.ib": "15d60a55689f2a9e7339d72721a8cebc19065371baa457f6789c89eccacc0cfa",
+    "MonaIndexOnly.ini": "5c230cdf2b87f2d3ec902cea8c518692851efe14bd88bdf36f79b57fa7a7d541",
+    "README.md": "75fb95015a49ccd94520d552253a0bbf7ad9a4df9a3d964b6b43e7819232b34a"
+  },
+  "deployment": {
+    "deployed_at": "2026-10-13T15:00:48.6183889+08:00",
+    "delivery": "E:\\GIMI\\Mods\\MonaNoHat",
+    "disabled_backup": "E:\\GIMI\\Mods\\DISABLED_MonaNoHat_FullBuffer",
+    "game_tested": true
+  },
+  "runtime_validation": {
+    "status": "PASS_USER_REPORT",
+    "date": "2026-10-13",
+    "reporter": "USER",
+    "observation": "进入游戏观察，看到帽子已经正确去除、头发上阴影未处理，与你说的相符。评价：验证示例任务圆满完成，收工。",
+    "hat_removal_confirmed": true,
+    "hair_shadow_corrected": false,
+    "task_accepted_complete": true,
+    "agent_read_game_screen": false,
+    "outfit_specific_results": "Not individually stated in final user report",
+    "scope": "Index-only hat removal in user-observed gameplay; hair LightMap correction excluded",
+    "original_full_buffer_failure_root_cause_confirmed": false
+  }
+}

@@ -1,0 +1,21 @@
+﻿{
+  "runtimeOptions": {
+    "tfm": "net9.0",
+    "configProperties": {
+      "System.Reflection.Metadata.MetadataUpdater.IsSupported": false,
+      "System.Runtime.Serialization.EnableUnsafeBinaryFormatterSerialization": true,
+      "System.Threading.ThreadPool.UseWindowsThreadPool": true,
+      "CSWINRT_USE_WINDOWS_UI_XAML_PROJECTIONS": false
+    },
+    "includedFrameworks": [
+      {
+        "name": "Microsoft.NETCore.App",
+        "version": "9.0.13"
+      },
+      {
+        "name": "Microsoft.WindowsDesktop.App",
+        "version": "9.0.13"
+      }
+    ]
+  }
+}

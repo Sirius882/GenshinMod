@@ -1,0 +1,95 @@
+{
+  "version": "0.4",
+  "blender_pid": 31308,
+  "blender_port": 9877,
+  "object": "Mitaobin_BodyB_37",
+  "vertices": 2456,
+  "selected_iteration": 8,
+  "selected_total_intersections": 380,
+  "selected_worst_pose_intersections": 154,
+  "selected_pose_checks": [
+    {
+      "pose": "rest",
+      "intersections": 0,
+      "skirt_triangles": 0
+    },
+    {
+      "pose": "ready",
+      "intersections": 0,
+      "skirt_triangles": 0
+    },
+    {
+      "pose": "walk_L",
+      "intersections": 0,
+      "skirt_triangles": 0
+    },
+    {
+      "pose": "walk_R",
+      "intersections": 0,
+      "skirt_triangles": 0
+    },
+    {
+      "pose": "run_L",
+      "intersections": 145,
+      "skirt_triangles": 30
+    },
+    {
+      "pose": "run_R",
+      "intersections": 154,
+      "skirt_triangles": 35
+    },
+    {
+      "pose": "high_step_L",
+      "intersections": 41,
+      "skirt_triangles": 9
+    },
+    {
+      "pose": "high_step_R",
+      "intersections": 40,
+      "skirt_triangles": 7
+    },
+    {
+      "pose": "back_step_L",
+      "intersections": 0,
+      "skirt_triangles": 0
+    },
+    {
+      "pose": "back_step_R",
+      "intersections": 0,
+      "skirt_triangles": 0
+    },
+    {
+      "pose": "side_L",
+      "intersections": 0,
+      "skirt_triangles": 0
+    },
+    {
+      "pose": "side_R",
+      "intersections": 0,
+      "skirt_triangles": 0
+    },
+    {
+      "pose": "crouch",
+      "intersections": 0,
+      "skirt_triangles": 0
+    },
+    {
+      "pose": "cross_L",
+      "intersections": 0,
+      "skirt_triangles": 0
+    },
+    {
+      "pose": "cross_R",
+      "intersections": 0,
+      "skirt_triangles": 0
+    },
+    {
+      "pose": "jump",
+      "intersections": 0,
+      "skirt_triangles": 0
+    }
+  ],
+  "max_offset": 0.0261094689977679,
+  "head_native_face_hash": "a0bde18c",
+  "game_validation": "pending"
+}
