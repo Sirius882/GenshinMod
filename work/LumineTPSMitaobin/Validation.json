@@ -1,7 +1,7 @@
 {
   "date": "2026-10-15",
-  "version": "0.7.5",
-  "status": "skirt_transparency_pending_game_observation",
+  "version": "0.7.6",
+  "status": "skirt_color_coverage_fix_pending_game_observation",
   "target": "LumineTPS / original WarfareLumine target, separate from ordinary TravelerGirl",
   "source_pmx": "Models/mitaobin/mitaobin.pmx",
   "source_pmx_sha256": "adbff656b33a07d981ebc212b1baa535ba13391d61ec0ee560b086daf236ce2c",
@@ -346,7 +346,7 @@
       "reset_max_error": 0.0
     }
   ],
-  "runtime_test": "Material37 dedicated30-percent transparency mask and12 mip levels verified offline. All other material commands and original textures/geometry/physics preserved; current game rendering pending.",
+  "runtime_test": "Material37 coverage-only shader assembled and WARP-rendered offline with HDR fixture; all six native G-buffer outputs bit-identical on retained pixels, null mask frame unchanged. Actual game shader match/HDR pending.",
   "outfit_coverage": [
     {
       "target": "LumineTPS Bangs/Body/Eyes",
@@ -443,6 +443,12 @@
       "date": "2026-10-15",
       "result": "user_accepted",
       "feedback": "非常好。下一项仅调整裙布纱质透明度，其他部件不变。"
+    },
+    {
+      "version": "0.7.5",
+      "date": "2026-10-15",
+      "result": "skirt_transparency_HDR_color_error",
+      "feedback": "透明度调整后颜色极其鲜艳，HDR下强烈发光；截图20:19:39。"
     }
   ],
   "render_changes": [
@@ -450,7 +456,8 @@
     "Diffuse alpha zero; PMX opacity moved into independent TexFx red-channel masks.",
     "Matte LightMap channels and head normal alpha revised, separate face map.",
     "ORFix GIMI API kept once per draw; original ps-t0/1/2 saved/restored between materials.",
-    "TexFx t69/t70 and instance parameters cleared; Component draws only opacity batches."
+    "TexFx t69/t70 and instance parameters cleared; Component draws only opacity batches.",
+    "v0.7.6: material37 uses native deferred coverage transparency; other six TexFx material draws unchanged."
   ],
   "head_face_validation": "HeadFaceValidation.json",
   "head_native_face_hash": "a0bde18c",

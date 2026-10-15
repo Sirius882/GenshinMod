@@ -1,9 +1,9 @@
 {
   "date": "2026-10-15",
-  "version": "0.7.5",
+  "version": "0.7.6",
   "source": "F:\\GenshinMod\\work\\LumineTPSMitaobin\\Mod",
   "destination": "E:\\GIMI\\Mods\\LumineTPSMitaobin",
-  "status": "deployed_skirt_gauze_transparency_pending_game_observation",
+  "status": "deployed_skirt_color_coverage_fix_pending_game_observation",
   "game_draw_verified": false,
   "game_motion_tested": false,
   "native_mod_disabled": "E:\\GIMI\\Mods\\DISABLED_LumineTPS",
@@ -112,8 +112,8 @@
     },
     {
       "path": "LumineTPSMitaobin.ini",
-      "bytes": 30070,
-      "sha256": "52649a30037679f24b34135f332e8b642ccf7c798c12bd00908680d9b4601f7d"
+      "bytes": 31976,
+      "sha256": "95260acb81ec4589ac2e66941e1c1c149e97699d5c41f1135f2bf3e95458701d"
     },
     {
       "path": "MirrorValidation.json",
@@ -122,8 +122,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 9960,
-      "sha256": "f19e4f90742abb0bb0b73ba52f7bc41f7ccd25574e0e8faac314f5d92ec5648f"
+      "bytes": 11375,
+      "sha256": "d31da5079a760f701f077a9acbc56d63bf435f98a6f78f3d475d4e5e8c070218"
     },
     {
       "path": "RenderFix.json",
@@ -157,8 +157,8 @@
     },
     {
       "path": "SkirtTransparencyValidation.json",
-      "bytes": 3528,
-      "sha256": "d5e3c188951e10730f2bc52da40854c8becca06721706deae7bc8b2d0b20b280"
+      "bytes": 5216,
+      "sha256": "03d27d401dbf7732e5808d5e1094a80c0f02305b11565473e23a44aed983eef7"
     },
     {
       "path": "Textures/Alpha_D.dds",
@@ -257,10 +257,11 @@
     },
     {
       "path": "Validation.json",
-      "bytes": 14954,
-      "sha256": "7c6f0d71e6870353cb5031296e419b910df560bfa53da8b52ea8ca3cde1caf6a"
+      "bytes": 15321,
+      "sha256": "f11f371a878733454e0335e1dfb30fd67eed843ef87f3578f0c4a113953d72f7"
     }
   ],
   "skirt_transparency": 0.3,
-  "skirt_material_index": 37
+  "skirt_material_index": 37,
+  "skirt_transparency_method": "native_deferred_coverage"
 }

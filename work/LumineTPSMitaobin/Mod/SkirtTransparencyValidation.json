@@ -1,5 +1,5 @@
 {
-  "version": "0.7.5",
+  "version": "0.7.6",
   "date": "2026-10-15",
   "scope": "Skirt fabric material37 only,13200 indices from227670; other shared-mask material draws unchanged.",
   "requested_transparency": 0.3,
@@ -138,5 +138,47 @@
   "resource_sha256": "38368ee4244e2e093db665d74a3bc24abfd3d7cda963f916c028b82c7c6cf169",
   "original_shared_mask_sha256": "180c521a2941a53d75450b2f703d3eae80febe4ac4330ea57b7244dfe59517a3",
   "game_rendering_verified": false,
-  "limits": "Effective screen appearance varies with layered fabric and lighting. Current TexFx transparency pass requires user game observation."
+  "limits": "Coverage transparency may show grain, moire or shimmer with distance; layered fabric changes apparent opacity. Actual game shader match, lighting and HDR remain pending user observation. If unmatched, material37 draws opaque rather than using the faulty overlay.",
+  "method": "Native deferred shading with deterministic fine UV coverage; no fractional TexFx overlay for material37.",
+  "cause_assessment": "Fractional TexFx pass composites copied shader output through an overlay. User reported HDR brightness/saturation; exact runtime color conversion was not captured.",
+  "lighting_fix": "Keep every original pixel color/G-buffer instruction; discard only coverage with the existing 30-percent mask.",
+  "offline_shader_regex_tests": {
+    "fixture_shader_compile": true,
+    "regex_matching": true,
+    "bias_sample_supported": true,
+    "additional_TexFx_output_supported": true,
+    "original_color_instructions_preserved": true,
+    "coverage_float32_samples": 262144,
+    "coverage": {
+      "0": 1.0,
+      "77": 0.6979598999023438,
+      "128": 0.4978904724121094,
+      "255": 0.0
+    }
+  },
+  "offline_DXBC_assembly": {
+    "tool": "3DMigoto cmd_Decompiler1.3.16",
+    "passed": true
+  },
+  "offline_software_render": {
+    "d3d11_WARP_patched_pixel_shader_created": true,
+    "render_size": [
+      256,
+      256
+    ],
+    "native_Gbuffer_targets_verified": 6,
+    "unbound_mask_full_frame_bit_identical": true,
+    "surviving_HDR_color_and_Gbuffer_values_bit_identical": true,
+    "HDR_fixture_RGB": [
+      0.15,
+      1.8,
+      4.5
+    ],
+    "coverage": 0.6979522705078125,
+    "drawn_pixels": 45741,
+    "discarded_pixels": 19795,
+    "real_game_shader_match_verified": false,
+    "game_HDR_verified": false
+  },
+  "native_game_shader_match_verified": false
 }
