@@ -1,9 +1,9 @@
 {
   "date": "2026-10-15",
-  "version": "0.5",
+  "version": "0.5.1",
   "source": "F:\\GenshinMod\\work\\LumineTPSMitaobin\\Mod",
   "destination": "E:\\GIMI\\Mods\\LumineTPSMitaobin",
-  "status": "deployed_skirt_natural_candidate",
+  "status": "deployed_rear_vertical_lift_rollback",
   "files": [
     {
       "path": "HeadFaceValidation.json",
@@ -48,7 +48,7 @@
     {
       "path": "LumineTPSBodyPosition.buf",
       "bytes": 2920120,
-      "sha256": "6b2928abaea9698b781e132e5b2fe50e364f86d0e3b3a33becbdbc0fad3d3ae5"
+      "sha256": "e4c48849148e4931b6888494d0ca5fe39685fa68926c79b68110b32eec7e11cd"
     },
     {
       "path": "LumineTPSBodyTexcoord.buf",
@@ -82,8 +82,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 921,
-      "sha256": "e673142049901dd189af11307a03ded0c15684d0130fa76e4780f6a4ca6420be"
+      "bytes": 1211,
+      "sha256": "6809b2dc2249df54bedb2c54dbe5921d970e2725a21a9e862e00cacd6d421a8f"
     },
     {
       "path": "RenderFix.json",
@@ -92,8 +92,8 @@
     },
     {
       "path": "SkirtNaturalValidation.json",
-      "bytes": 3035,
-      "sha256": "329d9e88b6d8ecf8b796a84d9ae157d516d3f55564cafd2b9a2500b9a80ed92e"
+      "bytes": 4343,
+      "sha256": "69c157f97c2f230e4c2da1cace2abf6e0a4d824332533a673e2c461ef69fbf41"
     },
     {
       "path": "Textures/Alpha_D.dds",
@@ -187,8 +187,8 @@
     },
     {
       "path": "Validation.json",
-      "bytes": 12335,
-      "sha256": "b5a50a963cc19df81f86ae95d869638eec0bc6fb56ef5a2e828459227b77ca2a"
+      "bytes": 12585,
+      "sha256": "0050cf78bdef7c569543c6238b6f22ce890872a5a129faa284c1c6f05f64c1ca"
     }
   ],
   "file_count": 37,
@@ -196,11 +196,13 @@
   "disabled_original": "E:\\GIMI\\Mods\\DISABLED_LumineTPS",
   "original_all_file_hashes_unchanged": true,
   "active_geometry_conflicts_before_deployment": [],
-  "previous_candidate": "Git commit 252878a (v0.4); prior runtime directories absent before this task deployment",
+  "previous_candidate": "Git commit f672669 (v0.5)",
   "head_face": "v0.4 accepted by user 2026-10-15, INI and head buffers unchanged",
   "head_native_face_hash": "a0bde18c",
   "native_cloth_physics": "reference native skirt groups connected; game motion pending",
   "runtime_collision_solver_added": false,
-  "game_test": "pending_user_observation",
-  "skirt_validation": "SkirtNaturalValidation.json"
+  "game_test": "v0.5 positive except excessive lift; v0.5.1 height pending",
+  "skirt_validation": "SkirtNaturalValidation.json",
+  "rear_hem_lift": 0.0,
+  "weights_byte_identical_to_v05": true
 }

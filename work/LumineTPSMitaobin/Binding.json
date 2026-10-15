@@ -4025,8 +4025,9 @@
       111
     ],
     "thigh_weights": 0,
-    "method": "barycentric native skirt transfer, seam smoothing, waist anchor, rear hem lift",
+    "method": "barycentric native skirt transfer, seam smoothing, waist anchor; v0.5.1 removes vertical lift only",
     "validation": "SkirtNaturalValidation.json",
-    "game_validation": "pending"
+    "game_validation": "v0.5 positive user feedback except height; v0.5.1 height pending",
+    "rear_hem_lift": 0.0
   }
 }

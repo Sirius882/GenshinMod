@@ -1,7 +1,7 @@
 {
   "date": "2026-10-15",
-  "version": "0.5",
-  "status": "head_accepted_skirt_native_group_candidate_pending_game",
+  "version": "0.5.1",
+  "status": "v05_weights_retained_rear_lift_removed_pending_game",
   "target": "LumineTPS / original WarfareLumine target, separate from ordinary TravelerGirl",
   "source_pmx": "Models/mitaobin/mitaobin.pmx",
   "source_pmx_sha256": "adbff656b33a07d981ebc212b1baa535ba13391d61ec0ee560b086daf236ce2c",
@@ -352,7 +352,7 @@
       "reset_max_error": 0.0
     }
   ],
-  "runtime_test": "2026-10-15: user accepted v0.4 head/face; rejected stiff thigh-bound skirt. v0.5 skirt pending game observation.",
+  "runtime_test": "v0.5 positive feedback except excessive rear lift; v0.5.1 only vertical lift removed, pending user observation",
   "outfit_coverage": [
     {
       "target": "LumineTPS Bangs/Body/Eyes",
@@ -365,7 +365,7 @@
   ],
   "native_physics": {
     "hair": "existing TPS local hair/bangs palette mapped; actual motion untested",
-    "cloth": "v0.5 reference skirt shell groups 96..111 transferred; pelvis/waist anchoring; zero direct thigh weights; native motion pending game test",
+    "cloth": "v0.5 native skirt group weights retained byte-for-byte; v0.5.1 vertical rest-shape lift removed; runtime collision solver not added",
     "source_mmd_simulation": "not exported"
   },
   "known_limits": [
@@ -402,6 +402,12 @@
       "date": "2026-10-15",
       "result": "head_face_accepted_skirt_motion_rejected",
       "feedback": "可以了。但是裙子太僵硬，黏住腿，跑起来中间布料被不自然拉伸。"
+    },
+    {
+      "version": "0.5",
+      "date": "2026-10-15",
+      "result": "positive_except_excessive_rear_lift",
+      "feedback": "很好，但是抬得太高了，把抬高的操作回退，保留其他改动成果"
     }
   ],
   "render_changes": [
@@ -413,6 +419,6 @@
   ],
   "head_face_validation": "HeadFaceValidation.json",
   "head_native_face_hash": "a0bde18c",
-  "skirt_binding": "Mitaobin_BodyB_37 projected to reference cloth shell groups 96..111; no direct thigh weights; raised rear hem",
+  "skirt_binding": "v0.5 reference skirt groups and weights retained; no direct thigh weights; rear vertical lift removed; outward/backward clearance retained",
   "skirt_validation": "SkirtNaturalValidation.json"
 }

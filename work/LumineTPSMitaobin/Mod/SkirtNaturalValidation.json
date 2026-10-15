@@ -1,5 +1,5 @@
 {
-  "version": "0.5",
+  "version": "0.5.1",
   "date": "2026-10-15",
   "reference": "Models/LumineTPSexample",
   "reference_author": "SinS (INI credit)",
@@ -35,77 +35,105 @@
     110,
     111
   ],
-  "max_rear_lift": 0.0350000262260437,
-  "max_vertex_displacement": 0.0460977439639504,
+  "max_rear_lift": 0.0,
+  "max_vertex_displacement": 0.030000002023202337,
   "reference_distance_max": 0.08026836067438126,
   "reference_distance_p95": 0.05448794551193714,
   "runtime_collision_added": false,
   "native_matrix_pivots_available": false,
-  "game_validation": "pending",
+  "game_validation": "v05_weights_and_motion_positive_feedback; v051_height_rollback_pending",
   "head_face_v04": "user accepted on 2026-10-15; keep binary data and INI unchanged",
   "rest_skin_intersections": 0,
-  "thigh_only_stress_native_cloth_matrices_held_fixed": {
-    "run_L": {
-      "v04": {
-        "max": 18.957858847524143,
-        "p99": 4.079761220825226
-      },
-      "v05": {
-        "max": 1.000186482430276,
-        "p99": 1.0000106863205687
-      }
-    },
-    "run_R": {
-      "v04": {
-        "max": 25.344220112602695,
-        "p99": 3.6849617197196167
-      },
-      "v05": {
-        "max": 1.000186482430276,
-        "p99": 1.0000106863205687
-      }
-    },
-    "high_step_L": {
-      "v04": {
-        "max": 14.659516273230107,
-        "p99": 4.295173270588827
-      },
-      "v05": {
-        "max": 1.000186482430276,
-        "p99": 1.0000106863205687
-      }
-    },
-    "high_step_R": {
-      "v04": {
-        "max": 34.15168579916969,
-        "p99": 3.7911003218528196
-      },
-      "v05": {
-        "max": 1.000186482430276,
-        "p99": 1.0000106863205687
-      }
-    }
-  },
-  "rest_shape_edge_ratio": {
-    "min": 0.7930763817968172,
-    "max": 1.4290279710847098,
-    "p99": 1.2030337993859548
-  },
   "collision_test_limit": "rest pose only; thigh-only stress proves reduced direct leg pull, not native skirt animation or collision",
   "export_checks": {
-    "changed_records": {
-      "LumineTPSBodyPosition.buf": 2110,
-      "LumineTPSBodyBlend.buf": 2456
-    },
-    "unchanged_other_export_files": 11,
-    "body_vertices": 73003,
-    "cloth_index_count": 13200,
-    "cloth_vertex_count": 2456,
+    "comparison_baseline": "v0.5 f672669",
+    "position_records_changed": 954,
+    "vertices_lowered": 887,
+    "weights_byte_identical": true,
+    "horizontal_positions_byte_identical": true,
     "head_and_non_skirt_records_identical": true,
-    "ini_and_textures_identical": true,
-    "discarded_non_skirt_tangent_rounding": {
-      "LumineTPSBodyPosition.buf": 4,
-      "LumineTPSBodyBlend.buf": 0
+    "indices_uv_textures_ini_identical": true
+  },
+  "previous_v05_checks_before_rollback": {
+    "max_rear_lift": 0.0350000262260437,
+    "max_vertex_displacement": 0.0460977439639504,
+    "thigh_only_stress_native_cloth_matrices_held_fixed": {
+      "run_L": {
+        "v04": {
+          "max": 18.957858847524143,
+          "p99": 4.079761220825226
+        },
+        "v05": {
+          "max": 1.000186482430276,
+          "p99": 1.0000106863205687
+        }
+      },
+      "run_R": {
+        "v04": {
+          "max": 25.344220112602695,
+          "p99": 3.6849617197196167
+        },
+        "v05": {
+          "max": 1.000186482430276,
+          "p99": 1.0000106863205687
+        }
+      },
+      "high_step_L": {
+        "v04": {
+          "max": 14.659516273230107,
+          "p99": 4.295173270588827
+        },
+        "v05": {
+          "max": 1.000186482430276,
+          "p99": 1.0000106863205687
+        }
+      },
+      "high_step_R": {
+        "v04": {
+          "max": 34.15168579916969,
+          "p99": 3.7911003218528196
+        },
+        "v05": {
+          "max": 1.000186482430276,
+          "p99": 1.0000106863205687
+        }
+      }
+    },
+    "rest_shape_edge_ratio": {
+      "min": 0.7930763817968172,
+      "max": 1.4290279710847098,
+      "p99": 1.2030337993859548
+    },
+    "export_checks": {
+      "changed_records": {
+        "LumineTPSBodyPosition.buf": 2110,
+        "LumineTPSBodyBlend.buf": 2456
+      },
+      "unchanged_other_export_files": 11,
+      "body_vertices": 73003,
+      "cloth_index_count": 13200,
+      "cloth_vertex_count": 2456,
+      "head_and_non_skirt_records_identical": true,
+      "ini_and_textures_identical": true,
+      "discarded_non_skirt_tangent_rounding": {
+        "LumineTPSBodyPosition.buf": 4,
+        "LumineTPSBodyBlend.buf": 0
+      }
     }
+  },
+  "vertical_lift_rollback": {
+    "version": "0.5.1",
+    "date": "2026-10-15",
+    "change": "Remove only vertical rear hem lift; retain v0.5 weight and x/z position changes",
+    "vertices": 2456,
+    "vertices_lowered": 887,
+    "max_lift_removed": 0.0350000262260437,
+    "max_rear_lift": 0.0,
+    "weights_identical_to_v05": true,
+    "horizontal_positions_identical_to_v05": true,
+    "game_validation": "pending_user_observation",
+    "v05_feedback": "很好，但是抬得太高了，把抬高的操作回退，保留其他改动成果",
+    "rest_skin_intersections": 0,
+    "max_vertex_displacement_from_base": 0.030000002023202337
   }
 }
