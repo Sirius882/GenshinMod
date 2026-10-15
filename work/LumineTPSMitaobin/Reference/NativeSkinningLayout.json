@@ -1,0 +1,20 @@
+{
+  "date": "2026-10-15",
+  "source_release": "https://github.com/SilentNightSound/GI-Model-Importer/releases/tag/v7.0",
+  "archive_url": "https://github.com/SilentNightSound/GI-Model-Importer/releases/download/v7.0/3dmigoto-GIMI-for-playing-mods.zip",
+  "archive_member": "3dmigoto/ShaderFixes/653c63ba4a73ca8b-vs_replace.txt",
+  "source_sha256": "f49daf18b8289ae159e82f10c322429fd43c9c1628befe606d442b25b324e981",
+  "shader_hash": "653c63ba4a73ca8b",
+  "bone_srv_slot": "vs-t0",
+  "bone_view_format": "float4",
+  "float4_rows_per_bone": 3,
+  "legacy_max_bones": 1024,
+  "transform": "Linear blend of 3 affine rows; position uses dot(float4(position,1),row); normal and tangent use row.xyz.",
+  "current_local_marker": {
+    "file": "E:/GIMI/Core/GIMI/main.ini",
+    "section": "ShaderOverrideCharacterRoot",
+    "hash": "653c63ba4a73ca8b",
+    "filter_index": 12345564
+  },
+  "status": "Legacy primary source plus current installed shader-filter declaration; actual LumineTPS draw not observed."
+}

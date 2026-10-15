@@ -1,5 +1,5 @@
 {
-  "status": "staging_only_native_palette_unresolved",
+  "status": "historical_pmx_staging_superseded_by_native_runtime_candidate",
   "date": "2026-10-15",
   "source": "Models/LumineTPSoriginModel/LumineTPSoriginModel.pmx",
   "source_sha256": "8fe3bf9d67f3d8b44ccd0b57ef60c71f06cae5e89994608956f303c52c958202",
@@ -781,5 +781,17 @@
   "geometry_and_uv_preserved": true,
   "nonhair_weights_preserved": true,
   "runtime_deployed": false,
-  "limits": "PMX ribbon indices and Blender constraints do not establish game palette or mirrored runtime physics. No runtime collision added. Existing package remains v0.6.2."
+  "limits": "PMX ribbon indices and Blender constraints do not establish game palette or mirrored runtime physics. No runtime collision added. Existing package remains v0.6.2.",
+  "historical_staging_status": "staging_only_native_palette_unresolved",
+  "native_palette_evidence": "Reference/NativeRibbonMapping.json",
+  "verified_native_target_groups": [
+    71,
+    58,
+    59,
+    60,
+    61,
+    62
+  ],
+  "current_binding": "RibbonBraidBinding.json",
+  "native_game_indices_note": "Original source_profile remains the historical PMX profile. It is not a one-to-one PMX-to-native map; current runtime uses actual vertex UV correspondences."
 }

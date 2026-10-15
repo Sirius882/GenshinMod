@@ -260,5 +260,18 @@
   ],
   "missing_indices_are_not_identified_bones": true,
   "pmx_to_native_map": null,
-  "reason": "Neither third-party reference establishes the original back ribbon weights or game palette correspondence. PMX generated indices must not be guessed into the Body buffer."
+  "reason": "Neither third-party reference establishes the original back ribbon weights or game palette correspondence. PMX generated indices must not be guessed into the Body buffer.",
+  "online_follow_up": {
+    "evidence": "Reference/NativeRibbonMapping.json",
+    "groups": [
+      71,
+      58,
+      59,
+      60,
+      61,
+      62
+    ],
+    "uv_matched_pmx_vertices": 867,
+    "note": "Previously audited local references remain unchanged; a newly downloaded compatible-target cape reference closes their mapping gap."
+  }
 }

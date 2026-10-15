@@ -1,7 +1,7 @@
 {
   "date": "2026-10-15",
-  "version": "0.6.2",
-  "status": "deployed_hair_clearance_candidate",
+  "version": "0.7",
+  "status": "ribbon_runtime_candidate_pending_game_observation",
   "target": "LumineTPS / original WarfareLumine target, separate from ordinary TravelerGirl",
   "source_pmx": "Models/mitaobin/mitaobin.pmx",
   "source_pmx_sha256": "adbff656b33a07d981ebc212b1baa535ba13391d61ec0ee560b086daf236ce2c",
@@ -346,7 +346,7 @@
       "reset_max_error": 0.0
     }
   ],
-  "runtime_test": "v0.6.1 user reports hair entering body in 2026-10-15 11:13:48 screenshot. v0.6.2 pending game observation.",
+  "runtime_test": "Native ribbon mapping and software D3D11 compute tests passed; actual game draw and motions pending user observation.",
   "outfit_coverage": [
     {
       "target": "LumineTPS Bangs/Body/Eyes",
@@ -358,7 +358,7 @@
     }
   ],
   "native_physics": {
-    "hair": "v0.6.2 smooth rear rest margin max 0.035 model units; same-side chains 76-78/79-81 retained with dynamic influence scaled 25% middle/15% tips on rear hair, residual head 7. No body/neck/garment groups or runtime collision solver.",
+    "hair": "v0.7 virtual left118-122/right123-127 use cape58-62 relative to attachment71, conjugated into braid rest space and attached to head7; right transform includes reflection. Runtime gate falls back to v0.6.2 on incompatible VS. No new collision solver.",
     "cloth": "Native TPS skirt pairs exchanged; v0.5.1 lowered hem and outward/backward shape retained by exact X reflection; no added collision solver",
     "source_mmd_simulation": "not exported"
   },
@@ -440,5 +440,6 @@
   "skirt_validation": "SkirtNaturalValidation.json",
   "mirror_validation": "MirrorValidation.json",
   "hair_fix_validation": "HairFixValidation.json",
-  "hair_clearance_validation": "HairClearanceValidation.json"
+  "hair_clearance_validation": "HairClearanceValidation.json",
+  "ribbon_braid_validation": "RibbonBraidValidation.json"
 }

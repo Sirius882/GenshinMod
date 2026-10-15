@@ -1,0 +1,133 @@
+{
+  "status": "offline_checks_passed_pending_game_observation",
+  "version": "0.7",
+  "date": "2026-10-15",
+  "binding_records_changed": 16130,
+  "changed_draws": [
+    {
+      "material": 15,
+      "records": 13436
+    },
+    {
+      "material": 19,
+      "records": 154
+    },
+    {
+      "material": 24,
+      "records": 2540
+    }
+  ],
+  "geometry_normals_tangents_indices_uv_dds_preserved": true,
+  "legacy_blend_preserved_as_fallback": true,
+  "source_mapping": "Reference/NativeRibbonMapping.json",
+  "virtual_groups": {
+    "left": [
+      118,
+      119,
+      120,
+      121,
+      122
+    ],
+    "right": [
+      123,
+      124,
+      125,
+      126,
+      127
+    ]
+  },
+  "math_tests": {
+    "offline_math_tests": [
+      {
+        "angles_degrees": [
+          0,
+          0,
+          0
+        ],
+        "head_relative_mirror_max_error": 1.564621925354004e-07
+      },
+      {
+        "angles_degrees": [
+          25,
+          0,
+          0
+        ],
+        "head_relative_mirror_max_error": 1.7881393432617188e-07
+      },
+      {
+        "angles_degrees": [
+          0,
+          30,
+          0
+        ],
+        "head_relative_mirror_max_error": 1.7881393432617188e-07
+      },
+      {
+        "angles_degrees": [
+          0,
+          0,
+          -35
+        ],
+        "head_relative_mirror_max_error": 1.601874828338623e-07
+      },
+      {
+        "angles_degrees": [
+          20,
+          -25,
+          30
+        ],
+        "head_relative_mirror_max_error": 1.7881393432617188e-07
+      }
+    ],
+    "singular_attachment_fallback_case": true,
+    "current_game_draw_tested": false,
+    "collision_system_added": false
+  },
+  "shader_compilation_and_execution": {
+    "D3DCompile": "PASS",
+    "profile": "cs_5_0",
+    "compiler_diagnostics": "",
+    "execution": "D3D11 WARP software device, not the game GPU draw",
+    "cases": [
+      {
+        "case": "pose_0",
+        "max_absolute_error": 1.1920928955078125e-07,
+        "shader_result_finite": true
+      },
+      {
+        "case": "pose_1",
+        "max_absolute_error": 1.7881393432617188e-07,
+        "shader_result_finite": true
+      },
+      {
+        "case": "pose_2",
+        "max_absolute_error": 1.7881393432617188e-07,
+        "shader_result_finite": true
+      },
+      {
+        "case": "pose_3",
+        "max_absolute_error": 2.384185791015625e-07,
+        "shader_result_finite": true
+      },
+      {
+        "case": "pose_4",
+        "max_absolute_error": 2.384185791015625e-07,
+        "shader_result_finite": true
+      },
+      {
+        "case": "singular_attachment",
+        "max_absolute_error": 0.0,
+        "shader_result_finite": true
+      }
+    ],
+    "bytecode_bytes": 5680
+  },
+  "runtime_gate": {
+    "vertex_shader_filter": 12345564,
+    "fallback": "Unchanged v0.6.2 BodyBlend if shader filter differs or native bones view is absent."
+  },
+  "current_game_draw_verified": false,
+  "game_motion_tested": false,
+  "collision_system_added": false,
+  "limits": "Native cape simulation reused after head-relative rebase, uniform scaling and reflected right transform. Native cape collisions were authored for the original cape; they do not constitute new hair/body collision constraints. Current draw compatibility and appearance require user observation."
+}

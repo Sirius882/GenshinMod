@@ -3998,7 +3998,7 @@
     "max_offset": 0.0261094689977679,
     "game_validation": "pending_user_observation"
   },
-  "mapping_scope": "Historical source/mirror/hair_fix bindings retained. Current rear hair and hair accessories overridden by hair_clearance_binding v0.6.2. Nonhair v0.6 bindings unchanged.",
+  "mapping_scope": "Historical bindings retained. Current v0.7 enabled runtime branch uses ribbon_braid_binding; compatible fallback remains v0.6.2. Nonhair bindings unchanged.",
   "skirt_fit_v05": {
     "object": "Mitaobin_BodyB_37",
     "reference": "Models/LumineTPSexample",
@@ -4286,5 +4286,38 @@
     "new_body_neck_garment_influences": false,
     "real_time_collision_solver": false,
     "game_validation": "pending"
+  },
+  "ribbon_braid_binding": {
+    "version": "0.7",
+    "data": "RibbonBraidBinding.json",
+    "validation": "RibbonBraidValidation.json",
+    "source_evidence": "Reference/NativeRibbonMapping.json",
+    "native_source_groups": [
+      71,
+      58,
+      59,
+      60,
+      61,
+      62
+    ],
+    "head_group": 7,
+    "virtual_left": [
+      118,
+      119,
+      120,
+      121,
+      122
+    ],
+    "virtual_right": [
+      123,
+      124,
+      125,
+      126,
+      127
+    ],
+    "runtime_shader": "Mod/RibbonSkinning.hlsl",
+    "geometry_changed": false,
+    "new_collision_system": false,
+    "game_tested": false
   }
 }

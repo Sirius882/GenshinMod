@@ -1,10 +1,23 @@
 {
   "date": "2026-10-15",
-  "version": "0.6.2",
+  "version": "0.7",
   "source": "F:\\GenshinMod\\work\\LumineTPSMitaobin\\Mod",
   "destination": "E:\\GIMI\\Mods\\LumineTPSMitaobin",
-  "status": "deployed_hair_clearance_and_quick_start_mute",
+  "status": "deployed_ribbon_braid_candidate_pending_game_observation",
+  "game_draw_verified": false,
+  "game_motion_tested": false,
+  "native_mod_disabled": "E:\\GIMI\\Mods\\DISABLED_LumineTPS",
   "files": [
+    {
+      "path": "BraidBlend.buf",
+      "bytes": 2336096,
+      "sha256": "15653974ecc0225a6f04afea8ecd98a5ac1970f574abfda105bd82b3f11fbad1"
+    },
+    {
+      "path": "BraidTransforms.buf",
+      "bytes": 256,
+      "sha256": "b16b4e6168ed72689b8b3519ec73d88aa81a1d25d201ae03a8944e27a4664a66"
+    },
     {
       "path": "HairClearanceValidation.json",
       "bytes": 5349,
@@ -87,8 +100,8 @@
     },
     {
       "path": "LumineTPSMitaobin.ini",
-      "bytes": 28429,
-      "sha256": "87ca70674abeac019ec09b1e75db4ebe9234b60575092326b895f33c5228f530"
+      "bytes": 29970,
+      "sha256": "1fe73dc11fcced8e395208c3f9e0e7231e48447765138f8ed2505fd27b156757"
     },
     {
       "path": "MirrorValidation.json",
@@ -97,13 +110,23 @@
     },
     {
       "path": "README.md",
-      "bytes": 4106,
-      "sha256": "2ccb48e93fee57316313fbc55a37144c3504da5166c41dacda635be22ed5fd3c"
+      "bytes": 4839,
+      "sha256": "783f3fdc6c121fd9983b19d9603ac5f705ce7d5d72f83a3ccb70e24490806b4e"
     },
     {
       "path": "RenderFix.json",
       "bytes": 7645,
       "sha256": "30284107c638615c250a852d7a5d3fdf154969aea769b9b0ad8bd0594325ecdb"
+    },
+    {
+      "path": "RibbonBraidValidation.json",
+      "bytes": 3415,
+      "sha256": "35d7f4a25802fe9215e6ef33c186cfbb1b991ae659bc3ab8b285fa1ca03dc897"
+    },
+    {
+      "path": "RibbonSkinning.hlsl",
+      "bytes": 2370,
+      "sha256": "5aaec6290141afa428ebcf28782eebdc00f5dc9bc84f6ae27adfafd27aaec8d6"
     },
     {
       "path": "SkirtNaturalValidation.json",
@@ -202,30 +225,8 @@
     },
     {
       "path": "Validation.json",
-      "bytes": 13829,
-      "sha256": "4162a67635d2501e54730653f2fd20797433614f35d4c32804b9f511fee2dea3"
+      "bytes": 13934,
+      "sha256": "6c3fe4e961897dd1f039de74dbef75c1c6e27ba89e13114c51144de3e2f8b129"
     }
-  ],
-  "file_count": 40,
-  "sha256_match": true,
-  "disabled_original": "E:\\GIMI\\Mods\\DISABLED_LumineTPS",
-  "original_all_file_hashes_unchanged": true,
-  "active_geometry_conflicts_before_deployment": [],
-  "previous_candidate": "Git 0904577 (v0.6.1)",
-  "head_face": "mitaobin face geometry mirrored; native face suppression INI unchanged",
-  "head_native_face_hash": "a0bde18c",
-  "native_cloth_physics": "reference native skirt groups connected; game motion pending",
-  "runtime_collision_solver_added": false,
-  "game_test": "pending_user_observation",
-  "skirt_validation": "SkirtNaturalValidation.json",
-  "rear_hem_lift": 0.0,
-  "mirror_validation": "MirrorValidation.json",
-  "runtime_ini_unchanged": true,
-  "hair_fix_validation": "HairFixValidation.json",
-  "binary_files_changed": [
-    "LumineTPSBodyBlend.buf",
-    "LumineTPSBodyPosition.buf"
-  ],
-  "gimi_settings": "GIMISettings.json",
-  "hair_clearance_validation": "HairClearanceValidation.json"
+  ]
 }
