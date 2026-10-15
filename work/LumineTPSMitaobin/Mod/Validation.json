@@ -1,7 +1,7 @@
 {
   "date": "2026-10-15",
-  "version": "0.7.3",
-  "status": "balanced_braid_angles_pending_game_observation",
+  "version": "0.7.4",
+  "status": "right_root_clearance_pending_game_observation",
   "target": "LumineTPS / original WarfareLumine target, separate from ordinary TravelerGirl",
   "source_pmx": "Models/mitaobin/mitaobin.pmx",
   "source_pmx_sha256": "adbff656b33a07d981ebc212b1baa535ba13391d61ec0ee560b086daf236ce2c",
@@ -346,7 +346,7 @@
       "reset_max_error": 0.0
     }
   ],
-  "runtime_test": "Right braid lowered15 degrees and left raised15 degrees around fixed roots; edge lengths, indices/UV/weights and unchanged motion resources verified. Game motion untested.",
+  "runtime_test": "Right root and intact braid translated +0.035Y with smooth scalp transition. Five same-motion poses and six software compute cases passed; actual game motion untested.",
   "outfit_coverage": [
     {
       "target": "LumineTPS Bangs/Body/Eyes",
@@ -358,7 +358,7 @@
     }
   ],
   "native_physics": {
-    "hair": "v0.7.3 retains v0.7.1 same-direction native cape58-62 dynamics rebased to head7, with unchanged weights/motion matrices. Relative to v0.7.2 right rest angle -15 degrees, left +15 degrees about fixed roots. No new collision solver.",
+    "hair": "v0.7.4 keeps v0.7.3 braid angles and v0.7.1 same-direction native cape dynamics. Right root +0.035Y, right motion transform conjugated by that translation. Linear motion basis, weights and native simulation unchanged; no new collision solver.",
     "cloth": "Native TPS skirt pairs exchanged; v0.5.1 lowered hem and outward/backward shape retained by exact X reflection; no added collision solver",
     "source_mmd_simulation": "not exported"
   },
@@ -371,7 +371,7 @@
     "v0.5 uses reference native skirt groups; actual native motion and collisions remain game-test pending.",
     "No new runtime cloth/body collision solver added."
   ],
-  "additional_binary_checks": "Only12190 braid/tip ribbon position-normal-tangent records changed. Nonbraid positions, weights, motion transforms, INI and shader program unchanged.",
+  "additional_binary_checks": "10042 right hair/accessory position-frame records updated; right transform pivot translated without changing linear basis. All weights/IB/UV/DDS and left/nonhair geometry preserved.",
   "render_fix": "RenderFix.json",
   "game_feedback_history": [
     {
@@ -431,6 +431,12 @@
       "date": "2026-10-15",
       "result": "braid_body_clipping",
       "feedback": "用户要求辫子中后段平滑抬高约30度；右辫取消镜像，改为与左辫同向、相同的物理运动。"
+    },
+    {
+      "version": "0.7.3",
+      "date": "2026-10-15",
+      "result": "angles_accepted_right_braid_shoulder_clipping",
+      "feedback": "很好，但是右辫会和肩膀穿模；要求抬起右辫辫根头上发簇，辫子随辫根点位平移。"
     }
   ],
   "render_changes": [
@@ -450,5 +456,6 @@
   "ribbon_braid_validation": "RibbonBraidValidation.json",
   "braid_lift_validation": "BraidLiftValidation.json",
   "right_braid_lift_validation": "RightBraidLiftValidation.json",
-  "braid_balance_validation": "BraidBalanceValidation.json"
+  "braid_balance_validation": "BraidBalanceValidation.json",
+  "root_clearance_validation": "RootClearanceValidation.json"
 }

@@ -1,5 +1,5 @@
 {
-  "status": "balanced_braid_root_lift_candidate",
+  "status": "right_root_clearance_candidate",
   "date": "2026-10-15",
   "braid_vertices": 12036,
   "root_vertices": 2210,
@@ -336,7 +336,7 @@
     ],
     "right": [
       0.09646597504615784,
-      1.2998793125152588,
+      1.3348793125152587,
       -0.07314510643482208
     ]
   },
@@ -348,7 +348,7 @@
     ],
     "right": [
       0.1346045434474945,
-      0.9797084759079613,
+      1.0147084759079612,
       -0.41192869275605654
     ]
   },
@@ -417,7 +417,7 @@
         -0.011361964978277683,
         0.6666085124015808,
         -0.13344332575798035,
-        0.45863378047943115
+        0.49363377690315247
       ],
       [
         0.005144618451595306,
@@ -437,19 +437,19 @@
         1.4704947471618652,
         -0.02457686886191368,
         0.011128234677016735,
-        -0.1746763288974762
+        -0.17381614446640015
       ],
       [
         0.021913422271609306,
         1.4419294595718384,
         0.2888633906841278,
-        -0.5995268821716309
+        -0.6499943733215332
       ],
       [
         -0.01573728397488594,
         -0.2886489927768707,
         1.442052960395813,
-        0.45688870549201965
+        0.46699145436286926
       ],
       [
         -0.0,
@@ -476,9 +476,14 @@
   "geometry_uv_preserved": false,
   "other_mesh_weights_preserved": true,
   "collision_system_added": false,
-  "version": "0.7.3",
+  "version": "0.7.4",
   "right_braid_motion": "same direction, same rotation and root-relative displacement as left; no reflection",
-  "geometry_note": "Relative to v0.7.2, right braid lowered15 degrees and left raised15 degrees about fixed roots; both retain smooth shape and existing motion matrices/weights.",
+  "geometry_note": "Right scalp-to-root hair lifted with smooth falloff; right lower braid, tip ribbon and hair tie translated with root by +0.035Y. v0.7.3 angles and motion basis preserved; right motion pivot rebased to translated root.",
   "right_rest_root_rotation_degrees": 15,
-  "left_rest_root_rotation_degrees": 15
+  "left_rest_root_rotation_degrees": 15,
+  "right_root_translation": [
+    0.0,
+    0.035,
+    0.0
+  ]
 }
