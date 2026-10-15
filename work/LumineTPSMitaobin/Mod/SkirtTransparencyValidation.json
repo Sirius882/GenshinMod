@@ -1,0 +1,142 @@
+{
+  "version": "0.7.5",
+  "date": "2026-10-15",
+  "scope": "Skirt fabric material37 only,13200 indices from227670; other shared-mask material draws unchanged.",
+  "requested_transparency": 0.3,
+  "requested_opacity": 0.7,
+  "fully_covered_texel_opacity": 0.6980392156862745,
+  "interpretation": "30 percent transparent, 70 percent opaque; existing cutouts and antialiased edges preserved by multiplying previous opacity by0.7.",
+  "mask_red_formula": "round(255*0.3 + old_red*0.7)",
+  "mask_format": "Legacy DDS R8G8B8A8_UNORM,2048x2048,12 mips",
+  "mask_gba_zero": true,
+  "mip_checks": [
+    {
+      "level": 0,
+      "width": 2048,
+      "height": 2048,
+      "red_range": [
+        77,
+        255
+      ],
+      "max_opacity_quantization_error": 0.001960784313725497
+    },
+    {
+      "level": 1,
+      "width": 1024,
+      "height": 1024,
+      "red_range": [
+        77,
+        255
+      ],
+      "max_opacity_quantization_error": 0.001960784313725497
+    },
+    {
+      "level": 2,
+      "width": 512,
+      "height": 512,
+      "red_range": [
+        77,
+        255
+      ],
+      "max_opacity_quantization_error": 0.0019607843137255943
+    },
+    {
+      "level": 3,
+      "width": 256,
+      "height": 256,
+      "red_range": [
+        77,
+        255
+      ],
+      "max_opacity_quantization_error": 0.0019607843137255943
+    },
+    {
+      "level": 4,
+      "width": 128,
+      "height": 128,
+      "red_range": [
+        77,
+        255
+      ],
+      "max_opacity_quantization_error": 0.0019607843137255943
+    },
+    {
+      "level": 5,
+      "width": 64,
+      "height": 64,
+      "red_range": [
+        77,
+        255
+      ],
+      "max_opacity_quantization_error": 0.0019607843137254832
+    },
+    {
+      "level": 6,
+      "width": 32,
+      "height": 32,
+      "red_range": [
+        77,
+        255
+      ],
+      "max_opacity_quantization_error": 0.00196078431372549
+    },
+    {
+      "level": 7,
+      "width": 16,
+      "height": 16,
+      "red_range": [
+        77,
+        235
+      ],
+      "max_opacity_quantization_error": 0.0019607843137254832
+    },
+    {
+      "level": 8,
+      "width": 8,
+      "height": 8,
+      "red_range": [
+        77,
+        174
+      ],
+      "max_opacity_quantization_error": 0.0019607843137254832
+    },
+    {
+      "level": 9,
+      "width": 4,
+      "height": 4,
+      "red_range": [
+        77,
+        111
+      ],
+      "max_opacity_quantization_error": 0.0019607843137254832
+    },
+    {
+      "level": 10,
+      "width": 2,
+      "height": 2,
+      "red_range": [
+        77,
+        86
+      ],
+      "max_opacity_quantization_error": 0.0019607843137254832
+    },
+    {
+      "level": 11,
+      "width": 1,
+      "height": 1,
+      "red_range": [
+        79,
+        79
+      ],
+      "max_opacity_quantization_error": 0.0011764705882353343
+    }
+  ],
+  "other_material_ini_blocks_preserved": true,
+  "all_original_textures_preserved": true,
+  "all_geometry_and_weights_preserved": true,
+  "resource": "Textures/SkirtGauze_Opacity.dds",
+  "resource_sha256": "38368ee4244e2e093db665d74a3bc24abfd3d7cda963f916c028b82c7c6cf169",
+  "original_shared_mask_sha256": "180c521a2941a53d75450b2f703d3eae80febe4ac4330ea57b7244dfe59517a3",
+  "game_rendering_verified": false,
+  "limits": "Effective screen appearance varies with layered fabric and lighting. Current TexFx transparency pass requires user game observation."
+}

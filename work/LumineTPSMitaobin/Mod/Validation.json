@@ -1,7 +1,7 @@
 {
   "date": "2026-10-15",
-  "version": "0.7.4",
-  "status": "right_root_clearance_pending_game_observation",
+  "version": "0.7.5",
+  "status": "skirt_transparency_pending_game_observation",
   "target": "LumineTPS / original WarfareLumine target, separate from ordinary TravelerGirl",
   "source_pmx": "Models/mitaobin/mitaobin.pmx",
   "source_pmx_sha256": "adbff656b33a07d981ebc212b1baa535ba13391d61ec0ee560b086daf236ce2c",
@@ -346,7 +346,7 @@
       "reset_max_error": 0.0
     }
   ],
-  "runtime_test": "Right root and intact braid translated +0.035Y with smooth scalp transition. Five same-motion poses and six software compute cases passed; actual game motion untested.",
+  "runtime_test": "Material37 dedicated30-percent transparency mask and12 mip levels verified offline. All other material commands and original textures/geometry/physics preserved; current game rendering pending.",
   "outfit_coverage": [
     {
       "target": "LumineTPS Bangs/Body/Eyes",
@@ -437,6 +437,12 @@
       "date": "2026-10-15",
       "result": "angles_accepted_right_braid_shoulder_clipping",
       "feedback": "很好，但是右辫会和肩膀穿模；要求抬起右辫辫根头上发簇，辫子随辫根点位平移。"
+    },
+    {
+      "version": "0.7.4",
+      "date": "2026-10-15",
+      "result": "user_accepted",
+      "feedback": "非常好。下一项仅调整裙布纱质透明度，其他部件不变。"
     }
   ],
   "render_changes": [
@@ -457,5 +463,6 @@
   "braid_lift_validation": "BraidLiftValidation.json",
   "right_braid_lift_validation": "RightBraidLiftValidation.json",
   "braid_balance_validation": "BraidBalanceValidation.json",
-  "root_clearance_validation": "RootClearanceValidation.json"
+  "root_clearance_validation": "RootClearanceValidation.json",
+  "skirt_transparency_validation": "SkirtTransparencyValidation.json"
 }
