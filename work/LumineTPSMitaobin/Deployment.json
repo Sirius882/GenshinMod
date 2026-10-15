@@ -1,14 +1,15 @@
 {
   "date": "2026-10-15",
-  "version": "0.7.1",
+  "version": "0.7.2",
   "source": "F:\\GenshinMod\\work\\LumineTPSMitaobin\\Mod",
   "destination": "E:\\GIMI\\Mods\\LumineTPSMitaobin",
-  "status": "deployed_braid_lift_same_direction_pending_game_observation",
+  "status": "deployed_right_braid_root_lift_pending_game_observation",
   "game_draw_verified": false,
   "game_motion_tested": false,
   "native_mod_disabled": "E:\\GIMI\\Mods\\DISABLED_LumineTPS",
-  "authoring_project": "LumineTPSMitaobin_BraidLift.blend",
-  "authoring_sha256": "92d116cd2fc3c0dec38f8ce935701f5ecfb7c1c1fd99e6ba7b6cd1a1ee0f7083",
+  "authoring_project": "LumineTPSMitaobin_RightBraidLift.blend",
+  "authoring_sha256": "3492629a82695a89c1137c32908d642c202d3e262107295caff46c2c29eded93",
+  "shader_line_endings_synchronized_without_logic_change": true,
   "files": [
     {
       "path": "BraidBlend.buf",
@@ -78,7 +79,7 @@
     {
       "path": "LumineTPSBodyPosition.buf",
       "bytes": 2920120,
-      "sha256": "f7710c0c3c67c880cbbb8cb6efdce58f4ee14611d00cfbf8c255ddd45d3b6f01"
+      "sha256": "1f93dc8897a485e4002f14f1d74d18175519487fed00adb195e479d621e1959a"
     },
     {
       "path": "LumineTPSBodyTexcoord.buf",
@@ -117,8 +118,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 6277,
-      "sha256": "4a47503b6d8849707cc22e11ce08e0564acf215d0c4993d00e4d61bf7637bbb9"
+      "bytes": 7177,
+      "sha256": "0154706e5f31d1020126dbc8a66c8a2942328985ae82921b0a9104ec453cd2cf"
     },
     {
       "path": "RenderFix.json",
@@ -127,13 +128,18 @@
     },
     {
       "path": "RibbonBraidValidation.json",
-      "bytes": 3631,
-      "sha256": "ab60f46909719711153bccf7327a614abca218d24ad7122e78a597e3e0a0242b"
+      "bytes": 3687,
+      "sha256": "4e7c10aca73ed3e94257165530cabe0384ff7195f9eab14863d5861cf88c9457"
     },
     {
       "path": "RibbonSkinning.hlsl",
-      "bytes": 2370,
-      "sha256": "5aaec6290141afa428ebcf28782eebdc00f5dc9bc84f6ae27adfafd27aaec8d6"
+      "bytes": 2429,
+      "sha256": "2902fc5fb1bcdad0fa21a0c4df17743e91fb92528f5b0d6bef74939cb12afd45"
+    },
+    {
+      "path": "RightBraidLiftValidation.json",
+      "bytes": 2001,
+      "sha256": "7838450b0f056536e6ff65e078f236adc2ff750e016ab77e8c6d2265e491b087"
     },
     {
       "path": "SkirtNaturalValidation.json",
@@ -232,8 +238,8 @@
     },
     {
       "path": "Validation.json",
-      "bytes": 14224,
-      "sha256": "faf8a5f2b51f765b4e2bb9a97673e8296182389af91860e98e7a2833b312d24a"
+      "bytes": 14396,
+      "sha256": "3a39997d1f496239c57ec003facf773329a407a4d8076c477c69610761fe65e0"
     }
   ]
 }

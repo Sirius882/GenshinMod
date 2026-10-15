@@ -1,5 +1,5 @@
 {
-  "status": "raised_braid_same_direction_candidate",
+  "status": "right_root_lift_candidate",
   "date": "2026-10-15",
   "braid_vertices": 12036,
   "root_vertices": 2210,
@@ -348,8 +348,8 @@
     ],
     "right": [
       0.1346045434474945,
-      0.9029343883036233,
-      -0.31751861178495844
+      1.078301676919762,
+      -0.4832512321857103
     ]
   },
   "uniform_scale": 0.6799287986650262,
@@ -476,7 +476,8 @@
   "geometry_uv_preserved": false,
   "other_mesh_weights_preserved": true,
   "collision_system_added": false,
-  "version": "0.7.1",
+  "version": "0.7.2",
   "right_braid_motion": "same direction, same rotation and root-relative displacement as left; no reflection",
-  "geometry_note": "Only rear braids and their selected hair accessories raised; UV, topology and weights unchanged."
+  "geometry_note": "v0.7.1 smooth braid shape retained; only right lower braid and tip ribbon rotated another30 degrees about its root. Motion transforms and vertex weights unchanged.",
+  "right_rest_root_rotation_degrees": 30
 }
