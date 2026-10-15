@@ -1,0 +1,151 @@
+{
+  "candidate": "v0.14",
+  "date": "2026-10-15",
+  "status": "offline_checks_passed_pending_game_observation",
+  "changed_runtime_hair_records": 10690,
+  "changed_fallback_hair_records": 10689,
+  "changed_fur_position_normal_tangent_records": 2808,
+  "fur": {
+    "DeniaRed_Body_24": {
+      "changed_vertices": 2344,
+      "sleeve_vertices_unchanged": 4056,
+      "torso_vertices": 3212,
+      "front_or_inside_preserved": 868,
+      "maximum_inward_shift_m": 0.03611579164862633
+    },
+    "DeniaRed_Body_23": {
+      "changed_vertices": 441,
+      "sleeve_vertices_unchanged": 830,
+      "torso_vertices": 585,
+      "front_or_inside_preserved": 144,
+      "maximum_inward_shift_m": 0.024510055780410767
+    }
+  },
+  "backing_fit_rmse_m": 0.007326539793896997,
+  "other_mesh_fingerprints_preserved": 25,
+  "sleeve_geometry_and_runtime_records_preserved": true,
+  "UV_IB_DDS_face_cloth_accessory_bindings_preserved": true,
+  "game_motion_tested": false,
+  "actual_game_shader_branch_verified": false,
+  "new_collision_solver": false,
+  "math_checks": [
+    {
+      "pose": "rest",
+      "body_cancellation_error": 1.1920928955078125e-07,
+      "both_chain_roots_equal_head": true
+    },
+    {
+      "pose": "forward",
+      "body_cancellation_error": 2.384185791015625e-07,
+      "both_chain_roots_equal_head": true
+    },
+    {
+      "pose": "backward",
+      "body_cancellation_error": 1.7881393432617188e-07,
+      "both_chain_roots_equal_head": true
+    },
+    {
+      "pose": "side",
+      "body_cancellation_error": 1.7881393432617188e-07,
+      "both_chain_roots_equal_head": true
+    },
+    {
+      "pose": "opposed",
+      "body_cancellation_error": 1.1920928955078125e-07,
+      "both_chain_roots_equal_head": true
+    }
+  ],
+  "hair_deformation_checks": [
+    {
+      "pose": "rest",
+      "max_edge_ratio": 1.0002128473299694,
+      "p99_edge_ratio": 1.000015329089774
+    },
+    {
+      "pose": "forward",
+      "max_edge_ratio": 1.476896966403047,
+      "p99_edge_ratio": 1.1282230818015664
+    },
+    {
+      "pose": "backward",
+      "max_edge_ratio": 1.1958255476601898,
+      "p99_edge_ratio": 1.0729267247286642
+    },
+    {
+      "pose": "side",
+      "max_edge_ratio": 1.6385896829259925,
+      "p99_edge_ratio": 1.134348202435955
+    },
+    {
+      "pose": "opposed",
+      "max_edge_ratio": 1.3266774406033985,
+      "p99_edge_ratio": 1.0894590190136404
+    }
+  ],
+  "neck_root_motion_regression": {
+    "test": "35/-20/25 degree shared native ribbon rotation, head fixed",
+    "v0_13_neck_max_edge_strain": 0.7409400709234345,
+    "v0_14_neck_max_edge_strain": 0.00021407742292156584,
+    "v0_14_max_vertex_displacement_m": 3.7726726833498965e-07
+  },
+  "fur_depth_half_max_error_m": 1.862645149230957e-09,
+  "saved_blend_reopen": {
+    "meshes_verified": 29,
+    "sha256": "26dc7f75a5d82b775f7252e9cac915fdda621cbb94170d8f1d4db62e73adb124"
+  },
+  "limits": "Synthetic matrices and estimated rest anchors; actual game branch, running and hair/fur collisions remain for user observation. No collision solver added.",
+  "back_brooch": {
+    "source_vertices": 156,
+    "export_records": 168,
+    "rigid_translation_m": [
+      0.0,
+      0.0,
+      0.02292712964117527
+    ]
+  },
+  "shader_compilation_and_execution": {
+    "D3DCompile": "PASS",
+    "profile": "cs_5_0",
+    "compiler_diagnostics": "",
+    "execution": "D3D11 WARP software device, not the game GPU draw",
+    "cases": [
+      {
+        "case": "rest",
+        "max_absolute_error": 2.384185791015625e-07,
+        "shader_result_finite": true
+      },
+      {
+        "case": "forward",
+        "max_absolute_error": 1.7881393432617188e-07,
+        "shader_result_finite": true
+      },
+      {
+        "case": "backward",
+        "max_absolute_error": 1.1920928955078125e-07,
+        "shader_result_finite": true
+      },
+      {
+        "case": "side",
+        "max_absolute_error": 1.1920928955078125e-07,
+        "shader_result_finite": true
+      },
+      {
+        "case": "opposed",
+        "max_absolute_error": 2.384185791015625e-07,
+        "shader_result_finite": true
+      },
+      {
+        "case": "singular_ribbon_roots",
+        "max_absolute_error": 0.0,
+        "shader_result_finite": true
+      },
+      {
+        "case": "short_palette",
+        "max_absolute_error": 0.0,
+        "shader_result_finite": true
+      }
+    ],
+    "bytecode_bytes": 5948
+  },
+  "package_geometry_changed_records": 2976
+}

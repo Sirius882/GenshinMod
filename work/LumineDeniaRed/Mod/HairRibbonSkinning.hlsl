@@ -39,18 +39,23 @@ void main(uint3 thread : SV_DispatchThreadID)
     else if (bone < 126 && rows >= 15)
     {
         float4x4 head = loadBone(4);
-        float4x4 attachment = loadBone(2);
-        float determinant = dot(attachment[0].xyz, cross(attachment[1].xyz, attachment[2].xyz));
         result = head;
-        if (rows >= 183 && isfinite(determinant) && abs(determinant) > 0.00000001)
+        if (rows >= 183)
         {
             uint side = (bone - 114) / 6;
-            uint source = 48 + side * 7 + (bone - 114) % 6;
-            float4x4 relative = mul(inverseAffine(attachment, determinant), loadBone(source));
-            float4x4 local = mul(mul(loadTransform(side * 8), relative), loadTransform(side * 8 + 4));
-            float4x4 candidate = mul(head, local);
-            if (all(isfinite(candidate[0])) && all(isfinite(candidate[1])) && all(isfinite(candidate[2])))
-                result = candidate;
+            uint joint = (bone - 114) % 6;
+            uint root = 48 + side * 7;
+            float4x4 attachment = loadBone(root);
+            float determinant = dot(attachment[0].xyz, cross(attachment[1].xyz, attachment[2].xyz));
+            // Root motion equals the head exactly; only the downstream ribbon bending is retained.
+            if (joint > 0 && isfinite(determinant) && abs(determinant) > 0.00000001)
+            {
+                float4x4 relative = mul(inverseAffine(attachment, determinant), loadBone(root + joint));
+                float4x4 local = mul(mul(loadTransform(side * 8), relative), loadTransform(side * 8 + 4));
+                float4x4 candidate = mul(head, local);
+                if (all(isfinite(candidate[0])) && all(isfinite(candidate[1])) && all(isfinite(candidate[2])))
+                    result = candidate;
+            }
         }
     }
     HairBones[bone * 3] = result[0];
