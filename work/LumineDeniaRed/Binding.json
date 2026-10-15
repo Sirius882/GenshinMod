@@ -8,109 +8,109 @@
     },
     {
       "source_bone": "左足D",
-      "target_group": 109,
-      "method": "anatomical",
-      "dominant_material": "肌肤"
-    },
-    {
-      "source_bone": "左ひざD",
-      "target_group": 110,
-      "method": "anatomical",
-      "dominant_material": "肌肤"
-    },
-    {
-      "source_bone": "左足首D",
-      "target_group": 111,
-      "method": "anatomical",
-      "dominant_material": "鞋子"
-    },
-    {
-      "source_bone": "左足先EX",
-      "target_group": 112,
-      "method": "anatomical",
-      "dominant_material": "鞋子"
-    },
-    {
-      "source_bone": "Bone_Piao080_L",
-      "target_group": 110,
-      "method": "anatomical_ancestor",
-      "dominant_material": "鞋子"
-    },
-    {
-      "source_bone": "Bone_Piao082_L",
-      "target_group": 110,
-      "method": "anatomical_ancestor",
-      "dominant_material": "鞋子"
-    },
-    {
-      "source_bone": "Bone_Piao083_L",
-      "target_group": 110,
-      "method": "anatomical_ancestor",
-      "dominant_material": "鞋子"
-    },
-    {
-      "source_bone": "Bone_Piao088_L",
-      "target_group": 110,
-      "method": "anatomical_ancestor",
-      "dominant_material": "鞋子"
-    },
-    {
-      "source_bone": "Bone_Piao089_L",
-      "target_group": 110,
-      "method": "anatomical_ancestor",
-      "dominant_material": "鞋子"
-    },
-    {
-      "source_bone": "右足D",
       "target_group": 105,
       "method": "anatomical",
       "dominant_material": "肌肤"
     },
     {
-      "source_bone": "右ひざD",
+      "source_bone": "左ひざD",
       "target_group": 106,
       "method": "anatomical",
       "dominant_material": "肌肤"
     },
     {
-      "source_bone": "右足首D",
+      "source_bone": "左足首D",
       "target_group": 107,
       "method": "anatomical",
       "dominant_material": "鞋子"
     },
     {
-      "source_bone": "右足先EX",
+      "source_bone": "左足先EX",
       "target_group": 108,
       "method": "anatomical",
       "dominant_material": "鞋子"
     },
     {
-      "source_bone": "Bone_Piao080_R",
+      "source_bone": "Bone_Piao080_L",
       "target_group": 106,
+      "method": "anatomical_ancestor",
+      "dominant_material": "鞋子"
+    },
+    {
+      "source_bone": "Bone_Piao082_L",
+      "target_group": 106,
+      "method": "anatomical_ancestor",
+      "dominant_material": "鞋子"
+    },
+    {
+      "source_bone": "Bone_Piao083_L",
+      "target_group": 106,
+      "method": "anatomical_ancestor",
+      "dominant_material": "鞋子"
+    },
+    {
+      "source_bone": "Bone_Piao088_L",
+      "target_group": 106,
+      "method": "anatomical_ancestor",
+      "dominant_material": "鞋子"
+    },
+    {
+      "source_bone": "Bone_Piao089_L",
+      "target_group": 106,
+      "method": "anatomical_ancestor",
+      "dominant_material": "鞋子"
+    },
+    {
+      "source_bone": "右足D",
+      "target_group": 109,
+      "method": "anatomical",
+      "dominant_material": "肌肤"
+    },
+    {
+      "source_bone": "右ひざD",
+      "target_group": 110,
+      "method": "anatomical",
+      "dominant_material": "肌肤"
+    },
+    {
+      "source_bone": "右足首D",
+      "target_group": 111,
+      "method": "anatomical",
+      "dominant_material": "鞋子"
+    },
+    {
+      "source_bone": "右足先EX",
+      "target_group": 112,
+      "method": "anatomical",
+      "dominant_material": "鞋子"
+    },
+    {
+      "source_bone": "Bone_Piao080_R",
+      "target_group": 110,
       "method": "anatomical_ancestor",
       "dominant_material": "鞋子"
     },
     {
       "source_bone": "Bone_Piao082_R",
-      "target_group": 106,
+      "target_group": 110,
       "method": "anatomical_ancestor",
       "dominant_material": "鞋子"
     },
     {
       "source_bone": "Bone_Piao083_R",
-      "target_group": 106,
+      "target_group": 110,
       "method": "anatomical_ancestor",
       "dominant_material": "鞋子"
     },
     {
       "source_bone": "Bone_Piao088_R",
-      "target_group": 106,
+      "target_group": 110,
       "method": "anatomical_ancestor",
       "dominant_material": "鞋子"
     },
     {
       "source_bone": "Bone_Piao089_R",
-      "target_group": 106,
+      "target_group": 110,
       "method": "anatomical_ancestor",
       "dominant_material": "鞋子"
     },
@@ -458,7 +458,7 @@
     },
     {
       "source_bone": "小辫子1",
-      "target_group": 22,
+      "target_group": 14,
       "method": "native_hair_chain",
       "dominant_material": "后发"
     },
@@ -494,13 +494,13 @@
     },
     {
       "source_bone": "左后发A1",
-      "target_group": 22,
+      "target_group": 14,
       "method": "native_hair_chain",
       "dominant_material": "后发"
     },
     {
       "source_bone": "左后发A3",
-      "target_group": 22,
+      "target_group": 14,
       "method": "native_hair_chain",
       "dominant_material": "后发"
     },
@@ -512,55 +512,55 @@
     },
     {
       "source_bone": "左后发A7",
-      "target_group": 18,
+      "target_group": 7,
       "method": "native_hair_chain",
       "dominant_material": "后发"
     },
     {
       "source_bone": "左后发A9",
-      "target_group": 18,
+      "target_group": 7,
       "method": "native_hair_chain",
       "dominant_material": "后发"
     },
     {
       "source_bone": "左后发A11",
-      "target_group": 20,
+      "target_group": 9,
       "method": "native_hair_chain",
       "dominant_material": "后发"
     },
     {
       "source_bone": "右后发A1",
-      "target_group": 14,
+      "target_group": 22,
       "method": "native_hair_chain",
       "dominant_material": "后发"
     },
     {
       "source_bone": "右后发A3",
-      "target_group": 14,
+      "target_group": 22,
       "method": "native_hair_chain",
       "dominant_material": "后发"
     },
     {
       "source_bone": "右后发A5",
-      "target_group": 7,
+      "target_group": 18,
       "method": "native_hair_chain",
       "dominant_material": "后发+"
     },
     {
       "source_bone": "右后发A7",
-      "target_group": 7,
+      "target_group": 18,
       "method": "native_hair_chain",
       "dominant_material": "后发"
     },
     {
       "source_bone": "右后发A9",
-      "target_group": 8,
+      "target_group": 19,
       "method": "native_hair_chain",
       "dominant_material": "后发"
     },
     {
       "source_bone": "右后发A11",
-      "target_group": 9,
+      "target_group": 20,
       "method": "native_hair_chain",
       "dominant_material": "后发"
     },
@@ -578,25 +578,25 @@
     },
     {
       "source_bone": "左后发B5",
-      "target_group": 22,
+      "target_group": 14,
       "method": "native_hair_chain",
       "dominant_material": "后发"
     },
     {
       "source_bone": "左后发B7",
-      "target_group": 23,
+      "target_group": 15,
       "method": "native_hair_chain",
       "dominant_material": "后发"
     },
     {
       "source_bone": "左后发B9",
-      "target_group": 23,
+      "target_group": 15,
       "method": "native_hair_chain",
       "dominant_material": "后发"
     },
     {
       "source_bone": "左后发B11",
-      "target_group": 23,
+      "target_group": 15,
       "method": "native_hair_chain",
       "dominant_material": "后发"
     },
@@ -614,25 +614,25 @@
     },
     {
       "source_bone": "右后发B5",
-      "target_group": 14,
+      "target_group": 22,
       "method": "native_hair_chain",
       "dominant_material": "后发+"
     },
     {
       "source_bone": "右后发B7",
-      "target_group": 14,
+      "target_group": 22,
       "method": "native_hair_chain",
       "dominant_material": "后发"
     },
     {
       "source_bone": "右后发B9",
-      "target_group": 15,
+      "target_group": 23,
       "method": "native_hair_chain",
       "dominant_material": "后发"
     },
     {
       "source_bone": "右后发B11",
-      "target_group": 15,
+      "target_group": 23,
       "method": "native_hair_chain",
       "dominant_material": "后发"
     },
@@ -680,529 +680,529 @@
     },
     {
       "source_bone": "左肩",
-      "target_group": 54,
-      "method": "anatomical",
-      "dominant_material": "red形态"
-    },
-    {
-      "source_bone": "左腕",
-      "target_group": 78,
-      "method": "anatomical",
-      "dominant_material": "fur"
-    },
-    {
-      "source_bone": "左腕捩",
-      "target_group": 79,
-      "method": "anatomical",
-      "dominant_material": "red形态"
-    },
-    {
-      "source_bone": "左ひじ",
-      "target_group": 61,
-      "method": "anatomical",
-      "dominant_material": "red形态"
-    },
-    {
-      "source_bone": "左手捩",
-      "target_group": 61,
-      "method": "anatomical",
-      "dominant_material": "手套"
-    },
-    {
-      "source_bone": "左手首",
-      "target_group": 62,
-      "method": "anatomical",
-      "dominant_material": "手套"
-    },
-    {
-      "source_bone": "左親指０",
-      "target_group": 63,
-      "method": "anatomical",
-      "dominant_material": "手套"
-    },
-    {
-      "source_bone": "左親指１",
-      "target_group": 64,
-      "method": "anatomical",
-      "dominant_material": "手套"
-    },
-    {
-      "source_bone": "左親指２",
-      "target_group": 65,
-      "method": "anatomical",
-      "dominant_material": "手套"
-    },
-    {
-      "source_bone": "左人指１",
-      "target_group": 66,
-      "method": "anatomical",
-      "dominant_material": "手套"
-    },
-    {
-      "source_bone": "左人指２",
-      "target_group": 67,
-      "method": "anatomical",
-      "dominant_material": "手套"
-    },
-    {
-      "source_bone": "左人指３",
-      "target_group": 68,
-      "method": "anatomical",
-      "dominant_material": "手套"
-    },
-    {
-      "source_bone": "左中指１",
-      "target_group": 69,
-      "method": "anatomical",
-      "dominant_material": "手套"
-    },
-    {
-      "source_bone": "左中指２",
-      "target_group": 70,
-      "method": "anatomical",
-      "dominant_material": "手套"
-    },
-    {
-      "source_bone": "左中指３",
-      "target_group": 71,
-      "method": "anatomical",
-      "dominant_material": "手套"
-    },
-    {
-      "source_bone": "左薬指１",
-      "target_group": 72,
-      "method": "anatomical",
-      "dominant_material": "手套"
-    },
-    {
-      "source_bone": "左薬指２",
-      "target_group": 73,
-      "method": "anatomical",
-      "dominant_material": "手套"
-    },
-    {
-      "source_bone": "左薬指３",
-      "target_group": 74,
-      "method": "anatomical",
-      "dominant_material": "手套"
-    },
-    {
-      "source_bone": "左小指１",
-      "target_group": 75,
-      "method": "anatomical",
-      "dominant_material": "手套"
-    },
-    {
-      "source_bone": "左小指２",
-      "target_group": 76,
-      "method": "anatomical",
-      "dominant_material": "手套"
-    },
-    {
-      "source_bone": "左小指３",
-      "target_group": 77,
-      "method": "anatomical",
-      "dominant_material": "手套"
-    },
-    {
-      "source_bone": "左手捩1",
-      "target_group": 61,
-      "method": "anatomical",
-      "dominant_material": "肌肤"
-    },
-    {
-      "source_bone": "左手捩2",
-      "target_group": 61,
-      "method": "anatomical",
-      "dominant_material": "肌肤"
-    },
-    {
-      "source_bone": "左手捩3",
-      "target_group": 61,
-      "method": "anatomical",
-      "dominant_material": "肌肤"
-    },
-    {
-      "source_bone": "左袖子A1",
-      "target_group": 61,
-      "method": "anatomical_ancestor",
-      "dominant_material": "red形态"
-    },
-    {
-      "source_bone": "左袖子A3",
-      "target_group": 61,
-      "method": "anatomical_ancestor",
-      "dominant_material": "red形态"
-    },
-    {
-      "source_bone": "左袖子B1",
-      "target_group": 61,
-      "method": "anatomical_ancestor",
-      "dominant_material": "red形态"
-    },
-    {
-      "source_bone": "左袖子B3",
-      "target_group": 61,
-      "method": "anatomical_ancestor",
-      "dominant_material": "red形态"
-    },
-    {
-      "source_bone": "左袖子C1",
-      "target_group": 61,
-      "method": "anatomical_ancestor",
-      "dominant_material": "red形态"
-    },
-    {
-      "source_bone": "左袖子C3",
-      "target_group": 61,
-      "method": "anatomical_ancestor",
-      "dominant_material": "red形态"
-    },
-    {
-      "source_bone": "左袖子D1",
-      "target_group": 61,
-      "method": "anatomical_ancestor",
-      "dominant_material": "red形态"
-    },
-    {
-      "source_bone": "左袖子D3",
-      "target_group": 61,
-      "method": "anatomical_ancestor",
-      "dominant_material": "red形态"
-    },
-    {
-      "source_bone": "左腕捩1",
-      "target_group": 78,
-      "method": "anatomical",
-      "dominant_material": "fur"
-    },
-    {
-      "source_bone": "左腕捩2",
-      "target_group": 79,
-      "method": "anatomical",
-      "dominant_material": "fur"
-    },
-    {
-      "source_bone": "左腕捩3",
-      "target_group": 79,
-      "method": "anatomical",
-      "dominant_material": "red形态"
-    },
-    {
-      "source_bone": "右肩",
       "target_group": 28,
       "method": "anatomical",
       "dominant_material": "red形态"
     },
     {
-      "source_bone": "右腕",
+      "source_bone": "左腕",
       "target_group": 46,
       "method": "anatomical",
       "dominant_material": "fur"
     },
     {
-      "source_bone": "右腕捩",
+      "source_bone": "左腕捩",
       "target_group": 47,
       "method": "anatomical",
       "dominant_material": "red形态"
     },
     {
-      "source_bone": "右ひじ",
+      "source_bone": "左ひじ",
       "target_group": 29,
       "method": "anatomical",
       "dominant_material": "red形态"
     },
     {
-      "source_bone": "右手捩",
+      "source_bone": "左手捩",
       "target_group": 29,
       "method": "anatomical",
       "dominant_material": "手套"
     },
     {
-      "source_bone": "右手首",
+      "source_bone": "左手首",
       "target_group": 30,
       "method": "anatomical",
       "dominant_material": "手套"
     },
     {
-      "source_bone": "右親指０",
+      "source_bone": "左親指０",
       "target_group": 31,
       "method": "anatomical",
       "dominant_material": "手套"
     },
     {
-      "source_bone": "右親指１",
+      "source_bone": "左親指１",
       "target_group": 32,
       "method": "anatomical",
       "dominant_material": "手套"
     },
     {
-      "source_bone": "右親指２",
+      "source_bone": "左親指２",
       "target_group": 33,
       "method": "anatomical",
       "dominant_material": "手套"
     },
     {
-      "source_bone": "右人指１",
+      "source_bone": "左人指１",
       "target_group": 34,
       "method": "anatomical",
       "dominant_material": "手套"
     },
     {
-      "source_bone": "右人指２",
+      "source_bone": "左人指２",
       "target_group": 35,
       "method": "anatomical",
       "dominant_material": "手套"
     },
     {
-      "source_bone": "右人指３",
+      "source_bone": "左人指３",
       "target_group": 36,
       "method": "anatomical",
       "dominant_material": "手套"
     },
     {
-      "source_bone": "右中指１",
+      "source_bone": "左中指１",
       "target_group": 37,
       "method": "anatomical",
       "dominant_material": "手套"
     },
     {
-      "source_bone": "右中指２",
+      "source_bone": "左中指２",
       "target_group": 38,
       "method": "anatomical",
       "dominant_material": "手套"
     },
     {
-      "source_bone": "右中指３",
+      "source_bone": "左中指３",
       "target_group": 39,
       "method": "anatomical",
       "dominant_material": "手套"
     },
     {
-      "source_bone": "右薬指１",
+      "source_bone": "左薬指１",
       "target_group": 40,
       "method": "anatomical",
       "dominant_material": "手套"
     },
     {
-      "source_bone": "右薬指２",
+      "source_bone": "左薬指２",
       "target_group": 41,
       "method": "anatomical",
       "dominant_material": "手套"
     },
     {
-      "source_bone": "右薬指３",
+      "source_bone": "左薬指３",
       "target_group": 42,
       "method": "anatomical",
       "dominant_material": "手套"
     },
     {
-      "source_bone": "右小指１",
+      "source_bone": "左小指１",
       "target_group": 43,
       "method": "anatomical",
       "dominant_material": "手套"
     },
     {
-      "source_bone": "右小指２",
+      "source_bone": "左小指２",
       "target_group": 44,
       "method": "anatomical",
       "dominant_material": "手套"
     },
     {
-      "source_bone": "右小指３",
+      "source_bone": "左小指３",
       "target_group": 45,
       "method": "anatomical",
       "dominant_material": "手套"
     },
     {
-      "source_bone": "右手捩1",
+      "source_bone": "左手捩1",
       "target_group": 29,
       "method": "anatomical",
       "dominant_material": "肌肤"
     },
     {
-      "source_bone": "右手捩2",
+      "source_bone": "左手捩2",
       "target_group": 29,
       "method": "anatomical",
       "dominant_material": "肌肤"
     },
     {
-      "source_bone": "右手捩3",
+      "source_bone": "左手捩3",
       "target_group": 29,
       "method": "anatomical",
       "dominant_material": "肌肤"
     },
     {
-      "source_bone": "右袖子A1",
+      "source_bone": "左袖子A1",
       "target_group": 29,
       "method": "anatomical_ancestor",
       "dominant_material": "red形态"
     },
     {
-      "source_bone": "右袖子A3",
+      "source_bone": "左袖子A3",
       "target_group": 29,
       "method": "anatomical_ancestor",
       "dominant_material": "red形态"
     },
     {
-      "source_bone": "右袖子B1",
+      "source_bone": "左袖子B1",
       "target_group": 29,
       "method": "anatomical_ancestor",
       "dominant_material": "red形态"
     },
     {
-      "source_bone": "右袖子B3",
+      "source_bone": "左袖子B3",
       "target_group": 29,
       "method": "anatomical_ancestor",
       "dominant_material": "red形态"
     },
     {
-      "source_bone": "右袖子C1",
+      "source_bone": "左袖子C1",
       "target_group": 29,
       "method": "anatomical_ancestor",
       "dominant_material": "red形态"
     },
     {
-      "source_bone": "右袖子C3",
+      "source_bone": "左袖子C3",
       "target_group": 29,
       "method": "anatomical_ancestor",
       "dominant_material": "red形态"
     },
     {
-      "source_bone": "右袖子D1",
+      "source_bone": "左袖子D1",
       "target_group": 29,
       "method": "anatomical_ancestor",
       "dominant_material": "red形态"
     },
     {
-      "source_bone": "右袖子D3",
+      "source_bone": "左袖子D3",
       "target_group": 29,
       "method": "anatomical_ancestor",
       "dominant_material": "red形态"
     },
     {
-      "source_bone": "右腕捩1",
+      "source_bone": "左腕捩1",
       "target_group": 46,
       "method": "anatomical",
       "dominant_material": "fur"
     },
     {
-      "source_bone": "右腕捩2",
+      "source_bone": "左腕捩2",
       "target_group": 47,
       "method": "anatomical",
       "dominant_material": "fur"
     },
     {
-      "source_bone": "右腕捩3",
+      "source_bone": "左腕捩3",
       "target_group": 47,
       "method": "anatomical",
       "dominant_material": "red形态"
     },
     {
+      "source_bone": "右肩",
+      "target_group": 54,
+      "method": "anatomical",
+      "dominant_material": "red形态"
+    },
+    {
+      "source_bone": "右腕",
+      "target_group": 78,
+      "method": "anatomical",
+      "dominant_material": "fur"
+    },
+    {
+      "source_bone": "右腕捩",
+      "target_group": 79,
+      "method": "anatomical",
+      "dominant_material": "red形态"
+    },
+    {
+      "source_bone": "右ひじ",
+      "target_group": 61,
+      "method": "anatomical",
+      "dominant_material": "red形态"
+    },
+    {
+      "source_bone": "右手捩",
+      "target_group": 61,
+      "method": "anatomical",
+      "dominant_material": "手套"
+    },
+    {
+      "source_bone": "右手首",
+      "target_group": 62,
+      "method": "anatomical",
+      "dominant_material": "手套"
+    },
+    {
+      "source_bone": "右親指０",
+      "target_group": 63,
+      "method": "anatomical",
+      "dominant_material": "手套"
+    },
+    {
+      "source_bone": "右親指１",
+      "target_group": 64,
+      "method": "anatomical",
+      "dominant_material": "手套"
+    },
+    {
+      "source_bone": "右親指２",
+      "target_group": 65,
+      "method": "anatomical",
+      "dominant_material": "手套"
+    },
+    {
+      "source_bone": "右人指１",
+      "target_group": 66,
+      "method": "anatomical",
+      "dominant_material": "手套"
+    },
+    {
+      "source_bone": "右人指２",
+      "target_group": 67,
+      "method": "anatomical",
+      "dominant_material": "手套"
+    },
+    {
+      "source_bone": "右人指３",
+      "target_group": 68,
+      "method": "anatomical",
+      "dominant_material": "手套"
+    },
+    {
+      "source_bone": "右中指１",
+      "target_group": 69,
+      "method": "anatomical",
+      "dominant_material": "手套"
+    },
+    {
+      "source_bone": "右中指２",
+      "target_group": 70,
+      "method": "anatomical",
+      "dominant_material": "手套"
+    },
+    {
+      "source_bone": "右中指３",
+      "target_group": 71,
+      "method": "anatomical",
+      "dominant_material": "手套"
+    },
+    {
+      "source_bone": "右薬指１",
+      "target_group": 72,
+      "method": "anatomical",
+      "dominant_material": "手套"
+    },
+    {
+      "source_bone": "右薬指２",
+      "target_group": 73,
+      "method": "anatomical",
+      "dominant_material": "手套"
+    },
+    {
+      "source_bone": "右薬指３",
+      "target_group": 74,
+      "method": "anatomical",
+      "dominant_material": "手套"
+    },
+    {
+      "source_bone": "右小指１",
+      "target_group": 75,
+      "method": "anatomical",
+      "dominant_material": "手套"
+    },
+    {
+      "source_bone": "右小指２",
+      "target_group": 76,
+      "method": "anatomical",
+      "dominant_material": "手套"
+    },
+    {
+      "source_bone": "右小指３",
+      "target_group": 77,
+      "method": "anatomical",
+      "dominant_material": "手套"
+    },
+    {
+      "source_bone": "右手捩1",
+      "target_group": 61,
+      "method": "anatomical",
+      "dominant_material": "肌肤"
+    },
+    {
+      "source_bone": "右手捩2",
+      "target_group": 61,
+      "method": "anatomical",
+      "dominant_material": "肌肤"
+    },
+    {
+      "source_bone": "右手捩3",
+      "target_group": 61,
+      "method": "anatomical",
+      "dominant_material": "肌肤"
+    },
+    {
+      "source_bone": "右袖子A1",
+      "target_group": 61,
+      "method": "anatomical_ancestor",
+      "dominant_material": "red形态"
+    },
+    {
+      "source_bone": "右袖子A3",
+      "target_group": 61,
+      "method": "anatomical_ancestor",
+      "dominant_material": "red形态"
+    },
+    {
+      "source_bone": "右袖子B1",
+      "target_group": 61,
+      "method": "anatomical_ancestor",
+      "dominant_material": "red形态"
+    },
+    {
+      "source_bone": "右袖子B3",
+      "target_group": 61,
+      "method": "anatomical_ancestor",
+      "dominant_material": "red形态"
+    },
+    {
+      "source_bone": "右袖子C1",
+      "target_group": 61,
+      "method": "anatomical_ancestor",
+      "dominant_material": "red形态"
+    },
+    {
+      "source_bone": "右袖子C3",
+      "target_group": 61,
+      "method": "anatomical_ancestor",
+      "dominant_material": "red形态"
+    },
+    {
+      "source_bone": "右袖子D1",
+      "target_group": 61,
+      "method": "anatomical_ancestor",
+      "dominant_material": "red形态"
+    },
+    {
+      "source_bone": "右袖子D3",
+      "target_group": 61,
+      "method": "anatomical_ancestor",
+      "dominant_material": "red形态"
+    },
+    {
+      "source_bone": "右腕捩1",
+      "target_group": 78,
+      "method": "anatomical",
+      "dominant_material": "fur"
+    },
+    {
+      "source_bone": "右腕捩2",
+      "target_group": 79,
+      "method": "anatomical",
+      "dominant_material": "fur"
+    },
+    {
+      "source_bone": "右腕捩3",
+      "target_group": 79,
+      "method": "anatomical",
+      "dominant_material": "red形态"
+    },
+    {
       "source_bone": "Bone_Piao220_M",
-      "target_group": 85,
+      "target_group": 92,
       "method": "native_skirt_chain",
       "dominant_material": "red形态"
     },
     {
       "source_bone": "Bone_Piao240_R",
-      "target_group": 85,
+      "target_group": 92,
       "method": "native_skirt_chain",
       "dominant_material": "red形态"
     },
     {
       "source_bone": "Bone_Piao241_R",
-      "target_group": 89,
+      "target_group": 96,
       "method": "native_skirt_chain",
       "dominant_material": "red形态"
     },
     {
       "source_bone": "Bone_Piao240_M",
-      "target_group": 89,
+      "target_group": 96,
       "method": "native_skirt_chain",
       "dominant_material": "red形态"
     },
     {
       "source_bone": "Bone_Piao241_M",
-      "target_group": 92,
+      "target_group": 85,
       "method": "native_skirt_chain",
       "dominant_material": "red形态"
     },
     {
       "source_bone": "Bone_Piao242_M",
-      "target_group": 92,
+      "target_group": 85,
       "method": "native_skirt_chain",
       "dominant_material": "red形态"
     },
     {
       "source_bone": "Bone_Piao240_L",
-      "target_group": 92,
+      "target_group": 85,
       "method": "native_skirt_chain",
       "dominant_material": "red形态"
     },
     {
       "source_bone": "Bone_Piao241_L",
-      "target_group": 92,
+      "target_group": 85,
       "method": "native_skirt_chain",
       "dominant_material": "red形态"
     },
     {
       "source_bone": "Bone_Piao220_L",
-      "target_group": 96,
+      "target_group": 89,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "Bone_Piao222_L",
-      "target_group": 96,
+      "target_group": 89,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "Bone_Piao223_L",
-      "target_group": 96,
+      "target_group": 89,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "Bone_Piao231_L",
-      "target_group": 96,
+      "target_group": 89,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "Bone_Piao232_L",
-      "target_group": 96,
+      "target_group": 89,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "Bone_Piao220_R",
-      "target_group": 89,
+      "target_group": 96,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "Bone_Piao222_R",
-      "target_group": 89,
+      "target_group": 96,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "Bone_Piao223_R",
-      "target_group": 89,
+      "target_group": 96,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "Bone_Piao228_R",
-      "target_group": 89,
+      "target_group": 96,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "Bone_Piao229_R",
-      "target_group": 89,
+      "target_group": 96,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
@@ -1214,7 +1214,7 @@
     },
     {
       "source_bone": "Bone_Piao210_L",
-      "target_group": 99,
+      "target_group": 82,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
@@ -1226,7 +1226,7 @@
     },
     {
       "source_bone": "Bone_Piao210_R",
-      "target_group": 89,
+      "target_group": 96,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
@@ -1340,67 +1340,67 @@
     },
     {
       "source_bone": "Bone_Piao180_R",
-      "target_group": 49,
+      "target_group": 56,
       "method": "native_back_ribbon_chain",
       "dominant_material": "娃娃"
     },
     {
       "source_bone": "Bone_Piao182_R",
-      "target_group": 49,
+      "target_group": 56,
       "method": "native_back_ribbon_chain",
       "dominant_material": "娃娃"
     },
     {
       "source_bone": "Bone_Piao183_R",
-      "target_group": 49,
+      "target_group": 56,
       "method": "native_back_ribbon_chain",
       "dominant_material": "娃娃"
     },
     {
       "source_bone": "Bone_Piao185_R",
-      "target_group": 49,
+      "target_group": 56,
       "method": "native_back_ribbon_chain",
       "dominant_material": "娃娃"
     },
     {
       "source_bone": "Bone_Piao186_R",
-      "target_group": 49,
+      "target_group": 56,
       "method": "native_back_ribbon_chain",
       "dominant_material": "娃娃"
     },
     {
       "source_bone": "Bone_Piao190_R",
-      "target_group": 49,
+      "target_group": 56,
       "method": "native_back_ribbon_chain",
       "dominant_material": "娃娃"
     },
     {
       "source_bone": "Bone_Piao191_R",
-      "target_group": 49,
+      "target_group": 56,
       "method": "native_back_ribbon_chain",
       "dominant_material": "娃娃"
     },
     {
       "source_bone": "Bone_Piao195_R",
-      "target_group": 49,
+      "target_group": 56,
       "method": "native_back_ribbon_chain",
       "dominant_material": "娃娃"
     },
     {
       "source_bone": "Bone_Piao196_R",
-      "target_group": 49,
+      "target_group": 56,
       "method": "native_back_ribbon_chain",
       "dominant_material": "娃娃"
     },
     {
       "source_bone": "Bone_Piao198_R",
-      "target_group": 49,
+      "target_group": 56,
       "method": "native_back_ribbon_chain",
       "dominant_material": "娃娃"
     },
     {
       "source_bone": "Bone_Piao199_R",
-      "target_group": 48,
+      "target_group": 55,
       "method": "native_back_ribbon_chain",
       "dominant_material": "娃娃"
     },
@@ -1496,7 +1496,7 @@
     },
     {
       "source_bone": "スカート_0_1",
-      "target_group": 99,
+      "target_group": 82,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
@@ -1538,235 +1538,235 @@
     },
     {
       "source_bone": "スカート_7_1",
-      "target_group": 100,
+      "target_group": 83,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_8_1",
-      "target_group": 100,
+      "target_group": 83,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_9_1",
-      "target_group": 100,
+      "target_group": 83,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_10_1",
-      "target_group": 100,
+      "target_group": 83,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_0_2",
-      "target_group": 99,
+      "target_group": 82,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_1_2",
-      "target_group": 99,
+      "target_group": 82,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_2_2",
-      "target_group": 99,
+      "target_group": 82,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_3_2",
-      "target_group": 99,
+      "target_group": 82,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_4_2",
-      "target_group": 99,
+      "target_group": 82,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_5_2",
-      "target_group": 99,
+      "target_group": 82,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_6_2",
-      "target_group": 100,
+      "target_group": 83,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_7_2",
-      "target_group": 100,
+      "target_group": 83,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_8_2",
-      "target_group": 100,
+      "target_group": 83,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_9_2",
-      "target_group": 100,
+      "target_group": 83,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_10_2",
-      "target_group": 101,
+      "target_group": 84,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_0_3",
-      "target_group": 96,
+      "target_group": 89,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_1_3",
-      "target_group": 96,
+      "target_group": 89,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_2_3",
-      "target_group": 96,
+      "target_group": 89,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_3_3",
-      "target_group": 96,
+      "target_group": 89,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_4_3",
-      "target_group": 99,
+      "target_group": 82,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_5_3",
-      "target_group": 99,
+      "target_group": 82,
       "method": "native_skirt_chain",
       "dominant_material": "裙内"
     },
     {
       "source_bone": "スカート_6_3",
-      "target_group": 100,
+      "target_group": 83,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_7_3",
-      "target_group": 100,
+      "target_group": 83,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_8_3",
-      "target_group": 100,
+      "target_group": 83,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_9_3",
-      "target_group": 100,
+      "target_group": 83,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_10_3",
-      "target_group": 101,
+      "target_group": 84,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_0_4",
-      "target_group": 96,
+      "target_group": 89,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_1_4",
-      "target_group": 96,
+      "target_group": 89,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_2_4",
-      "target_group": 96,
+      "target_group": 89,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_3_4",
-      "target_group": 96,
+      "target_group": 89,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_4_4",
-      "target_group": 96,
+      "target_group": 89,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_5_4",
-      "target_group": 97,
+      "target_group": 90,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_6_4",
-      "target_group": 97,
+      "target_group": 90,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_7_4",
-      "target_group": 97,
+      "target_group": 90,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_8_4",
-      "target_group": 97,
+      "target_group": 90,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_9_4",
-      "target_group": 97,
+      "target_group": 90,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_10_4",
-      "target_group": 98,
+      "target_group": 91,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_0_5",
-      "target_group": 96,
+      "target_group": 89,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_1_5",
-      "target_group": 96,
+      "target_group": 89,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
@@ -1778,7 +1778,7 @@
     },
     {
       "source_bone": "スカート_3_5",
-      "target_group": 96,
+      "target_group": 89,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
@@ -1796,115 +1796,115 @@
     },
     {
       "source_bone": "左披风亲3",
-      "target_group": 58,
+      "target_group": 51,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "スカート_7_5",
-      "target_group": 97,
+      "target_group": 90,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_8_5",
-      "target_group": 98,
+      "target_group": 91,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_9_5",
-      "target_group": 98,
+      "target_group": 91,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_10_5",
-      "target_group": 98,
+      "target_group": 91,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "左披风_1_0",
-      "target_group": 58,
+      "target_group": 51,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "左披风_2_0",
-      "target_group": 58,
+      "target_group": 51,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "左披风_3_0",
-      "target_group": 58,
+      "target_group": 51,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "左披风_4_0",
-      "target_group": 59,
+      "target_group": 52,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "左披风_5_0",
-      "target_group": 59,
+      "target_group": 52,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "左披风_6_0",
-      "target_group": 59,
+      "target_group": 52,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风内"
     },
     {
       "source_bone": "左披风_7_0",
-      "target_group": 59,
+      "target_group": 52,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "左披风_8_0",
-      "target_group": 59,
+      "target_group": 52,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "左披风_9_0",
-      "target_group": 60,
+      "target_group": 53,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "左披风_10_0",
-      "target_group": 60,
+      "target_group": 53,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "左披风_11_0",
-      "target_group": 60,
+      "target_group": 53,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "左披风_12_0",
-      "target_group": 60,
+      "target_group": 53,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "スカート_0_6",
-      "target_group": 92,
+      "target_group": 85,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_1_6",
-      "target_group": 92,
+      "target_group": 85,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
@@ -1940,103 +1940,103 @@
     },
     {
       "source_bone": "スカート_7_6",
-      "target_group": 94,
+      "target_group": 87,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_8_6",
-      "target_group": 94,
+      "target_group": 87,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_9_6",
-      "target_group": 94,
+      "target_group": 87,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_10_6",
-      "target_group": 95,
+      "target_group": 88,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "左披风_1_1",
-      "target_group": 58,
+      "target_group": 51,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "左披风_2_1",
-      "target_group": 58,
+      "target_group": 51,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "左披风_3_1",
-      "target_group": 58,
+      "target_group": 51,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "左披风_4_1",
-      "target_group": 58,
+      "target_group": 51,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风内"
     },
     {
       "source_bone": "左披风_5_1",
-      "target_group": 59,
+      "target_group": 52,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "左披风_6_1",
-      "target_group": 59,
+      "target_group": 52,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "左披风_7_1",
-      "target_group": 59,
+      "target_group": 52,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "左披风_8_1",
-      "target_group": 59,
+      "target_group": 52,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "左披风_9_1",
-      "target_group": 60,
+      "target_group": 53,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "左披风_10_1",
-      "target_group": 60,
+      "target_group": 53,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "左披风_11_1",
-      "target_group": 60,
+      "target_group": 53,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "左披风_12_1",
-      "target_group": 60,
+      "target_group": 53,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "左披风_13_1",
-      "target_group": 60,
+      "target_group": 53,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
@@ -2054,31 +2054,31 @@
     },
     {
       "source_bone": "スカート_0_7",
-      "target_group": 92,
+      "target_group": 85,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_1_7",
-      "target_group": 92,
+      "target_group": 85,
       "method": "native_skirt_chain",
       "dominant_material": "red形态"
     },
     {
       "source_bone": "スカート_2_7",
-      "target_group": 92,
+      "target_group": 85,
       "method": "native_skirt_chain",
       "dominant_material": "red形态"
     },
     {
       "source_bone": "スカート_3_7",
-      "target_group": 92,
+      "target_group": 85,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_4_7",
-      "target_group": 93,
+      "target_group": 86,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
@@ -2096,103 +2096,103 @@
     },
     {
       "source_bone": "スカート_7_7",
-      "target_group": 94,
+      "target_group": 87,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_8_7",
-      "target_group": 94,
+      "target_group": 87,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_9_7",
-      "target_group": 95,
+      "target_group": 88,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_10_7",
-      "target_group": 95,
+      "target_group": 88,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "左披风_2_2",
-      "target_group": 58,
+      "target_group": 51,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "左披风_3_2",
-      "target_group": 58,
+      "target_group": 51,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "左披风_4_2",
-      "target_group": 58,
+      "target_group": 51,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "左披风_5_2",
-      "target_group": 59,
+      "target_group": 52,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "左披风_6_2",
-      "target_group": 59,
+      "target_group": 52,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "左披风_7_2",
-      "target_group": 59,
+      "target_group": 52,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "左披风_8_2",
-      "target_group": 60,
+      "target_group": 53,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "左披风_9_2",
-      "target_group": 60,
+      "target_group": 53,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "左披风_10_2",
-      "target_group": 60,
+      "target_group": 53,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "左披风_11_2",
-      "target_group": 60,
+      "target_group": 53,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "左披风_12_2",
-      "target_group": 60,
+      "target_group": 53,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "左披风_13_2",
-      "target_group": 60,
+      "target_group": 53,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "左披风_14_2",
-      "target_group": 60,
+      "target_group": 53,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
@@ -2210,31 +2210,31 @@
     },
     {
       "source_bone": "スカート_0_8",
-      "target_group": 85,
+      "target_group": 92,
       "method": "native_skirt_chain",
       "dominant_material": "red形态"
     },
     {
       "source_bone": "スカート_1_8",
-      "target_group": 85,
+      "target_group": 92,
       "method": "native_skirt_chain",
       "dominant_material": "red形态"
     },
     {
       "source_bone": "スカート_2_8",
-      "target_group": 85,
+      "target_group": 92,
       "method": "native_skirt_chain",
       "dominant_material": "red形态"
     },
     {
       "source_bone": "スカート_3_8",
-      "target_group": 85,
+      "target_group": 92,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_4_8",
-      "target_group": 93,
+      "target_group": 86,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
@@ -2252,181 +2252,181 @@
     },
     {
       "source_bone": "スカート_7_8",
-      "target_group": 87,
-      "method": "native_skirt_chain",
-      "dominant_material": "连衣裙通用"
-    },
-    {
-      "source_bone": "スカート_8_8",
       "target_group": 94,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
+      "source_bone": "スカート_8_8",
+      "target_group": 87,
+      "method": "native_skirt_chain",
+      "dominant_material": "连衣裙通用"
+    },
+    {
       "source_bone": "スカート_9_8",
-      "target_group": 95,
+      "target_group": 88,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_10_8",
-      "target_group": 95,
+      "target_group": 88,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "右后面缎带_0_1",
-      "target_group": 50,
+      "target_group": 57,
       "method": "native_back_ribbon_chain",
       "dominant_material": "red形态"
     },
     {
       "source_bone": "右后面缎带_1_1",
-      "target_group": 50,
+      "target_group": 57,
       "method": "native_back_ribbon_chain",
       "dominant_material": "red形态"
     },
     {
       "source_bone": "右后面缎带_2_1",
-      "target_group": 50,
+      "target_group": 57,
       "method": "native_back_ribbon_chain",
       "dominant_material": "red形态"
     },
     {
       "source_bone": "右后面缎带_3_1",
-      "target_group": 50,
+      "target_group": 57,
       "method": "native_back_ribbon_chain",
       "dominant_material": "red形态"
     },
     {
       "source_bone": "右后面缎带_4_1",
-      "target_group": 51,
+      "target_group": 58,
       "method": "native_back_ribbon_chain",
       "dominant_material": "red形态"
     },
     {
       "source_bone": "右后面缎带_5_1",
-      "target_group": 51,
+      "target_group": 58,
       "method": "native_back_ribbon_chain",
       "dominant_material": "red形态"
     },
     {
       "source_bone": "右后面缎带_6_1",
-      "target_group": 51,
+      "target_group": 58,
       "method": "native_back_ribbon_chain",
       "dominant_material": "red形态"
     },
     {
       "source_bone": "右后面缎带_7_1",
-      "target_group": 51,
+      "target_group": 58,
       "method": "native_back_ribbon_chain",
       "dominant_material": "red形态"
     },
     {
       "source_bone": "右后面缎带_8_1",
-      "target_group": 51,
+      "target_group": 58,
       "method": "native_back_ribbon_chain",
       "dominant_material": "red形态"
     },
     {
       "source_bone": "右后面缎带_9_1",
-      "target_group": 51,
+      "target_group": 58,
       "method": "native_back_ribbon_chain",
       "dominant_material": "red形态"
     },
     {
       "source_bone": "右后面缎带_10_1",
-      "target_group": 51,
+      "target_group": 58,
       "method": "native_back_ribbon_chain",
       "dominant_material": "red形态"
     },
     {
       "source_bone": "右后面缎带_11_1",
-      "target_group": 52,
+      "target_group": 59,
       "method": "native_back_ribbon_chain",
       "dominant_material": "red形态"
     },
     {
       "source_bone": "右后面缎带_12_1",
-      "target_group": 52,
+      "target_group": 59,
       "method": "native_back_ribbon_chain",
       "dominant_material": "red形态"
     },
     {
       "source_bone": "左后面缎带_0_1",
-      "target_group": 57,
+      "target_group": 50,
       "method": "native_back_ribbon_chain",
       "dominant_material": "red形态"
     },
     {
       "source_bone": "左后面缎带_1_1",
-      "target_group": 57,
+      "target_group": 50,
       "method": "native_back_ribbon_chain",
       "dominant_material": "red形态"
     },
     {
       "source_bone": "左后面缎带_2_1",
-      "target_group": 57,
+      "target_group": 50,
       "method": "native_back_ribbon_chain",
       "dominant_material": "red形态"
     },
     {
       "source_bone": "左后面缎带_3_1",
-      "target_group": 57,
+      "target_group": 50,
       "method": "native_back_ribbon_chain",
       "dominant_material": "red形态"
     },
     {
       "source_bone": "左后面缎带_4_1",
-      "target_group": 58,
+      "target_group": 51,
       "method": "native_back_ribbon_chain",
       "dominant_material": "red形态"
     },
     {
       "source_bone": "左后面缎带_5_1",
-      "target_group": 58,
+      "target_group": 51,
       "method": "native_back_ribbon_chain",
       "dominant_material": "red形态"
     },
     {
       "source_bone": "左后面缎带_6_1",
-      "target_group": 58,
+      "target_group": 51,
       "method": "native_back_ribbon_chain",
       "dominant_material": "red形态"
     },
     {
       "source_bone": "左后面缎带_7_1",
-      "target_group": 58,
+      "target_group": 51,
       "method": "native_back_ribbon_chain",
       "dominant_material": "red形态"
     },
     {
       "source_bone": "左后面缎带_8_1",
-      "target_group": 58,
+      "target_group": 51,
       "method": "native_back_ribbon_chain",
       "dominant_material": "red形态"
     },
     {
       "source_bone": "左后面缎带_9_1",
-      "target_group": 58,
+      "target_group": 51,
       "method": "native_back_ribbon_chain",
       "dominant_material": "red形态"
     },
     {
       "source_bone": "左后面缎带_10_1",
-      "target_group": 58,
+      "target_group": 51,
       "method": "native_back_ribbon_chain",
       "dominant_material": "red形态"
     },
     {
       "source_bone": "左后面缎带_11_1",
-      "target_group": 59,
+      "target_group": 52,
       "method": "native_back_ribbon_chain",
       "dominant_material": "red形态"
     },
     {
       "source_bone": "左后面缎带_12_1",
-      "target_group": 59,
+      "target_group": 52,
       "method": "native_back_ribbon_chain",
       "dominant_material": "red形态"
     },
@@ -2480,31 +2480,31 @@
     },
     {
       "source_bone": "スカート_0_9",
-      "target_group": 85,
+      "target_group": 92,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_1_9",
-      "target_group": 85,
+      "target_group": 92,
       "method": "native_skirt_chain",
       "dominant_material": "red形态"
     },
     {
       "source_bone": "スカート_2_9",
-      "target_group": 85,
+      "target_group": 92,
       "method": "native_skirt_chain",
       "dominant_material": "red形态"
     },
     {
       "source_bone": "スカート_3_9",
-      "target_group": 85,
+      "target_group": 92,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_4_9",
-      "target_group": 86,
+      "target_group": 93,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
@@ -2522,115 +2522,115 @@
     },
     {
       "source_bone": "スカート_7_9",
-      "target_group": 87,
+      "target_group": 94,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_8_9",
-      "target_group": 87,
+      "target_group": 94,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_9_9",
-      "target_group": 88,
+      "target_group": 95,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_10_9",
-      "target_group": 88,
+      "target_group": 95,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "右披风_0_2",
-      "target_group": 51,
+      "target_group": 58,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "右披风_1_2",
-      "target_group": 51,
+      "target_group": 58,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "右披风_2_2",
-      "target_group": 51,
+      "target_group": 58,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "右披风_3_2",
-      "target_group": 51,
+      "target_group": 58,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "右披风_4_2",
-      "target_group": 52,
+      "target_group": 59,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "右披风_5_2",
-      "target_group": 52,
+      "target_group": 59,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "右披风_6_2",
-      "target_group": 52,
+      "target_group": 59,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "右披风_7_2",
-      "target_group": 52,
+      "target_group": 59,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "右披风_8_2",
-      "target_group": 53,
+      "target_group": 60,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "右披风_9_2",
-      "target_group": 53,
+      "target_group": 60,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "右披风_10_2",
-      "target_group": 53,
+      "target_group": 60,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "右披风_11_2",
-      "target_group": 53,
+      "target_group": 60,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "右披风_12_2",
-      "target_group": 53,
+      "target_group": 60,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "右披风_13_2",
-      "target_group": 53,
+      "target_group": 60,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "右披风_14_2",
-      "target_group": 53,
+      "target_group": 60,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
@@ -2648,13 +2648,13 @@
     },
     {
       "source_bone": "スカート_0_10",
-      "target_group": 85,
+      "target_group": 92,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_1_10",
-      "target_group": 85,
+      "target_group": 92,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
@@ -2690,109 +2690,109 @@
     },
     {
       "source_bone": "スカート_7_10",
-      "target_group": 87,
+      "target_group": 94,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_8_10",
-      "target_group": 87,
+      "target_group": 94,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_9_10",
-      "target_group": 87,
+      "target_group": 94,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_10_10",
-      "target_group": 88,
+      "target_group": 95,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "右披风_0_1",
-      "target_group": 51,
+      "target_group": 58,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "右披风_1_1",
-      "target_group": 51,
+      "target_group": 58,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "右披风_2_1",
-      "target_group": 51,
+      "target_group": 58,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "右披风_3_1",
-      "target_group": 51,
+      "target_group": 58,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "右披风_4_1",
-      "target_group": 52,
+      "target_group": 59,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风内"
     },
     {
       "source_bone": "右披风_5_1",
-      "target_group": 52,
+      "target_group": 59,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "右披风_6_1",
-      "target_group": 52,
+      "target_group": 59,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "右披风_7_1",
-      "target_group": 52,
+      "target_group": 59,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "右披风_8_1",
-      "target_group": 52,
+      "target_group": 59,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "右披风_9_1",
-      "target_group": 53,
+      "target_group": 60,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "右披风_10_1",
-      "target_group": 53,
+      "target_group": 60,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "右披风_11_1",
-      "target_group": 53,
+      "target_group": 60,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "右披风_12_1",
-      "target_group": 53,
+      "target_group": 60,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "右披风_13_1",
-      "target_group": 53,
+      "target_group": 60,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
@@ -2810,13 +2810,13 @@
     },
     {
       "source_bone": "スカート_0_11",
-      "target_group": 89,
+      "target_group": 96,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_1_11",
-      "target_group": 89,
+      "target_group": 96,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
@@ -2828,7 +2828,7 @@
     },
     {
       "source_bone": "スカート_3_11",
-      "target_group": 89,
+      "target_group": 96,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
@@ -2846,313 +2846,313 @@
     },
     {
       "source_bone": "右披风亲3",
-      "target_group": 51,
+      "target_group": 58,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "スカート_7_11",
-      "target_group": 90,
+      "target_group": 97,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_8_11",
-      "target_group": 91,
+      "target_group": 98,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_9_11",
-      "target_group": 91,
+      "target_group": 98,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_10_11",
-      "target_group": 91,
+      "target_group": 98,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "右披风_0_0",
-      "target_group": 51,
+      "target_group": 58,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "右披风_1_0",
-      "target_group": 51,
+      "target_group": 58,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "右披风_2_0",
-      "target_group": 51,
+      "target_group": 58,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "右披风_3_0",
-      "target_group": 51,
+      "target_group": 58,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "右披风_4_0",
-      "target_group": 52,
+      "target_group": 59,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "右披风_5_0",
-      "target_group": 52,
+      "target_group": 59,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "右披风_6_0",
-      "target_group": 52,
+      "target_group": 59,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风内"
     },
     {
       "source_bone": "右披风_7_0",
-      "target_group": 52,
+      "target_group": 59,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "右披风_8_0",
-      "target_group": 52,
+      "target_group": 59,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "右披风_9_0",
-      "target_group": 53,
+      "target_group": 60,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "右披风_10_0",
-      "target_group": 53,
+      "target_group": 60,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "右披风_11_0",
-      "target_group": 53,
+      "target_group": 60,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "右披风_12_0",
-      "target_group": 53,
+      "target_group": 60,
       "method": "native_back_ribbon_chain",
       "dominant_material": "披风"
     },
     {
       "source_bone": "スカート_0_12",
-      "target_group": 89,
+      "target_group": 96,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_1_12",
-      "target_group": 89,
+      "target_group": 96,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_2_12",
-      "target_group": 89,
+      "target_group": 96,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_3_12",
-      "target_group": 89,
+      "target_group": 96,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_4_12",
-      "target_group": 89,
+      "target_group": 96,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_5_12",
-      "target_group": 90,
+      "target_group": 97,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_6_12",
-      "target_group": 90,
+      "target_group": 97,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_7_12",
-      "target_group": 90,
+      "target_group": 97,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_8_12",
-      "target_group": 90,
+      "target_group": 97,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_9_12",
-      "target_group": 90,
+      "target_group": 97,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_10_12",
-      "target_group": 91,
+      "target_group": 98,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_0_13",
-      "target_group": 89,
+      "target_group": 96,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_1_13",
-      "target_group": 89,
+      "target_group": 96,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_2_13",
-      "target_group": 89,
+      "target_group": 96,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_3_13",
-      "target_group": 89,
+      "target_group": 96,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_4_13",
-      "target_group": 82,
+      "target_group": 99,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_5_13",
-      "target_group": 82,
+      "target_group": 99,
       "method": "native_skirt_chain",
       "dominant_material": "裙内"
     },
     {
       "source_bone": "スカート_6_13",
-      "target_group": 83,
+      "target_group": 100,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_7_13",
-      "target_group": 83,
+      "target_group": 100,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_8_13",
-      "target_group": 83,
+      "target_group": 100,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_9_13",
-      "target_group": 83,
+      "target_group": 100,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_10_13",
-      "target_group": 84,
+      "target_group": 101,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_0_14",
-      "target_group": 82,
+      "target_group": 99,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_1_14",
-      "target_group": 82,
+      "target_group": 99,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_2_14",
-      "target_group": 82,
+      "target_group": 99,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_3_14",
-      "target_group": 82,
+      "target_group": 99,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_4_14",
-      "target_group": 82,
+      "target_group": 99,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_5_14",
-      "target_group": 82,
+      "target_group": 99,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_6_14",
-      "target_group": 82,
+      "target_group": 99,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_7_14",
-      "target_group": 83,
+      "target_group": 100,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_8_14",
-      "target_group": 83,
+      "target_group": 100,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_9_14",
-      "target_group": 83,
+      "target_group": 100,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_10_14",
-      "target_group": 84,
+      "target_group": 101,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_0_15",
-      "target_group": 82,
+      "target_group": 99,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
@@ -3194,25 +3194,25 @@
     },
     {
       "source_bone": "スカート_7_15",
-      "target_group": 83,
+      "target_group": 100,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_8_15",
-      "target_group": 83,
+      "target_group": 100,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_9_15",
-      "target_group": 83,
+      "target_group": 100,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     },
     {
       "source_bone": "スカート_10_15",
-      "target_group": 83,
+      "target_group": 100,
       "method": "native_skirt_chain",
       "dominant_material": "连衣裙通用"
     }
@@ -3429,102 +3429,100 @@
   ],
   "vertices": 77972,
   "group_vertex_counts": {
-    "4": 14850,
-    "2": 15572,
-    "54": 3158,
-    "3": 3378,
-    "0": 3999,
-    "85": 1547,
-    "92": 932,
-    "1": 6872,
-    "78": 3847,
-    "28": 3224,
-    "59": 493,
-    "89": 1969,
-    "46": 3849,
-    "47": 3180,
-    "51": 230,
-    "52": 505,
-    "50": 40,
-    "58": 263,
-    "57": 40,
-    "29": 2677,
-    "79": 3174,
-    "61": 2676,
-    "53": 1069,
-    "60": 1069,
-    "96": 1178,
-    "93": 129,
-    "86": 39,
-    "48": 643,
-    "49": 1489,
-    "99": 278,
-    "101": 669,
-    "98": 694,
-    "97": 147,
-    "100": 727,
-    "103": 527,
-    "102": 1259,
-    "82": 167,
-    "94": 408,
-    "95": 593,
-    "87": 394,
-    "84": 663,
-    "91": 694,
-    "90": 148,
-    "83": 697,
-    "88": 454,
-    "110": 1449,
-    "106": 1447,
-    "111": 1162,
-    "112": 464,
-    "107": 1162,
-    "108": 469,
-    "37": 516,
-    "69": 516,
+    "0": 5305,
+    "1": 8197,
+    "2": 17949,
+    "3": 3114,
+    "4": 15580,
+    "7": 2107,
+    "9": 1295,
+    "14": 1820,
+    "15": 2026,
+    "16": 713,
+    "18": 1466,
+    "19": 2011,
+    "20": 1294,
+    "22": 1618,
+    "23": 1686,
+    "28": 3761,
+    "29": 2676,
     "30": 630,
     "31": 228,
-    "40": 138,
-    "41": 88,
-    "38": 88,
-    "39": 136,
-    "43": 121,
+    "32": 150,
+    "33": 113,
     "34": 133,
     "35": 91,
     "36": 130,
-    "32": 150,
-    "33": 113,
+    "37": 516,
+    "38": 88,
+    "39": 136,
+    "40": 138,
+    "41": 88,
     "42": 135,
-    "45": 121,
+    "43": 121,
     "44": 109,
+    "45": 121,
+    "46": 3935,
+    "47": 3174,
+    "50": 40,
+    "51": 263,
+    "52": 493,
+    "53": 1069,
+    "54": 3892,
+    "57": 40,
+    "58": 230,
+    "59": 505,
+    "60": 1069,
+    "61": 2677,
     "62": 630,
     "63": 228,
-    "72": 138,
-    "73": 88,
-    "70": 88,
-    "71": 136,
-    "75": 121,
+    "64": 150,
+    "65": 113,
     "66": 133,
     "67": 91,
     "68": 130,
-    "64": 150,
-    "65": 113,
+    "69": 516,
+    "70": 88,
+    "71": 136,
+    "72": 138,
+    "73": 88,
     "74": 135,
-    "77": 121,
+    "75": 121,
     "76": 109,
-    "109": 1335,
-    "113": 1302,
-    "105": 1318,
-    "22": 1820,
-    "14": 1618,
-    "16": 713,
-    "23": 2026,
-    "15": 1686,
-    "18": 2107,
-    "7": 1466,
-    "8": 2011,
-    "20": 1295,
-    "9": 1294
+    "77": 121,
+    "78": 3937,
+    "79": 3180,
+    "82": 278,
+    "83": 727,
+    "84": 669,
+    "85": 277,
+    "86": 129,
+    "87": 408,
+    "88": 593,
+    "89": 1178,
+    "90": 147,
+    "91": 694,
+    "92": 683,
+    "93": 39,
+    "94": 394,
+    "95": 454,
+    "96": 1677,
+    "97": 148,
+    "98": 694,
+    "99": 604,
+    "100": 697,
+    "101": 663,
+    "102": 1299,
+    "103": 527,
+    "105": 1335,
+    "106": 1449,
+    "107": 1162,
+    "108": 464,
+    "109": 1318,
+    "110": 1447,
+    "111": 1162,
+    "112": 469,
+    "113": 1302
   },
   "excluded_mmd_layers": [
     "MI_Eye1+hi2",
@@ -3543,5 +3541,221 @@
     "candidate": "v0.9",
     "details": "AccessoryBinding.json",
     "precedence": "Per-vertex surface transfer overrides original source-bone mapping for selected accessory vertices only."
+  },
+  "appearance_transform": {
+    "candidate": "v0.10",
+    "local_xyz_scale": [
+      -1,
+      1,
+      1
+    ],
+    "bone_pairs": [
+      [
+        5,
+        6
+      ],
+      [
+        7,
+        18
+      ],
+      [
+        8,
+        19
+      ],
+      [
+        9,
+        20
+      ],
+      [
+        10,
+        21
+      ],
+      [
+        12,
+        24
+      ],
+      [
+        13,
+        25
+      ],
+      [
+        14,
+        22
+      ],
+      [
+        15,
+        23
+      ],
+      [
+        26,
+        27
+      ],
+      [
+        28,
+        54
+      ],
+      [
+        29,
+        61
+      ],
+      [
+        30,
+        62
+      ],
+      [
+        46,
+        78
+      ],
+      [
+        47,
+        79
+      ],
+      [
+        80,
+        81
+      ],
+      [
+        31,
+        63
+      ],
+      [
+        32,
+        64
+      ],
+      [
+        33,
+        65
+      ],
+      [
+        34,
+        66
+      ],
+      [
+        35,
+        67
+      ],
+      [
+        36,
+        68
+      ],
+      [
+        37,
+        69
+      ],
+      [
+        38,
+        70
+      ],
+      [
+        39,
+        71
+      ],
+      [
+        40,
+        72
+      ],
+      [
+        41,
+        73
+      ],
+      [
+        42,
+        74
+      ],
+      [
+        43,
+        75
+      ],
+      [
+        44,
+        76
+      ],
+      [
+        45,
+        77
+      ],
+      [
+        48,
+        55
+      ],
+      [
+        49,
+        56
+      ],
+      [
+        50,
+        57
+      ],
+      [
+        51,
+        58
+      ],
+      [
+        52,
+        59
+      ],
+      [
+        53,
+        60
+      ],
+      [
+        82,
+        99
+      ],
+      [
+        83,
+        100
+      ],
+      [
+        84,
+        101
+      ],
+      [
+        85,
+        92
+      ],
+      [
+        86,
+        93
+      ],
+      [
+        87,
+        94
+      ],
+      [
+        88,
+        95
+      ],
+      [
+        89,
+        96
+      ],
+      [
+        90,
+        97
+      ],
+      [
+        91,
+        98
+      ],
+      [
+        105,
+        109
+      ],
+      [
+        106,
+        110
+      ],
+      [
+        107,
+        111
+      ],
+      [
+        108,
+        112
+      ]
+    ],
+    "details": "MirrorBindingValidation.json",
+    "source_bone_names": "Source PMX names retained; target groups now refer to reflected appearance positions."
   }
 }

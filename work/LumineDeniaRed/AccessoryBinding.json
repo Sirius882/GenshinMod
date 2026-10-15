@@ -1,6 +1,6 @@
 {
-  "version": "v0.9",
-  "date": "2026-10-14",
+  "version": "v0.10",
+  "date": "2026-10-15",
   "bear": {
     "translation_world": [
       0,
@@ -3943,8 +3943,8 @@
         "2": 546.8409958330028,
         "1": 534.8488725062592,
         "0": 300.9315416268204,
-        "82": 224.6514610190727,
-        "89": 205.38315365552725,
+        "99": 224.6514610190727,
+        "96": 205.38315365552725,
         "102": 2.343975359316729
       },
       "reference_surface": "DeniaRed_Dress_16"
@@ -14959,17 +14959,18 @@
       },
       "new_weight_totals": {
         "2": 4106.965434621927,
-        "54": 315.00901233568874,
+        "28": 315.00901233568874,
         "3": 668.841785772951,
-        "28": 315.15104172671374,
-        "46": 0.5767866642861884,
-        "78": 0.6014556346803026,
+        "54": 315.15104172671374,
+        "78": 0.5767866642861884,
+        "46": 0.6014556346803026,
         "4": 49.85448324374074
       },
       "reference_surface": "DeniaRed_Body_22"
     }
   },
-  "preserved_other_mesh_fingerprints": {
+  "runtime_model": "native Lumine skinning only; barycentric reference surface weights baked into exported vertices",
+  "v0_9_preserved_other_mesh_fingerprints": {
     "DeniaRed_Body_03": "17fde9b8645fecb107903a3ad813ea49a9cc8ba3c1414afbe25e5318852018f3",
     "DeniaRed_Body_04": "2ffcf430b2b889b752846eba3db17da474944654ed433c62dad56b13f7946635",
     "DeniaRed_Body_05": "edb99c36fbd62c78120674a0c110d8298afb6fe4fa4cadc586c99d5f99c7d557",
@@ -14998,5 +14999,5 @@
     "TravelerGirlBody": "29a9601251e3bcbed8112446487c547c50e590878ce8bafe69a4e9ed7aeb89a5",
     "TravelerGirlHead": "7071184ae516847ba6f6c8708fb911708584fc9faf37e9af176e9728d3f18e1d"
   },
-  "runtime_model": "native Lumine skinning only; barycentric reference surface weights baked into exported vertices"
+  "appearance_transform": "X reflection of all accessory and anchor vertices, same source/export IDs, paired native groups. Source v0.9 fingerprints above are historical."
 }

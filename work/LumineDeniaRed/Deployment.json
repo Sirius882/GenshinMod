@@ -1,9 +1,9 @@
 {
-  "date": "2026-10-14",
-  "candidate": "v0.9",
+  "date": "2026-10-15",
+  "candidate": "v0.10",
   "source": "F:\\GenshinMod\\work\\LumineDeniaRed\\Mod",
   "destination": "E:\\GIMI\\Mods\\LumineDeniaRed",
-  "file_count": 24,
+  "file_count": 25,
   "files": [
     {
       "path": "AccessoryFitValidation.json",
@@ -12,13 +12,18 @@
     },
     {
       "path": "LumineDeniaRed.ini",
-      "size": 9232,
-      "sha256": "c2c7182609ae48763888a30dadb31d573ebae3726c2ee9f469c07d893a8f12d3"
+      "size": 9239,
+      "sha256": "84a17ac9e388018821a312713ace92817d3e445547cee94ba8a93d0f2a46b2f8"
+    },
+    {
+      "path": "MirrorBindingValidation.json",
+      "size": 44587,
+      "sha256": "abff0f21460b981ad6b591b42fb0245b4b1111d648a94ea8e6f20f09f1a2a761"
     },
     {
       "path": "README.md",
-      "size": 8584,
-      "sha256": "47741f50fad2ef94be3f18e8a7dddba5ff8cdfe28fc57f0274f61b616ffaa36f"
+      "size": 9455,
+      "sha256": "76a6b4f4762e8d43e5d6ad81808cff58fe41263edc849fcef919d247771a172f"
     },
     {
       "path": "Textures/fur2.dds",
@@ -93,27 +98,27 @@
     {
       "path": "TravelerGirlBlend.buf",
       "size": 2514816,
-      "sha256": "03a300298de056180abf3189cb914219feecbf3ab1ae032470a71f4b06082133"
+      "sha256": "fb878b79cb1b5cd5f1fdb1f80f7aad0c448c7513f1d8859b63bd6cc426e89389"
     },
     {
       "path": "TravelerGirlBody.ib",
       "size": 500280,
-      "sha256": "b4b5e00ebf2831466874d561aafd69b4a7eb80f21855f5cf7306cb60c7a39caa"
+      "sha256": "707393de44ee04d2ac015384d7a186a356ca2563ea400a3f9afcfe0eafd25276"
     },
     {
       "path": "TravelerGirlDress.ib",
       "size": 489912,
-      "sha256": "6604366cf2a8b5451fc4e22ba2978a79ffd4f6c1fa52a79e297e75f8ec94736e"
+      "sha256": "bae75b794196e1929ad6d4d96b443c50c69524327f4084dfad2f7b5f14a1355b"
     },
     {
       "path": "TravelerGirlHead.ib",
       "size": 210552,
-      "sha256": "03f8fa660b297698e53c7777b4f2a53c7bdade0743b0c5fa79c8d63ac696442c"
+      "sha256": "f03de264014e5fe9efa0b75f4491f788be0afcec92d7d6df4c765d25b337476f"
     },
     {
       "path": "TravelerGirlPosition.buf",
       "size": 3143520,
-      "sha256": "782c9f88e136abe947379f89d1dd512f3703de34e02e2501eef10078fb4b8cf1"
+      "sha256": "1ed3f897d624c056d7c25d9406fa80ddef49d841bed250ccd1a1a7371f2041be"
     },
     {
       "path": "TravelerGirlTexcoord.buf",
@@ -122,12 +127,12 @@
     },
     {
       "path": "Validation.json",
-      "size": 14982,
-      "sha256": "ee6423d23e8fc070a1b3bbfc6f3e105b959970cfd7629e87cbb8d976f1561f0a"
+      "size": 15884,
+      "sha256": "d940e8934b0306b65770c61a13060b25464565c43a19426ac41fb8d222b1ce0e"
     }
   ],
   "old_mod": "DISABLED_LumineMod, excluded by DISABLED*",
-  "game_test": "User accepted v0.8 Denia face/rendering. v0.9 bear and neck/chest/back ornament surface binding passed offline checks; user game test pending. Speech/jaw transfer remains unimplemented.",
+  "game_test": "v0.10 mirrored appearance and paired skinning offline pass; user game observation pending.",
   "version_storage": "Git; failed v0.7 retained at b723d51; current candidate replaces same live directory",
   "external_ini_sha256_at_deployment": {
     "E:\\GIMI\\Core\\Debugger\\Debugger.ini": "1eef00cacaa067b2b634d52f4a8d4a2ad0c6fad1747e729dbdc87c44bda4a47b",
@@ -179,15 +184,27 @@
   },
   "external_concurrent_changes": [
     {
+      "path": "E:\\GIMI\\Core\\GIMI\\main.ini",
+      "sha256_before": "947031efaca73838d1d22bd27f597579b43f796303157bca9dd44e21cfefe509",
+      "sha256_current": "45e9e62077c1a3619d81accb46c0678178fd1b324edc0bbc07e7c50152450057",
+      "action": "Preserved external edits; this task wrote only LumineDeniaRed product/package files."
+    },
+    {
+      "path": "E:\\GIMI\\Core\\GIMI\\Libraries\\ORFix.ini",
+      "sha256_before": "76617cdcbceb5cb7804f8d3892653a75886ab73b27d200df15eaf07d14f621aa",
+      "sha256_current": "890116a18bd3cf3ac78f70cc457f7ebd71eafb9e8ec24b87fff260b28bf6c7c9",
+      "action": "Preserved external edits; this task wrote only LumineDeniaRed product/package files."
+    },
+    {
       "path": "E:\\GIMI\\Mods\\LumineTPSMitaobin\\LumineTPSMitaobin.ini",
-      "before": "535741e214c369d13812c4c67937bd6712869b3e1d1fb664ab9e032d11c72baf",
-      "current": "3d549683cbd6276e2ad6d7a596c530c656f2290c43ad6996cbde87937419bfa8",
-      "action": "preserved concurrent external edits"
+      "sha256_before": "3d549683cbd6276e2ad6d7a596c530c656f2290c43ad6996cbde87937419bfa8",
+      "sha256_current": "87ca70674abeac019ec09b1e75db4ebe9234b60575092326b895f33c5228f530",
+      "action": "Preserved external edits; this task wrote only LumineDeniaRed product/package files."
     }
   ],
   "mouth_preparation": "Denia source geometry, 57 mouth morphs and source IDs restored; native speech/jaw transfer not implemented",
   "finalized_date": "2026-10-14",
-  "current_fix": "Surface-bound bear and neck/chest/back ornaments; accepted native-face suppression unchanged",
+  "current_fix": "Mirror appearance only with paired native-side weights, reflected normals/tangents and reversed triangle winding; accepted face suppression rules unchanged.",
   "face_acceptance": {
     "date": "2026-10-14",
     "candidate": "v0.8",
@@ -213,14 +230,14 @@
     "E:\\GIMI\\Core\\GIMI\\d3dx_patch.ini": "dc860fd5f5c44cbb14bd86cdf60c722c2538cccf80075bd60ee556097e3e0488",
     "E:\\GIMI\\Core\\GIMI\\help.ini": "a2392d4e951fc93478154604a4de42b2ab7729127610fcf4b937accaaa743cdb",
     "E:\\GIMI\\Core\\GIMI\\KeyBindings.ini": "83f7430eedddf62cf39faa91e4ddeb6b89b6d7ad49b2658d961da79d86816a3b",
-    "E:\\GIMI\\Core\\GIMI\\main.ini": "947031efaca73838d1d22bd27f597579b43f796303157bca9dd44e21cfefe509",
+    "E:\\GIMI\\Core\\GIMI\\main.ini": "45e9e62077c1a3619d81accb46c0678178fd1b324edc0bbc07e7c50152450057",
     "E:\\GIMI\\Core\\GIMI\\Libraries\\FixDash.ini": "8103fa1be223664b754e28af9c39e8b0fb4d0268ecfd0cd0aa800b1d7f030e88",
     "E:\\GIMI\\Core\\GIMI\\Libraries\\HealthBar.ini": "2180cbf0594e2289d411f36454086a4e54e26b1ce3d77be62daa66966bf909f8",
     "E:\\GIMI\\Core\\GIMI\\Libraries\\Help.ini": "2b69869aac5bd851982d393ca5e821129f760eedecfdb7882b012dcb99b883c2",
     "E:\\GIMI\\Core\\GIMI\\Libraries\\Includes.ini": "58434e09cfd0efa14eca3e58009b5dbbc09de515985aa8b9c37b76fa337b15ce",
     "E:\\GIMI\\Core\\GIMI\\Libraries\\Mouse.ini": "c1896c0c2e423b4eecd786899ce39fedd5f24f0a720ffbe4f82099473f1b2262",
     "E:\\GIMI\\Core\\GIMI\\Libraries\\Offset.ini": "3bedea66ceb046ce5c5a525b167a56e98b82ce75535893dec9d0131d8999be96",
-    "E:\\GIMI\\Core\\GIMI\\Libraries\\ORFix.ini": "76617cdcbceb5cb7804f8d3892653a75886ab73b27d200df15eaf07d14f621aa",
+    "E:\\GIMI\\Core\\GIMI\\Libraries\\ORFix.ini": "890116a18bd3cf3ac78f70cc457f7ebd71eafb9e8ec24b87fff260b28bf6c7c9",
     "E:\\GIMI\\Core\\GIMI\\Libraries\\ORFixAPI.ini": "f16aebae9ebeb5e456c615e008711e46570d246e57dfa8f95673107a2735730b",
     "E:\\GIMI\\Core\\GIMI\\Libraries\\Region.ini": "b6369604a52a7822ac54a52915560eb9623334e404e4c5c7f0a4637665bdbabb",
     "E:\\GIMI\\Core\\GIMI\\Libraries\\Tracking.ini": "326f61522af6145e46d66e767d1d1f2b4da98a0412689402ad9dc4e741d6a902",
@@ -235,7 +252,14 @@
     "E:\\GIMI\\Core\\GIMI\\Libraries\\TexFx\\hic_sunt_dracones\\TransparencyDriver.ini": "e0998380734bf5c5b49a1dec929627ebae0c2d83e294c7e7a336790cbf15c250",
     "E:\\GIMI\\Mods\\DISABLED_LumineMod\\TravelerGirl.ini": "cd4e92f5dbc49485bbe669eec2c7f05c18fc6bffa826e3dcb1e337cf4009d003",
     "E:\\GIMI\\Mods\\DISABLED_LumineTPS\\WarfareLumine.ini": "05dea3fe58a249c408f6d51a4bd4a9856c20d012b2cb565b10ae8078fc1335fd",
-    "E:\\GIMI\\Mods\\LumineTPSMitaobin\\LumineTPSMitaobin.ini": "3d549683cbd6276e2ad6d7a596c530c656f2290c43ad6996cbde87937419bfa8"
+    "E:\\GIMI\\Mods\\LumineTPSMitaobin\\LumineTPSMitaobin.ini": "87ca70674abeac019ec09b1e75db4ebe9234b60575092326b895f33c5228f530"
   },
-  "saved_authoring_reopen": "pass; 29 mesh fingerprints"
+  "saved_authoring_reopen": "pass; 29 mesh fingerprints and source vertex IDs",
+  "mirror_validation": "MirrorBindingValidation.json",
+  "authoring_process": {
+    "pid": 33888,
+    "port": 9878,
+    "other_process_preserved": 31308
+  },
+  "authoring_blend_sha256": "dd86189ad28ad049d0dce9341cb1d19a0718acba40693d5eaf7d2e55df7c3d77"
 }

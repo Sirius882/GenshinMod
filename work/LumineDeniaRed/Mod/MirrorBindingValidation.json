@@ -1,0 +1,1509 @@
+{
+  "version": "v0.10",
+  "date": "2026-10-15",
+  "request_scope": "Mirror appearance only. Reflect local X and remap paired native bone groups; preserve anatomical motion sides.",
+  "process": {
+    "pid": 33888,
+    "port": 9878
+  },
+  "bone_pairs": [
+    [
+      5,
+      6
+    ],
+    [
+      7,
+      18
+    ],
+    [
+      8,
+      19
+    ],
+    [
+      9,
+      20
+    ],
+    [
+      10,
+      21
+    ],
+    [
+      12,
+      24
+    ],
+    [
+      13,
+      25
+    ],
+    [
+      14,
+      22
+    ],
+    [
+      15,
+      23
+    ],
+    [
+      26,
+      27
+    ],
+    [
+      28,
+      54
+    ],
+    [
+      29,
+      61
+    ],
+    [
+      30,
+      62
+    ],
+    [
+      46,
+      78
+    ],
+    [
+      47,
+      79
+    ],
+    [
+      80,
+      81
+    ],
+    [
+      31,
+      63
+    ],
+    [
+      32,
+      64
+    ],
+    [
+      33,
+      65
+    ],
+    [
+      34,
+      66
+    ],
+    [
+      35,
+      67
+    ],
+    [
+      36,
+      68
+    ],
+    [
+      37,
+      69
+    ],
+    [
+      38,
+      70
+    ],
+    [
+      39,
+      71
+    ],
+    [
+      40,
+      72
+    ],
+    [
+      41,
+      73
+    ],
+    [
+      42,
+      74
+    ],
+    [
+      43,
+      75
+    ],
+    [
+      44,
+      76
+    ],
+    [
+      45,
+      77
+    ],
+    [
+      48,
+      55
+    ],
+    [
+      49,
+      56
+    ],
+    [
+      50,
+      57
+    ],
+    [
+      51,
+      58
+    ],
+    [
+      52,
+      59
+    ],
+    [
+      53,
+      60
+    ],
+    [
+      82,
+      99
+    ],
+    [
+      83,
+      100
+    ],
+    [
+      84,
+      101
+    ],
+    [
+      85,
+      92
+    ],
+    [
+      86,
+      93
+    ],
+    [
+      87,
+      94
+    ],
+    [
+      88,
+      95
+    ],
+    [
+      89,
+      96
+    ],
+    [
+      90,
+      97
+    ],
+    [
+      91,
+      98
+    ],
+    [
+      105,
+      109
+    ],
+    [
+      106,
+      110
+    ],
+    [
+      107,
+      111
+    ],
+    [
+      108,
+      112
+    ]
+  ],
+  "fixed_groups": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    11,
+    16,
+    17,
+    102,
+    103,
+    104,
+    113
+  ],
+  "unpaired_group_11": "Unused in exported Denia geometry; preserved without inventing a counterpart.",
+  "meshes": {
+    "TravelerGirlHead": {
+      "vertices": 12108,
+      "triangles": 17546,
+      "shape_keys": 0,
+      "max_custom_normal_reflection_error": 0.012007557647007455,
+      "UV_corner_color_preserved": true,
+      "all_weights_mapped_exactly": true
+    },
+    "DeniaRed_Body_27": {
+      "vertices": 5876,
+      "triangles": 8254,
+      "shape_keys": 0,
+      "max_custom_normal_reflection_error": 0.00930087580588305,
+      "UV_corner_color_preserved": true,
+      "all_weights_mapped_exactly": true
+    },
+    "TravelerGirlBody": {
+      "vertices": 218,
+      "triangles": 360,
+      "shape_keys": 0,
+      "max_custom_normal_reflection_error": 0.0033732845630431523,
+      "UV_corner_color_preserved": true,
+      "all_weights_mapped_exactly": true
+    },
+    "DeniaRed_Body_03": {
+      "vertices": 140,
+      "triangles": 150,
+      "shape_keys": 0,
+      "max_custom_normal_reflection_error": 0.00010243570216042956,
+      "UV_corner_color_preserved": true,
+      "all_weights_mapped_exactly": true
+    },
+    "DeniaRed_Body_04": {
+      "vertices": 325,
+      "triangles": 474,
+      "shape_keys": 57,
+      "max_custom_normal_reflection_error": 0.0038255015795702566,
+      "UV_corner_color_preserved": true,
+      "all_weights_mapped_exactly": true
+    },
+    "DeniaRed_Body_05": {
+      "vertices": 14,
+      "triangles": 16,
+      "shape_keys": 0,
+      "max_custom_normal_reflection_error": 7.160778709997487e-05,
+      "UV_corner_color_preserved": true,
+      "all_weights_mapped_exactly": true
+    },
+    "DeniaRed_Body_06": {
+      "vertices": 161,
+      "triangles": 266,
+      "shape_keys": 27,
+      "max_custom_normal_reflection_error": 0.00012319412432161062,
+      "UV_corner_color_preserved": true,
+      "all_weights_mapped_exactly": true
+    },
+    "DeniaRed_Body_07": {
+      "vertices": 276,
+      "triangles": 312,
+      "shape_keys": 0,
+      "max_custom_normal_reflection_error": 9.404108072294088e-05,
+      "UV_corner_color_preserved": true,
+      "all_weights_mapped_exactly": true
+    },
+    "DeniaRed_Body_08": {
+      "vertices": 744,
+      "triangles": 878,
+      "shape_keys": 3,
+      "max_custom_normal_reflection_error": 0.0069664559638466525,
+      "UV_corner_color_preserved": true,
+      "all_weights_mapped_exactly": true
+    },
+    "DeniaRed_Body_09": {
+      "vertices": 136,
+      "triangles": 128,
+      "shape_keys": 3,
+      "max_custom_normal_reflection_error": 7.221776710020622e-05,
+      "UV_corner_color_preserved": true,
+      "all_weights_mapped_exactly": true
+    },
+    "DeniaRed_Body_10": {
+      "vertices": 64,
+      "triangles": 72,
+      "shape_keys": 0,
+      "max_custom_normal_reflection_error": 6.892797196307159e-05,
+      "UV_corner_color_preserved": true,
+      "all_weights_mapped_exactly": true
+    },
+    "DeniaRed_Body_11": {
+      "vertices": 1261,
+      "triangles": 2170,
+      "shape_keys": 58,
+      "max_custom_normal_reflection_error": 0.005555230946463181,
+      "UV_corner_color_preserved": true,
+      "all_weights_mapped_exactly": true
+    },
+    "DeniaRed_Body_15": {
+      "vertices": 1815,
+      "triangles": 2702,
+      "shape_keys": 0,
+      "max_custom_normal_reflection_error": 0.0006079689486333683,
+      "UV_corner_color_preserved": true,
+      "all_weights_mapped_exactly": true
+    },
+    "DeniaRed_Body_20": {
+      "vertices": 3080,
+      "triangles": 3808,
+      "shape_keys": 0,
+      "max_custom_normal_reflection_error": 0.000574667928737288,
+      "UV_corner_color_preserved": true,
+      "all_weights_mapped_exactly": true
+    },
+    "DeniaRed_Body_21": {
+      "vertices": 3974,
+      "triangles": 6026,
+      "shape_keys": 0,
+      "max_custom_normal_reflection_error": 0.0005913237422615001,
+      "UV_corner_color_preserved": true,
+      "all_weights_mapped_exactly": true
+    },
+    "DeniaRed_Body_22": {
+      "vertices": 5275,
+      "triangles": 9200,
+      "shape_keys": 0,
+      "max_custom_normal_reflection_error": 0.0005093914473743924,
+      "UV_corner_color_preserved": true,
+      "all_weights_mapped_exactly": true
+    },
+    "DeniaRed_Body_23": {
+      "vertices": 1415,
+      "triangles": 2470,
+      "shape_keys": 0,
+      "max_custom_normal_reflection_error": 0.003299149730314347,
+      "UV_corner_color_preserved": true,
+      "all_weights_mapped_exactly": true
+    },
+    "DeniaRed_Body_24": {
+      "vertices": 7268,
+      "triangles": 3634,
+      "shape_keys": 0,
+      "max_custom_normal_reflection_error": 0.014102012104410271,
+      "UV_corner_color_preserved": true,
+      "all_weights_mapped_exactly": true
+    },
+    "DeniaRed_Body_29": {
+      "vertices": 651,
+      "triangles": 770,
+      "shape_keys": 0,
+      "max_custom_normal_reflection_error": 0.0004894033467083098,
+      "UV_corner_color_preserved": true,
+      "all_weights_mapped_exactly": true
+    },
+    "TravelerGirlDress": {
+      "vertices": 14071,
+      "triangles": 16256,
+      "shape_keys": 0,
+      "max_custom_normal_reflection_error": 0.0021518213312473303,
+      "UV_corner_color_preserved": true,
+      "all_weights_mapped_exactly": true
+    },
+    "DeniaRed_Dress_13": {
+      "vertices": 3601,
+      "triangles": 4606,
+      "shape_keys": 0,
+      "max_custom_normal_reflection_error": 0.0005137520141678455,
+      "UV_corner_color_preserved": true,
+      "all_weights_mapped_exactly": true
+    },
+    "DeniaRed_Dress_14": {
+      "vertices": 1201,
+      "triangles": 1914,
+      "shape_keys": 0,
+      "max_custom_normal_reflection_error": 0.0007014798194907545,
+      "UV_corner_color_preserved": true,
+      "all_weights_mapped_exactly": true
+    },
+    "DeniaRed_Dress_16": {
+      "vertices": 12218,
+      "triangles": 15254,
+      "shape_keys": 0,
+      "max_custom_normal_reflection_error": 0.0006237821460867918,
+      "UV_corner_color_preserved": true,
+      "all_weights_mapped_exactly": true
+    },
+    "DeniaRed_Dress_17": {
+      "vertices": 890,
+      "triangles": 1448,
+      "shape_keys": 0,
+      "max_custom_normal_reflection_error": 0.0005075682268711642,
+      "UV_corner_color_preserved": true,
+      "all_weights_mapped_exactly": true
+    },
+    "DeniaRed_Dress_18": {
+      "vertices": 111,
+      "triangles": 160,
+      "shape_keys": 0,
+      "max_custom_normal_reflection_error": 0.0004683309939724717,
+      "UV_corner_color_preserved": true,
+      "all_weights_mapped_exactly": true
+    },
+    "DeniaRed_Dress_19": {
+      "vertices": 1079,
+      "triangles": 1188,
+      "shape_keys": 0,
+      "max_custom_normal_reflection_error": 0.0004793634853665204,
+      "UV_corner_color_preserved": true,
+      "all_weights_mapped_exactly": true
+    }
+  },
+  "asymmetric_accessories": "Reflect each source vertex and its original clothing/skin anchor, then swap bone pairs. Do not copy geometry or weights from a different opposite-side object.",
+  "reference_meshes_unchanged": {
+    "REF_TravelerGirlBody-vb0=8239be13.txt": "260bf7fb1d9d4bbcc159fef14eb00672a25974ff91e1ecbc68912e2c8d60bf42",
+    "REF_TravelerGirlDress-vb0=8239be13.txt": "acc3d211d0feffc25496734d08f801c4a67f525269b4cfd6e60164c6066aa87a",
+    "REF_TravelerGirlHead-vb0=8239be13.txt": "2b018607e3bc42c90ad4046ff4f24c040e3bb628126ea1fd49d4763cb8cf38bf"
+  },
+  "source_morphs": "All saved shape-key coordinates reflected together with Basis; names and values preserved. Native runtime facial bridge remains unimplemented.",
+  "pose_covariance": {
+    "tests": {
+      "left_arm": {
+        "max_mirror_deformation_error_m": 0.0
+      },
+      "right_arm": {
+        "max_mirror_deformation_error_m": 0.0
+      },
+      "left_leg": {
+        "max_mirror_deformation_error_m": 0.0
+      },
+      "right_leg": {
+        "max_mirror_deformation_error_m": 0.0
+      },
+      "left_fingers": {
+        "max_mirror_deformation_error_m": 0.0
+      },
+      "right_fingers": {
+        "max_mirror_deformation_error_m": 0.0
+      },
+      "bend_twist": {
+        "max_mirror_deformation_error_m": 0.0
+      },
+      "neck": {
+        "max_mirror_deformation_error_m": 0.0
+      },
+      "hair": {
+        "max_mirror_deformation_error_m": 0.0
+      },
+      "ribbons": {
+        "max_mirror_deformation_error_m": 0.0
+      },
+      "skirt": {
+        "max_mirror_deformation_error_m": 0.0
+      }
+    },
+    "max_error_m": 0.0,
+    "interpretation": "mirrored asymmetric geometry follows reflected paired editor motions without borrowing opposite-side vertices; game matrices not captured"
+  },
+  "accessory_intersections": {
+    "pose_families": 16,
+    "samples": 61,
+    "tests": {
+      "neutral": [
+        {
+          "fraction": 0.0,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009161011315882206
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.0039304206147789955
+            }
+          }
+        }
+      ],
+      "bend_forward": [
+        {
+          "fraction": 0.25,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009157022461295128
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.003930374979972839
+            }
+          }
+        },
+        {
+          "fraction": 0.5,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.00914248637855053
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.003930398263037205
+            }
+          }
+        },
+        {
+          "fraction": 0.75,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.0091171870008111
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.003930389881134033
+            }
+          }
+        },
+        {
+          "fraction": 1.0,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009080221876502037
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.00393044063821435
+            }
+          }
+        }
+      ],
+      "lean_back": [
+        {
+          "fraction": 0.25,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009159796871244907
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.003930462524294853
+            }
+          }
+        },
+        {
+          "fraction": 0.5,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009152968414127827
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.003930449020117521
+            }
+          }
+        },
+        {
+          "fraction": 0.75,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009140433743596077
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.0039304886013269424
+            }
+          }
+        },
+        {
+          "fraction": 1.0,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009122106246650219
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.003930501639842987
+            }
+          }
+        }
+      ],
+      "twist_left": [
+        {
+          "fraction": 0.25,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009159685112535954
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.0039304220117628574
+            }
+          }
+        },
+        {
+          "fraction": 0.5,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009141188114881516
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.0039304206147789955
+            }
+          }
+        },
+        {
+          "fraction": 0.75,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.00908897165209055
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.003930421080440283
+            }
+          }
+        },
+        {
+          "fraction": 1.0,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.008985697291791439
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.003930422477424145
+            }
+          }
+        }
+      ],
+      "twist_right": [
+        {
+          "fraction": 0.25,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.00914726871997118
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.003930422477424145
+            }
+          }
+        },
+        {
+          "fraction": 0.5,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009118237532675266
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.0039304220117628574
+            }
+          }
+        },
+        {
+          "fraction": 0.75,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009071298874914646
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.003930419683456421
+            }
+          }
+        },
+        {
+          "fraction": 1.0,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.00900272186845541
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.003930419217795134
+            }
+          }
+        }
+      ],
+      "side_bend": [
+        {
+          "fraction": 0.25,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009159484878182411
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.003930451348423958
+            }
+          }
+        },
+        {
+          "fraction": 0.5,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009153415448963642
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.003930423408746719
+            }
+          }
+        },
+        {
+          "fraction": 0.75,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009142712689936161
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.003930442035198212
+            }
+          }
+        },
+        {
+          "fraction": 1.0,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009127359837293625
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.003930515144020319
+            }
+          }
+        }
+      ],
+      "neck_left": [
+        {
+          "fraction": 0.25,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009161011315882206
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.0039046190213412046
+            }
+          }
+        },
+        {
+          "fraction": 0.5,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009161011315882206
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.0038370024412870407
+            }
+          }
+        },
+        {
+          "fraction": 0.75,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009161011315882206
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.0037376582622528076
+            }
+          }
+        },
+        {
+          "fraction": 1.0,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009161011315882206
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.0036293447483330965
+            }
+          }
+        }
+      ],
+      "neck_right": [
+        {
+          "fraction": 0.25,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009161011315882206
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.003925070632249117
+            }
+          }
+        },
+        {
+          "fraction": 0.5,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009161011315882206
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.003837056690827012
+            }
+          }
+        },
+        {
+          "fraction": 0.75,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009161011315882206
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.0037377141416072845
+            }
+          }
+        },
+        {
+          "fraction": 1.0,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009161011315882206
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.003629425773397088
+            }
+          }
+        }
+      ],
+      "look_down": [
+        {
+          "fraction": 0.25,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009161011315882206
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.003931113518774509
+            }
+          }
+        },
+        {
+          "fraction": 0.5,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009161011315882206
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.003927881829440594
+            }
+          }
+        },
+        {
+          "fraction": 0.75,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009161011315882206
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.0038891921285539865
+            }
+          }
+        },
+        {
+          "fraction": 1.0,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009161011315882206
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.003849328961223364
+            }
+          }
+        }
+      ],
+      "look_up": [
+        {
+          "fraction": 0.25,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009161011315882206
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.003927895333617926
+            }
+          }
+        },
+        {
+          "fraction": 0.5,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009161011315882206
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.00384962884709239
+            }
+          }
+        },
+        {
+          "fraction": 0.75,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009161011315882206
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.0037593073211610317
+            }
+          }
+        },
+        {
+          "fraction": 1.0,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009161011315882206
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.0034507375676184893
+            }
+          }
+        }
+      ],
+      "raise_shoulders": [
+        {
+          "fraction": 0.25,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009161011315882206
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.003946913406252861
+            }
+          }
+        },
+        {
+          "fraction": 0.5,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009161011315882206
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.003942566458135843
+            }
+          }
+        },
+        {
+          "fraction": 0.75,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009161011315882206
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.003927507437765598
+            }
+          }
+        },
+        {
+          "fraction": 1.0,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009161011315882206
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.003871556604281068
+            }
+          }
+        }
+      ],
+      "cloth_sway": [
+        {
+          "fraction": 0.25,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009161011315882206
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.0039304206147789955
+            }
+          }
+        },
+        {
+          "fraction": 0.5,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009161011315882206
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.0039304206147789955
+            }
+          }
+        },
+        {
+          "fraction": 0.75,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009161011315882206
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.0039304206147789955
+            }
+          }
+        },
+        {
+          "fraction": 1.0,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009161011315882206
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.0039304206147789955
+            }
+          }
+        }
+      ],
+      "ribbon_sway": [
+        {
+          "fraction": 0.25,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009161011315882206
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.0039304206147789955
+            }
+          }
+        },
+        {
+          "fraction": 0.5,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009161011315882206
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.0039304206147789955
+            }
+          }
+        },
+        {
+          "fraction": 0.75,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009161011315882206
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.0039304206147789955
+            }
+          }
+        },
+        {
+          "fraction": 1.0,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009161011315882206
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.0039304206147789955
+            }
+          }
+        }
+      ],
+      "cloth_sway_reverse": [
+        {
+          "fraction": 0.25,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009161011315882206
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.0039304206147789955
+            }
+          }
+        },
+        {
+          "fraction": 0.5,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009161011315882206
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.0039304206147789955
+            }
+          }
+        },
+        {
+          "fraction": 0.75,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009161011315882206
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.0039304206147789955
+            }
+          }
+        },
+        {
+          "fraction": 1.0,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009161011315882206
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.0039304206147789955
+            }
+          }
+        }
+      ],
+      "cloth_twist": [
+        {
+          "fraction": 0.25,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009161011315882206
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.0039304206147789955
+            }
+          }
+        },
+        {
+          "fraction": 0.5,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009161011315882206
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.0039304206147789955
+            }
+          }
+        },
+        {
+          "fraction": 0.75,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009161011315882206
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.0039304206147789955
+            }
+          }
+        },
+        {
+          "fraction": 1.0,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.0068140034563839436
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.0039304206147789955
+            }
+          }
+        }
+      ],
+      "bend_and_cloth_sway": [
+        {
+          "fraction": 0.25,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009157022461295128
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.003930374979972839
+            }
+          }
+        },
+        {
+          "fraction": 0.5,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.00914248637855053
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.003930398263037205
+            }
+          }
+        },
+        {
+          "fraction": 0.75,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.0091171870008111
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.003930389881134033
+            }
+          }
+        },
+        {
+          "fraction": 1.0,
+          "objects": {
+            "DeniaRed_Body_15": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.009080221876502037
+            },
+            "TravelerGirlDress": {
+              "accessory_edge_crossings": 0,
+              "surface_edge_crossings": 0,
+              "min_unsigned_distance_m": 0.00393044063821435
+            }
+          }
+        }
+      ]
+    },
+    "method": "v0.9 bilateral triangle-edge intersection check on reflected current skin/clothes; 10 micrometre endpoint exclusion",
+    "status": "offline_pass_game_pending"
+  },
+  "asymmetric_parts_checked": [
+    "bear including feet/body/back clearance",
+    "neck collar, front gem and 54 linked ornament components",
+    "different hair and back-ribbon chains",
+    "dress left/right physical chains",
+    "paired fingers and legs"
+  ],
+  "limits": [
+    "Editor bone pivots are estimated; native game matrices and physics not tested.",
+    "No runtime collision solver added.",
+    "Custom split normals re-encoded by Blender for authoring preview; exported normal/tangent vectors are reflected exactly.",
+    "Native mouth/jaw animation bridge remains unimplemented."
+  ],
+  "runtime_export": {
+    "vertices": 78588,
+    "triangles": 100062,
+    "draws": 26,
+    "source_to_export_verified": {
+      "TravelerGirlHead": 12134,
+      "DeniaRed_Body_27": 5879,
+      "TravelerGirlBody": 256,
+      "DeniaRed_Body_03": 140,
+      "DeniaRed_Body_04": 340,
+      "DeniaRed_Body_05": 14,
+      "DeniaRed_Body_06": 170,
+      "DeniaRed_Body_07": 276,
+      "DeniaRed_Body_08": 744,
+      "DeniaRed_Body_09": 136,
+      "DeniaRed_Body_10": 64,
+      "DeniaRed_Body_11": 1261,
+      "DeniaRed_Body_15": 1829,
+      "DeniaRed_Body_20": 3100,
+      "DeniaRed_Body_21": 3980,
+      "DeniaRed_Body_22": 5355,
+      "DeniaRed_Body_23": 1446,
+      "DeniaRed_Body_24": 7268,
+      "DeniaRed_Body_29": 654,
+      "TravelerGirlDress": 14271,
+      "DeniaRed_Dress_13": 3618,
+      "DeniaRed_Dress_14": 1220,
+      "DeniaRed_Dress_16": 12341,
+      "DeniaRed_Dress_17": 902,
+      "DeniaRed_Dress_18": 111,
+      "DeniaRed_Dress_19": 1079
+    },
+    "maximum_source_position_error_m": 3.839941346661803e-09,
+    "all_positions_normals_tangent_X_reflected": true,
+    "tangent_handedness_reflected": true,
+    "all_triangle_winding_reversed": true,
+    "weight_magnitudes_byte_identical": true,
+    "native_group_pairs": 51,
+    "blend_records_changed": 52493,
+    "mirroring_twice_restores_original_buffers": true,
+    "Texcoord_DDS_unchanged": true,
+    "INI_only_version_comment_changed": true
+  },
+  "saved_blend_reopen": {
+    "status": "pass",
+    "mesh_fingerprints": 29,
+    "port": 9878,
+    "file_sha256": "dd86189ad28ad049d0dce9341cb1d19a0718acba40693d5eaf7d2e55df7c3d77",
+    "mouth_shape_names_values_source_vertex_IDs_preserved": true,
+    "source_vertex_attribute_check": {
+      "meshes": 5,
+      "mapped_vertices": 2627,
+      "exact_equality_to_v0_9": true
+    }
+  }
+}

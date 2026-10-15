@@ -3,7 +3,7 @@
   "status": "source_mouth_morphs_restored_runtime_bridge_pending",
   "source_pmx": "Models/deniaRed/deniaRed.pmx",
   "source_scale": 0.08,
-  "axis_mapping": "PMX dx,dy,dz -> editor .08dx,.08dy,-.08dz; editor local Y is game up",
+  "axis_mapping": "v0.8 PMX dx,dy,dz -> editor .08dx,.08dy,-.08dz; v0.10 additionally reflects local X, so mouth deltas use -.08dx,.08dy,-.08dz.",
   "mouth_morph_count": 57,
   "source_mouth_vertices": 1108,
   "runtime_binding": "Denia lips, jaw and oral geometry are restored; exported rest vertices use head group 4; native per-frame animation transfer not implemented",
@@ -137026,7 +137026,22 @@
     "editor_open_A_preview_inspected": true,
     "source_ids_rechecked_after_face_restore": true
   },
-  "candidate": "v0.8",
+  "candidate": "v0.10",
   "source_morph_collection": "TravelerGirlBody",
-  "game_test": "speech and jaw not implemented; not accepted"
+  "game_test": "speech and jaw not implemented; not accepted",
+  "source_restore_checks_candidate": "v0.8",
+  "appearance_transform": {
+    "local_xyz_scale": [
+      -1,
+      1,
+      1
+    ],
+    "shape_key_delta_scale": [
+      -1,
+      1,
+      1
+    ],
+    "source_ids": "unchanged",
+    "native_runtime_bridge": "still unimplemented"
+  }
 }
