@@ -1,7 +1,7 @@
 {
   "date": "2026-10-15",
-  "version": "0.6.1",
-  "status": "deployed_hair_binding_repair_candidate",
+  "version": "0.6.2",
+  "status": "deployed_hair_clearance_candidate",
   "target": "LumineTPS / original WarfareLumine target, separate from ordinary TravelerGirl",
   "source_pmx": "Models/mitaobin/mitaobin.pmx",
   "source_pmx_sha256": "adbff656b33a07d981ebc212b1baa535ba13391d61ec0ee560b086daf236ce2c",
@@ -53,13 +53,13 @@
       "vertices": 73003,
       "palette_size": 118,
       "active_groups": {
-        "7": 21889,
+        "7": 32682,
         "78": 2725,
         "77": 5731,
         "76": 8445,
         "81": 2677,
         "80": 5284,
-        "79": 8012,
+        "79": 8010,
         "57": 8509,
         "9": 1617,
         "56": 9367,
@@ -133,13 +133,13 @@
         "102": 442
       },
       "weighted_group_totals": {
-        "7": 14084.005022171663,
-        "78": 1413.8038792846537,
-        "77": 2749.7395208279004,
-        "76": 4783.6207275291235,
-        "81": 1404.8294143640906,
-        "80": 2599.5447015932377,
-        "79": 4410.415179535577,
+        "7": 27137.18266440672,
+        "78": 225.60880428351845,
+        "77": 664.8173397264234,
+        "76": 1517.848185884719,
+        "81": 223.92458181795348,
+        "80": 567.3637036445214,
+        "79": 1109.2131571402724,
         "57": 4212.437866814784,
         "9": 293.8316595205106,
         "56": 1400.9325725086965,
@@ -223,7 +223,7 @@
           1.558426856994629
         ],
         [
-          -0.17698664963245392,
+          -0.21198664605617523,
           0.18091553449630737
         ]
       ],
@@ -346,7 +346,7 @@
       "reset_max_error": 0.0
     }
   ],
-  "runtime_test": "User supplied 2026-10-15 10:47 screenshots of running hair stretch in v0.6. v0.6.1 pending user game observation.",
+  "runtime_test": "v0.6.1 user reports hair entering body in 2026-10-15 11:13:48 screenshot. v0.6.2 pending game observation.",
   "outfit_coverage": [
     {
       "target": "LumineTPS Bangs/Body/Eyes",
@@ -358,7 +358,7 @@
     }
   ],
   "native_physics": {
-    "hair": "v0.6.1 Body hair uses head 7 and verified same-side chains 76-78/79-81 with smooth length interpolation. Hair accessories inherit repaired surface contacts; no neck/body drivers. No actual game matrices tested.",
+    "hair": "v0.6.2 smooth rear rest margin max 0.035 model units; same-side chains 76-78/79-81 retained with dynamic influence scaled 25% middle/15% tips on rear hair, residual head 7. No body/neck/garment groups or runtime collision solver.",
     "cloth": "Native TPS skirt pairs exchanged; v0.5.1 lowered hem and outward/backward shape retained by exact X reflection; no added collision solver",
     "source_mmd_simulation": "not exported"
   },
@@ -371,7 +371,7 @@
     "v0.5 uses reference native skirt groups; actual native motion and collisions remain game-test pending.",
     "No new runtime cloth/body collision solver added."
   ],
-  "additional_binary_checks": "v0.6 geometry, mirrored normals/tangents, UVs, all IBs and nonhair weights byte-identical. HairFixValidation.json includes four estimated-pivot bend/sway checks; game motion pending.",
+  "additional_binary_checks": "Only BodyPosition and BodyBlend hair-related records change; all IB/UV/INI/DDS and nonhair records preserved. Five estimated-pivot bends have zero tested rear-hair edge/body crossings and zero rear-envelope excess; actual game matrices and full body motion not tested.",
   "render_fix": "RenderFix.json",
   "game_feedback_history": [
     {
@@ -418,6 +418,13 @@
         "C:\\Users\\qhd\\Videos\\Captures\\原神 2026_10_15 10_47_40.png",
         "C:\\Users\\qhd\\Videos\\Captures\\原神 2026_10_15 10_47_45.png"
       ]
+    },
+    {
+      "version": "0.6.1",
+      "date": "2026-10-15",
+      "result": "hair_body_clipping_and_warning_overlay",
+      "feedback": "头发穿模到身体，GIMI Quick Start 左上角仍有红字。",
+      "image": "C:\\Users\\qhd\\Videos\\Captures\\原神 2026_10_15 11_13_48.png"
     }
   ],
   "render_changes": [
@@ -432,5 +439,6 @@
   "skirt_binding": "v0.5.1 no-lift rest geometry reflected exactly; native skirt groups exchanged by verified left/right pairs; zero direct thigh weights",
   "skirt_validation": "SkirtNaturalValidation.json",
   "mirror_validation": "MirrorValidation.json",
-  "hair_fix_validation": "HairFixValidation.json"
+  "hair_fix_validation": "HairFixValidation.json",
+  "hair_clearance_validation": "HairClearanceValidation.json"
 }

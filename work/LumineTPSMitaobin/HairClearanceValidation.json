@@ -1,0 +1,163 @@
+{
+  "version": "0.6.2",
+  "date": "2026-10-15",
+  "user_issue": "Hair enters body in v0.6.1; warning overlay remains through GIMI Quick Start",
+  "source_blend": "LumineTPSMitaobin_HairFix.blend",
+  "output_blend": "LumineTPSMitaobin_HairClearance.blend",
+  "method": {
+    "rear_margin_metres_max": 0.035,
+    "rear_mask": "Z <= -0.015 is back hair; smooth transition to front at Z >= 0.045",
+    "vertical_blend": "No crown offset; smoothly reaches full rear margin below Y=1.21",
+    "native_hair_dynamic_scale": {
+      "back_middle": 0.25,
+      "back_tips": 0.15,
+      "front_locks": 1.0
+    },
+    "head_follow": "Remaining weight smoothly assigned to head 7, no neck/torso/arm/skirt influences",
+    "accessories": "Hair islands recovered from pre-mirror reference; metal/floral islands translated rigidly, ribbons follow same smooth displacement",
+    "normal_frame": "Inverse transpose Jacobian for smooth rear offset; rigid accessories preserve original frame"
+  },
+  "source_vertices": {
+    "hair": 20622,
+    "hair_geometry_changed": 17689
+  },
+  "accessories": [
+    {
+      "object": "Mitaobin_BodyB_19",
+      "material_index": 19,
+      "vertices": 658,
+      "islands": 3,
+      "rigid_geometry_translation": false
+    },
+    {
+      "object": "Mitaobin_BodyB_21",
+      "material_index": 21,
+      "vertices": 526,
+      "islands": 2,
+      "rigid_geometry_translation": true
+    },
+    {
+      "object": "Mitaobin_BodyB_24",
+      "material_index": 24,
+      "vertices": 2492,
+      "islands": 4,
+      "rigid_geometry_translation": true
+    }
+  ],
+  "static_and_bend_tests": [
+    {
+      "native_hair_bend_degrees": -45,
+      "before_hair_edge_body_crossings": 805,
+      "after_hair_edge_body_crossings": 0
+    },
+    {
+      "native_hair_bend_degrees": -30,
+      "before_hair_edge_body_crossings": 1091,
+      "after_hair_edge_body_crossings": 0
+    },
+    {
+      "native_hair_bend_degrees": 0,
+      "before_hair_edge_body_crossings": 6,
+      "after_hair_edge_body_crossings": 0
+    },
+    {
+      "native_hair_bend_degrees": 30,
+      "before_hair_edge_body_crossings": 0,
+      "after_hair_edge_body_crossings": 0
+    },
+    {
+      "native_hair_bend_degrees": 45,
+      "before_hair_edge_body_crossings": 0,
+      "after_hair_edge_body_crossings": 0
+    }
+  ],
+  "test_scope": "Estimated reference pivot rotations over fixed back/torso/skin/skirt geometry, rear hair edges below Y=1.30 only; not runtime collision or actual game matrices",
+  "game_validation": "Pending user observation; cannot guarantee unknown animations without actual collision solver",
+  "binary_checks": {
+    "Body": {
+      "vertices": 73003,
+      "normalized_weights_and_palette": "PASS",
+      "texcoord_bytes": "identical",
+      "vertex_order": "same index and texcoord sequence"
+    },
+    "Bangs": {
+      "vertices": 4352,
+      "normalized_weights_and_palette": "PASS",
+      "texcoord_bytes": "identical",
+      "vertex_order": "same index and texcoord sequence"
+    },
+    "Eyes": {
+      "vertices": 360,
+      "normalized_weights_and_palette": "PASS",
+      "texcoord_bytes": "identical",
+      "vertex_order": "same index and texcoord sequence"
+    }
+  },
+  "draw_changes": [
+    {
+      "material_index": 15,
+      "object": "LumineTPSBodyB",
+      "position_records_changed": 17715,
+      "binding_records_changed": 18266
+    },
+    {
+      "material_index": 19,
+      "object": "Mitaobin_BodyB_19",
+      "position_records_changed": 265,
+      "binding_records_changed": 394
+    },
+    {
+      "material_index": 24,
+      "object": "Mitaobin_BodyB_24",
+      "position_records_changed": 2540,
+      "binding_records_changed": 2540
+    }
+  ],
+  "binary_change_totals": {
+    "position_records": 20520,
+    "binding_records": 21200,
+    "normal_tangent_records": 8500,
+    "max_export_normal_difference_degrees": 151.30140222557364
+  },
+  "preservation": {
+    "all_ib": "exact bytes",
+    "all_texcoord": "exact bytes",
+    "bangs_eyes": "all runtime bytes preserved",
+    "face_body_skirt": "Position and Blend records exact outside four hair-related materials",
+    "runtime_ini_and_dds": "exact bytes; checked at packaging",
+    "normal_tangent": "Existing v0.6.1 frames inverse-transpose/forward Jacobian transformed only on smooth offset vertices; rigid translated pieces unchanged"
+  },
+  "normal_pipeline_note": "Raw Blender export differs substantially from the accepted runtime custom frames at some corners. Delivery uses analytically transformed accepted frames; raw exporter frames are not deployed.",
+  "rear_body_envelope_checks": [
+    {
+      "angle": -45,
+      "intersections": 0,
+      "rear_envelope_exceed_vertices": 0,
+      "max_excess": 0
+    },
+    {
+      "angle": -30,
+      "intersections": 0,
+      "rear_envelope_exceed_vertices": 0,
+      "max_excess": 0
+    },
+    {
+      "angle": 0,
+      "intersections": 0,
+      "rear_envelope_exceed_vertices": 0,
+      "max_excess": 0
+    },
+    {
+      "angle": 30,
+      "intersections": 0,
+      "rear_envelope_exceed_vertices": 0,
+      "max_excess": 0
+    },
+    {
+      "angle": 45,
+      "intersections": 0,
+      "rear_envelope_exceed_vertices": 0,
+      "max_excess": 0
+    }
+  ]
+}

@@ -1,37 +1,40 @@
-# LumineTPS → mitaobin v0.6.1 头发拉伸修复
+# LumineTPS → mitaobin v0.6.2 后发穿身与屏幕提示修正
 
-更新：2026-10-15。用户反馈左右镜像后的长发在跑动时出现尖锐折弯、异常拉伸，截图时间为 10:47:40 和 10:47:45。
+更新：2026-10-15。用户反馈 v0.6.1 长发进入身体，且 GIMI Quick Start 启动后左上角仍显示红字。反馈截图时间为 11:13:48。
 
-## 本次处理
+## 当前处理
 
-- 后发原有 492 个源顶点混有颈部组 31；大部分长辫还使用了头部附近的其他短发、饰件控制组。旧的非对称镜像采样沿用了这些错配，并产生相邻顶点间的权重突跳。
-- 根据参考成品 `Models/LumineTPSexample/Buf` 的实际发束分布，后发只使用头部 7、负 X 侧 76/77/78、正 X 侧 79/80/81。发根跟头，沿长发高度平滑过渡到中段和发梢，保留原生发链摆动；没有全部固定到头部。
-- 发带材质中的相关连通片跟随修复后头发表面；发花和金属发饰按各自连通小件共用接触权重，避免饰件本身被拉开。混合材质中的身体饰件保持原绑定。
-- 游戏包只更换 `LumineTPSBodyBlend.buf` 中的绑定数据。整体镜像、头脸、眼睛、刘海、身体和裙摆原成果保留；位置、法线/切线、UV、三角面、INI、全部贴图字节保持原样。
+- 后发从头顶到肩背逐渐增加向后间距，最大 0.035 个模型单位；高度和左右位置不改，头顶、脸前区域保持原形。
+- 原生侧发链主要服务于更短、靠前的发束。长辫沿用全部摆幅会向身体内收，因此后侧长发中段保留原动态影响的 25%，末端保留 15%，余量平滑归到头组 7；前侧鬓发保持原动态影响。没有引入颈、身体、裙摆组，也没有新增实时碰撞。
+- 发带跟随相同位移；金属发饰按完整小件刚性后移并采用相应接触权重。发花在本次筛选范围内，但位于无位移、头组区域，因此结果保持原值。
+- 仅更新游戏包内 Body Position 和 Blend 的相关记录。其余头脸、眼睛、刘海、身体与裙摆记录、全部索引、UV、贴图、INI 保持原字节。光照法线/切线从已接受缓冲经位移变换计算，避免把 Blender 导出中部分明显不同的自定义法线写回游戏。
 
-## 检查结果与边界
+## 检查
 
-Body 导出仍为 73,003 个顶点；修改 23,193 条导出绑定记录，全部属于后发及三个关联饰件材质。其余材质绑定逐条一致，所有权重有限、非负、归一化，编号属于各自局部骨骼表。
+Body 仍为 73,003 个导出顶点；后发/相关饰件修改 20,520 条位置和 21,200 条绑定记录。权重有限、非负、归一化，左右发链没有交叉到对侧。
 
-后发相邻顶点权重差的最大 L1 值从 2.0 降为 0.364，原 412 条超过 1.0 的突跳边降为 0。四组估算骨骼支点的弯曲/摆动测试中，超过两倍长度的边均为 0；测试不等于游戏原生骨骼矩阵或所有动作验收。
+静止及 ±30°/±45° 五组估算原生发骨支点摆动中，所检查的肩背以下后发边缘与背部、皮肤、衣服、裙子的相交数均为 0；同位置沿深度方向检查后发是否越过身体后表面，也均为 0。测试范围和原始计数见 `HairClearanceValidation.json`。
 
-## 文件与部署
+这是固定身体表面和估算支点的离线检查，不是游戏原生逐帧矩阵、转头/弯腰全动作测试或真实碰撞系统。发梢比 v0.6.1 稳定，实际游戏效果仍待用户观察。
 
-- `Mod/`：当前交付副本，部署到 `E:\GIMI\Mods\LumineTPSMitaobin`。
-- `LumineTPSMitaobin_HairFix.blend`：当前工程，由主 agent 在独立 MCP9877 的 Blender 中处理。
-- `HairFixValidation.json`：本次修改范围、导出检查、连续性及估算姿态测试。
-- `GIMISettings.json`：开发者模式关闭记录，仅记录改动的公开设置，不复制启动器完整配置。
-- `Binding.json` 的 `hair_fix_binding` 是当前头发绑定依据；`mirror_binding` 保留 v0.6 历史。
-- `MirrorValidation.json` 和 `MirrorPreview.png` 是 v0.6 镜像阶段记录，其旧头发绑定由本次覆盖；镜像几何保持。
-- `SkirtNaturalValidation.json`、`HeadFaceValidation.json` 保留前期裙摆和头脸检查。裙摆后侧没有重新抬高，原生脸隐藏规则仍为已验收的 `a0bde18c`。
-- 旧版工程与 Git 历史保留；原第三方 `E:\GIMI\Mods\DISABLED_LumineTPS` 继续停用。普通荧不属于本次修改范围。
+## Quick Start 左上角提示
 
-## 开发者模式与游戏复验
+已核对桌面 `二刺螈/GIMI Quick Start.lnk`：它使用 XXMI Launcher 的 `--nogui --xxmi GIMI`，不是另一套 GIMI。
 
-已将 `E:\GIMI\d3dx.ini` 的 `hunting` 从 2 改为 0，`verbose_overlay` 从 1 改为 0；同时将 XXMI Launcher 的 GIMI `enable_hunting` 改为 false，防止下次启动重新开启。
+上轮仅关闭 hunting，截图实际显示的是 INI 解析警告、未识别变量与旧 mod 遗留设置。本轮将启动器的 `Importers.GIMI.Migoto.mute_warnings` 改为 true，同时将 `E:\GIMI\d3dx.ini` 中 `Logging.show_warnings` 改为 0。启动器启动时会由 mute_warnings 重新写入 show_warnings，因此两个位置均处理。hunting 与 verbose_overlay 继续为 0。
 
-先按 F10 重载模型，观察跑步、急转和跳跃时两侧辫子、鬓发、发绳及发饰。若当前游戏仍显示左上角调试信息，退出后通过 XXMI Launcher 重新启动，让释放模式在注入时生效。尚未进行本次游戏验收；用户文字反馈即可，不要求截图或抓帧。
+只移除 `d3dx_user.ini` 里已停用原 TPS 的 hg、vis 两条遗留设置，其余角色的持久设置保留。其他 mod 的语法错误本次只关闭屏幕显示，没有修改其功能。公开设置记录见 `GIMISettings.json`，未保存完整启动器配置。
 
-## 历史结果
+依据：XXMI Launcher 官方 `model_importer.py` 中 initialize/update 配置逻辑，Logging.show_warnings 由 mute_warnings 取反写入；XXMI Libs 官方发行说明确认 show_warnings=0 可关闭警告显示。官方来源标识记录在 GIMISettings.json。
 
-v0.4 头脸由用户确认可以；v0.5 自然裙摆得到认可但后摆过高；v0.5.1 仅撤回抬高；v0.6 按用户澄清镜像整体外观，随后收到本次头发拉伸反馈。v0.6.1 为离线检查通过、待游戏观察的修复候选。
+## 文件与游戏观察
+
+- `Mod/`：当前仓库交付副本，部署到 `E:\GIMI\Mods\LumineTPSMitaobin`。
+- `LumineTPSMitaobin_HairClearance.blend`：当前独立 MCP9877 工程，由主 agent 操作。
+- `HairClearanceValidation.json`：本次范围、姿态/后表面检查、二进制保留检查。
+- `Binding.json` 的 `hair_clearance_binding`：当前后发处理；旧 hair_fix_binding/mirror_binding 保留历史。
+- `HairFixValidation.json`、`MirrorValidation.json`、`SkirtNaturalValidation.json`、`HeadFaceValidation.json`：各阶段历史检查，本次改变后发位置和权重，不再适用旧“所有几何不改”的描述。
+
+原第三方 `E:\GIMI\Mods\DISABLED_LumineTPS` 保持停用；普通荧与其他 agent 的文件不在本次范围。裙摆后侧没有重新抬高，头脸隐藏继续采用已验收的 a0bde18c。
+
+先按 F10 重载模型；左上角已有提示若仍停留，退出游戏后通过 GIMI Quick Start 重新启动。观察站立、跑动与转身时后发和背部的间距。用户文字反馈即可，不要求截图或抓帧。

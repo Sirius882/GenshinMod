@@ -1,10 +1,15 @@
 {
   "date": "2026-10-15",
-  "version": "0.6.1",
+  "version": "0.6.2",
   "source": "F:\\GenshinMod\\work\\LumineTPSMitaobin\\Mod",
   "destination": "E:\\GIMI\\Mods\\LumineTPSMitaobin",
-  "status": "deployed_hair_binding_fix",
+  "status": "deployed_hair_clearance_and_quick_start_mute",
   "files": [
+    {
+      "path": "HairClearanceValidation.json",
+      "bytes": 5349,
+      "sha256": "0f2840156d82ea38d034f71f32a7b6f073d97a08082f8c0a30d11c4e429ea811"
+    },
     {
       "path": "HairFixValidation.json",
       "bytes": 6255,
@@ -48,12 +53,12 @@
     {
       "path": "LumineTPSBodyBlend.buf",
       "bytes": 2336096,
-      "sha256": "6d178a6756ac6e2a3ca272886d0b48145ff7083bf72fa1e5599909080cb7bc4b"
+      "sha256": "80f181e2feaaa456230d0c7ac59dcd49e7919154482ddc250b03b39699c73a36"
     },
     {
       "path": "LumineTPSBodyPosition.buf",
       "bytes": 2920120,
-      "sha256": "f2cf4cc6079dfef11e3b916045ff865b2c50f720e311664589300c236d9edc33"
+      "sha256": "a28ef0c101081e8410fd514547871a40bd43196e7a7ab2f0c64d47eb8cf85f3c"
     },
     {
       "path": "LumineTPSBodyTexcoord.buf",
@@ -92,8 +97,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 3471,
-      "sha256": "3c30cdaffc7d0615e6ab5bc343fc312c935a3fc410d4fe15b353f162aac0ce23"
+      "bytes": 4106,
+      "sha256": "2ccb48e93fee57316313fbc55a37144c3504da5166c41dacda635be22ed5fd3c"
     },
     {
       "path": "RenderFix.json",
@@ -197,16 +202,16 @@
     },
     {
       "path": "Validation.json",
-      "bytes": 13374,
-      "sha256": "0d90adec31dcc42e69f415ebb07958c1ed9a29e889d811d9065e9becfd3b8dc4"
+      "bytes": 13829,
+      "sha256": "4162a67635d2501e54730653f2fd20797433614f35d4c32804b9f511fee2dea3"
     }
   ],
-  "file_count": 39,
+  "file_count": 40,
   "sha256_match": true,
   "disabled_original": "E:\\GIMI\\Mods\\DISABLED_LumineTPS",
   "original_all_file_hashes_unchanged": true,
   "active_geometry_conflicts_before_deployment": [],
-  "previous_candidate": "Git 4fd084f (v0.6 TPS overall mirror)",
+  "previous_candidate": "Git 0904577 (v0.6.1)",
   "head_face": "mitaobin face geometry mirrored; native face suppression INI unchanged",
   "head_native_face_hash": "a0bde18c",
   "native_cloth_physics": "reference native skirt groups connected; game motion pending",
@@ -218,7 +223,9 @@
   "runtime_ini_unchanged": true,
   "hair_fix_validation": "HairFixValidation.json",
   "binary_files_changed": [
-    "LumineTPSBodyBlend.buf"
+    "LumineTPSBodyBlend.buf",
+    "LumineTPSBodyPosition.buf"
   ],
-  "gimi_settings": "GIMISettings.json"
+  "gimi_settings": "GIMISettings.json",
+  "hair_clearance_validation": "HairClearanceValidation.json"
 }

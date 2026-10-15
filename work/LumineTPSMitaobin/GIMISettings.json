@@ -1,6 +1,52 @@
 {
+  "version": "0.6.2",
   "date": "2026-10-15",
+  "quick_start": {
+    "shortcut": "C:\\Users\\qhd\\Desktop\\二刺螈\\GIMI Quick Start.lnk",
+    "target": "C:\\Users\\qhd\\AppData\\Roaming\\XXMI Launcher\\Resources\\Bin\\XXMI Launcher.exe",
+    "arguments": "--nogui --xxmi GIMI"
+  },
   "settings": [
+    {
+      "file": "E:\\GIMI\\d3dx.ini",
+      "changes": {
+        "Logging.show_warnings": [
+          1,
+          0
+        ]
+      },
+      "retained": {
+        "Hunting.hunting": 0,
+        "Hunting.verbose_overlay": 0
+      },
+      "after_sha256": "2332e7868ab816b2b9cd126fc2488c46090dd911c5765eab165315ad5ee3509b"
+    },
+    {
+      "file": "C:\\Users\\qhd\\AppData\\Roaming\\XXMI Launcher\\XXMI Launcher Config.json",
+      "changes": {
+        "Importers.GIMI.Migoto.mute_warnings": [
+          false,
+          true
+        ]
+      },
+      "retained": {
+        "Importers.GIMI.Migoto.enable_hunting": false
+      }
+    },
+    {
+      "file": "E:\\GIMI\\d3dx_user.ini",
+      "removed_obsolete_settings": 2,
+      "keys": [
+        "mods/luminetps/warfarelumine.ini/hg",
+        "mods/luminetps/warfarelumine.ini/vis"
+      ]
+    }
+  ],
+  "reason": "Screenshot contains parser warnings and unknown persisted entries, not hunting overlay. Launcher explicitly sets show_warnings from mute_warnings on startup.",
+  "scope": "Mute warning display and remove obsolete disabled TPS settings; unrelated mods syntax errors are not repaired.",
+  "source": "SpectrumQT/XXMI-Launcher src/xxmi_launcher/core/packages/model_importers/model_importer.py",
+  "runtime_confirmation": "Pending F10/restart through Quick Start; no game input sent",
+  "previous_hunting_changes": [
     {
       "file": "E:\\GIMI\\d3dx.ini",
       "changes": {
@@ -25,7 +71,5 @@
         ]
       }
     }
-  ],
-  "runtime_confirmation": "Pending game reload or restart; no game input sent",
-  "debugger_include": "Already commented; hunting guide defaults to zero"
+  ]
 }

@@ -3916,7 +3916,7 @@
     "Star"
   ],
   "rig_pivots": "weighted mesh centroids, approximate preview only",
-  "physics": "v0.6.1 repairs long hair and hair accessories using native TPS side-hair chains. v0.6 mirrored skirt and anatomy unchanged. No new runtime collision solver, actual game motion pending.",
+  "physics": "v0.6.2 reduces rear hair motion toward torso and adds rear clearance. Native same-side chains retained; no runtime collision. Mirrored anatomy, skirt/height and face rules unchanged.",
   "original_bone_matrices_available": false,
   "pose_checks": [
     {
@@ -3998,7 +3998,7 @@
     "max_offset": 0.0261094689977679,
     "game_validation": "pending_user_observation"
   },
-  "mapping_scope": "Historical source mapping and v0.6 mirror_binding retained. Current Body hair and hair accessories are overridden by hair_fix_binding v0.6.1; nonhair mirrored bindings remain authoritative.",
+  "mapping_scope": "Historical source/mirror/hair_fix bindings retained. Current rear hair and hair accessories overridden by hair_clearance_binding v0.6.2. Nonhair v0.6 bindings unchanged.",
   "skirt_fit_v05": {
     "object": "Mitaobin_BodyB_37",
     "reference": "Models/LumineTPSexample",
@@ -4264,5 +4264,27 @@
       92
     ],
     "game_validation": "pending user running/turning observation"
+  },
+  "hair_clearance_binding": {
+    "version": "0.6.2",
+    "validation": "HairClearanceValidation.json",
+    "rear_margin_max": 0.035,
+    "rear_dynamic_scale_middle": 0.25,
+    "rear_dynamic_scale_tips": 0.15,
+    "front_locks_scale": 1.0,
+    "head_group": 7,
+    "negative_x_chain": [
+      76,
+      77,
+      78
+    ],
+    "positive_x_chain": [
+      79,
+      80,
+      81
+    ],
+    "new_body_neck_garment_influences": false,
+    "real_time_collision_solver": false,
+    "game_validation": "pending"
   }
 }
