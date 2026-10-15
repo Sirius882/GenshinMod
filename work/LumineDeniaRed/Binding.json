@@ -3429,7 +3429,7 @@
   ],
   "vertices": 77972,
   "group_vertex_counts": {
-    "0": 5305,
+    "0": 4743,
     "1": 8197,
     "2": 17949,
     "3": 3114,
@@ -3466,13 +3466,13 @@
     "47": 3174,
     "50": 40,
     "51": 263,
-    "52": 493,
-    "53": 1069,
+    "52": 544,
+    "53": 1222,
     "54": 3892,
     "57": 40,
     "58": 230,
-    "59": 505,
-    "60": 1069,
+    "59": 556,
+    "60": 1222,
     "61": 2677,
     "62": 630,
     "63": 228,
@@ -3757,5 +3757,19 @@
     ],
     "details": "MirrorBindingValidation.json",
     "source_bone_names": "Source PMX names retained; target groups now refer to reflected appearance positions."
+  },
+  "tassel_override": {
+    "candidate": "v0.11",
+    "object": "DeniaRed_Dress_13",
+    "details": "TasselBinding.json",
+    "precedence": "Per-vertex tassel attachment weights override source-bone mapping for selected tassel vertices only.",
+    "source_vertices_changed": 562,
+    "export_records_changed": 562,
+    "groups": [
+      52,
+      53,
+      59,
+      60
+    ]
   }
 }

@@ -1,9 +1,9 @@
 {
   "date": "2026-10-15",
-  "candidate": "v0.10",
+  "candidate": "v0.11",
   "source": "F:\\GenshinMod\\work\\LumineDeniaRed\\Mod",
   "destination": "E:\\GIMI\\Mods\\LumineDeniaRed",
-  "file_count": 25,
+  "file_count": 26,
   "files": [
     {
       "path": "AccessoryFitValidation.json",
@@ -12,8 +12,8 @@
     },
     {
       "path": "LumineDeniaRed.ini",
-      "size": 9239,
-      "sha256": "84a17ac9e388018821a312713ace92817d3e445547cee94ba8a93d0f2a46b2f8"
+      "size": 9214,
+      "sha256": "e854a6f9db728daefeb4505f29efdcce28b15762b9314cc6f2ab924a98498947"
     },
     {
       "path": "MirrorBindingValidation.json",
@@ -22,13 +22,13 @@
     },
     {
       "path": "README.md",
-      "size": 9455,
-      "sha256": "76a6b4f4762e8d43e5d6ad81808cff58fe41263edc849fcef919d247771a172f"
+      "size": 10167,
+      "sha256": "8ac91834d0c2021c31dd8635252dec257c356488efd1f3142c3ae6901edcead5"
     },
     {
-      "path": "Textures/fur2.dds",
-      "size": 349700,
-      "sha256": "7c98dcdb6dc1095f2501011148c1d9448661b61a918f9ea06c36d2d4ca4664a7"
+      "path": "TasselBindingValidation.json",
+      "size": 19674,
+      "sha256": "24048b177fbc4a03b74f10d3418aa6da757a75dfd7155c493576b945fb77c251"
     },
     {
       "path": "Textures/LightMapCloth.dds",
@@ -96,9 +96,14 @@
       "sha256": "799a3e0befaf588105cd68ad956743747aa39296aa8dae7d027cb9781558e61c"
     },
     {
+      "path": "Textures/fur2.dds",
+      "size": 349700,
+      "sha256": "7c98dcdb6dc1095f2501011148c1d9448661b61a918f9ea06c36d2d4ca4664a7"
+    },
+    {
       "path": "TravelerGirlBlend.buf",
       "size": 2514816,
-      "sha256": "fb878b79cb1b5cd5f1fdb1f80f7aad0c448c7513f1d8859b63bd6cc426e89389"
+      "sha256": "eed89b9deac4eeec8dd77dfd60a08cda84c7049a1b255eb36f497f48a1fdfe26"
     },
     {
       "path": "TravelerGirlBody.ib",
@@ -127,12 +132,12 @@
     },
     {
       "path": "Validation.json",
-      "size": 15884,
-      "sha256": "d940e8934b0306b65770c61a13060b25464565c43a19426ac41fb8d222b1ce0e"
+      "size": 16764,
+      "sha256": "ff77221f76f8c751192fe96d529c3294dabbfe6923c64b2a1fa4eefd0dafebf8"
     }
   ],
   "old_mod": "DISABLED_LumineMod, excluded by DISABLED*",
-  "game_test": "v0.10 mirrored appearance and paired skinning offline pass; user game observation pending.",
+  "game_test": "37 editor poses passed; game reload and motion observation pending user.",
   "version_storage": "Git; failed v0.7 retained at b723d51; current candidate replaces same live directory",
   "external_ini_sha256_at_deployment": {
     "E:\\GIMI\\Core\\Debugger\\Debugger.ini": "1eef00cacaa067b2b634d52f4a8d4a2ad0c6fad1747e729dbdc87c44bda4a47b",
@@ -182,29 +187,10 @@
     "E:\\GIMI\\Mods\\TexFx-main\\hic_sunt_dracones\\DISABLED_OutlinePixelShaderRegex53.ini": "f4ade4de7c2d256023039d3b553199639cff55b3526f11f5adda68f3987d97c2",
     "E:\\GIMI\\Mods\\TexFx-main\\hic_sunt_dracones\\DISABLED_UncensorWithToggles.ini": "bea5194b65b1b6dbc0fc2c3482186b667de0e20403eb6a739a7adffe79ae49fc"
   },
-  "external_concurrent_changes": [
-    {
-      "path": "E:\\GIMI\\Core\\GIMI\\main.ini",
-      "sha256_before": "947031efaca73838d1d22bd27f597579b43f796303157bca9dd44e21cfefe509",
-      "sha256_current": "45e9e62077c1a3619d81accb46c0678178fd1b324edc0bbc07e7c50152450057",
-      "action": "Preserved external edits; this task wrote only LumineDeniaRed product/package files."
-    },
-    {
-      "path": "E:\\GIMI\\Core\\GIMI\\Libraries\\ORFix.ini",
-      "sha256_before": "76617cdcbceb5cb7804f8d3892653a75886ab73b27d200df15eaf07d14f621aa",
-      "sha256_current": "890116a18bd3cf3ac78f70cc457f7ebd71eafb9e8ec24b87fff260b28bf6c7c9",
-      "action": "Preserved external edits; this task wrote only LumineDeniaRed product/package files."
-    },
-    {
-      "path": "E:\\GIMI\\Mods\\LumineTPSMitaobin\\LumineTPSMitaobin.ini",
-      "sha256_before": "3d549683cbd6276e2ad6d7a596c530c656f2290c43ad6996cbde87937419bfa8",
-      "sha256_current": "87ca70674abeac019ec09b1e75db4ebe9234b60575092326b895f33c5228f530",
-      "action": "Preserved external edits; this task wrote only LumineDeniaRed product/package files."
-    }
-  ],
+  "external_concurrent_changes": [],
   "mouth_preparation": "Denia source geometry, 57 mouth morphs and source IDs restored; native speech/jaw transfer not implemented",
-  "finalized_date": "2026-10-14",
-  "current_fix": "Mirror appearance only with paired native-side weights, reflected normals/tangents and reversed triangle winding; accepted face suppression rules unchanged.",
+  "finalized_date": "2026-10-15",
+  "current_fix": "Rear skirt tassels follow their actual cloth attachment weights; 562 Blend records repaired. Other geometry resources and native face suppression commands preserved.",
   "face_acceptance": {
     "date": "2026-10-14",
     "candidate": "v0.8",
@@ -254,12 +240,13 @@
     "E:\\GIMI\\Mods\\DISABLED_LumineTPS\\WarfareLumine.ini": "05dea3fe58a249c408f6d51a4bd4a9856c20d012b2cb565b10ae8078fc1335fd",
     "E:\\GIMI\\Mods\\LumineTPSMitaobin\\LumineTPSMitaobin.ini": "87ca70674abeac019ec09b1e75db4ebe9234b60575092326b895f33c5228f530"
   },
-  "saved_authoring_reopen": "pass; 29 mesh fingerprints and source vertex IDs",
+  "saved_authoring_reopen": "pass; 29 mesh fingerprints including geometry, UV, normals, shape keys, source vertex IDs and weights",
   "mirror_validation": "MirrorBindingValidation.json",
   "authoring_process": {
     "pid": 33888,
     "port": 9878,
     "other_process_preserved": 31308
   },
-  "authoring_blend_sha256": "dd86189ad28ad049d0dce9341cb1d19a0718acba40693d5eaf7d2e55df7c3d77"
+  "authoring_blend_sha256": "9ecdf74fd566419a602e44c3400eb48d7fa33fb0db697271f2f20a8db4aeea00",
+  "tassel_validation": "TasselBindingValidation.json"
 }
