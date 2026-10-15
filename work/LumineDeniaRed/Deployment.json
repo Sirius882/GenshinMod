@@ -1,9 +1,9 @@
 {
   "date": "2026-10-15",
-  "candidate": "v0.17",
+  "candidate": "v0.18",
   "source": "F:\\GenshinMod\\work\\LumineDeniaRed\\Mod",
   "destination": "E:\\GIMI\\Mods\\LumineDeniaRed",
-  "file_count": 35,
+  "file_count": 36,
   "files": [
     {
       "path": "AccessoryFitValidation.json",
@@ -18,7 +18,7 @@
     {
       "path": "HairBlend.buf",
       "size": 2514816,
-      "sha256": "0f4892d5d9a29619be9483972d89dac183aa56fd89eee8fef28c68fc2af8f2e6"
+      "sha256": "5f1003cfa91983e10a563f3e8f33e6b945a71b225e5521de5c2fd8c90daa2b68"
     },
     {
       "path": "HairFurValidation.json",
@@ -27,8 +27,8 @@
     },
     {
       "path": "HairRibbonSkinning.hlsl",
-      "size": 2399,
-      "sha256": "bb104386adb68e7fa14a4a8effbf8fcd8a7b73d300e59fd25ee35211b943be1d"
+      "size": 2953,
+      "sha256": "6178f2d115c186a3028620481be0b7d4493995fc28eb0b5262d235a8eeeb1f58"
     },
     {
       "path": "HairRibbonValidation.json",
@@ -42,13 +42,13 @@
     },
     {
       "path": "HairTransforms.buf",
-      "size": 256,
-      "sha256": "7d9ac34105189ee2f0d33f3c5fdd3982d7127d3c24e560b3e7217ca95ce62bf9"
+      "size": 640,
+      "sha256": "0b40dfb344b5fbb21c2f2baac277813e752503faac184d7e80c1fcbbe0078aa3"
     },
     {
       "path": "LumineDeniaRed.ini",
-      "size": 10629,
-      "sha256": "7c2061d67840f85b4235d0719b783bbb7e67b8d5093a582d635f2e65b2de65d4"
+      "size": 10637,
+      "sha256": "812ebf0adbca1f1d8fb03eb1aa7885e284e853311fdc5c2da035c70ff4d46979"
     },
     {
       "path": "MirrorBindingValidation.json",
@@ -57,8 +57,8 @@
     },
     {
       "path": "README.md",
-      "size": 13821,
-      "sha256": "69d7bbeb0c4e4057207f9af67f45d91f720ca478bfba3fc6ed1766d6b00bd204"
+      "size": 14305,
+      "sha256": "261d0ae2f00f6a6107f877795ed20c114c7e6535cd4e2b5e8255aa5c41d2f15a"
     },
     {
       "path": "RibbonBindingValidation.json",
@@ -69,6 +69,11 @@
       "path": "SkirtBindingValidation.json",
       "size": 33013,
       "sha256": "84d87a756795bc1f1c01147e22ee909c8df3d0505a566a69b294ae1b81bd44a5"
+    },
+    {
+      "path": "SkirtHairValidation.json",
+      "size": 66778,
+      "sha256": "100889eb25439672b1b6f157fdd23c2732d99aa552995080937253bde8c70f05"
     },
     {
       "path": "TasselBindingValidation.json",
@@ -148,7 +153,7 @@
     {
       "path": "TravelerGirlBlend.buf",
       "size": 2514816,
-      "sha256": "d269a3b960142215f7b0a7852ab922768931a284d61cea272203cd1c3e43bbff"
+      "sha256": "99de4b796f2712f8906818d57388b2677de9293e09d12a7b8440f9e16a423bfa"
     },
     {
       "path": "TravelerGirlBody.ib",
@@ -177,19 +182,21 @@
     },
     {
       "path": "Validation.json",
-      "size": 26239,
-      "sha256": "fd3f2ab6e1f975f7406a3a8c758cd4fde8448eecae8a5dc965bdd00f36d602dc"
+      "size": 27397,
+      "sha256": "09d604e69ac552ecdc4bff278d6c46c5af874e4f3d2bfe08c0a68dfd9d5d4928"
     }
   ],
   "changed_this_deployment": [
-    "ClaspBindingValidation.json",
     "HairBlend.buf",
+    "HairRibbonSkinning.hlsl",
+    "HairTransforms.buf",
     "LumineDeniaRed.ini",
     "README.md",
+    "SkirtHairValidation.json",
     "TravelerGirlBlend.buf",
     "Validation.json"
   ],
-  "validation": "ClaspBindingValidation.json",
+  "validation": "SkirtHairValidation.json",
   "repository_and_live_sha256_equal": true,
   "game_motion_tested": false,
   "disabled_original_mod_preserved": true

@@ -1,5 +1,5 @@
 Buffer<float4> NativeBones : register(t0);
-// shortcut: ribbon contacts stay at the native clothing; add hair collision constraints if game motion still penetrates.
+// shortcut: Dress13 motion is reused without hair collision constraints; add a solver if game motion still penetrates.
 Buffer<float4> HairTransforms : register(t1);
 RWBuffer<float4> HairBones : register(u0);
 
@@ -39,17 +39,29 @@ void main(uint3 thread : SV_DispatchThreadID)
     else if (bone < 126 && rows >= 15)
     {
         float4x4 head = loadBone(4);
-        float4x4 attachment = loadBone(2);
+        float4x4 attachment = loadBone(0);
         float determinant = dot(attachment[0].xyz, cross(attachment[1].xyz, attachment[2].xyz));
         result = head;
-        if (rows >= 183 && isfinite(determinant) && abs(determinant) > 0.00000001)
+        if (isfinite(determinant) && abs(determinant) > 0.00000001)
         {
             uint side = (bone - 114) / 6;
-            uint source = 48 + side * 7 + (bone - 114) % 6;
-            float4x4 relative = mul(inverseAffine(attachment, determinant), loadBone(source));
+            uint binding = 16 + (bone - 114) * 2;
+            float4 weights = HairTransforms[binding];
+            uint4 sources = (uint4)HairTransforms[binding + 1];
+            float4x4 driver = float4x4(0,0,0,0, 0,0,0,0, 0,0,0,0, 0,0,0,0);
+            bool valid = true;
+            [unroll] for (uint j = 0; j < 4; ++j)
+            {
+                if (weights[j] > 0)
+                {
+                    if (sources[j] * 3 + 2 < rows) driver += loadBone(sources[j]) * weights[j];
+                    else valid = false;
+                }
+            }
+            float4x4 relative = mul(inverseAffine(attachment, determinant), driver);
             float4x4 local = mul(mul(loadTransform(side * 8), relative), loadTransform(side * 8 + 4));
             float4x4 candidate = mul(head, local);
-            if (all(isfinite(candidate[0])) && all(isfinite(candidate[1])) && all(isfinite(candidate[2])))
+            if (valid && all(isfinite(candidate[0])) && all(isfinite(candidate[1])) && all(isfinite(candidate[2])))
                 result = candidate;
         }
     }
