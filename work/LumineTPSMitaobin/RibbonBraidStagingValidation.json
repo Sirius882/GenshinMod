@@ -1,0 +1,57 @@
+{
+  "status": "offline_staging_checks_only",
+  "mirror_tests": [
+    {
+      "head_relative_rotation_degrees": [
+        0,
+        0,
+        0
+      ],
+      "mirrored_bone_pairs": 25,
+      "max_mirror_probe_error": 1.4901161193847656e-08
+    },
+    {
+      "head_relative_rotation_degrees": [
+        25,
+        0,
+        0
+      ],
+      "mirrored_bone_pairs": 25,
+      "max_mirror_probe_error": 5.960464477539063e-08
+    },
+    {
+      "head_relative_rotation_degrees": [
+        0,
+        30,
+        0
+      ],
+      "mirrored_bone_pairs": 25,
+      "max_mirror_probe_error": 4.712160915387242e-08
+    },
+    {
+      "head_relative_rotation_degrees": [
+        0,
+        0,
+        -35
+      ],
+      "mirrored_bone_pairs": 25,
+      "max_mirror_probe_error": 1.2013700229374393e-07
+    },
+    {
+      "head_relative_rotation_degrees": [
+        20,
+        -25,
+        30
+      ],
+      "mirrored_bone_pairs": 25,
+      "max_mirror_probe_error": 8.560065398421926e-08
+    }
+  ],
+  "zero_pose_max_vertex_error": 0.0,
+  "unchanged_live_package_files": 40,
+  "live_package_matches_repository": true,
+  "original_mod_disabled": true,
+  "native_palette_mapping_verified": false,
+  "runtime_mirrored_physics_verified": false,
+  "game_motion_tested": false
+}
