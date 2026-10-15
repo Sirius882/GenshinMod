@@ -3916,7 +3916,7 @@
     "Star"
   ],
   "rig_pivots": "weighted mesh centroids, approximate preview only",
-  "physics": "Reference native skirt/hair palette preserved with mirrored pair correspondence and asymmetric hair-contact refits. No added runtime collision solver; game motion pending.",
+  "physics": "v0.6.1 repairs long hair and hair accessories using native TPS side-hair chains. v0.6 mirrored skirt and anatomy unchanged. No new runtime collision solver, actual game motion pending.",
   "original_bone_matrices_available": false,
   "pose_checks": [
     {
@@ -3998,7 +3998,7 @@
     "max_offset": 0.0261094689977679,
     "game_validation": "pending_user_observation"
   },
-  "mapping_scope": "Historical pre-mirror mapping retained. v0.6 mirror_binding is authoritative for current pair exchange and asymmetric refits; v0.5 skirt transfer plus v0.5.1 height rollback are retained under exact geometric reflection.",
+  "mapping_scope": "Historical source mapping and v0.6 mirror_binding retained. Current Body hair and hair accessories are overridden by hair_fix_binding v0.6.1; nonhair mirrored bindings remain authoritative.",
   "skirt_fit_v05": {
     "object": "Mitaobin_BodyB_37",
     "reference": "Models/LumineTPSexample",
@@ -4229,5 +4229,40 @@
     "rear_lift": 0.0,
     "validation": "MirrorValidation.json",
     "game_validation": "pending"
+  },
+  "hair_fix_binding": {
+    "version": "0.6.1",
+    "validation": "HairFixValidation.json",
+    "head": 7,
+    "negative_x_chain": [
+      76,
+      77,
+      78
+    ],
+    "positive_x_chain": [
+      79,
+      80,
+      81
+    ],
+    "root_mid_tip_y": [
+      1.4,
+      1.26,
+      1.04,
+      0.84
+    ],
+    "source": "Verified reference side-hair distribution, smooth interpolation over longer braids; accessories follow repaired contacts",
+    "removed_hair_groups": [
+      31,
+      69,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      92
+    ],
+    "game_validation": "pending user running/turning observation"
   }
 }

@@ -1,0 +1,226 @@
+{
+  "version": "0.6.1",
+  "date": "2026-10-15",
+  "user_issue": "Running causes sharp hair stretching; screenshots 2026_10_15 10_47_40 and 10_47_45",
+  "source_blend": "LumineTPSMitaobin_Mirrored.blend",
+  "output_blend": "LumineTPSMitaobin_HairFix.blend",
+  "native_evidence": "Models/LumineTPSexample/Buf side-hair geometry weights 76-78 negative X, 79-81 positive X; separate Body local palette",
+  "method": {
+    "head": 7,
+    "negative_x_chain": [
+      76,
+      77,
+      78
+    ],
+    "positive_x_chain": [
+      79,
+      80,
+      81
+    ],
+    "root_mid_tip_knots_y": [
+      1.4,
+      1.26,
+      1.04,
+      0.84
+    ],
+    "interpolation": "Smoothstep along length; narrow X center transition; at most four normalized influences",
+    "accessories": "Connected hair islands identified from pre-mirror weights, sampled from repaired hair surface; floral/metal islands use a shared contact weight"
+  },
+  "changes": [
+    {
+      "object": "LumineTPSBodyB",
+      "material_index": 15,
+      "changed_vertices": 19667
+    },
+    {
+      "object": "Mitaobin_BodyB_19",
+      "material_index": 19,
+      "changed_vertices": 600
+    },
+    {
+      "object": "Mitaobin_BodyB_21",
+      "material_index": 21,
+      "changed_vertices": 384
+    },
+    {
+      "object": "Mitaobin_BodyB_24",
+      "material_index": 24,
+      "changed_vertices": 2492
+    }
+  ],
+  "accessories": [
+    {
+      "object": "Mitaobin_BodyB_19",
+      "material_index": 19,
+      "original_hair_vertices": 600,
+      "repaired_vertices": 658,
+      "connected_islands": 3,
+      "max_contact_distance": 0.033145472407341,
+      "rigid_islands": false
+    },
+    {
+      "object": "Mitaobin_BodyB_21",
+      "material_index": 21,
+      "original_hair_vertices": 526,
+      "repaired_vertices": 526,
+      "connected_islands": 2,
+      "max_contact_distance": 0.010897480882704258,
+      "rigid_islands": true
+    },
+    {
+      "object": "Mitaobin_BodyB_24",
+      "material_index": 24,
+      "original_hair_vertices": 2492,
+      "repaired_vertices": 2492,
+      "connected_islands": 4,
+      "max_contact_distance": 0.0074307238683104515,
+      "rigid_islands": true
+    }
+  ],
+  "hair_old_groups": [
+    7,
+    31,
+    69,
+    76,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    92
+  ],
+  "hair_new_groups": [
+    7,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81
+  ],
+  "old_neck_influenced_vertices": 492,
+  "new_neck_body_influenced_vertices": 0,
+  "continuity_before": {
+    "max_edge_weight_l1": 2.0,
+    "p99_edge_weight_l1": 0.9687614366412163,
+    "edges_over_one": 412
+  },
+  "continuity_after": {
+    "max_edge_weight_l1": 0.3638419091998351,
+    "p99_edge_weight_l1": 0.25119190501997535,
+    "edges_over_one": 0
+  },
+  "preserved": "All mesh positions, winding, normals, UVs, face/bangs/eyes/body/skirt weights outside listed hair accessories",
+  "game_validation": "Pending user running/turning observation; no actual game bone matrices or collision test",
+  "binary_checks": {
+    "Bangs": {
+      "vertices": 4352,
+      "changed_blend_records": 0,
+      "positions_same_sequence": true,
+      "texcoords_identical": true,
+      "normalized_palette_valid": true
+    },
+    "Body": {
+      "vertices": 73003,
+      "changed_blend_records": 23193,
+      "positions_same_sequence": true,
+      "texcoords_identical": true,
+      "normalized_palette_valid": true
+    },
+    "Eyes": {
+      "vertices": 360,
+      "changed_blend_records": 0,
+      "positions_same_sequence": true,
+      "texcoords_identical": true,
+      "normalized_palette_valid": true
+    }
+  },
+  "changed_draw_records": [
+    {
+      "object": "LumineTPSBodyB",
+      "material_index": 15,
+      "changed_records": 19669
+    },
+    {
+      "object": "Mitaobin_BodyB_19",
+      "material_index": 19,
+      "changed_records": 600
+    },
+    {
+      "object": "Mitaobin_BodyB_21",
+      "material_index": 21,
+      "changed_records": 384
+    },
+    {
+      "object": "Mitaobin_BodyB_24",
+      "material_index": 24,
+      "changed_records": 2540
+    }
+  ],
+  "nonhair_weights_exactly_preserved": true,
+  "all_index_buffers_exactly_preserved": true,
+  "synthetic_pose_checks": {
+    "scope": "Four independent analytic bend/sway poses using estimated reference centroid pivots, not actual game matrices or collision simulation. Edges below 1mm excluded from stretch ratios.",
+    "poses": [
+      {
+        "axis": 0,
+        "direction": -1,
+        "before": {
+          "max_edge_stretch": 43.517905104266696,
+          "p99_edge_stretch": 3.0274159900825377,
+          "edges_over_2x": 861
+        },
+        "after": {
+          "max_edge_stretch": 1.3101836617602853,
+          "p99_edge_stretch": 1.2411853251592302,
+          "edges_over_2x": 0
+        }
+      },
+      {
+        "axis": 0,
+        "direction": 1,
+        "before": {
+          "max_edge_stretch": 41.55794626666921,
+          "p99_edge_stretch": 2.921173403086615,
+          "edges_over_2x": 827
+        },
+        "after": {
+          "max_edge_stretch": 1.0807803600812271,
+          "p99_edge_stretch": 1.0243165649335773,
+          "edges_over_2x": 0
+        }
+      },
+      {
+        "axis": 2,
+        "direction": -1,
+        "before": {
+          "max_edge_stretch": 41.86504078275006,
+          "p99_edge_stretch": 2.901512804418358,
+          "edges_over_2x": 840
+        },
+        "after": {
+          "max_edge_stretch": 1.2152985025126581,
+          "p99_edge_stretch": 1.1665023700148354,
+          "edges_over_2x": 0
+        }
+      },
+      {
+        "axis": 2,
+        "direction": 1,
+        "before": {
+          "max_edge_stretch": 43.4907738987206,
+          "p99_edge_stretch": 3.377485382690039,
+          "edges_over_2x": 997
+        },
+        "after": {
+          "max_edge_stretch": 1.2038398836750224,
+          "p99_edge_stretch": 1.1538152602043494,
+          "edges_over_2x": 0
+        }
+      }
+    ]
+  },
+  "package_preservation": "Only BodyBlend binary changed. All Position/Texcoord/IB/BangsBlend/EyesBlend/INI/DDS exact bytes preserved."
+}

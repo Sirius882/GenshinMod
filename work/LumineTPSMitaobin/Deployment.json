@@ -1,10 +1,15 @@
 {
   "date": "2026-10-15",
-  "version": "0.6",
+  "version": "0.6.1",
   "source": "F:\\GenshinMod\\work\\LumineTPSMitaobin\\Mod",
   "destination": "E:\\GIMI\\Mods\\LumineTPSMitaobin",
-  "status": "deployed_overall_visual_mirror",
+  "status": "deployed_hair_binding_fix",
   "files": [
+    {
+      "path": "HairFixValidation.json",
+      "bytes": 6255,
+      "sha256": "e919e93051e5b1f6fd199d24dddf0006e1e221bc75e7238de12889c9e1389518"
+    },
     {
       "path": "HeadFaceValidation.json",
       "bytes": 2320,
@@ -43,7 +48,7 @@
     {
       "path": "LumineTPSBodyBlend.buf",
       "bytes": 2336096,
-      "sha256": "ac37e2a668c97a05fb6fdd6dd204039d33886927b0486008a20acfaf15560614"
+      "sha256": "6d178a6756ac6e2a3ca272886d0b48145ff7083bf72fa1e5599909080cb7bc4b"
     },
     {
       "path": "LumineTPSBodyPosition.buf",
@@ -87,8 +92,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 1176,
-      "sha256": "3ab216c37a5f8393f5406de76e245ae338d200d93d1eb4ba1ccb3ade0f52a978"
+      "bytes": 3471,
+      "sha256": "3c30cdaffc7d0615e6ab5bc343fc312c935a3fc410d4fe15b353f162aac0ce23"
     },
     {
       "path": "RenderFix.json",
@@ -192,16 +197,16 @@
     },
     {
       "path": "Validation.json",
-      "bytes": 13131,
-      "sha256": "f5fda18c0da1e0bc3089a0869824c5cc037117138a1ead2954621f5693ec14c4"
+      "bytes": 13374,
+      "sha256": "0d90adec31dcc42e69f415ebb07958c1ed9a29e889d811d9065e9becfd3b8dc4"
     }
   ],
-  "file_count": 38,
+  "file_count": 39,
   "sha256_match": true,
   "disabled_original": "E:\\GIMI\\Mods\\DISABLED_LumineTPS",
   "original_all_file_hashes_unchanged": true,
   "active_geometry_conflicts_before_deployment": [],
-  "previous_candidate": "Git commit 185c21d (v0.5.1)",
+  "previous_candidate": "Git 4fd084f (v0.6 TPS overall mirror)",
   "head_face": "mitaobin face geometry mirrored; native face suppression INI unchanged",
   "head_native_face_hash": "a0bde18c",
   "native_cloth_physics": "reference native skirt groups connected; game motion pending",
@@ -210,5 +215,10 @@
   "skirt_validation": "SkirtNaturalValidation.json",
   "rear_hem_lift": 0.0,
   "mirror_validation": "MirrorValidation.json",
-  "runtime_ini_unchanged": true
+  "runtime_ini_unchanged": true,
+  "hair_fix_validation": "HairFixValidation.json",
+  "binary_files_changed": [
+    "LumineTPSBodyBlend.buf"
+  ],
+  "gimi_settings": "GIMISettings.json"
 }

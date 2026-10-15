@@ -1,0 +1,31 @@
+{
+  "date": "2026-10-15",
+  "settings": [
+    {
+      "file": "E:\\GIMI\\d3dx.ini",
+      "changes": {
+        "Hunting.hunting": [
+          2,
+          0
+        ],
+        "Hunting.verbose_overlay": [
+          1,
+          0
+        ]
+      },
+      "before_sha256": "8edf44baa78e7aba437832dfce93d20032c2b7e32472fd31be4132c2a3ccf475",
+      "after_sha256": "0988fcf8c4b7b37baa5273159135210256d1ee7ba81deffcb3fc94a92d091fb2"
+    },
+    {
+      "file": "C:\\Users\\qhd\\AppData\\Roaming\\XXMI Launcher\\XXMI Launcher Config.json",
+      "changes": {
+        "Importers.GIMI.Migoto.enable_hunting": [
+          true,
+          false
+        ]
+      }
+    }
+  ],
+  "runtime_confirmation": "Pending game reload or restart; no game input sent",
+  "debugger_include": "Already commented; hunting guide defaults to zero"
+}
