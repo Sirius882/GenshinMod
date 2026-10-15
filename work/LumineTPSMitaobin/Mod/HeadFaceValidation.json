@@ -93,5 +93,6 @@
   "head_native_face_hash": "a0bde18c",
   "game_validation": "head_face_accepted_by_user_2026-10-15",
   "skirt_metrics_scope": "historical v0.4 contact-weight candidate, superseded by v0.5",
-  "user_feedback": "可以了。但是裙子这样就太僵硬了，特别是后面。"
+  "user_feedback": "可以了。但是裙子这样就太僵硬了，特别是后面。",
+  "current_mirror_v06": "Original mitaobin face/eyes geometry reflected, not replaced by native face. a0bde18c suppression INI preserved byte-for-byte; game observation pending."
 }

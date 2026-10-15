@@ -1,79 +1,79 @@
 {
   "date": "2026-10-15",
-  "version": "0.5.1",
+  "version": "0.6",
   "source": "F:\\GenshinMod\\work\\LumineTPSMitaobin\\Mod",
   "destination": "E:\\GIMI\\Mods\\LumineTPSMitaobin",
-  "status": "deployed_rear_vertical_lift_rollback",
+  "status": "deployed_overall_visual_mirror",
   "files": [
     {
       "path": "HeadFaceValidation.json",
-      "bytes": 2139,
-      "sha256": "4defa68c8890134a10d35b26d462fca5da787d18c43dc14e86dd7f6bd7e32523"
+      "bytes": 2320,
+      "sha256": "a2c74de46db0c647daeb31d981b11685b4543575c475399ad827dce14d692d61"
     },
     {
       "path": "LumineTPSBangsA.ib",
       "bytes": 54408,
-      "sha256": "ae7c9ca12b88c829090cab4801b287c1e7d591987701f4c54194004d1a80eeb6"
+      "sha256": "3f2ef461822bb8973738c6636feb49102a7842e02a13b0293e69ce3110bc9649"
     },
     {
       "path": "LumineTPSBangsBlend.buf",
       "bytes": 139264,
-      "sha256": "feb327b9a9229fe64c05615d8809d8346424091dafd16c10aca42b74f3b6d023"
+      "sha256": "1e44697706af33d31f1335bd5ac3ac8199b60d7e83cb90e66dca422cb8518313"
     },
     {
       "path": "LumineTPSBangsPosition.buf",
       "bytes": 174080,
-      "sha256": "7bd05290e806e863730282a0bb22be636d4acf24decf5869b286911056209f74"
+      "sha256": "87e5684468faf454334bdb9c4397fce6fd38c3a780e515a371fed3f80e7f5ed3"
     },
     {
       "path": "LumineTPSBangsTexcoord.buf",
       "bytes": 52224,
-      "sha256": "5af0a2750d7e70a77a3ab1946f3b1dcedae42cbbc04ec57db66fb09a536eea17"
+      "sha256": "79905dac879bf48927a5b1eb3aa21435081b46bd058de267219c6b2f7f230ef3"
     },
     {
       "path": "LumineTPSBodyA.ib",
       "bytes": 53976,
-      "sha256": "499193c387d38014d38aa1105e896d306f92adcf88db004019f50284979a6597"
+      "sha256": "edbaed59f2eac9b2595e4785b894749376779dc35343ed4e7eaee3f89b3b65e4"
     },
     {
       "path": "LumineTPSBodyB.ib",
       "bytes": 1025544,
-      "sha256": "f0c5722abdbed00645936a0816ca48e98d8482159d90ed158287903d903a0177"
+      "sha256": "c642b5fe79288fe4c0a06690efd799ab48f0fed31d47827046119bf88e0802b6"
     },
     {
       "path": "LumineTPSBodyBlend.buf",
       "bytes": 2336096,
-      "sha256": "4f352ce7bc98803f48f5bb7da6cb7948de4fc170c32c3c6a9ab08243fd59375c"
+      "sha256": "ac37e2a668c97a05fb6fdd6dd204039d33886927b0486008a20acfaf15560614"
     },
     {
       "path": "LumineTPSBodyPosition.buf",
       "bytes": 2920120,
-      "sha256": "e4c48849148e4931b6888494d0ca5fe39685fa68926c79b68110b32eec7e11cd"
+      "sha256": "f2cf4cc6079dfef11e3b916045ff865b2c50f720e311664589300c236d9edc33"
     },
     {
       "path": "LumineTPSBodyTexcoord.buf",
       "bytes": 2628108,
-      "sha256": "11b4a7c3067f74bff70544d95cd7b340c501c2eba034cd4f93fd32f2976398ef"
+      "sha256": "6ca137cc03c6df59654d6d0736a1db062cfe840606aef7b72ba071661b3d2215"
     },
     {
       "path": "LumineTPSEyesA.ib",
       "bytes": 4320,
-      "sha256": "5174dbb246358835777f6ad6bd8f868bd71d5732809c4e1fd5559eb3cfe538ed"
+      "sha256": "84929d2fa73337e2c97cc06caa914a00c43052dd9ddac89c38eb846d885b0c1f"
     },
     {
       "path": "LumineTPSEyesBlend.buf",
       "bytes": 11520,
-      "sha256": "9e60588f7a06e7a796025bcc2f6adabdce61c21750bded3045f4d0fe786724a8"
+      "sha256": "ab5cea3ecaa0b982a1c02c4b14e2508aaf7ed064a626bd15c8271c5fc4df6ced"
     },
     {
       "path": "LumineTPSEyesPosition.buf",
       "bytes": 14400,
-      "sha256": "79dfbfc148a1ffc08ebb337c3f8e811d58d7baab5b6ddf9dd35c8d51945f6d02"
+      "sha256": "3396cbd45e490d2e77149bbba7f186ab6967d7306f89d6667125b7bfc6ed2e41"
     },
     {
       "path": "LumineTPSEyesTexcoord.buf",
       "bytes": 4320,
-      "sha256": "fe988249bc1acb03f6f12a4fd061ae637b96162c6cb394f02f954ec7c48d8b3b"
+      "sha256": "d272b68fcb042dfccc9b7f102422d9d696a9e6a102ac20099493399a28546449"
     },
     {
       "path": "LumineTPSMitaobin.ini",
@@ -81,9 +81,14 @@
       "sha256": "87ca70674abeac019ec09b1e75db4ebe9234b60575092326b895f33c5228f530"
     },
     {
+      "path": "MirrorValidation.json",
+      "bytes": 14070,
+      "sha256": "f6f836ad569e235c5fa84c42ef5f6bb34fe05e8d5d8701aa30b6f3ca5b8a16c9"
+    },
+    {
       "path": "README.md",
-      "bytes": 1211,
-      "sha256": "6809b2dc2249df54bedb2c54dbe5921d970e2725a21a9e862e00cacd6d421a8f"
+      "bytes": 1176,
+      "sha256": "3ab216c37a5f8393f5406de76e245ae338d200d93d1eb4ba1ccb3ade0f52a978"
     },
     {
       "path": "RenderFix.json",
@@ -92,8 +97,8 @@
     },
     {
       "path": "SkirtNaturalValidation.json",
-      "bytes": 4343,
-      "sha256": "69c157f97c2f230e4c2da1cace2abf6e0a4d824332533a673e2c461ef69fbf41"
+      "bytes": 4716,
+      "sha256": "4a7a5f42727118690bbc7a6477a3c933daaea44cd4bbcfd2c0cbde39a4629766"
     },
     {
       "path": "Textures/Alpha_D.dds",
@@ -187,22 +192,23 @@
     },
     {
       "path": "Validation.json",
-      "bytes": 12585,
-      "sha256": "0050cf78bdef7c569543c6238b6f22ce890872a5a129faa284c1c6f05f64c1ca"
+      "bytes": 13131,
+      "sha256": "f5fda18c0da1e0bc3089a0869824c5cc037117138a1ead2954621f5693ec14c4"
     }
   ],
-  "file_count": 37,
+  "file_count": 38,
   "sha256_match": true,
   "disabled_original": "E:\\GIMI\\Mods\\DISABLED_LumineTPS",
   "original_all_file_hashes_unchanged": true,
   "active_geometry_conflicts_before_deployment": [],
-  "previous_candidate": "Git commit f672669 (v0.5)",
-  "head_face": "v0.4 accepted by user 2026-10-15, INI and head buffers unchanged",
+  "previous_candidate": "Git commit 185c21d (v0.5.1)",
+  "head_face": "mitaobin face geometry mirrored; native face suppression INI unchanged",
   "head_native_face_hash": "a0bde18c",
   "native_cloth_physics": "reference native skirt groups connected; game motion pending",
   "runtime_collision_solver_added": false,
-  "game_test": "v0.5 positive except excessive lift; v0.5.1 height pending",
+  "game_test": "pending_user_observation",
   "skirt_validation": "SkirtNaturalValidation.json",
   "rear_hem_lift": 0.0,
-  "weights_byte_identical_to_v05": true
+  "mirror_validation": "MirrorValidation.json",
+  "runtime_ini_unchanged": true
 }

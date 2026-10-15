@@ -135,5 +135,13 @@
     "v05_feedback": "很好，但是抬得太高了，把抬高的操作回退，保留其他改动成果",
     "rest_skin_intersections": 0,
     "max_vertex_displacement_from_base": 0.030000002023202337
+  },
+  "current_mirror_v06": {
+    "validation": "MirrorValidation.json",
+    "historical_checks_scope": "The remaining v0.5.1 fields are pre-mirror evidence; v0.6 reflects that same no-lift geometry and pairs native skirt controls.",
+    "rear_lift": 0.0,
+    "direct_thigh_weights": 0,
+    "rest_skin_intersections_preserved": 0,
+    "game_validation": "pending"
   }
 }

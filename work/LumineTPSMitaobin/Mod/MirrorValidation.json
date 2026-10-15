@@ -1,0 +1,637 @@
+{
+  "version": "0.6",
+  "date": "2026-10-15",
+  "request": "Overall appearance left/right mirror; carefully fit asymmetric vertex bindings",
+  "baseline": "v0.5.1 185c21d",
+  "blender_pid": 31308,
+  "blender_port": 9877,
+  "mirrored_mesh_objects": 40,
+  "body_pairs": [
+    [
+      0,
+      1
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      8,
+      32
+    ],
+    [
+      9,
+      33
+    ],
+    [
+      10,
+      34
+    ],
+    [
+      11,
+      35
+    ],
+    [
+      12,
+      36
+    ],
+    [
+      13,
+      37
+    ],
+    [
+      14,
+      38
+    ],
+    [
+      15,
+      39
+    ],
+    [
+      16,
+      40
+    ],
+    [
+      17,
+      41
+    ],
+    [
+      18,
+      42
+    ],
+    [
+      19,
+      43
+    ],
+    [
+      20,
+      44
+    ],
+    [
+      21,
+      45
+    ],
+    [
+      22,
+      46
+    ],
+    [
+      23,
+      47
+    ],
+    [
+      24,
+      48
+    ],
+    [
+      25,
+      49
+    ],
+    [
+      26,
+      50
+    ],
+    [
+      27,
+      51
+    ],
+    [
+      28,
+      52
+    ],
+    [
+      29,
+      53
+    ],
+    [
+      30,
+      54
+    ],
+    [
+      69,
+      88
+    ],
+    [
+      72,
+      73
+    ],
+    [
+      74,
+      75
+    ],
+    [
+      76,
+      79
+    ],
+    [
+      77,
+      80
+    ],
+    [
+      78,
+      81
+    ],
+    [
+      90,
+      91
+    ],
+    [
+      96,
+      97
+    ],
+    [
+      98,
+      99
+    ],
+    [
+      100,
+      101
+    ],
+    [
+      102,
+      103
+    ],
+    [
+      104,
+      105
+    ],
+    [
+      106,
+      107
+    ],
+    [
+      108,
+      109
+    ],
+    [
+      110,
+      111
+    ],
+    [
+      114,
+      115
+    ]
+  ],
+  "body_axial_groups": [
+    2,
+    7,
+    31,
+    55,
+    56,
+    57,
+    95
+  ],
+  "body_unpaired_controls": [
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    92,
+    116,
+    117
+  ],
+  "bangs_exact_pairs": [
+    [
+      2,
+      6
+    ]
+  ],
+  "eyes_pairs": [
+    [
+      0,
+      1
+    ]
+  ],
+  "weights_max_influences": 4,
+  "objects": [
+    {
+      "object": "LumineTPSBangsA",
+      "material_index": 14,
+      "vertices": 4352,
+      "unpaired_hair_refit_vertices": 2085,
+      "max_opposite_surface_distance": 0.012896273285150528
+    },
+    {
+      "object": "LumineTPSBodyA",
+      "material_index": 0,
+      "vertices": 1229,
+      "unpaired_hair_refit_vertices": 0,
+      "max_opposite_surface_distance": 0.0
+    },
+    {
+      "object": "LumineTPSBodyB",
+      "material_index": 15,
+      "vertices": 20622,
+      "unpaired_hair_refit_vertices": 17909,
+      "max_opposite_surface_distance": 0.031110845506191254
+    },
+    {
+      "object": "LumineTPSEyesA",
+      "material_index": 11,
+      "vertices": 290,
+      "unpaired_hair_refit_vertices": 0,
+      "max_opposite_surface_distance": 0.0
+    },
+    {
+      "object": "Mitaobin_BodyA_02",
+      "material_index": 2,
+      "vertices": 122,
+      "unpaired_hair_refit_vertices": 0,
+      "max_opposite_surface_distance": 0.0
+    },
+    {
+      "object": "Mitaobin_BodyA_03",
+      "material_index": 3,
+      "vertices": 161,
+      "unpaired_hair_refit_vertices": 0,
+      "max_opposite_surface_distance": 0.0
+    },
+    {
+      "object": "Mitaobin_BodyA_04",
+      "material_index": 4,
+      "vertices": 68,
+      "unpaired_hair_refit_vertices": 0,
+      "max_opposite_surface_distance": 0.0
+    },
+    {
+      "object": "Mitaobin_BodyA_05",
+      "material_index": 5,
+      "vertices": 112,
+      "unpaired_hair_refit_vertices": 0,
+      "max_opposite_surface_distance": 0.0
+    },
+    {
+      "object": "Mitaobin_BodyA_06",
+      "material_index": 6,
+      "vertices": 236,
+      "unpaired_hair_refit_vertices": 0,
+      "max_opposite_surface_distance": 0.0
+    },
+    {
+      "object": "Mitaobin_BodyA_07",
+      "material_index": 7,
+      "vertices": 1038,
+      "unpaired_hair_refit_vertices": 0,
+      "max_opposite_surface_distance": 0.0
+    },
+    {
+      "object": "Mitaobin_BodyA_08",
+      "material_index": 8,
+      "vertices": 110,
+      "unpaired_hair_refit_vertices": 0,
+      "max_opposite_surface_distance": 0.0
+    },
+    {
+      "object": "Mitaobin_BodyA_09",
+      "material_index": 9,
+      "vertices": 19,
+      "unpaired_hair_refit_vertices": 0,
+      "max_opposite_surface_distance": 0.0
+    },
+    {
+      "object": "Mitaobin_BodyA_10",
+      "material_index": 10,
+      "vertices": 13,
+      "unpaired_hair_refit_vertices": 0,
+      "max_opposite_surface_distance": 0.0
+    },
+    {
+      "object": "Mitaobin_BodyB_16",
+      "material_index": 16,
+      "vertices": 954,
+      "unpaired_hair_refit_vertices": 0,
+      "max_opposite_surface_distance": 0.0
+    },
+    {
+      "object": "Mitaobin_BodyB_17",
+      "material_index": 17,
+      "vertices": 400,
+      "unpaired_hair_refit_vertices": 0,
+      "max_opposite_surface_distance": 0.0
+    },
+    {
+      "object": "Mitaobin_BodyB_18",
+      "material_index": 18,
+      "vertices": 83,
+      "unpaired_hair_refit_vertices": 0,
+      "max_opposite_surface_distance": 0.0
+    },
+    {
+      "object": "Mitaobin_BodyB_19",
+      "material_index": 19,
+      "vertices": 3496,
+      "unpaired_hair_refit_vertices": 0,
+      "max_opposite_surface_distance": 0.0
+    },
+    {
+      "object": "Mitaobin_BodyB_20",
+      "material_index": 20,
+      "vertices": 1525,
+      "unpaired_hair_refit_vertices": 0,
+      "max_opposite_surface_distance": 0.0
+    },
+    {
+      "object": "Mitaobin_BodyB_21",
+      "material_index": 21,
+      "vertices": 6362,
+      "unpaired_hair_refit_vertices": 0,
+      "max_opposite_surface_distance": 0.0
+    },
+    {
+      "object": "Mitaobin_BodyB_22",
+      "material_index": 22,
+      "vertices": 588,
+      "unpaired_hair_refit_vertices": 0,
+      "max_opposite_surface_distance": 0.0
+    },
+    {
+      "object": "Mitaobin_BodyB_23",
+      "material_index": 23,
+      "vertices": 115,
+      "unpaired_hair_refit_vertices": 0,
+      "max_opposite_surface_distance": 0.0
+    },
+    {
+      "object": "Mitaobin_BodyB_24",
+      "material_index": 24,
+      "vertices": 2492,
+      "unpaired_hair_refit_vertices": 0,
+      "max_opposite_surface_distance": 0.0
+    },
+    {
+      "object": "Mitaobin_BodyB_25",
+      "material_index": 25,
+      "vertices": 7101,
+      "unpaired_hair_refit_vertices": 0,
+      "max_opposite_surface_distance": 0.0
+    },
+    {
+      "object": "Mitaobin_BodyB_26",
+      "material_index": 26,
+      "vertices": 306,
+      "unpaired_hair_refit_vertices": 0,
+      "max_opposite_surface_distance": 0.0
+    },
+    {
+      "object": "Mitaobin_BodyB_27",
+      "material_index": 27,
+      "vertices": 835,
+      "unpaired_hair_refit_vertices": 0,
+      "max_opposite_surface_distance": 0.0
+    },
+    {
+      "object": "Mitaobin_BodyB_28",
+      "material_index": 28,
+      "vertices": 79,
+      "unpaired_hair_refit_vertices": 0,
+      "max_opposite_surface_distance": 0.0
+    },
+    {
+      "object": "Mitaobin_BodyB_29",
+      "material_index": 29,
+      "vertices": 3829,
+      "unpaired_hair_refit_vertices": 0,
+      "max_opposite_surface_distance": 0.0
+    },
+    {
+      "object": "Mitaobin_BodyB_30",
+      "material_index": 30,
+      "vertices": 1821,
+      "unpaired_hair_refit_vertices": 0,
+      "max_opposite_surface_distance": 0.0
+    },
+    {
+      "object": "Mitaobin_BodyB_31",
+      "material_index": 31,
+      "vertices": 5305,
+      "unpaired_hair_refit_vertices": 0,
+      "max_opposite_surface_distance": 0.0
+    },
+    {
+      "object": "Mitaobin_BodyB_32",
+      "material_index": 32,
+      "vertices": 48,
+      "unpaired_hair_refit_vertices": 0,
+      "max_opposite_surface_distance": 0.0
+    },
+    {
+      "object": "Mitaobin_BodyB_33",
+      "material_index": 33,
+      "vertices": 489,
+      "unpaired_hair_refit_vertices": 0,
+      "max_opposite_surface_distance": 0.0
+    },
+    {
+      "object": "Mitaobin_BodyB_34",
+      "material_index": 34,
+      "vertices": 872,
+      "unpaired_hair_refit_vertices": 0,
+      "max_opposite_surface_distance": 0.0
+    },
+    {
+      "object": "Mitaobin_BodyB_35",
+      "material_index": 35,
+      "vertices": 6384,
+      "unpaired_hair_refit_vertices": 0,
+      "max_opposite_surface_distance": 0.0
+    },
+    {
+      "object": "Mitaobin_BodyB_36",
+      "material_index": 36,
+      "vertices": 300,
+      "unpaired_hair_refit_vertices": 0,
+      "max_opposite_surface_distance": 0.0
+    },
+    {
+      "object": "Mitaobin_BodyB_37",
+      "material_index": 37,
+      "vertices": 2456,
+      "unpaired_hair_refit_vertices": 0,
+      "max_opposite_surface_distance": 0.0
+    },
+    {
+      "object": "Mitaobin_BodyB_38",
+      "material_index": 38,
+      "vertices": 25,
+      "unpaired_hair_refit_vertices": 0,
+      "max_opposite_surface_distance": 0.0
+    },
+    {
+      "object": "Mitaobin_BodyB_39",
+      "material_index": 39,
+      "vertices": 1759,
+      "unpaired_hair_refit_vertices": 0,
+      "max_opposite_surface_distance": 0.0
+    },
+    {
+      "object": "Mitaobin_BodyB_40",
+      "material_index": 40,
+      "vertices": 1360,
+      "unpaired_hair_refit_vertices": 0,
+      "max_opposite_surface_distance": 0.0
+    },
+    {
+      "object": "Mitaobin_BodyB_41",
+      "material_index": 41,
+      "vertices": 96,
+      "unpaired_hair_refit_vertices": 0,
+      "max_opposite_surface_distance": 0.0
+    },
+    {
+      "object": "Mitaobin_BodyB_42",
+      "material_index": 42,
+      "vertices": 44,
+      "unpaired_hair_refit_vertices": 0,
+      "max_opposite_surface_distance": 0.0
+    }
+  ],
+  "hair_accessories": [
+    {
+      "object": "Mitaobin_BodyB_19",
+      "vertices_refit_to_mirrored_hair": 600,
+      "max_contact_distance": 0.033145472407341
+    },
+    {
+      "object": "Mitaobin_BodyB_21",
+      "vertices_refit_to_mirrored_hair": 526,
+      "max_contact_distance": 0.025674378499388695
+    },
+    {
+      "object": "Mitaobin_BodyB_24",
+      "vertices_refit_to_mirrored_hair": 2492,
+      "max_contact_distance": 0.015789033845067024
+    }
+  ],
+  "positions_mirrored_exactly": true,
+  "uv_preserved_on_each_source_corner": true,
+  "corner_normals_mirrored": true,
+  "winding_reversed": true,
+  "rear_lift": 0.0,
+  "skirt_direct_thigh_weights": 0,
+  "native_matrices_available": false,
+  "runtime_collision_added": false,
+  "game_validation": "pending_user_observation",
+  "binary_checks": {
+    "Bangs": {
+      "vertices": 4352,
+      "mirror_position_uv_color_multiset": "PASS",
+      "mirrored_normal_worst_cosine": 1.0,
+      "normalized_weights_and_palette": "PASS",
+      "subparts": {
+        "LumineTPSBangsA.ib": {
+          "indices": 13602,
+          "mirrored_triangle_uv_and_reversed_winding": "PASS"
+        }
+      }
+    },
+    "Body": {
+      "vertices": 73003,
+      "mirror_position_uv_color_multiset": "PASS",
+      "mirrored_normal_worst_cosine": 1.0,
+      "normalized_weights_and_palette": "PASS",
+      "subparts": {
+        "LumineTPSBodyA.ib": {
+          "indices": 13494,
+          "mirrored_triangle_uv_and_reversed_winding": "PASS"
+        },
+        "LumineTPSBodyB.ib": {
+          "indices": 256386,
+          "mirrored_triangle_uv_and_reversed_winding": "PASS"
+        }
+      }
+    },
+    "Eyes": {
+      "vertices": 360,
+      "mirror_position_uv_color_multiset": "PASS",
+      "mirrored_normal_worst_cosine": 1.0,
+      "normalized_weights_and_palette": "PASS",
+      "subparts": {
+        "LumineTPSEyesA.ib": {
+          "indices": 1080,
+          "mirrored_triangle_uv_and_reversed_winding": "PASS"
+        }
+      }
+    }
+  },
+  "material_draw_ranges_preserved": 40,
+  "counts_unchanged": true,
+  "precision_preservation": {
+    "method": "exact reflected baseline normal and tangent frame; tangent handedness flipped",
+    "records_with_export_roundoff_corrected": {
+      "Bangs": 52,
+      "Body": 9417,
+      "Eyes": 90
+    }
+  },
+  "limb_and_paired_binding_checks": {
+    "vertices_checked": 48904,
+    "max_weight_delta_from_exact_pair_swap": 5.960464477539063e-08,
+    "single_side_accessories": {
+      "Mitaobin_BodyB_17": {
+        "center_x": -0.30581987023353574,
+        "groups": [
+          26
+        ],
+        "source_center_x": 0.30581987023353574
+      },
+      "Mitaobin_BodyB_18": {
+        "center_x": -0.03422546393451202,
+        "groups": [
+          0,
+          1,
+          9,
+          57
+        ],
+        "source_center_x": 0.03422546393451202
+      },
+      "Mitaobin_BodyB_28": {
+        "center_x": 0.10806703303433672,
+        "groups": [
+          115
+        ],
+        "source_center_x": -0.10806703303433672
+      },
+      "Mitaobin_BodyB_32": {
+        "center_x": -0.054113190077866115,
+        "groups": [
+          114
+        ],
+        "source_center_x": 0.054113190077866115
+      },
+      "Mitaobin_BodyB_40": {
+        "center_x": 0.1584175219594994,
+        "groups": [
+          5,
+          33,
+          50,
+          54
+        ],
+        "source_center_x": -0.1584175219594994
+      },
+      "Mitaobin_BodyB_41": {
+        "center_x": -0.3108320701867342,
+        "groups": [
+          10,
+          26
+        ],
+        "source_center_x": 0.3108320701867342
+      },
+      "Mitaobin_BodyB_42": {
+        "center_x": -0.03954514894973148,
+        "groups": [
+          8
+        ],
+        "source_center_x": 0.03954514894973148
+      }
+    },
+    "original_part_palettes_kept_separate": true
+  },
+  "static_skirt_skin_intersections": 0,
+  "static_intersection_evidence": "All garment/skin vertices and oriented triangles are exact reflections of v0.5.1, so its zero-intersection rest geometry is preserved."
+}
