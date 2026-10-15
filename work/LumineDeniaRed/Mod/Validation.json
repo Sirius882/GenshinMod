@@ -1,6 +1,6 @@
 {
   "date": "2026-10-15",
-  "status": "offline_binding_regression_passed_pending_game_observation",
+  "status": "offline_binding_checks_pending_game_observation",
   "source_pmx": "F:\\GenshinMod\\Models\\deniaRed\\deniaRed.pmx",
   "vertices": 78588,
   "triangles": 100062,
@@ -46,7 +46,7 @@
   "palette_size": 114,
   "active_groups": 88,
   "weighted_group_totals": {
-    "0": 1785.7074064977326,
+    "0": 981.5104862563219,
     "1": 1797.5071725111193,
     "2": 13570.536776086732,
     "3": 788.868861415307,
@@ -106,20 +106,20 @@
     "82": 168.64046618901193,
     "83": 585.250506633427,
     "84": 455.8276862502098,
-    "85": 161.45170662662434,
-    "86": 148.9019871367227,
-    "87": 841.2202825508614,
-    "88": 1519.2475452133876,
-    "89": 1130.1410714746005,
-    "90": 117.14089737105496,
-    "91": 671.0220168956173,
-    "92": 623.7708107423161,
-    "93": 55.360927384802835,
-    "94": 834.0594327720947,
-    "95": 1396.9004491367668,
-    "96": 1425.5547518652997,
-    "97": 117.26693805399555,
-    "98": 671.7684724246892,
+    "85": 209.54756067662495,
+    "86": 355.12410611378994,
+    "87": 930.1603764400063,
+    "88": 1519.8308513131983,
+    "89": 1145.9240674609068,
+    "90": 149.05030512538235,
+    "91": 672.1750150338291,
+    "92": 627.8933555221714,
+    "93": 353.2026297311329,
+    "94": 894.1272560757191,
+    "95": 1397.483756099944,
+    "96": 1441.3020717549148,
+    "97": 149.22281854672258,
+    "98": 672.9600319022093,
     "99": 326.4450540490798,
     "100": 561.4654310067854,
     "101": 454.4858515262604,
@@ -147,7 +147,7 @@
     "F:\\GenshinMod\\Models\\deniaRed\\TEX\\fur2.png"
   ],
   "physics": "Native ordinary Lumine skinning; long hair reuses both rear ribbon chains relative to head, with direct-ribbon fallback. Source PMX rigid bodies not simulated.",
-  "runtime_test": "v0.16: 42 contaminated outer/lining vertices and 604 rear-strap/ring vertices rebound; 17 synthetic pose samples, source/export correspondence, reopened scene and package hashes verified. Actual v0.16 game motion pending user observation.",
+  "runtime_test": "v0.17: posterior cloth pelvis pins removed/blended, central chain transition smoothed, clasp plates and dual-contact connectors rebound with dependent cloth/trim. 21 synthetic pose samples, source/export correspondence and reopened scene checked. Actual game motion pending.",
   "outfit_coverage": [
     {
       "target": "TravelerGirl / installed LumineMod target",
@@ -198,7 +198,7 @@
     },
     "limitation": "Uses estimated editor pivots; this does not simulate game physics or validate actual game bone transforms."
   },
-  "candidate": "v0.16",
+  "candidate": "v0.17",
   "game_history": [
     {
       "candidate": "v0.1",
@@ -405,6 +405,22 @@
       "date": "2026-10-15",
       "state": "local_skirt_and_rear_ornament_binding_offline_verified_game_pending",
       "details": "SkirtBindingValidation.json"
+    },
+    {
+      "candidate": "v0.16",
+      "date": "2026-10-15",
+      "state": "user_report_rear_clasp_cloth_dent",
+      "user_feedback": "衣服有一处凹陷进去了，大概率是红圈圈出的那一对锁扣状部件绑错了，把那一块衣服压住了导致的。",
+      "evidence": [
+        "C:\\Users\\qhd\\Videos\\Captures\\摄像 - 文件资源管理器 2026_10_15 20_19_13.png",
+        "C:\\Users\\qhd\\Videos\\Captures\\原神 2026_10_15 20_19_21.png"
+      ]
+    },
+    {
+      "candidate": "v0.17",
+      "date": "2026-10-15",
+      "state": "rear_clasp_and_cloth_binding_offline_verified_game_pending",
+      "details": "ClaspBindingValidation.json"
     }
   ],
   "facial_animation": {
@@ -525,7 +541,7 @@
       ]
     ],
     "runtime_weighted_group_totals": {
-      "0": 1785.7074064977326,
+      "0": 981.5104862563219,
       "1": 1797.5071725111193,
       "2": 13570.536776086732,
       "3": 788.868861415307,
@@ -573,20 +589,20 @@
       "82": 168.64046618901193,
       "83": 585.250506633427,
       "84": 455.8276862502098,
-      "85": 161.45170662662434,
-      "86": 148.9019871367227,
-      "87": 841.2202825508614,
-      "88": 1519.2475452133876,
-      "89": 1130.1410714746005,
-      "90": 117.14089737105496,
-      "91": 671.0220168956173,
-      "92": 623.7708107423161,
-      "93": 55.360927384802835,
-      "94": 834.0594327720947,
-      "95": 1396.9004491367668,
-      "96": 1425.5547518652997,
-      "97": 117.26693805399555,
-      "98": 671.7684724246892,
+      "85": 209.54756067662495,
+      "86": 355.12410611378994,
+      "87": 930.1603764400063,
+      "88": 1519.8308513131983,
+      "89": 1145.9240674609068,
+      "90": 149.05030512538235,
+      "91": 672.1750150338291,
+      "92": 627.8933555221714,
+      "93": 353.2026297311329,
+      "94": 894.1272560757191,
+      "95": 1397.483756099944,
+      "96": 1441.3020717549148,
+      "97": 149.22281854672258,
+      "98": 672.9600319022093,
       "99": 326.4450540490798,
       "100": 561.4654310067854,
       "101": 454.4858515262604,
@@ -659,5 +675,20 @@
     },
     "changed_export_records": 648,
     "game_acceptance": "pending"
+  },
+  "clasp_cloth_binding": {
+    "candidate": "v0.17",
+    "details": "ClaspBindingValidation.json",
+    "binding_details": "../ClaspBinding.json",
+    "changed_source_vertices": {
+      "DeniaRed_Dress_16": 428,
+      "DeniaRed_Dress_17": 112,
+      "DeniaRed_Dress_13": 668,
+      "DeniaRed_Dress_14": 265,
+      "TravelerGirlDress": 572
+    },
+    "changed_export_records": 2083,
+    "game_acceptance": "pending",
+    "scope_limit": "Not all patch edges improve in every opposed synthetic skirt pose; maximum ratios remain recorded. This is not a collision or inextensibility pass."
   }
 }

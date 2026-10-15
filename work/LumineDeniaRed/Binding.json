@@ -3429,7 +3429,7 @@
   ],
   "vertices": 77972,
   "group_vertex_counts": {
-    "0": 5142,
+    "0": 4193,
     "1": 8203,
     "2": 17950,
     "3": 3000,
@@ -3477,20 +3477,20 @@
     "82": 278,
     "83": 737,
     "84": 669,
-    "85": 402,
-    "86": 351,
-    "87": 1590,
-    "88": 2322,
-    "89": 1217,
-    "90": 203,
-    "91": 1771,
-    "92": 804,
-    "93": 162,
-    "94": 1596,
-    "95": 2179,
-    "96": 1715,
-    "97": 204,
-    "98": 1771,
+    "85": 719,
+    "86": 1399,
+    "87": 2154,
+    "88": 2411,
+    "89": 1306,
+    "90": 402,
+    "91": 1783,
+    "92": 1029,
+    "93": 1334,
+    "94": 2192,
+    "95": 2268,
+    "96": 1799,
+    "97": 402,
+    "98": 1785,
     "99": 604,
     "100": 707,
     "101": 663,
@@ -3861,5 +3861,19 @@
       "TravelerGirlDress": 604
     },
     "method": "White skirt topology-local harmonic fill; rear V strap follows pink cloth; paired end rings follow shared strap contact. Overrides prior numeric weights only at listed vertex IDs."
+  },
+  "clasp_cloth_override": {
+    "candidate": "v0.17",
+    "details": "ClaspBinding.json",
+    "validation": "ClaspBindingValidation.json",
+    "objects": {
+      "DeniaRed_Dress_16": 428,
+      "DeniaRed_Dress_17": 112,
+      "DeniaRed_Dress_13": 668,
+      "DeniaRed_Dress_14": 265,
+      "TravelerGirlDress": 572
+    },
+    "precedence": "Overrides previous cloth, local-skirt and trim weights only at listed vertex IDs.",
+    "method": "Replace posterior pelvis pinning with local skirt motion; smooth central left/right chain transition; propagate to pink cloth/lining; two rigid clasp plates with dual-contact connectors; update dependent rear trim."
   }
 }
