@@ -3433,7 +3433,7 @@
     "1": 8203,
     "2": 17950,
     "3": 3000,
-    "4": 12999,
+    "4": 15495,
     "28": 3770,
     "29": 2676,
     "30": 630,
@@ -3511,18 +3511,18 @@
     "111": 1162,
     "112": 469,
     "113": 1302,
-    "114": 1917,
-    "115": 2371,
-    "116": 1133,
-    "117": 1338,
-    "118": 3081,
-    "119": 2421,
-    "120": 966,
-    "121": 1532,
-    "122": 1383,
-    "123": 1453,
-    "124": 3039,
-    "125": 2403
+    "114": 1566,
+    "115": 1019,
+    "116": 1559,
+    "117": 1403,
+    "118": 2163,
+    "119": 1791,
+    "120": 1244,
+    "121": 1238,
+    "122": 1718,
+    "123": 1405,
+    "124": 2121,
+    "125": 1770
   },
   "excluded_mmd_layers": [
     "MI_Eye1+hi2",
@@ -3787,7 +3787,7 @@
     "tail_rule": "Unsupported vertices inherit upstream pink surface weights along welded mesh edges; no body/leg fallback."
   },
   "hair_ribbon_override": {
-    "candidate": "v0.14",
+    "candidate": "v0.13",
     "details": "HairRibbonBinding.json",
     "object": "TravelerGirlHead",
     "native_chains": [
@@ -3828,28 +3828,25 @@
       ]
     ],
     "source_vertices": 12108,
-    "head_only_vertices": 1443,
-    "changed_export_records": 10690,
-    "precedence": "v0.14 continuous profile and chain-root-relative frames replace the v0.13 neck transition. Other mesh weights unchanged.",
+    "head_only_vertices": 2408,
+    "changed_export_records": 10649,
+    "precedence": "Overrides prior source-bone native_hair_chain mapping for TravelerGirlHead only. Other mappings unchanged.",
     "group_vertex_counts": {
-      "4": 1443,
-      "114": 1917,
-      "115": 2371,
-      "120": 966,
-      "121": 1532,
-      "116": 1133,
-      "122": 1383,
-      "117": 1338,
-      "123": 1453,
-      "118": 3081,
-      "124": 3039,
-      "119": 2421,
-      "125": 2403
+      "4": 3939,
+      "114": 1566,
+      "120": 1244,
+      "115": 1019,
+      "121": 1238,
+      "116": 1559,
+      "122": 1718,
+      "117": 1403,
+      "123": 1405,
+      "118": 2163,
+      "119": 1791,
+      "124": 2121,
+      "125": 1770
     },
-    "root_attachments": [
-      48,
-      55
-    ]
+    "restored_in_candidate": "v0.15"
   },
   "back_fur_geometry_override": {
     "candidate": "v0.14",

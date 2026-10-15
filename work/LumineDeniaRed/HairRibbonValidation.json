@@ -1,107 +1,119 @@
 {
-  "candidate": "v0.14",
+  "candidate": "v0.13",
   "date": "2026-10-15",
   "status": "offline_checks_passed_pending_game_observation",
-  "changed_runtime_hair_records": 10690,
-  "changed_fallback_hair_records": 10689,
-  "changed_fur_position_normal_tangent_records": 2808,
-  "fur": {
-    "DeniaRed_Body_24": {
-      "changed_vertices": 2344,
-      "sleeve_vertices_unchanged": 4056,
-      "torso_vertices": 3212,
-      "front_or_inside_preserved": 868,
-      "maximum_inward_shift_m": 0.03611579164862633
-    },
-    "DeniaRed_Body_23": {
-      "changed_vertices": 441,
-      "sleeve_vertices_unchanged": 830,
-      "torso_vertices": 585,
-      "front_or_inside_preserved": 144,
-      "maximum_inward_shift_m": 0.024510055780410767
-    }
-  },
-  "backing_fit_rmse_m": 0.007326539793896997,
-  "other_mesh_fingerprints_preserved": 25,
-  "sleeve_geometry_and_runtime_records_preserved": true,
-  "UV_IB_DDS_face_cloth_accessory_bindings_preserved": true,
-  "game_motion_tested": false,
-  "actual_game_shader_branch_verified": false,
+  "hair_vertices": 12108,
+  "head_only_vertices": 2408,
+  "export_hair_records": 12134,
+  "changed_hair_records": 10649,
+  "unchanged_other_export_records": 66454,
+  "geometry_uv_normals_tangents_shapes_indices_textures_preserved": true,
+  "other_mesh_weights_preserved": true,
+  "native_source_chains": [
+    [
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+    ],
+    [
+      55,
+      56,
+      57,
+      58,
+      59,
+      60
+    ]
+  ],
+  "head_group": 4,
+  "virtual_groups": [
+    [
+      114,
+      115,
+      116,
+      117,
+      118,
+      119
+    ],
+    [
+      120,
+      121,
+      122,
+      123,
+      124,
+      125
+    ]
+  ],
   "new_collision_solver": false,
+  "actual_game_draw_verified": false,
+  "game_motion_tested": false,
   "math_checks": [
     {
       "pose": "rest",
-      "body_cancellation_error": 1.1920928955078125e-07,
-      "both_chain_roots_equal_head": true
+      "body_cancellation_max_error": 1.1920928955078125e-07,
+      "native_groups_unchanged": true
     },
     {
       "pose": "forward",
-      "body_cancellation_error": 2.384185791015625e-07,
-      "both_chain_roots_equal_head": true
+      "body_cancellation_max_error": 1.7881393432617188e-07,
+      "native_groups_unchanged": true
     },
     {
       "pose": "backward",
-      "body_cancellation_error": 1.7881393432617188e-07,
-      "both_chain_roots_equal_head": true
+      "body_cancellation_max_error": 1.7881393432617188e-07,
+      "native_groups_unchanged": true
     },
     {
       "pose": "side",
-      "body_cancellation_error": 1.7881393432617188e-07,
-      "both_chain_roots_equal_head": true
+      "body_cancellation_max_error": 1.4901161193847656e-07,
+      "native_groups_unchanged": true
     },
     {
       "pose": "opposed",
-      "body_cancellation_error": 1.1920928955078125e-07,
-      "both_chain_roots_equal_head": true
+      "body_cancellation_max_error": 1.7881393432617188e-07,
+      "native_groups_unchanged": true
     }
   ],
   "hair_deformation_checks": [
     {
       "pose": "rest",
-      "max_edge_ratio": 1.0002128473299694,
-      "p99_edge_ratio": 1.000015329089774
+      "max_edge_length_ratio": 1.0002754195370138,
+      "p99_edge_ratio": 1.0000149777550618,
+      "head_root_error_m": 0.0
     },
     {
       "pose": "forward",
-      "max_edge_ratio": 1.476896966403047,
-      "p99_edge_ratio": 1.1282230818015664
+      "max_edge_length_ratio": 1.2286631578062293,
+      "p99_edge_ratio": 1.0861967485130009,
+      "head_root_error_m": 0.0
     },
     {
       "pose": "backward",
-      "max_edge_ratio": 1.1958255476601898,
-      "p99_edge_ratio": 1.0729267247286642
+      "max_edge_length_ratio": 1.127961366793369,
+      "p99_edge_ratio": 1.0617732558729833,
+      "head_root_error_m": 0.0
     },
     {
       "pose": "side",
-      "max_edge_ratio": 1.6385896829259925,
-      "p99_edge_ratio": 1.134348202435955
+      "max_edge_length_ratio": 1.4094646747351243,
+      "p99_edge_ratio": 1.1141103915044062,
+      "head_root_error_m": 0.0
     },
     {
       "pose": "opposed",
-      "max_edge_ratio": 1.3266774406033985,
-      "p99_edge_ratio": 1.0894590190136404
+      "max_edge_length_ratio": 1.3610095939148372,
+      "p99_edge_ratio": 1.081213262103459,
+      "head_root_error_m": 0.0
     }
   ],
-  "neck_root_motion_regression": {
-    "test": "35/-20/25 degree shared native ribbon rotation, head fixed",
-    "v0_13_neck_max_edge_strain": 0.7409400709234345,
-    "v0_14_neck_max_edge_strain": 0.00021407742292156584,
-    "v0_14_max_vertex_displacement_m": 3.7726726833498965e-07
-  },
-  "fur_depth_half_max_error_m": 1.862645149230957e-09,
+  "seam_weights_consistent": true,
+  "pose_basis": "Synthetic ribbon poses with reference-weight centroids, not captured game matrices. No collision-free guarantee.",
   "saved_blend_reopen": {
     "meshes_verified": 29,
-    "sha256": "26dc7f75a5d82b775f7252e9cac915fdda621cbb94170d8f1d4db62e73adb124"
-  },
-  "limits": "Synthetic matrices and estimated rest anchors; actual game branch, running and hair/fur collisions remain for user observation. No collision solver added.",
-  "back_brooch": {
-    "source_vertices": 156,
-    "export_records": 168,
-    "rigid_translation_m": [
-      0.0,
-      0.0,
-      0.02292712964117527
-    ]
+    "sha256": "407724239a17f28be66141c52214c2281106b5bf0a2f7c17140bf5a203a50079",
+    "status": "pass"
   },
   "shader_compilation_and_execution": {
     "D3DCompile": "PASS",
@@ -111,17 +123,17 @@
     "cases": [
       {
         "case": "rest",
-        "max_absolute_error": 2.384185791015625e-07,
+        "max_absolute_error": 1.1920928955078125e-07,
         "shader_result_finite": true
       },
       {
         "case": "forward",
-        "max_absolute_error": 1.7881393432617188e-07,
+        "max_absolute_error": 2.384185791015625e-07,
         "shader_result_finite": true
       },
       {
         "case": "backward",
-        "max_absolute_error": 1.1920928955078125e-07,
+        "max_absolute_error": 1.7881393432617188e-07,
         "shader_result_finite": true
       },
       {
@@ -131,21 +143,52 @@
       },
       {
         "case": "opposed",
-        "max_absolute_error": 2.384185791015625e-07,
+        "max_absolute_error": 1.7881393432617188e-07,
         "shader_result_finite": true
       },
       {
-        "case": "singular_ribbon_roots",
+        "case": "singular_attachment",
         "max_absolute_error": 0.0,
         "shader_result_finite": true
       },
       {
-        "case": "short_palette",
+        "case": "short_native_palette",
         "max_absolute_error": 0.0,
         "shader_result_finite": true
       }
     ],
-    "bytecode_bytes": 5948
+    "bytecode_bytes": 5848
   },
-  "package_geometry_changed_records": 2976
+  "runtime_gate": {
+    "vertex_shader_filter": 12345564,
+    "bones_resource": "vs-t0",
+    "fallback": "Direct native rear-ribbon groups with head root; no head-relative rebase on incompatible draws."
+  },
+  "source_reference_vertices": [
+    445,
+    444
+  ],
+  "hair_group_excludes_body_neck_short_hair": true,
+  "source_mod_geometry_hashes": {
+    "TravelerGirlBody.ib": "707393de44ee04d2ac015384d7a186a356ca2563ea400a3f9afcfe0eafd25276",
+    "TravelerGirlDress.ib": "bae75b794196e1929ad6d4d96b443c50c69524327f4084dfad2f7b5f14a1355b",
+    "TravelerGirlHead.ib": "f03de264014e5fe9efa0b75f4491f788be0afcec92d7d6df4c765d25b337476f",
+    "TravelerGirlPosition.buf": "1ed3f897d624c056d7c25d9406fa80ddef49d841bed250ccd1a1a7371f2041be",
+    "TravelerGirlTexcoord.buf": "034381ada7e2cfe0fbb642e177d2335d10b5de455e7e9c4ec789ac0d0ce86146",
+    "Textures/fur2.dds": "7c98dcdb6dc1095f2501011148c1d9448661b61a918f9ea06c36d2d4ca4664a7",
+    "Textures/LightMapCloth.dds": "9a3a97ad83e039019d458ee64e762ba772bae936c8bfa2395ef32cb6bd7834e4",
+    "Textures/LightMapHair.dds": "9a3a97ad83e039019d458ee64e762ba772bae936c8bfa2395ef32cb6bd7834e4",
+    "Textures/LightMapSkin.dds": "9a3a97ad83e039019d458ee64e762ba772bae936c8bfa2395ef32cb6bd7834e4",
+    "Textures/TexFxFur.dds": "690f69ade63b5b98b431c95cd24e1e35bdaac613b3632230c40460ef27496245",
+    "Textures/TexFxUp.dds": "799a3e0befaf588105cd68ad956743747aa39296aa8dae7d027cb9781558e61c",
+    "Textures/T_R2T1DaniyaMd10011Bangs01_DH.dds": "6edfe9f68f7abf8ba9f6d4dcf5925e7620139a796d472cc38de332aebf30ab8e",
+    "Textures/T_R2T1DaniyaMd10011Cloth_D.dds": "66c1906ac3f86db48fcb498e79b8c99afb879599c419ff83b2bdc69a90138b6a",
+    "Textures/T_R2T1DaniyaMd10011Down01_D.dds": "9a4d1e2dbc2f2446956f4ac3d094efe6f45dfa47680ee68d92bfcb512df6ac18",
+    "Textures/T_R2T1DaniyaMd10011Eye1_D.dds": "0595ba4e177573f5e7291ef2236a6a4341917ff20541ff1b76cd19941c561cc5",
+    "Textures/T_R2T1DaniyaMd10011Face01_D.dds": "2bfe52cec33804b2c4c41db42ed98bb05504419754019f783511af7029a41d9e",
+    "Textures/T_R2T1DaniyaMd10011Fur_D2.dds": "eec91f5af464dd338e88c7bc0050fdcc0843b33ee97724739346f494e657af86",
+    "Textures/T_R2T1DaniyaMd10011Hair01_D.dds": "dcc13323f8b4c4ed802d92f084dca67ce103f10632d7afc7d663162f70478b75",
+    "Textures/T_R2T1DaniyaMd10011Up01_D.dds": "1892047cdeefb993ce5eeaf115828203033ace37fe9f7e847a10da2e77c77c13"
+  },
+  "evidence_scope": "Historical v0.13 hair checks; hair assets restored byte-for-byte in v0.15. source_mod_geometry_hashes describe v0.13, not retained v0.14 fur geometry. Current package evidence: HairRollbackValidation.json."
 }

@@ -1,6 +1,6 @@
 {
   "date": "2026-10-15",
-  "status": "offline_checks_passed_pending_game_observation",
+  "status": "selective_rollback_offline_verified_pending_game_observation",
   "source_pmx": "F:\\GenshinMod\\Models\\deniaRed\\deniaRed.pmx",
   "vertices": 78588,
   "triangles": 100062,
@@ -44,13 +44,13 @@
   ],
   "weights": "finite, nonnegative, normalized, at most four per exported vertex",
   "palette_size": 114,
-  "active_groups": 86,
+  "active_groups": 88,
   "weighted_group_totals": {
     "0": 1710.0866780798362,
     "1": 1797.5071725111193,
     "2": 13570.536776086732,
     "3": 788.868861415307,
-    "4": 14080.437268181622,
+    "4": 14227.593883420403,
     "28": 636.9110666134438,
     "29": 2106.851717064623,
     "30": 214.67310653068125,
@@ -71,17 +71,19 @@
     "45": 101.43181025981903,
     "46": 2297.1628920970106,
     "47": 2046.9000612478703,
-    "49": 623.3757642002683,
-    "50": 512.8608144206564,
-    "51": 628.9796932988247,
-    "52": 1189.453893733757,
-    "53": 1803.8745613936317,
+    "48": 497.5268956439355,
+    "49": 434.0165282208436,
+    "50": 745.2975944286845,
+    "51": 720.3492564954067,
+    "52": 1271.3210066974425,
+    "53": 969.2334676673636,
     "54": 636.9029349233751,
-    "56": 504.9080845605315,
-    "57": 586.3425501969177,
-    "58": 703.3995313439518,
-    "59": 1111.0809970545724,
-    "60": 1816.9027455370615,
+    "55": 489.8772425946389,
+    "56": 468.55578206968494,
+    "57": 813.7339047615424,
+    "58": 717.4223986891739,
+    "59": 1226.252399187244,
+    "60": 980.4355460510124,
     "61": 2106.4277155268937,
     "62": 214.67160820774734,
     "63": 83.57058767648414,
@@ -144,8 +146,8 @@
     "F:\\GenshinMod\\Models\\deniaRed\\TEX\\T_R2T1DaniyaMd10011Up01_D.png",
     "F:\\GenshinMod\\Models\\deniaRed\\TEX\\fur2.png"
   ],
-  "physics": "Native rear ribbon downstream bending relative to roots48/55, attached to head4; continuous hair sampling. Back fur geometry compressed; no new collision solver.",
-  "runtime_test": "v0.14 continuous root-frame and back-fur geometry checks pass offline. User reported a neck hinge and running intersection in v0.13. Actual v0.14 motion pending observation.",
+  "physics": "Native ordinary Lumine skinning; long hair reuses both rear ribbon chains relative to head, with direct-ribbon fallback. Source PMX rigid bodies not simulated.",
+  "runtime_test": "Hair restored exactly from v0.13; v0.14 back-fur/backing/brooch geometry retained. Saved Blender reopened and runtime asset hashes checked. Current game motion not tested.",
   "outfit_coverage": [
     {
       "target": "TravelerGirl / installed LumineMod target",
@@ -196,7 +198,7 @@
     },
     "limitation": "Uses estimated editor pivots; this does not simulate game physics or validate actual game bone transforms."
   },
-  "candidate": "v0.14",
+  "candidate": "v0.15",
   "game_history": [
     {
       "candidate": "v0.1",
@@ -375,6 +377,18 @@
       "date": "2026-10-15",
       "state": "continuous_hair_root_frame_and_half_back_fur_offline_pass_game_pending",
       "details": "HairFurValidation.json"
+    },
+    {
+      "candidate": "v0.14",
+      "date": "2026-10-15",
+      "state": "user_report_excessive_hair_motion_requested_selective_rollback",
+      "user_feedback": "头发变得乱飘了，把头发的改动回退到上一个方案，保留背部绒毛"
+    },
+    {
+      "candidate": "v0.15",
+      "date": "2026-10-15",
+      "state": "v013_hair_restored_v014_back_fur_retained_offline_verified_game_pending",
+      "details": "HairRollbackValidation.json"
     }
   ],
   "facial_animation": {
@@ -470,12 +484,12 @@
     "game_acceptance": "pending"
   },
   "hair_ribbon_binding": {
-    "candidate": "v0.14",
+    "candidate": "v0.13",
     "details": "HairRibbonValidation.json",
     "binding_details": "../HairRibbonBinding.json",
     "source_vertices": 12108,
-    "head_only_vertices": 1443,
-    "export_records_changed": 10690,
+    "head_only_vertices": 2408,
+    "export_records_changed": 10649,
     "native_chains": [
       [
         48,
@@ -499,7 +513,7 @@
       "1": 1797.5071725111193,
       "2": 13570.536776086732,
       "3": 788.868861415307,
-      "4": 12305.342853999377,
+      "4": 14227.593883420403,
       "28": 636.9110666134438,
       "29": 2106.851717064623,
       "30": 214.67310653068125,
@@ -577,25 +591,23 @@
       "111": 703.8584638834,
       "112": 247.83086008764803,
       "113": 492.9007478830172,
-      "114": 1276.2611143793974,
-      "115": 623.3757642002683,
-      "116": 479.8096147460501,
-      "117": 558.4242618136486,
-      "118": 1009.9239912755661,
-      "119": 1803.8745613936317,
-      "120": 498.8332998967477,
-      "121": 504.9080845605315,
-      "122": 553.2913505223114,
-      "123": 632.8441169653088,
-      "124": 931.5510945963815,
-      "125": 1816.9027455370615
+      "114": 497.5268956439355,
+      "115": 434.0165282208436,
+      "116": 712.2463947540782,
+      "117": 649.7938250102306,
+      "118": 1091.7911042392516,
+      "119": 969.2334676673636,
+      "120": 489.8772425946389,
+      "121": 468.55578206968494,
+      "122": 780.682705086936,
+      "123": 646.8669843105308,
+      "124": 1046.722496729053,
+      "125": 980.4355460510124
     },
     "game_acceptance": "pending",
     "new_collision_solver": false,
-    "root_attachments": [
-      48,
-      55
-    ]
+    "restored_in_candidate": "v0.15",
+    "known_user_feedback": "v0.13 neck-level motion separation and running back intersection remain known limits; user requested rollback from v0.14 excessive motion."
   },
   "back_fur_geometry": {
     "candidate": "v0.14",
@@ -617,6 +629,13 @@
         "maximum_inward_shift_m": 0.024510055780410767
       }
     },
+    "game_acceptance": "pending",
+    "validation_scope": "Only fur/backing/brooch sections of historical v0.14 HairFurValidation apply; its v0.14 hair tests do not describe current restored hair."
+  },
+  "hair_rollback": {
+    "details": "HairRollbackValidation.json",
+    "hair_commit": "1225a91",
+    "fur_geometry_commit": "3f1c4c3",
     "game_acceptance": "pending"
   }
 }
