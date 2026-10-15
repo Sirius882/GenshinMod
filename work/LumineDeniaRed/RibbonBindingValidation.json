@@ -1,0 +1,985 @@
+{
+  "candidate": "v0.12",
+  "date": "2026-10-15",
+  "status": "binding_transfer_pass_moderate_poses_pass_large_fold_limit_game_pending",
+  "request": "Pink cloth follows underlying white skirt; unsupported tail inherits from upstream pink cloth.",
+  "objects": {
+    "DeniaRed_Dress_13": 3270,
+    "DeniaRed_Dress_14": 1147
+  },
+  "white_reference": "DeniaRed_Dress_16 main cloth; independent thin trim faces excluded from correspondence",
+  "projected_source_vertices": 951,
+  "upstream_extended_source_vertices": 1266,
+  "UV_seams_welded_for_weight_transfer": true,
+  "outer_and_lining_rebound": true,
+  "attached_tassels": 10,
+  "pose_families": 11,
+  "pose_samples": 41,
+  "moderate_pose_tests": {
+    "neutral": [
+      {
+        "fraction": 0.0,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.000018968873333,
+            "min_edge_length_ratio": 0.9999792639215652
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.0000169220440511,
+            "min_edge_length_ratio": 0.9999857530700706
+          }
+        }
+      }
+    ],
+    "back_ribbon_left": [
+      {
+        "fraction": 0.25,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.000018968873333,
+            "min_edge_length_ratio": 0.9999792639215652
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.0000169220440511,
+            "min_edge_length_ratio": 0.9999857530700706
+          }
+        }
+      },
+      {
+        "fraction": 0.5,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.000018968873333,
+            "min_edge_length_ratio": 0.9999792639215652
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.0000169220440511,
+            "min_edge_length_ratio": 0.9999857530700706
+          }
+        }
+      },
+      {
+        "fraction": 0.75,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.000018968873333,
+            "min_edge_length_ratio": 0.9999792639215652
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.0000169220440511,
+            "min_edge_length_ratio": 0.9999857530700706
+          }
+        }
+      },
+      {
+        "fraction": 1.0,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.000018968873333,
+            "min_edge_length_ratio": 0.9999792639215652
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.0000169220440511,
+            "min_edge_length_ratio": 0.9999857530700706
+          }
+        }
+      }
+    ],
+    "back_ribbon_right": [
+      {
+        "fraction": 0.25,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.000018968873333,
+            "min_edge_length_ratio": 0.9999792639215652
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.0000169220440511,
+            "min_edge_length_ratio": 0.9999857530700706
+          }
+        }
+      },
+      {
+        "fraction": 0.5,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.000018968873333,
+            "min_edge_length_ratio": 0.9999792639215652
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.0000169220440511,
+            "min_edge_length_ratio": 0.9999857530700706
+          }
+        }
+      },
+      {
+        "fraction": 0.75,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.000018968873333,
+            "min_edge_length_ratio": 0.9999792639215652
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.0000169220440511,
+            "min_edge_length_ratio": 0.9999857530700706
+          }
+        }
+      },
+      {
+        "fraction": 1.0,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.000018968873333,
+            "min_edge_length_ratio": 0.9999792639215652
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.0000169220440511,
+            "min_edge_length_ratio": 0.9999857530700706
+          }
+        }
+      }
+    ],
+    "bend": [
+      {
+        "fraction": 0.25,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.000018968873333,
+            "min_edge_length_ratio": 0.9999792639215652
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.0000169220440511,
+            "min_edge_length_ratio": 0.9999857530700706
+          }
+        }
+      },
+      {
+        "fraction": 0.5,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.000018968873333,
+            "min_edge_length_ratio": 0.9999792639215652
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.0000169220440511,
+            "min_edge_length_ratio": 0.9999857530700706
+          }
+        }
+      },
+      {
+        "fraction": 0.75,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.000018968873333,
+            "min_edge_length_ratio": 0.9999792639215652
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.0000169220440511,
+            "min_edge_length_ratio": 0.9999857530700706
+          }
+        }
+      },
+      {
+        "fraction": 1.0,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.000018968873333,
+            "min_edge_length_ratio": 0.9999792639215652
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.0000169220440511,
+            "min_edge_length_ratio": 0.9999857530700706
+          }
+        }
+      }
+    ],
+    "torso_twist": [
+      {
+        "fraction": 0.25,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.000018968873333,
+            "min_edge_length_ratio": 0.9999792639215652
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.0000169220440511,
+            "min_edge_length_ratio": 0.9999857530700706
+          }
+        }
+      },
+      {
+        "fraction": 0.5,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.000018968873333,
+            "min_edge_length_ratio": 0.9999792639215652
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.0000169220440511,
+            "min_edge_length_ratio": 0.9999857530700706
+          }
+        }
+      },
+      {
+        "fraction": 0.75,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.000018968873333,
+            "min_edge_length_ratio": 0.9999792639215652
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.0000169220440511,
+            "min_edge_length_ratio": 0.9999857530700706
+          }
+        }
+      },
+      {
+        "fraction": 1.0,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.000018968873333,
+            "min_edge_length_ratio": 0.9999792639215652
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.0000169220440511,
+            "min_edge_length_ratio": 0.9999857530700706
+          }
+        }
+      }
+    ],
+    "walk_left": [
+      {
+        "fraction": 0.25,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.000018968873333,
+            "min_edge_length_ratio": 0.9999792639215652
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.0000169220440511,
+            "min_edge_length_ratio": 0.9999857530700706
+          }
+        }
+      },
+      {
+        "fraction": 0.5,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.000018968873333,
+            "min_edge_length_ratio": 0.9999792639215652
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.0000169220440511,
+            "min_edge_length_ratio": 0.9999857530700706
+          }
+        }
+      },
+      {
+        "fraction": 0.75,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.000018968873333,
+            "min_edge_length_ratio": 0.9999792639215652
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.0000169220440511,
+            "min_edge_length_ratio": 0.9999857530700706
+          }
+        }
+      },
+      {
+        "fraction": 1.0,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.000018968873333,
+            "min_edge_length_ratio": 0.9999792639215652
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.0000169220440511,
+            "min_edge_length_ratio": 0.9999857530700706
+          }
+        }
+      }
+    ],
+    "walk_right": [
+      {
+        "fraction": 0.25,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.000018968873333,
+            "min_edge_length_ratio": 0.9999792639215652
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.0000169220440511,
+            "min_edge_length_ratio": 0.9999857530700706
+          }
+        }
+      },
+      {
+        "fraction": 0.5,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.000018968873333,
+            "min_edge_length_ratio": 0.9999792639215652
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.0000169220440511,
+            "min_edge_length_ratio": 0.9999857530700706
+          }
+        }
+      },
+      {
+        "fraction": 0.75,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.000018968873333,
+            "min_edge_length_ratio": 0.9999792639215652
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.0000169220440511,
+            "min_edge_length_ratio": 0.9999857530700706
+          }
+        }
+      },
+      {
+        "fraction": 1.0,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.000018968873333,
+            "min_edge_length_ratio": 0.9999792639215652
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.0000169220440511,
+            "min_edge_length_ratio": 0.9999857530700706
+          }
+        }
+      }
+    ],
+    "neck": [
+      {
+        "fraction": 0.25,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.000018968873333,
+            "min_edge_length_ratio": 0.9999792639215652
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.0000169220440511,
+            "min_edge_length_ratio": 0.9999857530700706
+          }
+        }
+      },
+      {
+        "fraction": 0.5,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.000018968873333,
+            "min_edge_length_ratio": 0.9999792639215652
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.0000169220440511,
+            "min_edge_length_ratio": 0.9999857530700706
+          }
+        }
+      },
+      {
+        "fraction": 0.75,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.000018968873333,
+            "min_edge_length_ratio": 0.9999792639215652
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.0000169220440511,
+            "min_edge_length_ratio": 0.9999857530700706
+          }
+        }
+      },
+      {
+        "fraction": 1.0,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.000018968873333,
+            "min_edge_length_ratio": 0.9999792639215652
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.0000169220440511,
+            "min_edge_length_ratio": 0.9999857530700706
+          }
+        }
+      }
+    ],
+    "skirt_sway": [
+      {
+        "fraction": 0.25,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.1851799624659705,
+            "min_edge_length_ratio": 0.8375462046037963
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.14810780832261,
+            "min_edge_length_ratio": 0.866128396494042
+          }
+        }
+      },
+      {
+        "fraction": 0.5,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.3848712931180278,
+            "min_edge_length_ratio": 0.7142282442252833
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.306305088398729,
+            "min_edge_length_ratio": 0.7548342899946412
+          }
+        }
+      },
+      {
+        "fraction": 0.75,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.5938511026921225,
+            "min_edge_length_ratio": 0.6507429518546854
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.4714627828507088,
+            "min_edge_length_ratio": 0.6762548997997166
+          }
+        }
+      },
+      {
+        "fraction": 1.0,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.808868944883694,
+            "min_edge_length_ratio": 0.6622072715244287
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.6414237897994777,
+            "min_edge_length_ratio": 0.6410958608268933
+          }
+        }
+      }
+    ],
+    "skirt_sway_reverse": [
+      {
+        "fraction": 0.25,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.1864034395904166,
+            "min_edge_length_ratio": 0.8382320314815781
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.1490699556962856,
+            "min_edge_length_ratio": 0.8667572083506981
+          }
+        }
+      },
+      {
+        "fraction": 0.5,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.387562965684698,
+            "min_edge_length_ratio": 0.7145585208346971
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.3084083155205906,
+            "min_edge_length_ratio": 0.755513425300707
+          }
+        }
+      },
+      {
+        "fraction": 0.75,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.5980815457017084,
+            "min_edge_length_ratio": 0.6491457129992564
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.4747545620292837,
+            "min_edge_length_ratio": 0.6760713374279962
+          }
+        }
+      },
+      {
+        "fraction": 1.0,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.8146562434606166,
+            "min_edge_length_ratio": 0.6572644778408874
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.64592512616445,
+            "min_edge_length_ratio": 0.638944348126545
+          }
+        }
+      }
+    ],
+    "skirt_twist": [
+      {
+        "fraction": 0.25,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.1249322569350682,
+            "min_edge_length_ratio": 0.765382573192483
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.122252077202353,
+            "min_edge_length_ratio": 0.8145853218681561
+          }
+        }
+      },
+      {
+        "fraction": 0.5,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.2498519106064194,
+            "min_edge_length_ratio": 0.5438293572536949
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.2445141753212858,
+            "min_edge_length_ratio": 0.6362692711374597
+          }
+        }
+      },
+      {
+        "fraction": 0.75,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.3745394166601812,
+            "min_edge_length_ratio": 0.3597068389887029
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.3665709613628774,
+            "min_edge_length_ratio": 0.47357079703133886
+          }
+        }
+      },
+      {
+        "fraction": 1.0,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.4987846542518504,
+            "min_edge_length_ratio": 0.2929406508658859
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.4882171426013564,
+            "min_edge_length_ratio": 0.34735039370828474
+          }
+        }
+      }
+    ]
+  },
+  "large_fold_stress_tests": {
+    "skirt_sway": [
+      {
+        "fraction": 0.25,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.3848712931180278,
+            "min_edge_length_ratio": 0.7142282442252833
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.306305088398729,
+            "min_edge_length_ratio": 0.7548342899946412
+          }
+        }
+      },
+      {
+        "fraction": 0.5,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.808868944883694,
+            "min_edge_length_ratio": 0.6622072715244287
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.6414237897994777,
+            "min_edge_length_ratio": 0.6410958608268933
+          }
+        }
+      },
+      {
+        "fraction": 0.75,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 2.2491758093228715,
+            "min_edge_length_ratio": 0.5932893219654995
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 13,
+            "white_edge_crossings": 22,
+            "max_edge_length_ratio": 1.990031882351388,
+            "min_edge_length_ratio": 0.5794379942504093
+          }
+        }
+      },
+      {
+        "fraction": 1.0,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 11,
+            "white_edge_crossings": 28,
+            "max_edge_length_ratio": 2.6948127014988894,
+            "min_edge_length_ratio": 0.48881908077219166
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 12,
+            "white_edge_crossings": 35,
+            "max_edge_length_ratio": 2.343743611464304,
+            "min_edge_length_ratio": 0.4464734610197377
+          }
+        }
+      }
+    ],
+    "skirt_sway_reverse": [
+      {
+        "fraction": 0.25,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.387562965684698,
+            "min_edge_length_ratio": 0.7145585208346971
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.3084083155205906,
+            "min_edge_length_ratio": 0.755513425300707
+          }
+        }
+      },
+      {
+        "fraction": 0.5,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.8146562434606166,
+            "min_edge_length_ratio": 0.6572644778408874
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.64592512616445,
+            "min_edge_length_ratio": 0.638944348126545
+          }
+        }
+      },
+      {
+        "fraction": 0.75,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 3,
+            "white_edge_crossings": 4,
+            "max_edge_length_ratio": 2.2578537734685056,
+            "min_edge_length_ratio": 0.5891573717735797
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 13,
+            "white_edge_crossings": 25,
+            "max_edge_length_ratio": 1.9968067638340923,
+            "min_edge_length_ratio": 0.5829057651115356
+          }
+        }
+      },
+      {
+        "fraction": 1.0,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 10,
+            "white_edge_crossings": 27,
+            "max_edge_length_ratio": 2.705999968656434,
+            "min_edge_length_ratio": 0.49268089198568843
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 11,
+            "white_edge_crossings": 34,
+            "max_edge_length_ratio": 2.3524992835246232,
+            "min_edge_length_ratio": 0.4505488796572863
+          }
+        }
+      }
+    ],
+    "skirt_twist": [
+      {
+        "fraction": 0.25,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.2498519106064194,
+            "min_edge_length_ratio": 0.5438293572536949
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.2445141753212858,
+            "min_edge_length_ratio": 0.6362692711374597
+          }
+        }
+      },
+      {
+        "fraction": 0.5,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.4987846542518504,
+            "min_edge_length_ratio": 0.2929406508658859
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.4882171426013564,
+            "min_edge_length_ratio": 0.34735039370828474
+          }
+        }
+      },
+      {
+        "fraction": 0.75,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.7660338121776082,
+            "min_edge_length_ratio": 0.3576747018019453
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.7294806299805634,
+            "min_edge_length_ratio": 0.38250401605836176
+          }
+        }
+      },
+      {
+        "fraction": 1.0,
+        "objects": {
+          "DeniaRed_Dress_13": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 2.104597551227056,
+            "min_edge_length_ratio": 0.1973195435843067
+          },
+          "DeniaRed_Dress_14": {
+            "pink_edge_crossings": 0,
+            "white_edge_crossings": 0,
+            "max_edge_length_ratio": 1.9667525496199532,
+            "min_edge_length_ratio": 0.39169067188251094
+          }
+        }
+      }
+    ]
+  },
+  "large_fold_stress_samples": 12,
+  "max_tassel_edge_length_ratio": 1.0000383227644773,
+  "max_tassel_root_gap_change_m": 2.560462599654809e-05,
+  "max_four_weight_truncation": 0.10423318051803132,
+  "all_geometry_UV_normals_shapes_sourceIDs_unchanged": true,
+  "unchanged_other_meshes": 27,
+  "limits": [
+    "Baked four-weight native skinning approximates surface following; it is not a runtime vertex constraint or collision solver.",
+    "Opposed 12-degree rotations along every skirt joint still produce intersections in the recorded large-fold stress tests; these are not marked pass.",
+    "Editor bone pivots are estimated; game animation and physics pending user observation."
+  ],
+  "saved_blend_reopen": {
+    "status": "pass",
+    "mesh_fingerprints": 29,
+    "sha256": "ff158c73b13919608eb0668f345b3984c81ae5e62cf8f09b732f1f3561e6ab9e",
+    "pid": 6248,
+    "port": 9878
+  },
+  "runtime_export": {
+    "vertices": 78588,
+    "triangles": 100062,
+    "draws": 26,
+    "changed_blend_records": 4447,
+    "objects": {
+      "DeniaRed_Dress_13": 3283,
+      "DeniaRed_Dress_14": 1164
+    },
+    "only_changed_geometry_resource": "TravelerGirlBlend.buf",
+    "all_other_skinning_records_byte_identical": true,
+    "Position_IB_Texcoord_DDS_byte_identical_to_v0_11": true,
+    "INI_only_version_comment_changed": true,
+    "source_export_correspondence": "all selected records checked before editing",
+    "weight_range_normalization": "pass"
+  }
+}

@@ -1,9 +1,9 @@
 {
   "date": "2026-10-15",
-  "candidate": "v0.11",
+  "candidate": "v0.12",
   "source": "F:\\GenshinMod\\work\\LumineDeniaRed\\Mod",
   "destination": "E:\\GIMI\\Mods\\LumineDeniaRed",
-  "file_count": 26,
+  "file_count": 27,
   "files": [
     {
       "path": "AccessoryFitValidation.json",
@@ -13,7 +13,7 @@
     {
       "path": "LumineDeniaRed.ini",
       "size": 9214,
-      "sha256": "e854a6f9db728daefeb4505f29efdcce28b15762b9314cc6f2ab924a98498947"
+      "sha256": "8b11ff8023d4edbdb8ac1434a14ca8cd20fcf714d6155cd816c3c0a1c3709487"
     },
     {
       "path": "MirrorBindingValidation.json",
@@ -22,8 +22,13 @@
     },
     {
       "path": "README.md",
-      "size": 10167,
-      "sha256": "8ac91834d0c2021c31dd8635252dec257c356488efd1f3142c3ae6901edcead5"
+      "size": 11159,
+      "sha256": "1a1f654d8fe1d4eeb29398184be7757f0d40750fbecb79861928b5ec8abc3e6d"
+    },
+    {
+      "path": "RibbonBindingValidation.json",
+      "size": 32388,
+      "sha256": "2b6d496ea5e471f4614f4ea662cb455a4373d877dd94f7550edd5d8fb3192941"
     },
     {
       "path": "TasselBindingValidation.json",
@@ -103,7 +108,7 @@
     {
       "path": "TravelerGirlBlend.buf",
       "size": 2514816,
-      "sha256": "eed89b9deac4eeec8dd77dfd60a08cda84c7049a1b255eb36f497f48a1fdfe26"
+      "sha256": "84b2464e5333ac514c99e5128dede90981199623e2cd74e838f43f6adba25163"
     },
     {
       "path": "TravelerGirlBody.ib",
@@ -132,12 +137,12 @@
     },
     {
       "path": "Validation.json",
-      "size": 16764,
-      "sha256": "ff77221f76f8c751192fe96d529c3294dabbfe6923c64b2a1fa4eefd0dafebf8"
+      "size": 17827,
+      "sha256": "898b974dbd07e04b3cea0ef3841a6b552cf22e1afab4c29f4ce507a247cf99bc"
     }
   ],
   "old_mod": "DISABLED_LumineMod, excluded by DISABLED*",
-  "game_test": "37 editor poses passed; game reload and motion observation pending user.",
+  "game_test": "41 moderate editor poses pass. Large opposed folds have recorded residual intersections. Native game animation pending user observation.",
   "version_storage": "Git; failed v0.7 retained at b723d51; current candidate replaces same live directory",
   "external_ini_sha256_at_deployment": {
     "E:\\GIMI\\Core\\Debugger\\Debugger.ini": "1eef00cacaa067b2b634d52f4a8d4a2ad0c6fad1747e729dbdc87c44bda4a47b",
@@ -190,7 +195,7 @@
   "external_concurrent_changes": [],
   "mouth_preparation": "Denia source geometry, 57 mouth morphs and source IDs restored; native speech/jaw transfer not implemented",
   "finalized_date": "2026-10-15",
-  "current_fix": "Rear skirt tassels follow their actual cloth attachment weights; 562 Blend records repaired. Other geometry resources and native face suppression commands preserved.",
+  "current_fix": "Pink cloth and lining follow the white skirt surface; unsupported tails inherit upstream pink weights; all ten tassels follow new anchors. Other geometry unchanged.",
   "face_acceptance": {
     "date": "2026-10-14",
     "candidate": "v0.8",
@@ -240,13 +245,15 @@
     "E:\\GIMI\\Mods\\DISABLED_LumineTPS\\WarfareLumine.ini": "05dea3fe58a249c408f6d51a4bd4a9856c20d012b2cb565b10ae8078fc1335fd",
     "E:\\GIMI\\Mods\\LumineTPSMitaobin\\LumineTPSMitaobin.ini": "87ca70674abeac019ec09b1e75db4ebe9234b60575092326b895f33c5228f530"
   },
-  "saved_authoring_reopen": "pass; 29 mesh fingerprints including geometry, UV, normals, shape keys, source vertex IDs and weights",
+  "saved_authoring_reopen": "pass; 29 mesh fingerprints including geometry, UV, normals, shape keys, source IDs and weights",
   "mirror_validation": "MirrorBindingValidation.json",
   "authoring_process": {
-    "pid": 33888,
+    "pid": 6248,
     "port": 9878,
-    "other_process_preserved": 31308
+    "other_process_preserved": 7108,
+    "previous_process_exited": 33888
   },
-  "authoring_blend_sha256": "9ecdf74fd566419a602e44c3400eb48d7fa33fb0db697271f2f20a8db4aeea00",
-  "tassel_validation": "TasselBindingValidation.json"
+  "authoring_blend_sha256": "ff158c73b13919608eb0668f345b3984c81ae5e62cf8f09b732f1f3561e6ab9e",
+  "tassel_validation": "TasselBindingValidation.json",
+  "ribbon_validation": "RibbonBindingValidation.json"
 }
