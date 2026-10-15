@@ -1,9 +1,9 @@
 {
   "date": "2026-10-15",
-  "candidate": "v0.15",
+  "candidate": "v0.16",
   "source": "F:\\GenshinMod\\work\\LumineDeniaRed\\Mod",
   "destination": "E:\\GIMI\\Mods\\LumineDeniaRed",
-  "file_count": 33,
+  "file_count": 34,
   "files": [
     {
       "path": "AccessoryFitValidation.json",
@@ -13,7 +13,7 @@
     {
       "path": "HairBlend.buf",
       "size": 2514816,
-      "sha256": "c93c8b5484e1d60f27d39f47ad615f3a112d714a42b0894b1b21e4cd1fa7204f"
+      "sha256": "7668fac9b2ec65a4d34e140b1fe3a636d8522d1f4af9f2a30dd7c0139d59775c"
     },
     {
       "path": "HairFurValidation.json",
@@ -42,8 +42,8 @@
     },
     {
       "path": "LumineDeniaRed.ini",
-      "size": 10634,
-      "sha256": "d0671107b9840ffe93cc22819e23698a88485acefbcf1f56016a352d12341595"
+      "size": 10650,
+      "sha256": "b1acbbdadd5d8f938e76242a090d8bc4468087348e3c9274c00fd2e2fce052dc"
     },
     {
       "path": "MirrorBindingValidation.json",
@@ -52,8 +52,8 @@
     },
     {
       "path": "README.md",
-      "size": 12717,
-      "sha256": "d63866454b277cbba6039eda86b796b864c066bdc4f129ded406291a914025fd"
+      "size": 13283,
+      "sha256": "7a276c58d6dc2e0bb50159bb43e0fbb661f0598ad275d6bb29c8ffad7872b184"
     },
     {
       "path": "RibbonBindingValidation.json",
@@ -61,14 +61,14 @@
       "sha256": "2b6d496ea5e471f4614f4ea662cb455a4373d877dd94f7550edd5d8fb3192941"
     },
     {
+      "path": "SkirtBindingValidation.json",
+      "size": 33013,
+      "sha256": "84d87a756795bc1f1c01147e22ee909c8df3d0505a566a69b294ae1b81bd44a5"
+    },
+    {
       "path": "TasselBindingValidation.json",
       "size": 19674,
       "sha256": "24048b177fbc4a03b74f10d3418aa6da757a75dfd7155c493576b945fb77c251"
-    },
-    {
-      "path": "Textures/fur2.dds",
-      "size": 349700,
-      "sha256": "7c98dcdb6dc1095f2501011148c1d9448661b61a918f9ea06c36d2d4ca4664a7"
     },
     {
       "path": "Textures/LightMapCloth.dds",
@@ -136,9 +136,14 @@
       "sha256": "799a3e0befaf588105cd68ad956743747aa39296aa8dae7d027cb9781558e61c"
     },
     {
+      "path": "Textures/fur2.dds",
+      "size": 349700,
+      "sha256": "7c98dcdb6dc1095f2501011148c1d9448661b61a918f9ea06c36d2d4ca4664a7"
+    },
+    {
       "path": "TravelerGirlBlend.buf",
       "size": 2514816,
-      "sha256": "e5d623a9837a1d6440e9205781cc371ec318099c7b8c7007f5429d4015b6d5b6"
+      "sha256": "81707753ec0d6ea77a26d447d99bd2222ed39dac40dc243649aa95700c314680"
     },
     {
       "path": "TravelerGirlBody.ib",
@@ -167,23 +172,20 @@
     },
     {
       "path": "Validation.json",
-      "size": 23924,
-      "sha256": "6e431e2c95306dbf13a9a15d3a02902b0ba1313c27752fc81e4cbc9d0eca0176"
+      "size": 24919,
+      "sha256": "2ac074390c72951783c9daea4bfad3c49e5f601ca1cc59ef1dd906b6c452d6f5"
     }
   ],
   "changed_this_deployment": [
     "HairBlend.buf",
-    "HairRibbonSkinning.hlsl",
-    "HairRibbonValidation.json",
-    "HairRollbackValidation.json",
-    "HairTransforms.buf",
     "LumineDeniaRed.ini",
     "README.md",
+    "SkirtBindingValidation.json",
     "TravelerGirlBlend.buf",
     "Validation.json"
   ],
-  "scope": "Restore v0.13 hair only; retain v0.14 back-fur, backing shell and brooch geometry.",
-  "validation": "HairRollbackValidation.json",
+  "scope": "Local outer-skirt and lining patches; rear V strap and end rings. Hair and back fur preserved.",
+  "validation": "SkirtBindingValidation.json",
   "repository_and_live_sha256_equal": true,
   "game_motion_tested": false,
   "disabled_original_mod_preserved": true
