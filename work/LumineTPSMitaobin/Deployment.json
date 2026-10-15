@@ -5,8 +5,8 @@
   "files": [
     {
       "path": "HeadFaceValidation.json",
-      "bytes": 9034,
-      "sha256": "77fb0fc3de6693d5ec1accb649bf55420100387aede93c9c19fe803382229469"
+      "bytes": 1929,
+      "sha256": "bb7a88282947e06abb80071b327a8769bcf7f92c62408fbdefe0c247f9202542"
     },
     {
       "path": "LumineTPSBangsA.ib",
@@ -41,12 +41,12 @@
     {
       "path": "LumineTPSBodyBlend.buf",
       "bytes": 2336096,
-      "sha256": "c93c143d364bd5f8d0585b6393604321798f6ed445a81f3b3e30f35427c81ef4"
+      "sha256": "e283f2350158f04ddb486bb5e9352560dea6c6daa846fd14e899b720d420f8dd"
     },
     {
       "path": "LumineTPSBodyPosition.buf",
       "bytes": 2920120,
-      "sha256": "9ce4c2b364851b1513de9cd33dfa58a46eaf1653901a2d92d6afb2ccf92d361e"
+      "sha256": "e593b1cf81f8d7d699c034d494eaae9267e6e31645596a2997c207acac0f9e63"
     },
     {
       "path": "LumineTPSBodyTexcoord.buf",
@@ -75,13 +75,13 @@
     },
     {
       "path": "LumineTPSMitaobin.ini",
-      "bytes": 28439,
-      "sha256": "3d549683cbd6276e2ad6d7a596c530c656f2290c43ad6996cbde87937419bfa8"
+      "bytes": 28429,
+      "sha256": "87ca70674abeac019ec09b1e75db4ebe9234b60575092326b895f33c5228f530"
     },
     {
       "path": "README.md",
-      "bytes": 616,
-      "sha256": "8851a921da8e09b31fc54763827ecf05f629530dfdbb36d32ea4d59beb79b807"
+      "bytes": 630,
+      "sha256": "5798eebdd15b4e6da5af6b73dd88ca904821787f2766bef28f33cca8d553e7a6"
     },
     {
       "path": "RenderFix.json",
@@ -180,8 +180,8 @@
     },
     {
       "path": "Validation.json",
-      "bytes": 10872,
-      "sha256": "1da949ec60bfa6b0da3470b9557e39b7008b0c060433738c15195057c0670260"
+      "bytes": 11215,
+      "sha256": "766c015899e565b6badfbffdf2318fec24c91ca07307f841b00a3fcc02625d83"
     }
   ],
   "file_count": 36,
@@ -190,13 +190,15 @@
   "original_all_file_hashes_unchanged": true,
   "ordinary_Lumine_projects_unchanged": true,
   "active_geometry_conflicts_before_deployment": [],
-  "game_test": "v0.2 native face overlap failed; v0.3 user retest pending",
+  "game_test": "pending_user_observation",
   "native_cloth_physics": "incomplete",
-  "status": "deployed_native_face_overlap_candidate",
-  "version": "0.3",
-  "previous_candidate": "E:\\GIMI\\Mods\\DISABLED_LumineTPSMitaobin_v0_2",
+  "status": "deployed_head_face_and_skirt_candidate",
+  "version": "0.4",
+  "previous_candidate": "E:\\GIMI\\Mods\\DISABLED_LumineTPSMitaobin_v0_3",
   "previous_candidate_hashes_preserved": true,
   "original_tps_hashes_preserved": true,
   "offline_render_checks": "all nine source RGB arrays exact; all Diffuse alpha and mask G/B/A mip levels zero; 33 opaque + 7 TexFx batches",
-  "head_face_validation": "HeadFaceValidation.json"
+  "head_face_validation": "HeadFaceValidation.json",
+  "head_native_face_hash": "a0bde18c",
+  "skirt_binding": "contact-weighted to lower skin with signed-normal clearance"
 }

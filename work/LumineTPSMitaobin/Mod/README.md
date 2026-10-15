@@ -1,7 +1,6 @@
-LumineTPS → mitaobin v0.3，2026-10-14。
-针对用户确认的原生脸遮挡，加入保存/恢复原资源身份的屏蔽规则。
-脸型、眼睛、刘海、UV、绑定和 DDS 保留。1e92b57a 来自本机皮肤脸目录，TPS 关联待游戏确认。
-按 F10 后切换对象再切回，检查正面、侧面、额头与下巴双层脸。
-原第三方 TPS 继续 DISABLED；v0.2 保留在 DISABLED_LumineTPSMitaobin_v0_2。
-独立 Blender 工程 LumineTPSMitaobin_HeadFace.blend 使用 MCP9877，未操作9876。
-口型/眨眼、SDF/AO、完整裙布物理未完成。详见 HeadFaceValidation.json。
+LumineTPS → mitaobin v0.4，2026-10-14。
+头脸屏蔽规则改用运行日志确认的活动脸贴图哈希 a0bde18c，保留原资源 ref 保存/恢复顺序。
+裙摆使用腿部皮肤三角面重心权重，并对贴入腿体的顶点做法线方向留缝；原版运行时裙布物理仍未提取。
+原第三方 TPS 继续 DISABLED；v0.3 保留在 DISABLED_LumineTPSMitaobin_v0_3。
+独立 Blender 工程 LumineTPSMitaobin_HeadFace.blend 使用 MCP9877，未操作其他 agent 的 MCP9876。
+请 F10 重载后观察头脸和裙腿；重点检查待机、走跑、抬腿、转身。详见 HeadFaceValidation.json。

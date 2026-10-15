@@ -3987,5 +3987,15 @@
       "max_displacement": 0.0017416730388678389,
       "reset_max_error": 0.0
     }
-  ]
+  ],
+  "skirt_fit_v04": {
+    "object": "Mitaobin_BodyB_37",
+    "contact_surface": "Mitaobin_BodyB_35",
+    "vertices": 2456,
+    "selected_iteration": 8,
+    "selected_total_intersections": 380,
+    "selected_worst_pose_intersections": 154,
+    "max_offset": 0.0261094689977679,
+    "game_validation": "pending_user_observation"
+  }
 }

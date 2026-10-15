@@ -1,8 +1,16 @@
-# LumineTPS → mitaobin 头脸遮挡修正候选 v0.3
+# LumineTPS → mitaobin 头脸与裙摆修正候选 v0.4
 
-制作日期：2026-10-13。目标是旧 `E:\GIMI\Mods\LumineTPS\WarfareLumine.ini` 覆盖的 Bangs / Body / Eyes 三套资源，不是普通荧 TravelerGirl。普通荧仍使用第一项目 LumineDeniaRed。
+制作日期：2026-10-14。目标是旧 `E:\GIMI\Mods\LumineTPS\WarfareLumine.ini` 覆盖的 Bangs / Body / Eyes 三套资源，不是普通荧 TravelerGirl。普通荧仍使用第一项目 LumineDeniaRed。
 
 **当前完成的是可供游戏测试的模型替换候选；完整原版物理尚未完成。** 身体、四肢、手指、眼睛及头发已按目标的独立局部编号绑定；裙布暂随骨盆/腿部，没有已验证的 TPS 原版裙摆物理链。v0.1 已在游戏显示模型，但用户报告面部细节缺失、局部过曝、颜色寡淡；v0.2 修正贴图与材质状态，但用户在2026-10-14确认仍有原生脸遮挡/双层脸；v0.3屏蔽独立原生脸的候选配置待游戏复验。
+
+## v0.4 头脸哈希与裙摆绑定修正
+
+运行日志确认当前 TPS 场景实际命中的脸贴图哈希为 `a0bde18c`；v0.3 使用的 `1e92b57a` 未命中，因此本版本把原生脸保存/恢复/跳过规则改到 `a0bde18c`，保留 `match_priority -2 / 2` 的资源身份顺序。
+
+裙摆 `Mitaobin_BodyB_37` 的 2456 个顶点按下腿皮肤 `Mitaobin_BodyB_35` 的接触三角面重算权重，并对运行姿态中进入腿体的顶点做迭代法线方向修正。16 组离线姿态中，待机、走路、准备、后退、侧移、蹲姿、交叉步和跳跃无相交；极端跑步与高抬腿仍有残余相交，不能视为已经加入原版裙布物理或保证所有动作无穿模。最大离线外移约 0.0261。
+
+独立工程 `LumineTPSMitaobin_HeadFace.blend` 仍由主 agent 使用 MCP9877 操作，另一 agent 的 MCP9876 未使用。游戏验收待 F10 重载后由用户观察。
 
 ## 文件
 
