@@ -1,7 +1,7 @@
 {
   "date": "2026-10-15",
-  "version": "0.7.6",
-  "status": "skirt_color_coverage_fix_pending_game_observation",
+  "version": "0.7.7",
+  "status": "smooth_native_MRT_transparency_pending_game_observation",
   "target": "LumineTPS / original WarfareLumine target, separate from ordinary TravelerGirl",
   "source_pmx": "Models/mitaobin/mitaobin.pmx",
   "source_pmx_sha256": "adbff656b33a07d981ebc212b1baa535ba13391d61ec0ee560b086daf236ce2c",
@@ -346,7 +346,7 @@
       "reset_max_error": 0.0
     }
   ],
-  "runtime_test": "Material37 coverage-only shader assembled and WARP-rendered offline with HDR fixture; all six native G-buffer outputs bit-identical on retained pixels, null mask frame unchanged. Actual game shader match/HDR pending.",
+  "runtime_test": "Native RGBM decode/blend/re-encode and linear MRT2 blend:21 GPU HDR color cases, FLOAT16 sentinel, native reference-layout gate, DXBC assembly and MRT preservation tests passed. Actual game layout and HDR pending.",
   "outfit_coverage": [
     {
       "target": "LumineTPS Bangs/Body/Eyes",
@@ -449,6 +449,12 @@
       "date": "2026-10-15",
       "result": "skirt_transparency_HDR_color_error",
       "feedback": "透明度调整后颜色极其鲜艳，HDR下强烈发光；截图20:19:39。"
+    },
+    {
+      "version": "0.7.6",
+      "date": "2026-10-15",
+      "result": "rejected_moire",
+      "feedback": "覆盖透明的摩尔纹太严重；要求保留平滑透明并修正颜色和反光亮度。"
     }
   ],
   "render_changes": [
@@ -457,7 +463,8 @@
     "Matte LightMap channels and head normal alpha revised, separate face map.",
     "ORFix GIMI API kept once per draw; original ps-t0/1/2 saved/restored between materials.",
     "TexFx t69/t70 and instance parameters cleared; Component draws only opacity batches.",
-    "v0.7.6: material37 uses native deferred coverage transparency; other six TexFx material draws unchanged."
+    "v0.7.6: material37 uses native deferred coverage transparency; other six TexFx material draws unchanged.",
+    "v0.7.7: material37 continuous RGBM radiance decode/blend/re-encode and native MRT2 color blend; no dither. Unsupported RGBM layouts fall back to opaque."
   ],
   "head_face_validation": "HeadFaceValidation.json",
   "head_native_face_hash": "a0bde18c",

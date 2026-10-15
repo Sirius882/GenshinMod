@@ -1,11 +1,11 @@
 {
-  "version": "0.7.6",
+  "version": "0.7.7",
   "date": "2026-10-15",
   "scope": "Skirt fabric material37 only,13200 indices from227670; other shared-mask material draws unchanged.",
   "requested_transparency": 0.3,
   "requested_opacity": 0.7,
-  "fully_covered_texel_opacity": 0.6980392156862745,
-  "interpretation": "30 percent transparent, 70 percent opaque; existing cutouts and antialiased edges preserved by multiplying previous opacity by0.7.",
+  "fully_covered_texel_opacity": 0.7,
+  "interpretation": "Thirty percent color transparency over the existing native G-buffer; fixed 0.7 blend factor. Existing mask identifies fully transparent source cutouts; it no longer controls fractional blending.",
   "mask_red_formula": "round(255*0.3 + old_red*0.7)",
   "mask_format": "Legacy DDS R8G8B8A8_UNORM,2048x2048,12 mips",
   "mask_gba_zero": true,
@@ -138,47 +138,633 @@
   "resource_sha256": "38368ee4244e2e093db665d74a3bc24abfd3d7cda963f916c028b82c7c6cf169",
   "original_shared_mask_sha256": "180c521a2941a53d75450b2f703d3eae80febe4ac4330ea57b7244dfe59517a3",
   "game_rendering_verified": false,
-  "limits": "Coverage transparency may show grain, moire or shimmer with distance; layered fabric changes apparent opacity. Actual game shader match, lighting and HDR remain pending user observation. If unmatched, material37 draws opaque rather than using the faulty overlay.",
-  "method": "Native deferred shading with deterministic fine UV coverage; no fractional TexFx overlay for material37.",
-  "cause_assessment": "Fractional TexFx pass composites copied shader output through an overlay. User reported HDR brightness/saturation; exact runtime color conversion was not captured.",
-  "lighting_fix": "Keep every original pixel color/G-buffer instruction; discard only coverage with the existing 30-percent mask.",
+  "limits": "Not physically exact forward transparency: native front-surface depth and material classification remain. Actual game RGBM match, complex overlap and final lighting/HDR need observation. Unknown RGBM packing is drawn opaque, without decoding. Fully transparent source cutouts retained; fractional edges use fixed opacity0.7.",
+  "method": "Continuous pre-scene native MRT color blend; RGBM color1 decoded to linear radiance, blended at opacity0.7 and re-encoded; linear color2 hardware-blended at0.7. No dither/late RGB overlay.",
+  "cause_assessment": "User rejected UV coverage because of moire. Legacy TexFx code demonstrates pre-lighting color mixing; new path uses D3D11 independent MRT blending instead of the current TexFx raw RGB late overlay.",
+  "lighting_fix": "Capture native color1 into a FLOAT16 target, preserve original background color1; decode RGBM as rgb*max(1,20*a^2), blend linear radiance, and re-encode before native scene processing. Keep all other native outputs; color2 alpha metadata remains native.",
   "offline_shader_regex_tests": {
-    "fixture_shader_compile": true,
-    "regex_matching": true,
+    "regex_fixture_match": true,
+    "published_native_character_shader_match": true,
     "bias_sample_supported": true,
-    "additional_TexFx_output_supported": true,
-    "original_color_instructions_preserved": true,
-    "coverage_float32_samples": 262144,
-    "coverage": {
-      "0": 1.0,
-      "77": 0.6979598999023438,
-      "128": 0.4978904724121094,
-      "255": 0.0
-    }
+    "TexFx_extra_output_supported": true,
+    "dither_noise_removed": true,
+    "original_pixel_color_instructions_preserved": true,
+    "DXBC_assembly": true,
+    "actual_game_shader_match_verified": false
   },
   "offline_DXBC_assembly": {
     "tool": "3DMigoto cmd_Decompiler1.3.16",
     "passed": true
   },
   "offline_software_render": {
-    "d3d11_WARP_patched_pixel_shader_created": true,
+    "D3D11_WARP": true,
+    "DXBC_shader_created": true,
     "render_size": [
       256,
       256
     ],
-    "native_Gbuffer_targets_verified": 6,
-    "unbound_mask_full_frame_bit_identical": true,
-    "surviving_HDR_color_and_Gbuffer_values_bit_identical": true,
+    "continuous_blend_cases": [
+      {
+        "opacity": 0,
+        "target1": [
+          0.699999988079071,
+          4.5,
+          1.7999999523162842,
+          0.15000000596046448
+        ],
+        "target2": [
+          0.07999999821186066,
+          0.23000000417232513,
+          0.41999998688697815,
+          4.5
+        ]
+      },
+      {
+        "opacity": 0.7,
+        "target1": [
+          0.699999988079071,
+          4.5,
+          1.7999999523162842,
+          0.15000000596046448
+        ],
+        "target2": [
+          1.284000039100647,
+          0.17400000989437103,
+          0.6159999966621399,
+          4.5
+        ]
+      },
+      {
+        "opacity": 1,
+        "target1": [
+          0.699999988079071,
+          4.5,
+          1.7999999523162842,
+          0.15000000596046448
+        ],
+        "target2": [
+          1.7999999523162842,
+          0.15000000596046448,
+          0.699999988079071,
+          4.5
+        ]
+      }
+    ],
+    "all_pixels_uniform_no_dither": true,
     "HDR_fixture_RGB": [
       0.15,
       1.8,
       4.5
     ],
-    "coverage": 0.6979522705078125,
-    "drawn_pixels": 45741,
-    "discarded_pixels": 19795,
-    "real_game_shader_match_verified": false,
-    "game_HDR_verified": false
+    "blended_values_within_source_background_range": true,
+    "native_pixel_shader_unchanged_colors": true,
+    "normals_and_material_targets_bit_identical": true,
+    "fully_transparent_source_cutouts_preserved": true,
+    "null_mask_no_shader_change": true,
+    "subsequent_native_draw_unchanged": true,
+    "real_game_HDR_verified": false,
+    "limits": "This tests native MRT blending, not final game lighting, material classification, packed HDR radiance reconstruction, depth ordering or actual scene appearance."
   },
-  "native_game_shader_match_verified": false
+  "native_game_shader_match_verified": false,
+  "blend_targets": {
+    "1": "No packed-channel hardware blend; SkirtComposite.hlsl decodes, blends radiance, and re-encodes RGBM.",
+    "2": {
+      "RGB": "ADD BLEND_FACTOR INV_BLEND_FACTOR",
+      "alpha": "ADD ONE ZERO"
+    }
+  },
+  "dither_removed": true,
+  "alpha_to_coverage": false,
+  "source_cutouts": "Discard only fully transparent texels; fractional source edges use the same constant 0.7 blend.",
+  "references": [
+    {
+      "source": "TexFx native buffer mixing reference",
+      "url": "https://github.com/SinsOfSeven/TexFx/blob/Remaster/hic_sunt_dracones/OutlineWithDiffuseColor1_5_3.hlsl"
+    },
+    {
+      "source": "TexFx current overlay copies raw RGB",
+      "url": "https://github.com/SinsOfSeven/TexFx/blob/main/hic_sunt_dracones/DebugShaderOutput.hlsl"
+    },
+    {
+      "source": "Microsoft D3D11 blend state",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/direct3d11/d3d10-graphics-programming-guide-blend-state"
+    }
+  ],
+  "native_RGBM_GPU_validation": {
+    "pixel_shader_compile": true,
+    "vertex_shader_compile": true,
+    "D3D11_WARP": true,
+    "native_RGBM_decode_blend_encode_GPU_cases": [
+      {
+        "foreground": [
+          0.1,
+          0.4,
+          0.7
+        ],
+        "background": [
+          0.6,
+          0.2,
+          0.1
+        ],
+        "opacity": 0,
+        "decoded_GPU": [
+          0.6000000238418579,
+          0.20000000298023224,
+          0.10000000149011612
+        ],
+        "expected_linear": [
+          0.6,
+          0.2,
+          0.1
+        ]
+      },
+      {
+        "foreground": [
+          0.1,
+          0.4,
+          0.7
+        ],
+        "background": [
+          0.6,
+          0.2,
+          0.1
+        ],
+        "opacity": 0.7,
+        "decoded_GPU": [
+          0.2500000298023224,
+          0.3400000035762787,
+          0.5199999809265137
+        ],
+        "expected_linear": [
+          0.25,
+          0.33999999999999997,
+          0.5199999999999999
+        ]
+      },
+      {
+        "foreground": [
+          0.1,
+          0.4,
+          0.7
+        ],
+        "background": [
+          0.6,
+          0.2,
+          0.1
+        ],
+        "opacity": 1,
+        "decoded_GPU": [
+          0.10000000149011612,
+          0.4000000059604645,
+          0.699999988079071
+        ],
+        "expected_linear": [
+          0.1,
+          0.4,
+          0.7
+        ]
+      },
+      {
+        "foreground": [
+          1,
+          0.1,
+          0.1
+        ],
+        "background": [
+          0.02,
+          0.03,
+          20
+        ],
+        "opacity": 0,
+        "decoded_GPU": [
+          0.020000000949949026,
+          0.03000000026077032,
+          20.0
+        ],
+        "expected_linear": [
+          0.02,
+          0.03,
+          20.0
+        ]
+      },
+      {
+        "foreground": [
+          1,
+          0.1,
+          0.1
+        ],
+        "background": [
+          0.02,
+          0.03,
+          20
+        ],
+        "opacity": 0.7,
+        "decoded_GPU": [
+          0.706000011122295,
+          0.07900000127659182,
+          6.07000101088893
+        ],
+        "expected_linear": [
+          0.706,
+          0.07899999999999999,
+          6.070000000000001
+        ]
+      },
+      {
+        "foreground": [
+          1,
+          0.1,
+          0.1
+        ],
+        "background": [
+          0.02,
+          0.03,
+          20
+        ],
+        "opacity": 1,
+        "decoded_GPU": [
+          1.0,
+          0.10000000149011612,
+          0.10000000149011612
+        ],
+        "expected_linear": [
+          1.0,
+          0.1,
+          0.1
+        ]
+      },
+      {
+        "foreground": [
+          0.15,
+          1.8,
+          4.5
+        ],
+        "background": [
+          0.08,
+          0.23,
+          0.42
+        ],
+        "opacity": 0,
+        "decoded_GPU": [
+          0.07999999821186066,
+          0.23000000417232513,
+          0.41999998688697815
+        ],
+        "expected_linear": [
+          0.08,
+          0.23,
+          0.42
+        ]
+      },
+      {
+        "foreground": [
+          0.15,
+          1.8,
+          4.5
+        ],
+        "background": [
+          0.08,
+          0.23,
+          0.42
+        ],
+        "opacity": 0.7,
+        "decoded_GPU": [
+          0.12900000288387511,
+          1.3289999527967185,
+          3.2759999585756994
+        ],
+        "expected_linear": [
+          0.129,
+          1.329,
+          3.276
+        ]
+      },
+      {
+        "foreground": [
+          0.15,
+          1.8,
+          4.5
+        ],
+        "background": [
+          0.08,
+          0.23,
+          0.42
+        ],
+        "opacity": 1,
+        "decoded_GPU": [
+          0.1500000152308938,
+          1.8000001157154968,
+          4.500000222233513
+        ],
+        "expected_linear": [
+          0.15,
+          1.8,
+          4.5
+        ]
+      },
+      {
+        "foreground": [
+          20,
+          2,
+          0.05
+        ],
+        "background": [
+          0.01,
+          0.01,
+          0.01
+        ],
+        "opacity": 0,
+        "decoded_GPU": [
+          0.009999999776482582,
+          0.009999999776482582,
+          0.009999999776482582
+        ],
+        "expected_linear": [
+          0.01,
+          0.01,
+          0.01
+        ]
+      },
+      {
+        "foreground": [
+          20,
+          2,
+          0.05
+        ],
+        "background": [
+          0.01,
+          0.01,
+          0.01
+        ],
+        "opacity": 0.7,
+        "decoded_GPU": [
+          14.003000301620716,
+          1.4030000195807995,
+          0.03799999815539245
+        ],
+        "expected_linear": [
+          14.003,
+          1.4029999999999998,
+          0.038
+        ]
+      },
+      {
+        "foreground": [
+          20,
+          2,
+          0.05
+        ],
+        "background": [
+          0.01,
+          0.01,
+          0.01
+        ],
+        "opacity": 1,
+        "decoded_GPU": [
+          20.0,
+          2.0000000298023224,
+          0.04999999888241291
+        ],
+        "expected_linear": [
+          20.0,
+          2.0,
+          0.05
+        ]
+      },
+      {
+        "foreground": [
+          0,
+          0,
+          0
+        ],
+        "background": [
+          3,
+          2,
+          1
+        ],
+        "opacity": 0,
+        "decoded_GPU": [
+          3.000000169560053,
+          2.0000001726446834,
+          1.0000000863223417
+        ],
+        "expected_linear": [
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "foreground": [
+          0,
+          0,
+          0
+        ],
+        "background": [
+          3,
+          2,
+          1
+        ],
+        "opacity": 0.7,
+        "decoded_GPU": [
+          0.9000000953674316,
+          0.6000000238418579,
+          0.30000001192092896
+        ],
+        "expected_linear": [
+          0.9000000000000001,
+          0.6000000000000001,
+          0.30000000000000004
+        ]
+      },
+      {
+        "foreground": [
+          0,
+          0,
+          0
+        ],
+        "background": [
+          3,
+          2,
+          1
+        ],
+        "opacity": 1,
+        "decoded_GPU": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "expected_linear": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "foreground": [
+          0,
+          0,
+          0
+        ],
+        "background": [
+          0,
+          0,
+          0
+        ],
+        "opacity": 0,
+        "decoded_GPU": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "expected_linear": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "foreground": [
+          0,
+          0,
+          0
+        ],
+        "background": [
+          0,
+          0,
+          0
+        ],
+        "opacity": 0.7,
+        "decoded_GPU": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "expected_linear": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "foreground": [
+          0,
+          0,
+          0
+        ],
+        "background": [
+          0,
+          0,
+          0
+        ],
+        "opacity": 1,
+        "decoded_GPU": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "expected_linear": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "foreground": [
+          0.1,
+          0.2,
+          0.4
+        ],
+        "background": [
+          0.8,
+          0.1,
+          0.2
+        ],
+        "opacity": 0,
+        "decoded_GPU": [
+          0.800000011920929,
+          0.10000000149011612,
+          0.20000000298023224
+        ],
+        "expected_linear": [
+          0.8,
+          0.1,
+          0.2
+        ]
+      },
+      {
+        "foreground": [
+          0.1,
+          0.2,
+          0.4
+        ],
+        "background": [
+          0.8,
+          0.1,
+          0.2
+        ],
+        "opacity": 0.7,
+        "decoded_GPU": [
+          0.3100000321865082,
+          0.17000000178813934,
+          0.3400000035762787
+        ],
+        "expected_linear": [
+          0.31000000000000005,
+          0.16999999999999998,
+          0.33999999999999997
+        ]
+      },
+      {
+        "foreground": [
+          0.1,
+          0.2,
+          0.4
+        ],
+        "background": [
+          0.8,
+          0.1,
+          0.2
+        ],
+        "opacity": 1,
+        "decoded_GPU": [
+          0.10000000149011612,
+          0.20000000298023224,
+          0.4000000059604645
+        ],
+        "expected_linear": [
+          0.1,
+          0.2,
+          0.4
+        ]
+      }
+    ],
+    "uncovered_pixel_discard": true,
+    "all_pixels_uniform": true,
+    "packed_brightness_blending_regression_caught": {
+      "wrong_decoded": [
+        2.9190584599002056,
+        0.2936565307724825,
+        1.5422699274069345
+      ],
+      "correct_linear": [
+        0.706,
+        0.07899999999999999,
+        6.07
+      ]
+    },
+    "float16_layer_and_negative_clear_marker_verified": true,
+    "reference_native_RGBM_encoding_verified": true,
+    "actual_game_RGBM_layout_verified": false,
+    "actual_game_HDR_verified": false
+  },
+  "RGBM_gate_validation": {
+    "native_reference": true,
+    "TexFx_wrapped_native_reference": true,
+    "different_HDR_multiplier_rejected": true,
+    "different_output_layout_rejected": true,
+    "unknown_layout_fallback": "native opaque draw",
+    "pattern": "(?s)dcl_output\\ho0\\.xyzw\\ndcl_output\\ho1\\.xyzw\\ndcl_output\\ho2\\.xyzw\\ndcl_output\\ho3\\.x\\ndcl_output\\ho4\\.x\\ndcl_output\\ho5\\.x\\n.*?mul_sat\\hr\\d+\\.[xyzw],\\hr\\d+\\.[xyzw],\\hl\\(0\\.050000\\)\\n\\h*sqrt\\h(?:o1|r\\d+)\\.[xyzw],\\hr\\d+\\.[xyzw]\\n"
+  },
+  "resources": "One transient FLOAT16 color1 target and one copy of native background color1, resized by native descriptors; not saved to disk."
 }
