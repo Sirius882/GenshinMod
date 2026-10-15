@@ -1,5 +1,5 @@
 {
-  "status": "right_root_lift_candidate",
+  "status": "balanced_braid_root_lift_candidate",
   "date": "2026-10-15",
   "braid_vertices": 12036,
   "root_vertices": 2210,
@@ -343,13 +343,13 @@
   "target_tips": {
     "left": [
       -0.1346045732498169,
-      0.902934078475031,
-      -0.31751879062937816
+      0.9797070620085855,
+      -0.41192702689907534
     ],
     "right": [
       0.1346045434474945,
-      1.078301676919762,
-      -0.4832512321857103
+      0.9797084759079613,
+      -0.41192869275605654
     ]
   },
   "uniform_scale": 0.6799287986650262,
@@ -476,8 +476,9 @@
   "geometry_uv_preserved": false,
   "other_mesh_weights_preserved": true,
   "collision_system_added": false,
-  "version": "0.7.2",
+  "version": "0.7.3",
   "right_braid_motion": "same direction, same rotation and root-relative displacement as left; no reflection",
-  "geometry_note": "v0.7.1 smooth braid shape retained; only right lower braid and tip ribbon rotated another30 degrees about its root. Motion transforms and vertex weights unchanged.",
-  "right_rest_root_rotation_degrees": 30
+  "geometry_note": "Relative to v0.7.2, right braid lowered15 degrees and left raised15 degrees about fixed roots; both retain smooth shape and existing motion matrices/weights.",
+  "right_rest_root_rotation_degrees": 15,
+  "left_rest_root_rotation_degrees": 15
 }

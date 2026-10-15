@@ -3998,7 +3998,7 @@
     "max_offset": 0.0261094689977679,
     "game_validation": "pending_user_observation"
   },
-  "mapping_scope": "Current v0.7.2 uses v0.7.1 same-direction ribbon dynamics and weights with an additional30-degree right-braid root rest rotation. Incompatible shader fallback remains v0.6.2 weights.",
+  "mapping_scope": "Current v0.7.3 retains v0.7.1 same-direction ribbon dynamics and weights. Compared with v0.7.2 right braid lowered15 degrees and left raised15 degrees about fixed roots. Fallback remains v0.6.2 weights.",
   "skirt_fit_v05": {
     "object": "Mitaobin_BodyB_37",
     "reference": "Models/LumineTPSexample",
@@ -4288,7 +4288,7 @@
     "game_validation": "pending"
   },
   "ribbon_braid_binding": {
-    "version": "0.7.2",
+    "version": "0.7.3",
     "data": "RibbonBraidBinding.json",
     "validation": "RibbonBraidValidation.json",
     "source_evidence": "Reference/NativeRibbonMapping.json",
@@ -4319,10 +4319,11 @@
     "geometry_changed": true,
     "new_collision_system": false,
     "game_tested": false,
-    "geometry_validation": "RightBraidLiftValidation.json",
+    "geometry_validation": "BraidBalanceValidation.json",
     "right_motion": "Same direction and root-relative motion as left, no reflection",
-    "authoring_project": "LumineTPSMitaobin_RightBraidLift.blend",
-    "right_root_rest_rotation_degrees": 30,
-    "motion_parameters_unchanged_since_v071": true
+    "authoring_project": "LumineTPSMitaobin_BraidBalance.blend",
+    "right_root_rest_rotation_degrees": 15,
+    "motion_parameters_unchanged_since_v071": true,
+    "left_root_rest_rotation_degrees": 15
   }
 }

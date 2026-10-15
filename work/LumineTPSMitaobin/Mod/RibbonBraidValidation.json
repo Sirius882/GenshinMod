@@ -1,6 +1,6 @@
 {
   "status": "offline_checks_passed_pending_game_observation",
-  "version": "0.7.2",
+  "version": "0.7.3",
   "date": "2026-10-15",
   "geometry_normals_tangents_indices_uv_dds_preserved": false,
   "legacy_blend_preserved_as_fallback": true,
@@ -117,7 +117,7 @@
   "limits": "Both braids reuse native cape simulation with identical linear transforms and separate head-relative roots. No new hair/body collision constraints. Smooth raised rest shape reduces torso proximity; game draw and full motion still require user observation.",
   "indices_uv_weights_dds_preserved": true,
   "binding_records_changed_since_v07": 0,
-  "geometry_update": "RightBraidLiftValidation.json",
+  "geometry_update": "BraidBalanceValidation.json",
   "same_direction_motion": true,
   "right_reflection_removed": true,
   "binding_records_changed_vs_v062": 16130,

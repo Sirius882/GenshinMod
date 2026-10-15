@@ -1,16 +1,20 @@
 {
   "date": "2026-10-15",
-  "version": "0.7.2",
+  "version": "0.7.3",
   "source": "F:\\GenshinMod\\work\\LumineTPSMitaobin\\Mod",
   "destination": "E:\\GIMI\\Mods\\LumineTPSMitaobin",
-  "status": "deployed_right_braid_root_lift_pending_game_observation",
+  "status": "deployed_balanced_braid_angles_pending_game_observation",
   "game_draw_verified": false,
   "game_motion_tested": false,
   "native_mod_disabled": "E:\\GIMI\\Mods\\DISABLED_LumineTPS",
-  "authoring_project": "LumineTPSMitaobin_RightBraidLift.blend",
-  "authoring_sha256": "3492629a82695a89c1137c32908d642c202d3e262107295caff46c2c29eded93",
-  "shader_line_endings_synchronized_without_logic_change": true,
+  "authoring_project": "LumineTPSMitaobin_BraidBalance.blend",
+  "authoring_sha256": "fa203f0a1ca7f9660e98a60ee316ab565eaae18a655de3cdd43c57bbaeab03af",
   "files": [
+    {
+      "path": "BraidBalanceValidation.json",
+      "bytes": 3033,
+      "sha256": "20137fba0a9381f32449561e0328a880a8a1cb8876d50cc5f8df67f7c2acf51e"
+    },
     {
       "path": "BraidBlend.buf",
       "bytes": 2336096,
@@ -79,7 +83,7 @@
     {
       "path": "LumineTPSBodyPosition.buf",
       "bytes": 2920120,
-      "sha256": "1f93dc8897a485e4002f14f1d74d18175519487fed00adb195e479d621e1959a"
+      "sha256": "8c799b3408b14335edce60f19c5f6b33fa96d059ac7a88e8e6967c24007456e3"
     },
     {
       "path": "LumineTPSBodyTexcoord.buf",
@@ -118,8 +122,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 7177,
-      "sha256": "0154706e5f31d1020126dbc8a66c8a2942328985ae82921b0a9104ec453cd2cf"
+      "bytes": 8029,
+      "sha256": "9967454e8c8ba5d3a76ea1152d2340879e857db68106039c938b5ad1adf4006b"
     },
     {
       "path": "RenderFix.json",
@@ -128,8 +132,8 @@
     },
     {
       "path": "RibbonBraidValidation.json",
-      "bytes": 3687,
-      "sha256": "4e7c10aca73ed3e94257165530cabe0384ff7195f9eab14863d5861cf88c9457"
+      "bytes": 3685,
+      "sha256": "b5947e12cd3e4754afb110ad651f4c18319a1a2f23648724b87e2a4e904ba11c"
     },
     {
       "path": "RibbonSkinning.hlsl",
@@ -238,8 +242,8 @@
     },
     {
       "path": "Validation.json",
-      "bytes": 14396,
-      "sha256": "3a39997d1f496239c57ec003facf773329a407a4d8076c477c69610761fe65e0"
+      "bytes": 14283,
+      "sha256": "1d3eb1ae35ada3e077c0d44701b9b1d066083d7f59982e4e2c886d8b4ec733d5"
     }
   ]
 }
