@@ -91,5 +91,7 @@
   ],
   "max_offset": 0.0261094689977679,
   "head_native_face_hash": "a0bde18c",
-  "game_validation": "pending"
+  "game_validation": "head_face_accepted_by_user_2026-10-15",
+  "skirt_metrics_scope": "historical v0.4 contact-weight candidate, superseded by v0.5",
+  "user_feedback": "可以了。但是裙子这样就太僵硬了，特别是后面。"
 }

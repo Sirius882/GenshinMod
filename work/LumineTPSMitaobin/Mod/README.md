@@ -1,6 +1,11 @@
-LumineTPS → mitaobin v0.4，2026-10-14。
-头脸屏蔽规则改用运行日志确认的活动脸贴图哈希 a0bde18c，保留原资源 ref 保存/恢复顺序。
-裙摆使用腿部皮肤三角面重心权重，并对贴入腿体的顶点做法线方向留缝；原版运行时裙布物理仍未提取。
-原第三方 TPS 继续 DISABLED；v0.3 保留在 DISABLED_LumineTPSMitaobin_v0_3。
-独立 Blender 工程 LumineTPSMitaobin_HeadFace.blend 使用 MCP9877，未操作其他 agent 的 MCP9876。
-请 F10 重载后观察头脸和裙腿；重点检查待机、走跑、抬腿、转身。详见 HeadFaceValidation.json。
+# LumineTPS mitaobin v0.5
+
+2026-10-15：用户确认 v0.4 头脸可以；裙子黏腿、跑步拉伸不接受。
+
+本候选按 Models/LumineTPSexample（INI 作者署名 SinS）的裙布壳转移权重，裙摆使用 TPS 96–111 组，移除 114/115 大腿直接影响，裙腰平滑锚定。后摆基础高度最大抬高 0.035 模型单位，略外扩。没有添加运行时布料碰撞求解器。
+
+INI、头脸、其他部件、索引、UV 和贴图保持 v0.4 字节不变。仅裙布对应的 Body Position/Blend 顶点记录变化；未复制参考成品网格或贴图到交付包。
+
+静止裙布/腿部三角相交检查为 0；腿驱动隔离测试只说明已解除直接牵拉，不代表原生物理动画验收。F10 后重点观察跑步、急停、转身和大抬腿的后裙摆。
+
+原 TPS 保持 DISABLED；上一版由 Git 提交 252878a 保留。验证见 SkirtNaturalValidation.json。

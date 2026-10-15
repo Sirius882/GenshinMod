@@ -3916,7 +3916,7 @@
     "Star"
   ],
   "rig_pivots": "weighted mesh centroids, approximate preview only",
-  "physics": "Verified local indices retained; hair chains mapped. TPS skirt physics chain unavailable; long cloth follows pelvis/legs pending better reference.",
+  "physics": "v0.5 skirt uses reference TPS native cloth groups 96..111, no direct thigh weights. Game motion pending; no new runtime collision solver.",
   "original_bone_matrices_available": false,
   "pose_checks": [
     {
@@ -3997,5 +3997,36 @@
     "selected_worst_pose_intersections": 154,
     "max_offset": 0.0261094689977679,
     "game_validation": "pending_user_observation"
+  },
+  "mapping_scope": "Original mapping rows retained as v0.1 history; skirt_fit_v05 supersedes all material 37 Dress fallback weights.",
+  "skirt_fit_v05": {
+    "object": "Mitaobin_BodyB_37",
+    "reference": "Models/LumineTPSexample",
+    "reference_shell_triangles": 1835,
+    "groups": [
+      2,
+      55,
+      56,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111
+    ],
+    "thigh_weights": 0,
+    "method": "barycentric native skirt transfer, seam smoothing, waist anchor, rear hem lift",
+    "validation": "SkirtNaturalValidation.json",
+    "game_validation": "pending"
   }
 }

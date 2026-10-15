@@ -1,7 +1,7 @@
 {
-  "date": "2026-10-14",
-  "version": "0.4",
-  "status": "head_face_hash_corrected_skirt_contact_binding_offline_pass_game_retest_pending",
+  "date": "2026-10-15",
+  "version": "0.5",
+  "status": "head_accepted_skirt_native_group_candidate_pending_game",
   "target": "LumineTPS / original WarfareLumine target, separate from ordinary TravelerGirl",
   "source_pmx": "Models/mitaobin/mitaobin.pmx",
   "source_pmx_sha256": "adbff656b33a07d981ebc212b1baa535ba13391d61ec0ee560b086daf236ce2c",
@@ -66,7 +66,7 @@
         "31": 2643,
         "57": 8509,
         "33": 1617,
-        "56": 9412,
+        "56": 9367,
         "5": 601,
         "1": 2390,
         "6": 384,
@@ -77,7 +77,7 @@
         "50": 1075,
         "26": 2541,
         "19": 454,
-        "55": 9347,
+        "55": 9395,
         "51": 598,
         "34": 224,
         "47": 116,
@@ -109,7 +109,7 @@
         "14": 126,
         "21": 161,
         "20": 119,
-        "2": 11468,
+        "2": 9635,
         "115": 1641,
         "114": 1524,
         "25": 4320,
@@ -117,7 +117,23 @@
         "29": 2707,
         "49": 3712,
         "32": 1291,
-        "53": 2282
+        "53": 2282,
+        "99": 515,
+        "98": 357,
+        "97": 547,
+        "96": 461,
+        "101": 447,
+        "102": 329,
+        "100": 219,
+        "104": 439,
+        "106": 445,
+        "108": 440,
+        "110": 636,
+        "111": 724,
+        "105": 517,
+        "107": 570,
+        "109": 481,
+        "103": 442
       },
       "weighted_group_totals": {
         "7": 11119.186386700836,
@@ -133,7 +149,7 @@
         "31": 1250.1746791733894,
         "57": 4212.437866815715,
         "33": 293.83165954146534,
-        "56": 1401.0564694893546,
+        "56": 1400.9325725124218,
         "5": 269.9291539871483,
         "1": 771.6920070239576,
         "6": 150.78311012062477,
@@ -144,7 +160,7 @@
         "50": 894.8870954923332,
         "26": 2270.8338370164856,
         "19": 372.80684889666736,
-        "55": 6868.67896507727,
+        "55": 6809.477692070184,
         "51": 319.5210670251399,
         "34": 61.7890045135282,
         "47": 68.67579585313797,
@@ -176,7 +192,7 @@
         "14": 68.62634915113449,
         "21": 130.9674307149835,
         "20": 68.94591015577316,
-        "2": 4238.751644004369,
+        "2": 2305.756410159347,
         "115": 848.2895922418684,
         "114": 732.2514352174476,
         "25": 2263.542809665203,
@@ -184,7 +200,23 @@
         "29": 1474.8322398662567,
         "49": 1918.053321838379,
         "32": 909.5970043241978,
-        "53": 1459.10194170475
+        "53": 1459.10194170475,
+        "99": 265.45677063240373,
+        "98": 176.48186878123877,
+        "97": 76.75248762092033,
+        "96": 47.38044403102042,
+        "101": 71.83676570916073,
+        "102": 69.09348844059053,
+        "100": 16.12847542908976,
+        "104": 42.722574146960014,
+        "106": 276.3910677569404,
+        "108": 41.69554012509252,
+        "110": 248.66840771289665,
+        "111": 223.2312124199426,
+        "105": 50.092136199232485,
+        "107": 223.69746852951334,
+        "109": 35.69783698371898,
+        "103": 126.99385892953089
       },
       "texcoord_stride": 36,
       "bounds_game_xyz": [
@@ -198,7 +230,7 @@
         ],
         [
           -0.17698664963245392,
-          0.17066967487335205
+          0.18091553449630737
         ]
       ],
       "subparts": {
@@ -320,11 +352,11 @@
       "reset_max_error": 0.0
     }
   ],
-  "runtime_test": "v0.3 user screenshot still had native face overlap and skirt-leg clipping; v0.4 pending user retest",
+  "runtime_test": "2026-10-15: user accepted v0.4 head/face; rejected stiff thigh-bound skirt. v0.5 skirt pending game observation.",
   "outfit_coverage": [
     {
       "target": "LumineTPS Bangs/Body/Eyes",
-      "state": "candidate_pending_user_observation"
+      "state": "head_face_accepted_v04_skirt_v05_pending"
     },
     {
       "target": "ordinary Lumine / LumineDeniaRed",
@@ -333,18 +365,17 @@
   ],
   "native_physics": {
     "hair": "existing TPS local hair/bangs palette mapped; actual motion untested",
-    "cloth": "incomplete: no verified original TPS skirt palette; pelvis/leg follow only",
+    "cloth": "v0.5 reference skirt shell groups 96..111 transferred; pelvis/waist anchoring; zero direct thigh weights; native motion pending game test",
     "source_mmd_simulation": "not exported"
   },
   "known_limits": [
     "Target reference is installed third-party mod skinning, not original skeleton matrices.",
-    "Native skirt physics not implemented; skirt cloth presently follows pelvis/legs.",
     "Hair and accessory source chains map many-to-one to TPS chains; original pivots are estimated for preview only.",
     "PMX face morphs and expression/highlight overlays not connected to game.",
     "Source double-sided materials and glass-pass suppression need in-game visual checking.",
     "LightMaps are conservative matte constants; face SDF/AO still not reconstructed.",
-    "v0.3 skin face hash association is a guarded candidate awaiting user game feedback.",
-    "Offline pose checks still show residual intersections in large run/high-step poses; no runtime cloth collision system was added."
+    "v0.5 uses reference native skirt groups; actual native motion and collisions remain game-test pending.",
+    "No new runtime cloth/body collision solver added."
   ],
   "additional_binary_checks": "unit normals, finite UV channels, complete INI resource references, independent eyes and left/right signs passed",
   "render_fix": "RenderFix.json",
@@ -365,6 +396,12 @@
       "date": "2026-10-14",
       "result": "failed_native_face_overlap",
       "feedback": "原生脸遮挡或出现双层脸"
+    },
+    {
+      "version": "0.4",
+      "date": "2026-10-15",
+      "result": "head_face_accepted_skirt_motion_rejected",
+      "feedback": "可以了。但是裙子太僵硬，黏住腿，跑起来中间布料被不自然拉伸。"
     }
   ],
   "render_changes": [
@@ -376,5 +413,6 @@
   ],
   "head_face_validation": "HeadFaceValidation.json",
   "head_native_face_hash": "a0bde18c",
-  "skirt_binding": "Mitaobin_BodyB_37 barycentric weights from Mitaobin_BodyB_35 plus signed-normal clearance"
+  "skirt_binding": "Mitaobin_BodyB_37 projected to reference cloth shell groups 96..111; no direct thigh weights; raised rear hem",
+  "skirt_validation": "SkirtNaturalValidation.json"
 }

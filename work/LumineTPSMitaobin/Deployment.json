@@ -1,12 +1,14 @@
 {
-  "date": "2026-10-14",
+  "date": "2026-10-15",
+  "version": "0.5",
   "source": "F:\\GenshinMod\\work\\LumineTPSMitaobin\\Mod",
   "destination": "E:\\GIMI\\Mods\\LumineTPSMitaobin",
+  "status": "deployed_skirt_natural_candidate",
   "files": [
     {
       "path": "HeadFaceValidation.json",
-      "bytes": 1929,
-      "sha256": "bb7a88282947e06abb80071b327a8769bcf7f92c62408fbdefe0c247f9202542"
+      "bytes": 2139,
+      "sha256": "4defa68c8890134a10d35b26d462fca5da787d18c43dc14e86dd7f6bd7e32523"
     },
     {
       "path": "LumineTPSBangsA.ib",
@@ -41,12 +43,12 @@
     {
       "path": "LumineTPSBodyBlend.buf",
       "bytes": 2336096,
-      "sha256": "e283f2350158f04ddb486bb5e9352560dea6c6daa846fd14e899b720d420f8dd"
+      "sha256": "4f352ce7bc98803f48f5bb7da6cb7948de4fc170c32c3c6a9ab08243fd59375c"
     },
     {
       "path": "LumineTPSBodyPosition.buf",
       "bytes": 2920120,
-      "sha256": "e593b1cf81f8d7d699c034d494eaae9267e6e31645596a2997c207acac0f9e63"
+      "sha256": "6b2928abaea9698b781e132e5b2fe50e364f86d0e3b3a33becbdbc0fad3d3ae5"
     },
     {
       "path": "LumineTPSBodyTexcoord.buf",
@@ -80,13 +82,18 @@
     },
     {
       "path": "README.md",
-      "bytes": 630,
-      "sha256": "5798eebdd15b4e6da5af6b73dd88ca904821787f2766bef28f33cca8d553e7a6"
+      "bytes": 921,
+      "sha256": "e673142049901dd189af11307a03ded0c15684d0130fa76e4780f6a4ca6420be"
     },
     {
       "path": "RenderFix.json",
       "bytes": 7645,
       "sha256": "30284107c638615c250a852d7a5d3fdf154969aea769b9b0ad8bd0594325ecdb"
+    },
+    {
+      "path": "SkirtNaturalValidation.json",
+      "bytes": 3035,
+      "sha256": "329d9e88b6d8ecf8b796a84d9ae157d516d3f55564cafd2b9a2500b9a80ed92e"
     },
     {
       "path": "Textures/Alpha_D.dds",
@@ -180,25 +187,20 @@
     },
     {
       "path": "Validation.json",
-      "bytes": 11215,
-      "sha256": "766c015899e565b6badfbffdf2318fec24c91ca07307f841b00a3fcc02625d83"
+      "bytes": 12335,
+      "sha256": "b5a50a963cc19df81f86ae95d869638eec0bc6fb56ef5a2e828459227b77ca2a"
     }
   ],
-  "file_count": 36,
+  "file_count": 37,
   "sha256_match": true,
   "disabled_original": "E:\\GIMI\\Mods\\DISABLED_LumineTPS",
   "original_all_file_hashes_unchanged": true,
-  "ordinary_Lumine_projects_unchanged": true,
   "active_geometry_conflicts_before_deployment": [],
-  "game_test": "pending_user_observation",
-  "native_cloth_physics": "incomplete",
-  "status": "deployed_head_face_and_skirt_candidate",
-  "version": "0.4",
-  "previous_candidate": "E:\\GIMI\\Mods\\DISABLED_LumineTPSMitaobin_v0_3",
-  "previous_candidate_hashes_preserved": true,
-  "original_tps_hashes_preserved": true,
-  "offline_render_checks": "all nine source RGB arrays exact; all Diffuse alpha and mask G/B/A mip levels zero; 33 opaque + 7 TexFx batches",
-  "head_face_validation": "HeadFaceValidation.json",
+  "previous_candidate": "Git commit 252878a (v0.4); prior runtime directories absent before this task deployment",
+  "head_face": "v0.4 accepted by user 2026-10-15, INI and head buffers unchanged",
   "head_native_face_hash": "a0bde18c",
-  "skirt_binding": "contact-weighted to lower skin with signed-normal clearance"
+  "native_cloth_physics": "reference native skirt groups connected; game motion pending",
+  "runtime_collision_solver_added": false,
+  "game_test": "pending_user_observation",
+  "skirt_validation": "SkirtNaturalValidation.json"
 }
