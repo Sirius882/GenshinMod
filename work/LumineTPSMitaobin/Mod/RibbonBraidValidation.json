@@ -1,23 +1,8 @@
 {
   "status": "offline_checks_passed_pending_game_observation",
-  "version": "0.7",
+  "version": "0.7.1",
   "date": "2026-10-15",
-  "binding_records_changed": 16130,
-  "changed_draws": [
-    {
-      "material": 15,
-      "records": 13436
-    },
-    {
-      "material": 19,
-      "records": 154
-    },
-    {
-      "material": 24,
-      "records": 2540
-    }
-  ],
-  "geometry_normals_tangents_indices_uv_dds_preserved": true,
+  "geometry_normals_tangents_indices_uv_dds_preserved": false,
   "legacy_blend_preserved_as_fallback": true,
   "source_mapping": "Reference/NativeRibbonMapping.json",
   "virtual_groups": {
@@ -44,7 +29,7 @@
           0,
           0
         ],
-        "head_relative_mirror_max_error": 1.564621925354004e-07
+        "head_relative_same_motion_max_error": 2.862881842702336e-08
       },
       {
         "angles_degrees": [
@@ -52,7 +37,7 @@
           0,
           0
         ],
-        "head_relative_mirror_max_error": 1.7881393432617188e-07
+        "head_relative_same_motion_max_error": 5.960464477539063e-08
       },
       {
         "angles_degrees": [
@@ -60,7 +45,7 @@
           30,
           0
         ],
-        "head_relative_mirror_max_error": 1.7881393432617188e-07
+        "head_relative_same_motion_max_error": 3.771856427192688e-08
       },
       {
         "angles_degrees": [
@@ -68,7 +53,7 @@
           0,
           -35
         ],
-        "head_relative_mirror_max_error": 1.601874828338623e-07
+        "head_relative_same_motion_max_error": 5.4016709327697754e-08
       },
       {
         "angles_degrees": [
@@ -76,7 +61,7 @@
           -25,
           30
         ],
-        "head_relative_mirror_max_error": 1.7881393432617188e-07
+        "head_relative_same_motion_max_error": 4.470348358154297e-08
       }
     ],
     "singular_attachment_fallback_case": true,
@@ -96,7 +81,7 @@
       },
       {
         "case": "pose_1",
-        "max_absolute_error": 1.7881393432617188e-07,
+        "max_absolute_error": 1.1920928955078125e-07,
         "shader_result_finite": true
       },
       {
@@ -106,12 +91,12 @@
       },
       {
         "case": "pose_3",
-        "max_absolute_error": 2.384185791015625e-07,
+        "max_absolute_error": 1.1920928955078125e-07,
         "shader_result_finite": true
       },
       {
         "case": "pose_4",
-        "max_absolute_error": 2.384185791015625e-07,
+        "max_absolute_error": 1.7881393432617188e-07,
         "shader_result_finite": true
       },
       {
@@ -129,5 +114,25 @@
   "current_game_draw_verified": false,
   "game_motion_tested": false,
   "collision_system_added": false,
-  "limits": "Native cape simulation reused after head-relative rebase, uniform scaling and reflected right transform. Native cape collisions were authored for the original cape; they do not constitute new hair/body collision constraints. Current draw compatibility and appearance require user observation."
+  "limits": "Both braids reuse native cape simulation with identical linear transforms and separate head-relative roots. No new hair/body collision constraints. Smooth raised rest shape reduces torso proximity; game draw and full motion still require user observation.",
+  "indices_uv_weights_dds_preserved": true,
+  "binding_records_changed_since_v07": 0,
+  "geometry_update": "BraidLiftValidation.json",
+  "same_direction_motion": true,
+  "right_reflection_removed": true,
+  "binding_records_changed_vs_v062": 16130,
+  "changed_draws_vs_v062": [
+    {
+      "material": 15,
+      "records": 13436
+    },
+    {
+      "material": 19,
+      "records": 154
+    },
+    {
+      "material": 24,
+      "records": 2540
+    }
+  ]
 }

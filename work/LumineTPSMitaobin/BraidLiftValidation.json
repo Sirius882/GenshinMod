@@ -1,0 +1,84 @@
+{
+  "version": "0.7.1",
+  "requested_tip_tangent_raise_degrees": 30,
+  "smooth_transition_fraction": [
+    0.18,
+    0.7
+  ],
+  "centerline_length_ratio": 0.999999986923207,
+  "profile_samples": [
+    {
+      "braid_fraction": 0,
+      "added_tangent_angle_degrees": 0.0,
+      "center_y_lift": 0.0,
+      "center_back_offset": -0.0
+    },
+    {
+      "braid_fraction": 0.18,
+      "added_tangent_angle_degrees": 0.0,
+      "center_y_lift": 1.0280697734093123e-15,
+      "center_back_offset": 3.2415834339685374e-15
+    },
+    {
+      "braid_fraction": 0.3,
+      "added_tangent_angle_degrees": 2.5284344170237514,
+      "center_y_lift": 0.00017946761741475305,
+      "center_back_offset": 0.0006719152322174302
+    },
+    {
+      "braid_fraction": 0.5,
+      "added_tangent_angle_degrees": 21.263638151002034,
+      "center_y_lift": 0.004522307405747648,
+      "center_back_offset": 0.018481524692031813
+    },
+    {
+      "braid_fraction": 0.7,
+      "added_tangent_angle_degrees": 29.999999999999996,
+      "center_y_lift": 0.017142882549423397,
+      "center_back_offset": 0.061203944842863504
+    },
+    {
+      "braid_fraction": 1,
+      "added_tangent_angle_degrees": 29.999999999999996,
+      "center_y_lift": 0.06564843651672146,
+      "center_back_offset": 0.12363043562517494
+    }
+  ],
+  "source_braid_vertices": 12036,
+  "fixed_upper_root_vertices": 2210,
+  "runtime_changed_position_or_frame_records": 9578,
+  "runtime_soft_records": 9578,
+  "runtime_rigid_records": 0,
+  "same_direction_motion": true,
+  "right_reflection_removed": true,
+  "uv_topology_weights_preserved": true,
+  "root_positions_preserved": true,
+  "nonhair_meshes_preserved": true,
+  "game_motion_tested": false,
+  "new_collision_system": false,
+  "centerline_polynomial": [
+    -0.07642574505748254,
+    -0.13189687476749262,
+    -0.24127935236356526,
+    0.8666576066603476,
+    -0.6133331454441437
+  ],
+  "top_y": 1.3018519878387451,
+  "bottom_y": 0.8327113389968872,
+  "source_before_sha256": "a28ef0c101081e8410fd514547871a40bd43196e7a7ab2f0c64d47eb8cf85f3c",
+  "body_position_sha256": "f7710c0c3c67c880cbbb8cb6efdce58f4ee14611d00cfbf8c255ddd45d3b6f01",
+  "runtime_draw_changes": [
+    {
+      "material": 15,
+      "records_changed": 9424
+    },
+    {
+      "material": 19,
+      "records_changed": 154
+    }
+  ],
+  "exported_position_agreement_max_error": 5.959576743208572e-08,
+  "position_and_frames_note": "Exact fresh Blender positions; accepted v0.7 normal/tangent frames transformed by lift Jacobian only where position changes.",
+  "all_ib_uv_weights_preserved": true,
+  "nonhair_position_and_frames_preserved": true
+}

@@ -3916,7 +3916,7 @@
     "Star"
   ],
   "rig_pivots": "weighted mesh centroids, approximate preview only",
-  "physics": "v0.6.2 reduces rear hair motion toward torso and adds rear clearance. Native same-side chains retained; no runtime collision. Mirrored anatomy, skirt/height and face rules unchanged.",
+  "physics": "Both braids reuse head-relative native cape58-62 with identical linear transforms and separate roots. Rear braid rest shape rises smoothly by30 degrees. No new collision solver.",
   "original_bone_matrices_available": false,
   "pose_checks": [
     {
@@ -3998,7 +3998,7 @@
     "max_offset": 0.0261094689977679,
     "game_validation": "pending_user_observation"
   },
-  "mapping_scope": "Historical bindings retained. Current v0.7 enabled runtime branch uses ribbon_braid_binding; compatible fallback remains v0.6.2. Nonhair bindings unchanged.",
+  "mapping_scope": "Historical bindings retained. Current v0.7.1 enabled runtime branch uses ribbon_braid_binding with raised rest geometry and same-direction right motion; incompatible shader fallback keeps v0.6.2 weights. Nonhair bindings unchanged.",
   "skirt_fit_v05": {
     "object": "Mitaobin_BodyB_37",
     "reference": "Models/LumineTPSexample",
@@ -4288,7 +4288,7 @@
     "game_validation": "pending"
   },
   "ribbon_braid_binding": {
-    "version": "0.7",
+    "version": "0.7.1",
     "data": "RibbonBraidBinding.json",
     "validation": "RibbonBraidValidation.json",
     "source_evidence": "Reference/NativeRibbonMapping.json",
@@ -4316,8 +4316,11 @@
       127
     ],
     "runtime_shader": "Mod/RibbonSkinning.hlsl",
-    "geometry_changed": false,
+    "geometry_changed": true,
     "new_collision_system": false,
-    "game_tested": false
+    "game_tested": false,
+    "geometry_validation": "BraidLiftValidation.json",
+    "right_motion": "Same direction and root-relative motion as left, no reflection",
+    "authoring_project": "LumineTPSMitaobin_BraidLift.blend"
   }
 }

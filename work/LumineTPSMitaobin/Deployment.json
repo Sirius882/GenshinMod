@@ -1,12 +1,14 @@
 {
   "date": "2026-10-15",
-  "version": "0.7",
+  "version": "0.7.1",
   "source": "F:\\GenshinMod\\work\\LumineTPSMitaobin\\Mod",
   "destination": "E:\\GIMI\\Mods\\LumineTPSMitaobin",
-  "status": "deployed_ribbon_braid_candidate_pending_game_observation",
+  "status": "deployed_braid_lift_same_direction_pending_game_observation",
   "game_draw_verified": false,
   "game_motion_tested": false,
   "native_mod_disabled": "E:\\GIMI\\Mods\\DISABLED_LumineTPS",
+  "authoring_project": "LumineTPSMitaobin_BraidLift.blend",
+  "authoring_sha256": "92d116cd2fc3c0dec38f8ce935701f5ecfb7c1c1fd99e6ba7b6cd1a1ee0f7083",
   "files": [
     {
       "path": "BraidBlend.buf",
@@ -14,9 +16,14 @@
       "sha256": "15653974ecc0225a6f04afea8ecd98a5ac1970f574abfda105bd82b3f11fbad1"
     },
     {
+      "path": "BraidLiftValidation.json",
+      "bytes": 2699,
+      "sha256": "683a998509d7888e920084b0c13d995f7e5159462acd8b71ae6b2fb92d2ccbcb"
+    },
+    {
       "path": "BraidTransforms.buf",
       "bytes": 256,
-      "sha256": "b16b4e6168ed72689b8b3519ec73d88aa81a1d25d201ae03a8944e27a4664a66"
+      "sha256": "903054601558117e8a7604bf895361046a0b889aad936ad1ad3c7ad6dd56ac63"
     },
     {
       "path": "HairClearanceValidation.json",
@@ -71,7 +78,7 @@
     {
       "path": "LumineTPSBodyPosition.buf",
       "bytes": 2920120,
-      "sha256": "a28ef0c101081e8410fd514547871a40bd43196e7a7ab2f0c64d47eb8cf85f3c"
+      "sha256": "f7710c0c3c67c880cbbb8cb6efdce58f4ee14611d00cfbf8c255ddd45d3b6f01"
     },
     {
       "path": "LumineTPSBodyTexcoord.buf",
@@ -100,8 +107,8 @@
     },
     {
       "path": "LumineTPSMitaobin.ini",
-      "bytes": 29970,
-      "sha256": "1fe73dc11fcced8e395208c3f9e0e7231e48447765138f8ed2505fd27b156757"
+      "bytes": 29983,
+      "sha256": "ce313928ec715a4fb85357ebcb773af6f1d3b25eae5b3737625d66c07f2fc1b9"
     },
     {
       "path": "MirrorValidation.json",
@@ -110,8 +117,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4839,
-      "sha256": "783f3fdc6c121fd9983b19d9603ac5f705ce7d5d72f83a3ccb70e24490806b4e"
+      "bytes": 6277,
+      "sha256": "4a47503b6d8849707cc22e11ce08e0564acf215d0c4993d00e4d61bf7637bbb9"
     },
     {
       "path": "RenderFix.json",
@@ -120,8 +127,8 @@
     },
     {
       "path": "RibbonBraidValidation.json",
-      "bytes": 3415,
-      "sha256": "35d7f4a25802fe9215e6ef33c186cfbb1b991ae659bc3ab8b285fa1ca03dc897"
+      "bytes": 3631,
+      "sha256": "ab60f46909719711153bccf7327a614abca218d24ad7122e78a597e3e0a0242b"
     },
     {
       "path": "RibbonSkinning.hlsl",
@@ -225,8 +232,8 @@
     },
     {
       "path": "Validation.json",
-      "bytes": 13934,
-      "sha256": "6c3fe4e961897dd1f039de74dbef75c1c6e27ba89e13114c51144de3e2f8b129"
+      "bytes": 14224,
+      "sha256": "faf8a5f2b51f765b4e2bb9a97673e8296182389af91860e98e7a2833b312d24a"
     }
   ]
 }
