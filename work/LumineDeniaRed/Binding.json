@@ -3432,18 +3432,8 @@
     "0": 4970,
     "1": 8203,
     "2": 17950,
-    "3": 3114,
-    "4": 15580,
-    "7": 2107,
-    "9": 1295,
-    "14": 1820,
-    "15": 2026,
-    "16": 713,
-    "18": 1466,
-    "19": 2011,
-    "20": 1294,
-    "22": 1618,
-    "23": 1686,
+    "3": 3000,
+    "4": 15495,
     "28": 3770,
     "29": 2676,
     "30": 630,
@@ -3520,7 +3510,19 @@
     "110": 1447,
     "111": 1162,
     "112": 469,
-    "113": 1302
+    "113": 1302,
+    "114": 1566,
+    "115": 1019,
+    "116": 1559,
+    "117": 1403,
+    "118": 2163,
+    "119": 1791,
+    "120": 1244,
+    "121": 1238,
+    "122": 1718,
+    "123": 1405,
+    "124": 2121,
+    "125": 1770
   },
   "excluded_mmd_layers": [
     "MI_Eye1+hi2",
@@ -3783,5 +3785,66 @@
     "source_vertices_changed": 4417,
     "export_records_changed": 4447,
     "tail_rule": "Unsupported vertices inherit upstream pink surface weights along welded mesh edges; no body/leg fallback."
+  },
+  "hair_ribbon_override": {
+    "candidate": "v0.13",
+    "details": "HairRibbonBinding.json",
+    "object": "TravelerGirlHead",
+    "native_chains": [
+      [
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      [
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ]
+    ],
+    "head": 4,
+    "virtual_groups": [
+      [
+        114,
+        115,
+        116,
+        117,
+        118,
+        119
+      ],
+      [
+        120,
+        121,
+        122,
+        123,
+        124,
+        125
+      ]
+    ],
+    "source_vertices": 12108,
+    "head_only_vertices": 2408,
+    "changed_export_records": 10649,
+    "precedence": "Overrides prior source-bone native_hair_chain mapping for TravelerGirlHead only. Other mappings unchanged.",
+    "group_vertex_counts": {
+      "4": 3939,
+      "114": 1566,
+      "120": 1244,
+      "115": 1019,
+      "121": 1238,
+      "116": 1559,
+      "122": 1718,
+      "117": 1403,
+      "123": 1405,
+      "118": 2163,
+      "119": 1791,
+      "124": 2121,
+      "125": 1770
+    }
   }
 }
