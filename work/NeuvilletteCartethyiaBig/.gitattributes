@@ -1,0 +1,3 @@
+# Preserve exact package and downloaded reference bytes used by SHA256 reports.
+Mod/** -text whitespace=cr-at-eol
+Reference/Neuvillette/* -text -whitespace

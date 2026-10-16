@@ -1,0 +1,606 @@
+{
+  "patch": {
+    "regex_fixture_match": true,
+    "published_native_character_shader_match": true,
+    "bias_sample_supported": true,
+    "TexFx_extra_output_supported": true,
+    "dither_noise_removed": true,
+    "original_pixel_color_instructions_preserved": true,
+    "DXBC_assembly": true,
+    "actual_game_shader_match_verified": false
+  },
+  "render": {
+    "D3D11_WARP": true,
+    "DXBC_shader_created": true,
+    "render_size": [
+      256,
+      256
+    ],
+    "continuous_blend_cases": [
+      {
+        "opacity": 0,
+        "target1": [
+          0.824999988079071,
+          4.5,
+          1.7999999523162842,
+          0.15000000596046448
+        ],
+        "target2": [
+          0.07999999821186066,
+          0.23000000417232513,
+          0.41999998688697815,
+          4.5
+        ]
+      },
+      {
+        "opacity": 0.825,
+        "target1": [
+          0.824999988079071,
+          4.5,
+          1.7999999523162842,
+          0.15000000596046448
+        ],
+        "target2": [
+          1.4989999532699585,
+          0.164000004529953,
+          0.7541249394416809,
+          4.5
+        ]
+      },
+      {
+        "opacity": 1,
+        "target1": [
+          0.824999988079071,
+          4.5,
+          1.7999999523162842,
+          0.15000000596046448
+        ],
+        "target2": [
+          1.7999999523162842,
+          0.15000000596046448,
+          0.824999988079071,
+          4.5
+        ]
+      }
+    ],
+    "all_pixels_uniform_no_dither": true,
+    "HDR_fixture_RGB": [
+      0.15,
+      1.8,
+      4.5
+    ],
+    "blended_values_within_source_background_range": true,
+    "native_pixel_shader_unchanged_colors": true,
+    "normals_and_material_targets_bit_identical": true,
+    "fully_transparent_source_cutouts_preserved": true,
+    "null_mask_no_shader_change": true,
+    "subsequent_native_draw_unchanged": true,
+    "real_game_HDR_verified": false,
+    "limits": "This tests native MRT blending, not final game lighting, material classification, packed HDR radiance reconstruction, depth ordering or actual scene appearance."
+  },
+  "hdr": {
+    "pixel_shader_compile": true,
+    "vertex_shader_compile": true,
+    "D3D11_WARP": true,
+    "native_RGBM_decode_blend_encode_GPU_cases": [
+      {
+        "foreground": [
+          0.1,
+          0.4,
+          0.825
+        ],
+        "background": [
+          0.6,
+          0.2,
+          0.1
+        ],
+        "opacity": 0,
+        "decoded_GPU": [
+          0.6000000238418579,
+          0.20000000298023224,
+          0.10000000149011612
+        ],
+        "expected_linear": [
+          0.6,
+          0.2,
+          0.1
+        ]
+      },
+      {
+        "foreground": [
+          0.1,
+          0.4,
+          0.825
+        ],
+        "background": [
+          0.6,
+          0.2,
+          0.1
+        ],
+        "opacity": 0.825,
+        "decoded_GPU": [
+          0.1875000298023224,
+          0.36500000953674316,
+          0.6981250047683716
+        ],
+        "expected_linear": [
+          0.18750000000000003,
+          0.36500000000000005,
+          0.6981249999999999
+        ]
+      },
+      {
+        "foreground": [
+          0.1,
+          0.4,
+          0.825
+        ],
+        "background": [
+          0.6,
+          0.2,
+          0.1
+        ],
+        "opacity": 1,
+        "decoded_GPU": [
+          0.10000000149011612,
+          0.4000000059604645,
+          0.824999988079071
+        ],
+        "expected_linear": [
+          0.1,
+          0.4,
+          0.825
+        ]
+      },
+      {
+        "foreground": [
+          1,
+          0.1,
+          0.1
+        ],
+        "background": [
+          0.02,
+          0.03,
+          20
+        ],
+        "opacity": 0,
+        "decoded_GPU": [
+          0.020000000949949026,
+          0.03000000026077032,
+          20.0
+        ],
+        "expected_linear": [
+          0.02,
+          0.03,
+          20.0
+        ]
+      },
+      {
+        "foreground": [
+          1,
+          0.1,
+          0.1
+        ],
+        "background": [
+          0.02,
+          0.03,
+          20
+        ],
+        "opacity": 0.825,
+        "decoded_GPU": [
+          0.8284999105296532,
+          0.08775000125204045,
+          3.582500278337779
+        ],
+        "expected_linear": [
+          0.8284999999999999,
+          0.08775000000000001,
+          3.582500000000001
+        ]
+      },
+      {
+        "foreground": [
+          1,
+          0.1,
+          0.1
+        ],
+        "background": [
+          0.02,
+          0.03,
+          20
+        ],
+        "opacity": 1,
+        "decoded_GPU": [
+          1.0,
+          0.10000000149011612,
+          0.10000000149011612
+        ],
+        "expected_linear": [
+          1.0,
+          0.1,
+          0.1
+        ]
+      },
+      {
+        "foreground": [
+          0.15,
+          1.8,
+          4.5
+        ],
+        "background": [
+          0.08,
+          0.23,
+          0.42
+        ],
+        "opacity": 0,
+        "decoded_GPU": [
+          0.07999999821186066,
+          0.23000000417232513,
+          0.41999998688697815
+        ],
+        "expected_linear": [
+          0.08,
+          0.23,
+          0.42
+        ]
+      },
+      {
+        "foreground": [
+          0.15,
+          1.8,
+          4.5
+        ],
+        "background": [
+          0.08,
+          0.23,
+          0.42
+        ],
+        "opacity": 0.825,
+        "decoded_GPU": [
+          0.1377499936026864,
+          1.5252499676630278,
+          3.7859998667659767
+        ],
+        "expected_linear": [
+          0.13774999999999998,
+          1.52525,
+          3.786
+        ]
+      },
+      {
+        "foreground": [
+          0.15,
+          1.8,
+          4.5
+        ],
+        "background": [
+          0.08,
+          0.23,
+          0.42
+        ],
+        "opacity": 1,
+        "decoded_GPU": [
+          0.1500000152308938,
+          1.8000001157154968,
+          4.500000222233513
+        ],
+        "expected_linear": [
+          0.15,
+          1.8,
+          4.5
+        ]
+      },
+      {
+        "foreground": [
+          20,
+          2,
+          0.05
+        ],
+        "background": [
+          0.01,
+          0.01,
+          0.01
+        ],
+        "opacity": 0,
+        "decoded_GPU": [
+          0.009999999776482582,
+          0.009999999776482582,
+          0.009999999776482582
+        ],
+        "expected_linear": [
+          0.01,
+          0.01,
+          0.01
+        ]
+      },
+      {
+        "foreground": [
+          20,
+          2,
+          0.05
+        ],
+        "background": [
+          0.01,
+          0.01,
+          0.01
+        ],
+        "opacity": 0.825,
+        "decoded_GPU": [
+          16.501749396968606,
+          1.6517500461677022,
+          0.042999998160525826
+        ],
+        "expected_linear": [
+          16.50175,
+          1.6517499999999998,
+          0.043000000000000003
+        ]
+      },
+      {
+        "foreground": [
+          20,
+          2,
+          0.05
+        ],
+        "background": [
+          0.01,
+          0.01,
+          0.01
+        ],
+        "opacity": 1,
+        "decoded_GPU": [
+          20.0,
+          2.0000000298023224,
+          0.04999999888241291
+        ],
+        "expected_linear": [
+          20.0,
+          2.0,
+          0.05
+        ]
+      },
+      {
+        "foreground": [
+          0,
+          0,
+          0
+        ],
+        "background": [
+          3,
+          2,
+          1
+        ],
+        "opacity": 0,
+        "decoded_GPU": [
+          3.000000169560053,
+          2.0000001726446834,
+          1.0000000863223417
+        ],
+        "expected_linear": [
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "foreground": [
+          0,
+          0,
+          0
+        ],
+        "background": [
+          3,
+          2,
+          1
+        ],
+        "opacity": 0.825,
+        "decoded_GPU": [
+          0.5250000953674316,
+          0.3500000238418579,
+          0.17500001192092896
+        ],
+        "expected_linear": [
+          0.5250000000000001,
+          0.3500000000000001,
+          0.17500000000000004
+        ]
+      },
+      {
+        "foreground": [
+          0,
+          0,
+          0
+        ],
+        "background": [
+          3,
+          2,
+          1
+        ],
+        "opacity": 1,
+        "decoded_GPU": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "expected_linear": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "foreground": [
+          0,
+          0,
+          0
+        ],
+        "background": [
+          0,
+          0,
+          0
+        ],
+        "opacity": 0,
+        "decoded_GPU": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "expected_linear": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "foreground": [
+          0,
+          0,
+          0
+        ],
+        "background": [
+          0,
+          0,
+          0
+        ],
+        "opacity": 0.825,
+        "decoded_GPU": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "expected_linear": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "foreground": [
+          0,
+          0,
+          0
+        ],
+        "background": [
+          0,
+          0,
+          0
+        ],
+        "opacity": 1,
+        "decoded_GPU": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "expected_linear": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "foreground": [
+          0.1,
+          0.2,
+          0.4
+        ],
+        "background": [
+          0.8,
+          0.1,
+          0.2
+        ],
+        "opacity": 0,
+        "decoded_GPU": [
+          0.800000011920929,
+          0.10000000149011612,
+          0.20000000298023224
+        ],
+        "expected_linear": [
+          0.8,
+          0.1,
+          0.2
+        ]
+      },
+      {
+        "foreground": [
+          0.1,
+          0.2,
+          0.4
+        ],
+        "background": [
+          0.8,
+          0.1,
+          0.2
+        ],
+        "opacity": 0.825,
+        "decoded_GPU": [
+          0.2225000262260437,
+          0.18250000476837158,
+          0.36500000953674316
+        ],
+        "expected_linear": [
+          0.22250000000000003,
+          0.18250000000000002,
+          0.36500000000000005
+        ]
+      },
+      {
+        "foreground": [
+          0.1,
+          0.2,
+          0.4
+        ],
+        "background": [
+          0.8,
+          0.1,
+          0.2
+        ],
+        "opacity": 1,
+        "decoded_GPU": [
+          0.10000000149011612,
+          0.20000000298023224,
+          0.4000000059604645
+        ],
+        "expected_linear": [
+          0.1,
+          0.2,
+          0.4
+        ]
+      }
+    ],
+    "uncovered_pixel_discard": true,
+    "all_pixels_uniform": true,
+    "packed_brightness_blending_regression_caught": {
+      "wrong_decoded": [
+        2.1326270415250312,
+        0.21389589544546964,
+        0.6654969711790778
+      ],
+      "correct_linear": [
+        0.8284999999999999,
+        0.08775000000000001,
+        3.5825
+      ]
+    },
+    "float16_layer_and_negative_clear_marker_verified": true,
+    "reference_native_RGBM_encoding_verified": true,
+    "actual_game_RGBM_layout_verified": false,
+    "actual_game_HDR_verified": false
+  },
+  "coexist": {
+    "mask_slot": 74,
+    "TPS_mask_slot_unchanged": 71,
+    "two_orders": [
+      {
+        "order": "TPS_then_Cart",
+        "DXBC_assembly": true,
+        "duplicate_resource_declarations": false
+      },
+      {
+        "order": "Cart_then_TPS",
+        "DXBC_assembly": true,
+        "duplicate_resource_declarations": false
+      }
+    ],
+    "actual_game_coexistence_verified": false
+  }
+}
