@@ -1,6 +1,6 @@
 {
   "date": "2026-10-16",
-  "status": "offline_lightmap_threshold_trial_checked_game_pending",
+  "status": "offline_material_and_vertex_color_calibration_pass_game_pending",
   "source_pmx": "F:\\GenshinMod\\Models\\deniaRed\\deniaRed.pmx",
   "vertices": 78588,
   "triangles": 100062,
@@ -135,7 +135,7 @@
     "F:\\GenshinMod\\Models\\deniaRed\\TEX\\fur2.png"
   ],
   "physics": "Native ordinary Lumine skinning; v0.18 posterior Dress13 surface contacts drive virtual hair 114-125, with continuous posterior-skirt fallback. Source PMX rigid bodies not simulated.",
-  "runtime_test": "User stopped mouth animation after unsuccessful v0.19/v0.20. Runtime mouth hooks/assets removed; previous chest bindings retained. LightMap G only changes 128 to 255 for cloth/skin/hair to bypass the suspected extra material toon threshold. Offline DDS/mip/resource/unchanged-buffer checks passed. Actual hard-line removal and remaining soft shadows require user observation.",
+  "runtime_test": "v0.21 rejected by user: all shading lost. v0.22 restores G=128, separates actual face/body skin from cloth, calibrates vertex G/B raw UNORM, retains outline alpha. Game result pending.",
   "outfit_coverage": [
     {
       "target": "TravelerGirl / installed LumineMod target",
@@ -151,7 +151,10 @@
     "Denia long hair and cape have more source bones than native Lumine; mappings are many-to-one.",
     "LightMaps are constant per category placeholders, not a baked AO/SDF reconstruction.",
     "Actual Denia face is restored; native speech, jaw, blink and gaze deformation are not connected to Denia topology.",
-    "v0.21 removes the material toon threshold using LightMap G=255; resulting soft shadows and possible loss of self/cast attenuation are unverified in game."
+    "Hard-line removal unverified; no current body PS bytecode was captured.",
+    "Skin A changes shadow and outline palette; Body22 flesh classification is texture-based and may classify tiny colored shoe details as skin.",
+    "Denia face still uses body shader, not native face SDF.",
+    "Vertex G calibration can change transition width; it does not independently prove elimination of the reported edge."
   ],
   "editor_pose_check": {
     "state": "pass",
@@ -186,7 +189,7 @@
     },
     "limitation": "Uses estimated editor pivots; this does not simulate game physics or validate actual game bone transforms."
   },
-  "candidate": "v0.21",
+  "candidate": "v0.22",
   "game_history": [
     {
       "candidate": "v0.1",
@@ -451,8 +454,15 @@
     {
       "candidate": "v0.21",
       "date": "2026-10-16",
-      "state": "lightmap_threshold_trial_offline_pass_game_pending",
-      "details": "ShadingValidation.json; only LightMap G changes, mouth runtime removed"
+      "state": "failed_user_rejected_all_shadows_removed",
+      "details": "ShadingValidation.json; only LightMap G changes, mouth runtime removed",
+      "user_feedback": "所有阴影都被干掉了，人物现在看起来像是一个平面贴画，失去了立体感。"
+    },
+    {
+      "candidate": "v0.22",
+      "date": "2026-10-16",
+      "state": "offline_pass_game_pending",
+      "details": "Native material IDs and raw vertex colors; normal shadow response restored."
     }
   ],
   "facial_animation": {
@@ -771,32 +781,15 @@
     "game_acceptance": "pending"
   },
   "shading_fix": {
-    "candidate": "v0.21",
+    "candidate": "v0.22",
     "details": "ShadingValidation.json",
-    "old_lightmap_rgba": [
-      0,
-      128,
-      0,
-      0
+    "green_channel": 128,
+    "changes": [
+      "Undo rejected full-bright lightmaps",
+      "Skin material alpha by native class",
+      "Correct vertex color G/B export encoding; preserve R/A, UV and geometry"
     ],
-    "new_lightmap_rgba": [
-      0,
-      255,
-      0,
-      0
-    ],
-    "unchanged": [
-      "Diffuse RGB and alpha",
-      "TexFx masks",
-      "vertex colors",
-      "normals",
-      "geometry",
-      "weights",
-      "indices",
-      "GIMI core"
-    ],
-    "cause_status": "Suspected extra material toon attenuation, consistent with resource analysis and public shader reconstruction; current-game PS not captured.",
     "game_acceptance": "pending",
-    "risk": "May reduce form shading or self/cast shadows using the same G control; soft boundary retention unverified."
+    "cause_status": "Confirmed malformed vertex-color data and collapsed material classes; contribution of each to the reported hard line remains to be verified in game."
   }
 }

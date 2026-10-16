@@ -1,9 +1,9 @@
 {
   "date": "2026-10-16",
-  "candidate": "v0.21",
+  "candidate": "v0.22",
   "source": "F:\\GenshinMod\\work\\LumineDeniaRed\\Mod",
   "destination": "E:\\GIMI\\Mods\\LumineDeniaRed",
-  "file_count": 39,
+  "file_count": 40,
   "files": [
     {
       "path": "AccessoryFitValidation.json",
@@ -52,8 +52,8 @@
     },
     {
       "path": "LumineDeniaRed.ini",
-      "size": 10650,
-      "sha256": "1697a6ba5b91fabd9bfe14d9708c239a3b28bfff641e3fb0a897248ca26504cd"
+      "size": 10738,
+      "sha256": "d8290981b94aa57db00287caf8d6d118b19d97a55464b3f1fccd26cc28683bf4"
     },
     {
       "path": "MirrorBindingValidation.json",
@@ -67,8 +67,8 @@
     },
     {
       "path": "README.md",
-      "size": 16389,
-      "sha256": "988c6601cb71dfd9656167cf4fc7ece90c9e36ca8bdfc83d467cc7720b597c00"
+      "size": 16093,
+      "sha256": "107bcd9ed07d6dc5651194e1dc87feef0df49ac3df2dad8891cf76787daff5be"
     },
     {
       "path": "RibbonBindingValidation.json",
@@ -77,8 +77,8 @@
     },
     {
       "path": "ShadingValidation.json",
-      "size": 6075,
-      "sha256": "a1f2d03f03ae1be76bb00e9288a7c84b10bec94c6b694ec3f5abf6e0c1af26c7"
+      "size": 8032,
+      "sha256": "c96712d687d2d0d7ee7f6a49a5d0c79f6379c7fb49f0effc879b19e9d15f17be"
     },
     {
       "path": "SkirtBindingValidation.json",
@@ -96,19 +96,24 @@
       "sha256": "24048b177fbc4a03b74f10d3418aa6da757a75dfd7155c493576b945fb77c251"
     },
     {
+      "path": "Textures/LightMapBodySkin.dds",
+      "size": 1398248,
+      "sha256": "0082f21f8dd63c056c89cdc83d0644c43f77090baf5b6370f132c03771f10d9f"
+    },
+    {
       "path": "Textures/LightMapCloth.dds",
       "size": 5636,
-      "sha256": "9857ad5cd684135b0058e5845cef320ba2123052eaba0ea76ee9ffb753917259"
+      "sha256": "9a3a97ad83e039019d458ee64e762ba772bae936c8bfa2395ef32cb6bd7834e4"
     },
     {
       "path": "Textures/LightMapHair.dds",
       "size": 5636,
-      "sha256": "9857ad5cd684135b0058e5845cef320ba2123052eaba0ea76ee9ffb753917259"
+      "sha256": "9a3a97ad83e039019d458ee64e762ba772bae936c8bfa2395ef32cb6bd7834e4"
     },
     {
       "path": "Textures/LightMapSkin.dds",
       "size": 5636,
-      "sha256": "9857ad5cd684135b0058e5845cef320ba2123052eaba0ea76ee9ffb753917259"
+      "sha256": "94a36f23fb9b7e49676971051119f5201e49b3a7074e3cf78faaba2d414bdc86"
     },
     {
       "path": "Textures/T_R2T1DaniyaMd10011Bangs01_DH.dds",
@@ -193,33 +198,27 @@
     {
       "path": "TravelerGirlTexcoord.buf",
       "size": 1571760,
-      "sha256": "034381ada7e2cfe0fbb642e177d2335d10b5de455e7e9c4ec789ac0d0ce86146"
+      "sha256": "a72fcf99225ac3fb48efce19c4a579dac4c21bcc359e6c0fd8eadcd7da4f8fa3"
     },
     {
       "path": "Validation.json",
-      "size": 30200,
-      "sha256": "aed7d1977f27b795061b8c1a1a9663b0453f7cdddbf7bf2b5fbe402e4ad74130"
+      "size": 30363,
+      "sha256": "bfba8ac4ffd6c3a80f1766fda60a65779914368304519e83f73e4d0dcdcaadc4"
     }
   ],
   "changed_this_deployment": [
     "LumineDeniaRed.ini",
-    "MouthAnimationValidation.json",
     "README.md",
     "ShadingValidation.json",
-    "Textures/LightMapCloth.dds",
-    "Textures/LightMapHair.dds",
+    "Textures/LightMapBodySkin.dds",
     "Textures/LightMapSkin.dds",
+    "TravelerGirlTexcoord.buf",
     "Validation.json"
   ],
-  "removed_this_deployment": [
-    "MouthAnimation.hlsl",
-    "MouthMap.buf",
-    "MouthNeutral.buf"
-  ],
+  "removed_this_deployment": [],
   "repo_live_byte_equal": true,
   "game_acceptance": "pending_user_observation",
   "original_lumine_disabled": true,
   "gimi_dll_or_game_files_changed": false,
-  "other_mod_inis_unchanged": true,
   "old_candidates_retained_by_git_only": true
 }
