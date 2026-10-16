@@ -1,6 +1,6 @@
 {
-  "date": "2026-10-15",
-  "status": "offline_binding_checks_pending_game_observation",
+  "date": "2026-10-16",
+  "status": "offline_native_speech_transfer_checks_passed_pending_game_observation",
   "source_pmx": "F:\\GenshinMod\\Models\\deniaRed\\deniaRed.pmx",
   "vertices": 78588,
   "triangles": 100062,
@@ -135,7 +135,7 @@
     "F:\\GenshinMod\\Models\\deniaRed\\TEX\\fur2.png"
   ],
   "physics": "Native ordinary Lumine skinning; long hair reuses both rear ribbon chains relative to head, with direct-ribbon fallback. Source PMX rigid bodies not simulated.",
-  "runtime_test": "v0.18: fitted rear waist restored to pelvis/spine support, transition and dependent cloth updated. Hair follows 12 actual posterior Dress13 surface contacts through head-relative matrices; fallback follows continuous dominant rear skirt chains. 23 cloth synthetic samples, 5 hair poses per branch, 8 WARP cases, saved-scene and export checks passed. Game motion pending.",
+  "runtime_test": "v0.19: native mouth displacement transfer added; retains accepted Denia rest face and v0.18 body/hair/cloth. CPU and six D3D11 WARP cases passed. Main-agent Blender MCP preview and vertex correspondence passed. Game speech/jaw observation pending; one-frame latency, eyes/brows remain static.",
   "outfit_coverage": [
     {
       "target": "TravelerGirl / installed LumineMod target",
@@ -186,7 +186,7 @@
     },
     "limitation": "Uses estimated editor pivots; this does not simulate game physics or validate actual game bone transforms."
   },
-  "candidate": "v0.18",
+  "candidate": "v0.19",
   "game_history": [
     {
       "candidate": "v0.1",
@@ -421,6 +421,12 @@
       "date": "2026-10-15",
       "state": "rear_waist_and_Dress13_hair_trial_offline_verified_game_pending",
       "details": "SkirtHairValidation.json"
+    },
+    {
+      "candidate": "v0.19",
+      "date": "2026-10-16",
+      "state": "offline_native_speech_transfer_passed_pending_user_game_observation",
+      "details": "MouthAnimationValidation.json; actual Denia face retained, native mouth displacement transfer, one-frame cache."
     }
   ],
   "facial_animation": {
@@ -428,12 +434,14 @@
     "source_mouth_vertices_mapped": 1108,
     "editable_shape_values": 0,
     "saved_file_reopen_check": "pass",
-    "runtime_bridge": "not implemented; Denia mouth still follows rigid head group 4; no native per-frame facial deltas connected",
-    "speech_and_jaw_game_acceptance": "not implemented; not passed",
-    "details": "../MouthAnimation.md (project product directory)",
+    "runtime_bridge": "v0.19: native 877-vertex mouth -> 1379 actual Denia lower-face/oral vertices, native GIMI resource copy and custom compute shader; head4 skinning retained",
+    "speech_and_jaw_game_acceptance": "pending_user_observation",
+    "details": "../FaceAnimation/README.md and MouthAnimationValidation.json",
     "source_morph_runtime_state": "57 source morphs preserved on five Denia face meshes; only rest geometry exported",
     "source_morph_collection": "TravelerGirlBody",
-    "face_shape": "actual DeniaRed PMX geometry"
+    "face_shape": "actual DeniaRed PMX geometry",
+    "latency_frames": 1,
+    "eyes_brows_connected": false
   },
   "face_hide_fix": "FaceHideValidation.json; capture native cdabcf6f before Texture++, restore same resource before skipping each original draw.",
   "drawn_vertices": 78588,
@@ -722,5 +730,6 @@
     "changed_cloth_export_records": 1488,
     "changed_fallback_hair_records": 9725,
     "game_acceptance": "pending"
-  }
+  },
+  "native_speech_transfer": "MouthAnimationValidation.json"
 }

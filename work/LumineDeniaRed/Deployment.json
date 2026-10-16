@@ -1,9 +1,9 @@
 {
-  "date": "2026-10-15",
-  "candidate": "v0.18",
+  "date": "2026-10-16",
+  "candidate": "v0.19",
   "source": "F:\\GenshinMod\\work\\LumineDeniaRed\\Mod",
   "destination": "E:\\GIMI\\Mods\\LumineDeniaRed",
-  "file_count": 36,
+  "file_count": 40,
   "files": [
     {
       "path": "AccessoryFitValidation.json",
@@ -47,8 +47,8 @@
     },
     {
       "path": "LumineDeniaRed.ini",
-      "size": 10637,
-      "sha256": "812ebf0adbca1f1d8fb03eb1aa7885e284e853311fdc5c2da035c70ff4d46979"
+      "size": 12384,
+      "sha256": "456ace7a9e00662ea3dd6bf1bd7f4ad0c00db69ad21769e41c9144235bed3d34"
     },
     {
       "path": "MirrorBindingValidation.json",
@@ -56,9 +56,29 @@
       "sha256": "abff0f21460b981ad6b591b42fb0245b4b1111d648a94ea8e6f20f09f1a2a761"
     },
     {
+      "path": "MouthAnimation.hlsl",
+      "size": 1594,
+      "sha256": "0521a8c226e1a3218fa7ade737114658d6dc5bd68f923129d88421bc555128a5"
+    },
+    {
+      "path": "MouthAnimationValidation.json",
+      "size": 3393,
+      "sha256": "742ef4d5afaa678fb0093ab076c1e1312b7b506546dc1fd10d1f48fdeaab4fad"
+    },
+    {
+      "path": "MouthMap.buf",
+      "size": 66192,
+      "sha256": "d965a85653c71cd3cbc3ec626fb21405e6e7ee8e01563f35e03b58fcf7a6fe92"
+    },
+    {
+      "path": "MouthNeutral.buf",
+      "size": 35080,
+      "sha256": "2c5db5fb88edd60c11356a6baf8c682baef233c4876afa246e3bc33418bb7add"
+    },
+    {
       "path": "README.md",
-      "size": 14305,
-      "sha256": "261d0ae2f00f6a6107f877795ed20c114c7e6535cd4e2b5e8255aa5c41d2f15a"
+      "size": 14491,
+      "sha256": "d15ebe86aac84e6de217d3d387877c4691f0fdf01cf2de50dba1a2fa17ec4493"
     },
     {
       "path": "RibbonBindingValidation.json",
@@ -182,22 +202,12 @@
     },
     {
       "path": "Validation.json",
-      "size": 27397,
-      "sha256": "09d604e69ac552ecdc4bff278d6c46c5af874e4f3d2bfe08c0a68dfd9d5d4928"
+      "size": 27814,
+      "sha256": "b648c10a33d7aae03984287fdcdd2412bbdfb87e94b84bbe3113da30e129bce1"
     }
   ],
-  "changed_this_deployment": [
-    "HairBlend.buf",
-    "HairRibbonSkinning.hlsl",
-    "HairTransforms.buf",
-    "LumineDeniaRed.ini",
-    "README.md",
-    "SkirtHairValidation.json",
-    "TravelerGirlBlend.buf",
-    "Validation.json"
-  ],
-  "validation": "SkirtHairValidation.json",
-  "repository_and_live_sha256_equal": true,
-  "game_motion_tested": false,
-  "disabled_original_mod_preserved": true
+  "repo_live_byte_equal": true,
+  "game_speech_jaw_acceptance": "pending_user_observation",
+  "gimi_dll_or_game_files_changed": false,
+  "previous_candidate": "v0.18 retained by Git, no extra active candidate folder"
 }

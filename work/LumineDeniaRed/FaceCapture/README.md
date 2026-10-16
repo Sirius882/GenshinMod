@@ -1,6 +1,6 @@
 # 普通荧原版脸部读取
 
-2026-10-16。当前身体、头发和 Denia 脸仍使用 v0.18；本目录只准备读取，不代表口型接入完成。
+2026-10-16。读取已完成：`FrameAnalysis-2026-10-16-123447` 和 `123510` 各包含眉毛、嘴部/下脸、眼部三个原生动态网格，共 2,042 顶点。已恢复临时 Hunting、Launcher 开关并移除交付目录中的辅助 INI。后续候选口型见 [FaceAnimation/README.md](../FaceAnimation/README.md)；以下保留可复用读取说明。
 
 成品边界：仅使用当前 GIMI 已支持的 TextureOverride、资源复制、CustomShader 和标准 INI/BUF/IB/DDS/HLSL。不得修改游戏文件、游戏内存或 GIMI DLL，不新增注入器、加载器补丁或运行时外部依赖。Hunting/FrameAnalysis 是制作阶段的内置读取功能，采集后恢复设置；成品运行不依赖 Hunting、Python 或采集工具。
 

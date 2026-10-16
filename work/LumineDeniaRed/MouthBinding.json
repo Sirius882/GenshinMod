@@ -1,12 +1,12 @@
 {
-  "date": "2026-10-14",
-  "status": "source_mouth_morphs_restored_runtime_bridge_pending",
+  "date": "2026-10-16",
+  "status": "source_morphs_preserved_native_speech_bridge_offline_passed_pending_game",
   "source_pmx": "Models/deniaRed/deniaRed.pmx",
   "source_scale": 0.08,
   "axis_mapping": "v0.8 PMX dx,dy,dz -> editor .08dx,.08dy,-.08dz; v0.10 additionally reflects local X, so mouth deltas use -.08dx,.08dy,-.08dz.",
   "mouth_morph_count": 57,
   "source_mouth_vertices": 1108,
-  "runtime_binding": "Denia lips, jaw and oral geometry are restored; exported rest vertices use head group 4; native per-frame animation transfer not implemented",
+  "runtime_binding": "v0.19: native mouth displacement transfer runs before head4 skinning on actual Denia geometry; source PMX morphs remain authoring data; game speech/jaw observation pending; one-frame latency",
   "objects": [
     {
       "object": "DeniaRed_Body_04",
@@ -137043,5 +137043,6 @@
     ],
     "source_ids": "unchanged",
     "native_runtime_bridge": "still unimplemented"
-  }
+  },
+  "source_mapping_date": "2026-10-14"
 }
