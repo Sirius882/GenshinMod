@@ -1,6 +1,6 @@
 {
   "date": "2026-10-16",
-  "version": "0.2",
+  "version": "0.3",
   "status": "offline_pass_pending_game_observation",
   "target": "Neuvillette default outfit",
   "source_pmx": "Models/cartethyiaBig/cartethyiaBig.pmx",
@@ -18,8 +18,8 @@
   "pose_report": "NaturalPoseValidation.json",
   "retarget_shader_report": "RetargetValidation.json",
   "editor_report": "EditorValidation.json",
-  "pose_cases": 12,
-  "max_edge_ratio": 1.6870932434801376,
+  "pose_cases": 14,
+  "max_edge_ratio": 1.7579293649227217,
   "edges_above_2x": 0,
   "unchanged_material_assets_verified_by_hash": 17,
   "material_shader_validation": "ShaderValidation.json from v0.1 applies to unchanged FabricComposite and cutout implementation; actual game shadows unverified.",
@@ -29,5 +29,10 @@
     "Original long train extends below feet; no compression was applied.",
     "No game facial animation or new cloth collision physics.",
     "Current game execution, shadows and all real actions require user observation."
-  ]
+  ],
+  "arm_rest_alignment": "ArmRestAlignment.json",
+  "arm_rest_basis_corrected_source_bones": 65,
+  "arm_ornament_changed_blend_records": 507,
+  "geometry_buffers_byte_identical_to_v02": true,
+  "game_acceptance": "pending_user_arm_idle_observation"
 }

@@ -1,17 +1,17 @@
 {
-  "version": "0.2",
+  "version": "0.3",
   "D3DCompile": "PASS",
   "D3D11_WARP": "PASS",
   "source_bones": 529,
   "cases": [
     {
       "case": "identity",
-      "max_gpu_error": 0.0,
+      "max_gpu_error": 4.5908203877287335e-08,
       "source_joint_continuity": true
     },
     {
       "case": "translation",
-      "max_gpu_error": 1.1920928966180355e-08,
+      "max_gpu_error": 6.290168474976099e-08,
       "source_joint_continuity": true
     },
     {
@@ -21,17 +21,17 @@
     },
     {
       "case": "uniform_scale",
-      "max_gpu_error": 4.768371586472142e-08,
+      "max_gpu_error": 1.308972985558654e-07,
       "source_joint_continuity": true
     },
     {
       "case": "arms",
-      "max_gpu_error": 5.392790458635943e-08,
+      "max_gpu_error": 1.6603614239052433e-07,
       "source_joint_continuity": true
     },
     {
       "case": "legs",
-      "max_gpu_error": 1.8010309826843596e-08,
+      "max_gpu_error": 4.5908203877287335e-08,
       "source_joint_continuity": true
     },
     {
@@ -46,27 +46,41 @@
     },
     {
       "case": "elbows",
-      "max_gpu_error": 1.661743165293217e-08,
+      "max_gpu_error": 4.5908203877287335e-08,
       "source_joint_continuity": true
     },
     {
       "case": "knees",
-      "max_gpu_error": 1.6426245807998896e-08,
+      "max_gpu_error": 4.5908203877287335e-08,
       "source_joint_continuity": true
     },
     {
       "case": "torso",
-      "max_gpu_error": 5.528144386701683e-08,
+      "max_gpu_error": 6.455239176528238e-08,
       "source_joint_continuity": true
     },
     {
       "case": "arbitrary_native_translations",
-      "max_gpu_error": 0.0,
+      "max_gpu_error": 4.5908203877287335e-08,
+      "source_joint_continuity": true
+    },
+    {
+      "case": "idle_standing",
+      "max_gpu_error": 1.5632391370257182e-07,
+      "source_joint_continuity": true
+    },
+    {
+      "case": "idle_whole_turn",
+      "max_gpu_error": 1.5632391370257182e-07,
       "source_joint_continuity": true
     }
   ],
   "native_nonroot_translations_ignored": true,
-  "rest_pose_identity": true,
+  "source_rest_geometry_unchanged": true,
+  "arm_rest_basis_aligned": true,
+  "idle_arm_angle_from_down_degrees": 8,
+  "idle_upper_and_forearm_length_preserved": true,
   "source_joint_continuity": true,
+  "idle_reference": "Synthetic native arm matrices with 8-degree outward angle, not a captured game idle.",
   "actual_game_execution_verified": false
 }

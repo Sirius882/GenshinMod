@@ -1,5 +1,5 @@
 {
-  "version": "0.2",
+  "version": "0.3",
   "uniform_scale": 0.73,
   "geometry": "Every remaining vertex equals the user source position times one global scale; no per-axis or per-bone fitting.",
   "weights": "Original PMX weights with local pelvis/thigh and elbow transition smoothing; source geometry and joint pivots are unchanged.",
@@ -301,7 +301,12 @@
         "64": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": 28.57786599164467,
+      "arm_rest_cos_sin": [
+        0.8781678339945499,
+        0.4783526474655707
+      ]
     },
     {
       "index": 8,
@@ -316,7 +321,12 @@
         "64": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": 28.57786599164467,
+      "arm_rest_cos_sin": [
+        0.8781678339945499,
+        0.4783526474655707
+      ]
     },
     {
       "index": 9,
@@ -331,7 +341,12 @@
         "84": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": 20.924959638361102,
+      "arm_rest_cos_sin": [
+        0.934048980668572,
+        0.35714493096220984
+      ]
     },
     {
       "index": 10,
@@ -346,7 +361,12 @@
         "84": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": 20.924959638361102,
+      "arm_rest_cos_sin": [
+        0.934048980668572,
+        0.35714493096220984
+      ]
     },
     {
       "index": 11,
@@ -361,7 +381,12 @@
         "84": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": 20.924959638361102,
+      "arm_rest_cos_sin": [
+        0.934048980668572,
+        0.35714493096220984
+      ]
     },
     {
       "index": 12,
@@ -376,7 +401,12 @@
         "84": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": 20.924959638361102,
+      "arm_rest_cos_sin": [
+        0.934048980668572,
+        0.35714493096220984
+      ]
     },
     {
       "index": 13,
@@ -391,7 +421,12 @@
         "64": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": 28.57786599164467,
+      "arm_rest_cos_sin": [
+        0.8781678339945499,
+        0.4783526474655707
+      ]
     },
     {
       "index": 14,
@@ -451,7 +486,12 @@
         "67": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": -28.57786599164468,
+      "arm_rest_cos_sin": [
+        0.8781678339945499,
+        -0.4783526474655708
+      ]
     },
     {
       "index": 18,
@@ -466,7 +506,12 @@
         "67": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": -28.57786599164468,
+      "arm_rest_cos_sin": [
+        0.8781678339945499,
+        -0.4783526474655708
+      ]
     },
     {
       "index": 19,
@@ -481,7 +526,12 @@
         "103": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": -20.924959638361088,
+      "arm_rest_cos_sin": [
+        0.9340489806685721,
+        -0.3571449309622097
+      ]
     },
     {
       "index": 20,
@@ -496,7 +546,12 @@
         "103": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": -20.924959638361088,
+      "arm_rest_cos_sin": [
+        0.9340489806685721,
+        -0.3571449309622097
+      ]
     },
     {
       "index": 21,
@@ -7240,7 +7295,12 @@
         "103": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": -20.924959638361088,
+      "arm_rest_cos_sin": [
+        0.9340489806685721,
+        -0.3571449309622097
+      ]
     },
     {
       "index": 448,
@@ -7255,7 +7315,12 @@
         "104": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": -20.924959638361088,
+      "arm_rest_cos_sin": [
+        0.9340489806685721,
+        -0.3571449309622097
+      ]
     },
     {
       "index": 449,
@@ -7270,7 +7335,12 @@
         "104": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": -20.924959638361088,
+      "arm_rest_cos_sin": [
+        0.9340489806685721,
+        -0.3571449309622097
+      ]
     },
     {
       "index": 450,
@@ -7285,7 +7355,12 @@
         "84": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": 20.924959638361102,
+      "arm_rest_cos_sin": [
+        0.934048980668572,
+        0.35714493096220984
+      ]
     },
     {
       "index": 451,
@@ -7300,7 +7375,12 @@
         "85": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": 20.924959638361102,
+      "arm_rest_cos_sin": [
+        0.934048980668572,
+        0.35714493096220984
+      ]
     },
     {
       "index": 452,
@@ -7315,7 +7395,12 @@
         "85": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": 20.924959638361102,
+      "arm_rest_cos_sin": [
+        0.934048980668572,
+        0.35714493096220984
+      ]
     },
     {
       "index": 453,
@@ -7330,7 +7415,12 @@
         "93": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": -20.924959638361088,
+      "arm_rest_cos_sin": [
+        0.9340489806685721,
+        -0.3571449309622097
+      ]
     },
     {
       "index": 454,
@@ -7345,7 +7435,12 @@
         "74": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": 20.924959638361102,
+      "arm_rest_cos_sin": [
+        0.934048980668572,
+        0.35714493096220984
+      ]
     },
     {
       "index": 455,
@@ -7360,7 +7455,12 @@
         "94": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": -20.924959638361088,
+      "arm_rest_cos_sin": [
+        0.9340489806685721,
+        -0.3571449309622097
+      ]
     },
     {
       "index": 456,
@@ -7375,7 +7475,12 @@
         "75": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": 20.924959638361102,
+      "arm_rest_cos_sin": [
+        0.934048980668572,
+        0.35714493096220984
+      ]
     },
     {
       "index": 457,
@@ -7390,7 +7495,12 @@
         "95": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": -20.924959638361088,
+      "arm_rest_cos_sin": [
+        0.9340489806685721,
+        -0.3571449309622097
+      ]
     },
     {
       "index": 458,
@@ -7405,7 +7515,12 @@
         "76": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": 20.924959638361102,
+      "arm_rest_cos_sin": [
+        0.934048980668572,
+        0.35714493096220984
+      ]
     },
     {
       "index": 459,
@@ -7420,7 +7535,12 @@
         "104": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": -20.924959638361088,
+      "arm_rest_cos_sin": [
+        0.9340489806685721,
+        -0.3571449309622097
+      ]
     },
     {
       "index": 460,
@@ -7435,7 +7555,12 @@
         "85": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": 20.924959638361102,
+      "arm_rest_cos_sin": [
+        0.934048980668572,
+        0.35714493096220984
+      ]
     },
     {
       "index": 461,
@@ -7450,7 +7575,12 @@
         "90": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": -20.924959638361088,
+      "arm_rest_cos_sin": [
+        0.9340489806685721,
+        -0.3571449309622097
+      ]
     },
     {
       "index": 462,
@@ -7465,7 +7595,12 @@
         "71": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": 20.924959638361102,
+      "arm_rest_cos_sin": [
+        0.934048980668572,
+        0.35714493096220984
+      ]
     },
     {
       "index": 463,
@@ -7480,7 +7615,12 @@
         "91": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": -20.924959638361088,
+      "arm_rest_cos_sin": [
+        0.9340489806685721,
+        -0.3571449309622097
+      ]
     },
     {
       "index": 464,
@@ -7495,7 +7635,12 @@
         "72": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": 20.924959638361102,
+      "arm_rest_cos_sin": [
+        0.934048980668572,
+        0.35714493096220984
+      ]
     },
     {
       "index": 465,
@@ -7510,7 +7655,12 @@
         "92": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": -20.924959638361088,
+      "arm_rest_cos_sin": [
+        0.9340489806685721,
+        -0.3571449309622097
+      ]
     },
     {
       "index": 466,
@@ -7525,7 +7675,12 @@
         "73": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": 20.924959638361102,
+      "arm_rest_cos_sin": [
+        0.934048980668572,
+        0.35714493096220984
+      ]
     },
     {
       "index": 467,
@@ -7540,7 +7695,12 @@
         "104": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": -20.924959638361088,
+      "arm_rest_cos_sin": [
+        0.9340489806685721,
+        -0.3571449309622097
+      ]
     },
     {
       "index": 468,
@@ -7555,7 +7715,12 @@
         "85": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": 20.924959638361102,
+      "arm_rest_cos_sin": [
+        0.934048980668572,
+        0.35714493096220984
+      ]
     },
     {
       "index": 469,
@@ -7570,7 +7735,12 @@
         "99": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": -20.924959638361088,
+      "arm_rest_cos_sin": [
+        0.9340489806685721,
+        -0.3571449309622097
+      ]
     },
     {
       "index": 470,
@@ -7585,7 +7755,12 @@
         "80": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": 20.924959638361102,
+      "arm_rest_cos_sin": [
+        0.934048980668572,
+        0.35714493096220984
+      ]
     },
     {
       "index": 471,
@@ -7600,7 +7775,12 @@
         "100": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": -20.924959638361088,
+      "arm_rest_cos_sin": [
+        0.9340489806685721,
+        -0.3571449309622097
+      ]
     },
     {
       "index": 472,
@@ -7615,7 +7795,12 @@
         "81": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": 20.924959638361102,
+      "arm_rest_cos_sin": [
+        0.934048980668572,
+        0.35714493096220984
+      ]
     },
     {
       "index": 473,
@@ -7630,7 +7815,12 @@
         "101": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": -20.924959638361088,
+      "arm_rest_cos_sin": [
+        0.9340489806685721,
+        -0.3571449309622097
+      ]
     },
     {
       "index": 474,
@@ -7645,7 +7835,12 @@
         "82": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": 20.924959638361102,
+      "arm_rest_cos_sin": [
+        0.934048980668572,
+        0.35714493096220984
+      ]
     },
     {
       "index": 475,
@@ -7660,7 +7855,12 @@
         "103": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": -20.924959638361088,
+      "arm_rest_cos_sin": [
+        0.9340489806685721,
+        -0.3571449309622097
+      ]
     },
     {
       "index": 476,
@@ -7675,7 +7875,12 @@
         "84": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": 20.924959638361102,
+      "arm_rest_cos_sin": [
+        0.934048980668572,
+        0.35714493096220984
+      ]
     },
     {
       "index": 477,
@@ -7690,7 +7895,12 @@
         "103": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": -20.924959638361088,
+      "arm_rest_cos_sin": [
+        0.9340489806685721,
+        -0.3571449309622097
+      ]
     },
     {
       "index": 478,
@@ -7705,7 +7915,12 @@
         "84": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": 20.924959638361102,
+      "arm_rest_cos_sin": [
+        0.934048980668572,
+        0.35714493096220984
+      ]
     },
     {
       "index": 479,
@@ -7720,7 +7935,12 @@
         "103": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": -20.924959638361088,
+      "arm_rest_cos_sin": [
+        0.9340489806685721,
+        -0.3571449309622097
+      ]
     },
     {
       "index": 480,
@@ -7735,7 +7955,12 @@
         "84": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": 20.924959638361102,
+      "arm_rest_cos_sin": [
+        0.934048980668572,
+        0.35714493096220984
+      ]
     },
     {
       "index": 481,
@@ -7780,7 +8005,12 @@
         "67": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": -28.57786599164468,
+      "arm_rest_cos_sin": [
+        0.8781678339945499,
+        -0.4783526474655708
+      ]
     },
     {
       "index": 484,
@@ -7795,7 +8025,12 @@
         "64": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": 28.57786599164467,
+      "arm_rest_cos_sin": [
+        0.8781678339945499,
+        0.4783526474655707
+      ]
     },
     {
       "index": 485,
@@ -7810,7 +8045,12 @@
         "67": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": -28.57786599164468,
+      "arm_rest_cos_sin": [
+        0.8781678339945499,
+        -0.4783526474655708
+      ]
     },
     {
       "index": 486,
@@ -7825,7 +8065,12 @@
         "64": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": 28.57786599164467,
+      "arm_rest_cos_sin": [
+        0.8781678339945499,
+        0.4783526474655707
+      ]
     },
     {
       "index": 487,
@@ -7840,7 +8085,12 @@
         "67": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": -28.57786599164468,
+      "arm_rest_cos_sin": [
+        0.8781678339945499,
+        -0.4783526474655708
+      ]
     },
     {
       "index": 488,
@@ -7855,7 +8105,12 @@
         "64": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": 28.57786599164467,
+      "arm_rest_cos_sin": [
+        0.8781678339945499,
+        0.4783526474655707
+      ]
     },
     {
       "index": 489,
@@ -7870,7 +8125,12 @@
         "104": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": -20.924959638361088,
+      "arm_rest_cos_sin": [
+        0.9340489806685721,
+        -0.3571449309622097
+      ]
     },
     {
       "index": 490,
@@ -7885,7 +8145,12 @@
         "85": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": 20.924959638361102,
+      "arm_rest_cos_sin": [
+        0.934048980668572,
+        0.35714493096220984
+      ]
     },
     {
       "index": 491,
@@ -7900,7 +8165,12 @@
         "96": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": -20.924959638361088,
+      "arm_rest_cos_sin": [
+        0.9340489806685721,
+        -0.3571449309622097
+      ]
     },
     {
       "index": 492,
@@ -7915,7 +8185,12 @@
         "77": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": 20.924959638361102,
+      "arm_rest_cos_sin": [
+        0.934048980668572,
+        0.35714493096220984
+      ]
     },
     {
       "index": 493,
@@ -7930,7 +8205,12 @@
         "97": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": -20.924959638361088,
+      "arm_rest_cos_sin": [
+        0.9340489806685721,
+        -0.3571449309622097
+      ]
     },
     {
       "index": 494,
@@ -7945,7 +8225,12 @@
         "78": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": 20.924959638361102,
+      "arm_rest_cos_sin": [
+        0.934048980668572,
+        0.35714493096220984
+      ]
     },
     {
       "index": 495,
@@ -7960,7 +8245,12 @@
         "98": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": -20.924959638361088,
+      "arm_rest_cos_sin": [
+        0.9340489806685721,
+        -0.3571449309622097
+      ]
     },
     {
       "index": 496,
@@ -7975,7 +8265,12 @@
         "79": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": 20.924959638361102,
+      "arm_rest_cos_sin": [
+        0.934048980668572,
+        0.35714493096220984
+      ]
     },
     {
       "index": 497,
@@ -7990,7 +8285,12 @@
         "113": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": -20.924959638361088,
+      "arm_rest_cos_sin": [
+        0.9340489806685721,
+        -0.3571449309622097
+      ]
     },
     {
       "index": 498,
@@ -8005,7 +8305,12 @@
         "110": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": 20.924959638361102,
+      "arm_rest_cos_sin": [
+        0.934048980668572,
+        0.35714493096220984
+      ]
     },
     {
       "index": 499,
@@ -8020,7 +8325,12 @@
         "114": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": -20.924959638361088,
+      "arm_rest_cos_sin": [
+        0.9340489806685721,
+        -0.3571449309622097
+      ]
     },
     {
       "index": 500,
@@ -8035,7 +8345,12 @@
         "111": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": 20.924959638361102,
+      "arm_rest_cos_sin": [
+        0.934048980668572,
+        0.35714493096220984
+      ]
     },
     {
       "index": 501,
@@ -8050,7 +8365,12 @@
         "115": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": -20.924959638361088,
+      "arm_rest_cos_sin": [
+        0.9340489806685721,
+        -0.3571449309622097
+      ]
     },
     {
       "index": 502,
@@ -8065,7 +8385,12 @@
         "112": 1.0
       },
       "anchor_source": -1,
-      "anchor_native": 31
+      "anchor_native": 31,
+      "arm_rest_correction_degrees": 20.924959638361102,
+      "arm_rest_cos_sin": [
+        0.934048980668572,
+        0.35714493096220984
+      ]
     },
     {
       "index": 503,
@@ -8458,7 +8783,7 @@
       "anchor_native": 31
     }
   ],
-  "runtime_validation": "pending",
+  "runtime_validation": "pending_user_observation",
   "max_hierarchy_depth": 31,
   "cloth_motion": "Relative native coat rotation reattached to source cloth root; native translations and bone lengths are not copied.",
   "hip_weight_smoothing": {
@@ -8475,5 +8800,15 @@
     "export_vertices_changed": 262,
     "iterations": 12,
     "position_changes": 0
+  },
+  "arm_rest_alignment": "ArmRestAlignment.json",
+  "arm_ornament_transition_smoothing": {
+    "material": 21,
+    "source_material": "Down_Flower",
+    "changed_vertices": 507,
+    "iterations": 8,
+    "max_weight_delta": 0.0827100398573326,
+    "position_changes": 0,
+    "reason": "Preserve the chest-to-upper-arm ornament transition while lowering the arms."
   }
 }

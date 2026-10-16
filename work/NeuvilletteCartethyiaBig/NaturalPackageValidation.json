@@ -1,5 +1,5 @@
 {
-  "version": "0.2",
+  "version": "0.3",
   "source_palette": 529,
   "native_palette": 116,
   "export_vertices": 70867,
@@ -31,5 +31,7 @@
   "actual_game_execution": "pending",
   "source_scale": 0.73,
   "geometry_fit": "uniform scale only, no bone-length or per-axis deformation",
-  "known_limit": "Long source train remains below the feet in rest pose; not shortened or compressed to fit Neuvillette."
+  "known_limit": "Long source train remains below the feet in rest pose; not shortened or compressed to fit Neuvillette.",
+  "arm_rest_basis": "fourth metadata row .zw = planar cos/sin, zero pair = identity",
+  "geometry_buffers_byte_identical_to_v02": true
 }

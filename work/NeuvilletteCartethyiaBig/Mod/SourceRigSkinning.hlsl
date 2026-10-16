@@ -1,5 +1,5 @@
 Buffer<float4> NativeBones : register(t0);
-// Four float4 rows per source bone: pivot/parent, native indices, weights, attachment.
+// Four rows: pivot/parent, native indices, weights, attachment + arm rest cos/sin.
 Buffer<float4> SourceRig : register(t1);
 RWBuffer<float4> SourceBones : register(u0);
 
@@ -34,7 +34,11 @@ float3x3 DriverRotation(uint bone, uint rows)
     float3x3 result = (float3x3)0;
     [unroll] for (uint i=0; i<4; ++i)
         if (weights[i]>0) result += weights[i]*NativeRotation(ids[i],rows);
-    return RigidRotation(result);
+    float2 rest = SourceRig[bone*4+3].zw;
+    if (dot(rest,rest) < 0.5) rest = float2(1,0);
+    // Native deltas start at a different arm pose; align bases before animating.
+    return mul(RigidRotation(result),float3x3(rest.x,-rest.y,0,
+        rest.y,rest.x,0, 0,0,1));
 }
 
 float3x3 Rotation(uint bone, uint rows)

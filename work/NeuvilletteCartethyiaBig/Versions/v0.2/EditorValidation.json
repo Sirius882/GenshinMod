@@ -1,0 +1,16 @@
+{
+  "version": "0.2",
+  "saved_project_reopened": true,
+  "project": "NeuvilletteCartethyiaBig_Natural.blend",
+  "visible_export_meshes": 24,
+  "source_palette_bones": 529,
+  "source_morphs_retained": 117,
+  "source_original_hidden": true,
+  "linked_textures_resolve": 27,
+  "weights_valid_after_reopen": true,
+  "geometry_uniform_scale": 0.73,
+  "source_vertex_max_error": 5.960464477539063e-08,
+  "vertex_count_before_export_seams": 70283,
+  "project_sha256": "d5c7775a227ad2bf947b0dd30b3d96bc414c293beb7e28199555a2ee71416b29",
+  "game_validation": false
+}

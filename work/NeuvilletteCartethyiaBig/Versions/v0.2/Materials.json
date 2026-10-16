@@ -1,0 +1,242 @@
+[
+  {
+    "part": "Head",
+    "first_index": 0,
+    "name": "NeuvilletteHead",
+    "material_index": 23,
+    "diffuse_source": "F:\\GenshinMod\\Models\\cartethyiaBig\\textures\\Hair_D.png",
+    "vertex_count": 9268,
+    "index_count": 31272,
+    "index_offset": 0
+  },
+  {
+    "part": "Body",
+    "first_index": 33879,
+    "name": "NeuvilletteBody",
+    "material_index": 0,
+    "diffuse_source": "F:\\GenshinMod\\Models\\cartethyiaBig\\textures\\Face_D.png",
+    "vertex_count": 1506,
+    "index_count": 7188,
+    "index_offset": 0
+  },
+  {
+    "part": "Body",
+    "first_index": 33879,
+    "name": "Cart_Body_02",
+    "material_index": 2,
+    "diffuse_source": "F:\\GenshinMod\\Models\\cartethyiaBig\\textures\\Face_D.png",
+    "vertex_count": 511,
+    "index_count": 2190,
+    "index_offset": 7188
+  },
+  {
+    "part": "Body",
+    "first_index": 33879,
+    "name": "Cart_Body_03",
+    "material_index": 3,
+    "diffuse_source": "F:\\GenshinMod\\Models\\cartethyiaBig\\textures\\Face_D.png",
+    "vertex_count": 258,
+    "index_count": 864,
+    "index_offset": 9378
+  },
+  {
+    "part": "Body",
+    "first_index": 33879,
+    "name": "Cart_Body_04",
+    "material_index": 4,
+    "diffuse_source": "F:\\GenshinMod\\Models\\cartethyiaBig\\textures\\Face_D.png",
+    "vertex_count": 686,
+    "index_count": 2340,
+    "index_offset": 10242
+  },
+  {
+    "part": "Body",
+    "first_index": 33879,
+    "name": "Cart_Body_05",
+    "material_index": 5,
+    "diffuse_source": "F:\\GenshinMod\\Models\\cartethyiaBig\\textures\\Face_D.png",
+    "vertex_count": 216,
+    "index_count": 600,
+    "index_offset": 12582
+  },
+  {
+    "part": "Body",
+    "first_index": 33879,
+    "name": "Cart_Body_06",
+    "material_index": 6,
+    "diffuse_source": "F:\\GenshinMod\\Models\\cartethyiaBig\\textures\\Eye_D.png",
+    "vertex_count": 308,
+    "index_count": 1512,
+    "index_offset": 13182
+  },
+  {
+    "part": "Body",
+    "first_index": 33879,
+    "name": "Cart_Body_10",
+    "material_index": 10,
+    "diffuse_source": "F:\\GenshinMod\\Models\\cartethyiaBig\\textures\\Up_D.png",
+    "vertex_count": 8888,
+    "index_count": 44814,
+    "index_offset": 14694
+  },
+  {
+    "part": "Body",
+    "first_index": 33879,
+    "name": "Cart_Body_13",
+    "material_index": 13,
+    "diffuse_source": "F:\\GenshinMod\\Models\\cartethyiaBig\\textures\\Up_D.png",
+    "vertex_count": 1102,
+    "index_count": 3162,
+    "index_offset": 59508
+  },
+  {
+    "part": "Body",
+    "first_index": 33879,
+    "name": "Cart_Body_14",
+    "material_index": 14,
+    "diffuse_source": "F:\\GenshinMod\\Models\\cartethyiaBig\\textures\\Up_Metal.png",
+    "vertex_count": 416,
+    "index_count": 1140,
+    "index_offset": 62670
+  },
+  {
+    "part": "Body",
+    "first_index": 33879,
+    "name": "Cart_Body_15",
+    "material_index": 15,
+    "diffuse_source": "F:\\GenshinMod\\Models\\cartethyiaBig\\textures\\Up_Skin.png",
+    "vertex_count": 5238,
+    "index_count": 28014,
+    "index_offset": 63810
+  },
+  {
+    "part": "Body",
+    "first_index": 33879,
+    "name": "Cart_Body_16",
+    "material_index": 16,
+    "diffuse_source": "F:\\GenshinMod\\Models\\cartethyiaBig\\textures\\Down_D.png",
+    "vertex_count": 2186,
+    "index_count": 7980,
+    "index_offset": 91824
+  },
+  {
+    "part": "Body",
+    "first_index": 33879,
+    "name": "Cart_Body_17",
+    "material_index": 17,
+    "diffuse_source": "F:\\GenshinMod\\Models\\cartethyiaBig\\textures\\Down_Metal.png",
+    "vertex_count": 5646,
+    "index_count": 14034,
+    "index_offset": 99804
+  },
+  {
+    "part": "Body",
+    "first_index": 33879,
+    "name": "Cart_Body_18",
+    "material_index": 18,
+    "diffuse_source": "F:\\GenshinMod\\Models\\cartethyiaBig\\textures\\Down_D.png",
+    "vertex_count": 480,
+    "index_count": 960,
+    "index_offset": 113838
+  },
+  {
+    "part": "Body",
+    "first_index": 33879,
+    "name": "Cart_Body_19",
+    "material_index": 19,
+    "diffuse_source": "F:\\GenshinMod\\Models\\cartethyiaBig\\textures\\Down_D.png",
+    "vertex_count": 3118,
+    "index_count": 8952,
+    "index_offset": 114798
+  },
+  {
+    "part": "Body",
+    "first_index": 33879,
+    "name": "Cart_Body_20",
+    "material_index": 20,
+    "diffuse_source": "F:\\GenshinMod\\Models\\cartethyiaBig\\textures\\Down_D.png",
+    "vertex_count": 268,
+    "index_count": 1050,
+    "index_offset": 123750
+  },
+  {
+    "part": "Body",
+    "first_index": 33879,
+    "name": "Cart_Body_21",
+    "material_index": 21,
+    "diffuse_source": "F:\\GenshinMod\\Models\\cartethyiaBig\\textures\\Down_D.png",
+    "vertex_count": 4368,
+    "index_count": 11124,
+    "index_offset": 124800
+  },
+  {
+    "part": "Body",
+    "first_index": 33879,
+    "name": "Cart_Body_22",
+    "material_index": 22,
+    "diffuse_source": "F:\\GenshinMod\\Models\\cartethyiaBig\\textures\\Down_D.png",
+    "vertex_count": 6403,
+    "index_count": 20334,
+    "index_offset": 135924
+  },
+  {
+    "part": "Body",
+    "first_index": 33879,
+    "name": "Cart_Body_25",
+    "material_index": 25,
+    "diffuse_source": "F:\\GenshinMod\\Models\\cartethyiaBig\\textures\\Bangs_D.png",
+    "vertex_count": 6422,
+    "index_count": 19545,
+    "index_offset": 156258
+  },
+  {
+    "part": "Dress",
+    "first_index": 79377,
+    "name": "NeuvilletteDress",
+    "material_index": 8,
+    "diffuse_source": "F:\\GenshinMod\\Models\\cartethyiaBig\\textures\\Cloth_D.png",
+    "vertex_count": 5864,
+    "index_count": 20778,
+    "index_offset": 0
+  },
+  {
+    "part": "Dress",
+    "first_index": 79377,
+    "name": "Cart_Dress_09",
+    "material_index": 9,
+    "diffuse_source": "F:\\GenshinMod\\Models\\cartethyiaBig\\textures\\Cloth_Metal.png",
+    "vertex_count": 558,
+    "index_count": 2244,
+    "index_offset": 20778
+  },
+  {
+    "part": "Dress",
+    "first_index": 79377,
+    "name": "Cart_Dress_11",
+    "material_index": 11,
+    "diffuse_source": "F:\\GenshinMod\\Models\\cartethyiaBig\\textures\\Up_D.png",
+    "vertex_count": 2700,
+    "index_count": 10410,
+    "index_offset": 23022
+  },
+  {
+    "part": "Dress",
+    "first_index": 79377,
+    "name": "Cart_Dress_12",
+    "material_index": 12,
+    "diffuse_source": "F:\\GenshinMod\\Models\\cartethyiaBig\\textures\\Up_D.png",
+    "vertex_count": 2888,
+    "index_count": 11262,
+    "index_offset": 33432
+  },
+  {
+    "part": "Dress",
+    "first_index": 79377,
+    "name": "Cart_Dress_27",
+    "material_index": 27,
+    "diffuse_source": "F:\\GenshinMod\\Models\\cartethyiaBig\\textures\\Alpha_D.png",
+    "vertex_count": 1569,
+    "index_count": 6162,
+    "index_offset": 44694
+  }
+]
