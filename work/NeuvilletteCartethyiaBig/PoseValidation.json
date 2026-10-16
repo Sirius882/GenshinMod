@@ -1,10 +1,10 @@
 {
-  "version": "0.3",
+  "version": "0.4",
   "current_report": "NaturalPoseValidation.json",
-  "case_count": 14,
+  "case_count": 17,
   "max_edge_ratio": 1.7579293649227217,
   "edges_above_2x": 0,
-  "includes_synthetic_idle": true,
-  "historical_report": "Versions/v0.2/PoseValidation.json",
+  "includes_independent_upper_and_hem_cases": true,
+  "historical_report": "Versions/v0.3/PoseValidation.json",
   "actual_game_tested": false
 }

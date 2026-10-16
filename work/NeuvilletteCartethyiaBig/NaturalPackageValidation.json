@@ -1,5 +1,5 @@
 {
-  "version": "0.3",
+  "version": "0.4",
   "source_palette": 529,
   "native_palette": 116,
   "export_vertices": 70867,
@@ -33,5 +33,10 @@
   "geometry_fit": "uniform scale only, no bone-length or per-axis deformation",
   "known_limit": "Long source train remains below the feet in rest pose; not shortened or compressed to fit Neuvillette.",
   "arm_rest_basis": "fourth metadata row .zw = planar cos/sin, zero pair = identity",
-  "geometry_buffers_byte_identical_to_v02": true
+  "geometry_buffers_byte_identical_to_v02": true,
+  "source_rig_fourth_row": "source anchor index / upper attachment weight / arm rest cos / arm rest sin",
+  "waist_changed_blend_records": 310,
+  "cloth_bones": 278,
+  "lower_cloth_without_upper_rotation": 245,
+  "native_rasterizer_state_preserved_material_draws": 25
 }

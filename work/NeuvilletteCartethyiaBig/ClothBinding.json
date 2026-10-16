@@ -1,0 +1,44 @@
+{
+  "version": "0.4",
+  "cloth_bones": 278,
+  "short_skirt_roots_reparented": 15,
+  "lower_cloth_bones_without_upper_rotation": 245,
+  "upper_attachment_weight": "smoothstep(waist, original upper anchor, source bone height)",
+  "native_anchor": 31,
+  "native_lower_coat_chains": [
+    [
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    [
+      43,
+      44,
+      45,
+      46,
+      47
+    ],
+    [
+      48,
+      49,
+      50,
+      51
+    ],
+    [
+      52,
+      53,
+      54,
+      55
+    ]
+  ],
+  "actual_game_tested": false,
+  "source_positions_normals_uv_indices_unchanged": true,
+  "waist_changed_vertices_before_export": 310,
+  "waist_changed_export_blend_records": 310,
+  "waist_changed_materials": [
+    12
+  ],
+  "source_arm_alignment_unchanged": true
+}

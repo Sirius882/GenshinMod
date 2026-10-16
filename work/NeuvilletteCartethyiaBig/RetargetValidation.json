@@ -1,5 +1,5 @@
 {
-  "version": "0.3",
+  "version": "0.4",
   "D3DCompile": "PASS",
   "D3D11_WARP": "PASS",
   "source_bones": 529,
@@ -56,7 +56,7 @@
     },
     {
       "case": "torso",
-      "max_gpu_error": 6.455239176528238e-08,
+      "max_gpu_error": 7.234086496499259e-08,
       "source_joint_continuity": true
     },
     {
@@ -72,6 +72,21 @@
     {
       "case": "idle_whole_turn",
       "max_gpu_error": 1.5632391370257182e-07,
+      "source_joint_continuity": true
+    },
+    {
+      "case": "upper_body_only",
+      "max_gpu_error": 7.234086496499259e-08,
+      "source_joint_continuity": true
+    },
+    {
+      "case": "lower_hem_only",
+      "max_gpu_error": 1.400006184315572e-07,
+      "source_joint_continuity": true
+    },
+    {
+      "case": "upper_and_hem",
+      "max_gpu_error": 1.400006184315572e-07,
       "source_joint_continuity": true
     }
   ],

@@ -1,0 +1,9 @@
+{
+  "date": "2026-10-16",
+  "version": "0.3",
+  "feedback": [
+    "裙摆运动僵硬，要求跟随下半身衣摆",
+    "各部件边缘抗锯齿表现差"
+  ],
+  "arm_fix_acceptance_not_inferred": true
+}

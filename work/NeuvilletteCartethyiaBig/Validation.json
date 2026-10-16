@@ -1,6 +1,6 @@
 {
   "date": "2026-10-16",
-  "version": "0.3",
+  "version": "0.4",
   "status": "offline_pass_pending_game_observation",
   "target": "Neuvillette default outfit",
   "source_pmx": "Models/cartethyiaBig/cartethyiaBig.pmx",
@@ -18,12 +18,12 @@
   "pose_report": "NaturalPoseValidation.json",
   "retarget_shader_report": "RetargetValidation.json",
   "editor_report": "EditorValidation.json",
-  "pose_cases": 14,
+  "pose_cases": 17,
   "max_edge_ratio": 1.7579293649227217,
   "edges_above_2x": 0,
-  "unchanged_material_assets_verified_by_hash": 17,
-  "material_shader_validation": "ShaderValidation.json from v0.1 applies to unchanged FabricComposite and cutout implementation; actual game shadows unverified.",
-  "texture_validation": "TextureValidation.json from v0.1 applies to byte-identical 16 DDS files.",
+  "unchanged_material_assets_verified_by_hash": 14,
+  "material_shader_validation": "FabricComposite and cutout implementation unchanged; rasterizer state preservation inspected in GIMI source; actual in-game AA/shadows remain unverified.",
+  "texture_validation": "13 unchanged DDS plus three continuous-alpha masks validated in EdgeValidation.json",
   "actual_game_tested": false,
   "known_limits": [
     "Original long train extends below feet; no compression was applied.",
@@ -34,5 +34,11 @@
   "arm_rest_basis_corrected_source_bones": 65,
   "arm_ornament_changed_blend_records": 507,
   "geometry_buffers_byte_identical_to_v02": true,
-  "game_acceptance": "pending_user_arm_idle_observation"
+  "game_acceptance": "pending_user_cloth_and_edges_observation",
+  "cloth_binding_report": "ClothBinding.json",
+  "edge_report": "EdgeValidation.json",
+  "waist_changed_export_blend_records": 310,
+  "waist_changed_materials": [
+    12
+  ]
 }

@@ -1,0 +1,37 @@
+{
+  "version": "0.3",
+  "source_palette": 529,
+  "native_palette": 116,
+  "export_vertices": 70867,
+  "triangles": 85977,
+  "draws": 24,
+  "native_vertex_stage_resource": "vs-t0",
+  "compute_dispatch": [
+    9,
+    1,
+    1
+  ],
+  "source_rig_rows": 2116,
+  "output_bone_rows": 1587,
+  "buffer_index_weight_checks": "PASS",
+  "bounds_game_xyz": [
+    [
+      -0.7394565343856812,
+      0.7269924283027649
+    ],
+    [
+      -0.7112571001052856,
+      1.9794671535491943
+    ],
+    [
+      -0.8458869457244873,
+      0.2413155883550644
+    ]
+  ],
+  "actual_game_execution": "pending",
+  "source_scale": 0.73,
+  "geometry_fit": "uniform scale only, no bone-length or per-axis deformation",
+  "known_limit": "Long source train remains below the feet in rest pose; not shortened or compressed to fit Neuvillette.",
+  "arm_rest_basis": "fourth metadata row .zw = planar cos/sin, zero pair = identity",
+  "geometry_buffers_byte_identical_to_v02": true
+}

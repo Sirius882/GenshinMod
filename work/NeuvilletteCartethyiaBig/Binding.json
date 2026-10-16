@@ -1,7 +1,9 @@
 {
-  "version": "0.3",
+  "version": "0.4",
   "current_binding": "NaturalBinding.json",
   "historical_binding": "Versions/v0.1/Binding.json",
   "geometry_policy": "Preserve source proportions. Retarget native rotations to source pivots. Only one uniform global scale is permitted.",
-  "arm_rest_alignment": "ArmRestAlignment.json"
+  "arm_rest_alignment": "ArmRestAlignment.json",
+  "cloth_binding": "ClothBinding.json",
+  "edge_repair": "EdgeValidation.json"
 }

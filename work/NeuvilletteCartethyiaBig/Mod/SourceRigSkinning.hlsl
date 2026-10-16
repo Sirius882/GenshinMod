@@ -1,5 +1,5 @@
 Buffer<float4> NativeBones : register(t0);
-// Four rows: pivot/parent, native indices, weights, attachment + arm rest cos/sin.
+// Four rows: pivot/parent, native indices, weights, source attachment/weight + arm rest cos/sin.
 Buffer<float4> SourceRig : register(t1);
 RWBuffer<float4> SourceBones : register(u0);
 
@@ -45,9 +45,13 @@ float3x3 Rotation(uint bone, uint rows)
 {
     float3x3 result=DriverRotation(bone,rows);
     float4 attachment=SourceRig[bone*4+3];
-    if (attachment.x >= 0)
-        result=mul(mul(DriverRotation((uint)attachment.x,rows),
-            transpose(NativeRotation((uint)attachment.y,rows))),result);
+    if (attachment.x >= 0 && attachment.y > 0)
+    {
+        float3x3 relative=mul(DriverRotation((uint)attachment.x,rows),
+            transpose(NativeRotation(31,rows)));
+        // Fade upper-body attachment out before the free lower hem.
+        result=mul(RigidRotation(lerp(IdentityRotation(),relative,saturate(attachment.y))),result);
+    }
     return result;
 }
 
