@@ -1,289 +1,33 @@
 {
   "date": "2026-10-16",
-  "version": "0.1",
+  "version": "0.2",
   "status": "offline_pass_pending_game_observation",
   "target": "Neuvillette default outfit",
   "source_pmx": "Models/cartethyiaBig/cartethyiaBig.pmx",
-  "source_pmx_sha256": "cac1afc389108913cec33bbbc508b4c4578ebc6b1c74f8c8b03bd000086dc3c1",
-  "export_vertices": 77312,
-  "triangles": 96610,
+  "source_files_unchanged": 55,
+  "geometry_uniform_scale": 0.73,
+  "source_vertex_max_error": 5.960464477539063e-08,
+  "export_vertices": 70867,
+  "triangles": 85977,
   "material_draws": 24,
-  "numeric_palette": 116,
-  "native_hashes": {
-    "position_vb": "cad3a022",
-    "blend_vb": "f060f732",
-    "texcoord_vb": "ea5c17ee",
-    "draw_vb": "550c9ae1",
-    "ib": "f055eadd"
-  },
-  "native_face_hash": "81e80510",
-  "bounds_game_xyz": [
-    [
-      -0.5691099762916565,
-      0.5691099762916565
-    ],
-    [
-      -0.006503120064735413,
-      1.976768970489502
-    ],
-    [
-      -0.7281869649887085,
-      0.28577885031700134
-    ]
-  ],
-  "buffer_checks": "PASS: stride, finite data, weight normalization, palette bounds, index ranges and contiguous material sections",
-  "textures": [
-    {
-      "file": "Alpha_D.dds",
-      "format": "BC7_UNORM_SRGB",
-      "source_alpha": [
-        139,
-        255
-      ],
-      "diffuse_alpha": [
-        0,
-        0
-      ],
-      "rgb_mean_error": [
-        0.2510049343109131,
-        0.22234559059143066,
-        0.263446569442749
-      ],
-      "source_sha256": "f3cfcb33c978c397908940887f1c1c54607a601eb825ff28bfc05082f8360ee9"
-    },
-    {
-      "file": "Bangs_D.dds",
-      "format": "BC7_UNORM_SRGB",
-      "source_alpha": [
-        255,
-        255
-      ],
-      "diffuse_alpha": [
-        0,
-        0
-      ],
-      "rgb_mean_error": [
-        0.18356966972351074,
-        0.17836809158325195,
-        0.2083568572998047
-      ],
-      "source_sha256": "ef7b845751c78ee60ee68f2c61bcb77a5e6f685f917531d504a115e28bc71d20"
-    },
-    {
-      "file": "Cloth_D.dds",
-      "format": "BC7_UNORM_SRGB",
-      "source_alpha": [
-        255,
-        255
-      ],
-      "diffuse_alpha": [
-        0,
-        0
-      ],
-      "rgb_mean_error": [
-        0.4063224792480469,
-        0.39763665199279785,
-        0.44217967987060547
-      ],
-      "source_sha256": "49820c84789f412a2fded9d62f408eeb075dec4511ba04302835e53a5651a4cf"
-    },
-    {
-      "file": "Cloth_Metal.dds",
-      "format": "BC7_UNORM_SRGB",
-      "source_alpha": [
-        0,
-        255
-      ],
-      "diffuse_alpha": [
-        0,
-        0
-      ],
-      "rgb_mean_error": [
-        0.2645113468170166,
-        0.2574293613433838,
-        0.2827327251434326
-      ],
-      "source_sha256": "33ef351eb67ddac8d2763635c4af37a1e107d1918451e870577a42be2cefeab5"
-    },
-    {
-      "file": "Down_D.dds",
-      "format": "BC7_UNORM_SRGB",
-      "source_alpha": [
-        255,
-        255
-      ],
-      "diffuse_alpha": [
-        0,
-        0
-      ],
-      "rgb_mean_error": [
-        0.6125075817108154,
-        0.6030962467193604,
-        0.6163849830627441
-      ],
-      "source_sha256": "c4e4f2b6328fbef008de8a81f517eb690d017d4db06f88e85f4a95ff53e71759"
-    },
-    {
-      "file": "Down_Metal.dds",
-      "format": "BC7_UNORM_SRGB",
-      "source_alpha": [
-        0,
-        255
-      ],
-      "diffuse_alpha": [
-        0,
-        0
-      ],
-      "rgb_mean_error": [
-        0.6125075817108154,
-        0.6030962467193604,
-        0.6163849830627441
-      ],
-      "source_sha256": "c16093f5386d492eb6904317428b782a573fde2f1f55c624dd7069cdf740b128"
-    },
-    {
-      "file": "Eye_D.dds",
-      "format": "BC7_UNORM_SRGB",
-      "source_alpha": [
-        255,
-        255
-      ],
-      "diffuse_alpha": [
-        0,
-        0
-      ],
-      "rgb_mean_error": [
-        0.15713214874267578,
-        0.11495423316955566,
-        0.15088391304016113
-      ],
-      "source_sha256": "30df80a6918ecffd1a5298535687038bca3c6e008701196648874cdfd923442c"
-    },
-    {
-      "file": "Face_D.dds",
-      "format": "BC7_UNORM_SRGB",
-      "source_alpha": [
-        255,
-        255
-      ],
-      "diffuse_alpha": [
-        0,
-        0
-      ],
-      "rgb_mean_error": [
-        0.17583537101745605,
-        0.11646556854248047,
-        0.1690671443939209
-      ],
-      "source_sha256": "3d4f8c8bb0d053c8d554459f63d357f43cae54ac92439134d7450093bd2273e4"
-    },
-    {
-      "file": "Hair_D.dds",
-      "format": "BC7_UNORM_SRGB",
-      "source_alpha": [
-        255,
-        255
-      ],
-      "diffuse_alpha": [
-        0,
-        0
-      ],
-      "rgb_mean_error": [
-        0.23681998252868652,
-        0.2315196990966797,
-        0.23700690269470215
-      ],
-      "source_sha256": "dc77e96f723a976eb03db0553ca1f781f9e0cc9872ad69451a539e285fe5d956"
-    },
-    {
-      "file": "Up_D.dds",
-      "format": "BC7_UNORM_SRGB",
-      "source_alpha": [
-        255,
-        255
-      ],
-      "diffuse_alpha": [
-        0,
-        0
-      ],
-      "rgb_mean_error": [
-        0.39598894119262695,
-        0.37375926971435547,
-        0.4035823345184326
-      ],
-      "source_sha256": "50ce98b09123726818a98141a4cb63f29c477cc2481238433e2a28f7fdfe75bc"
-    },
-    {
-      "file": "Up_Metal.dds",
-      "format": "BC7_UNORM_SRGB",
-      "source_alpha": [
-        0,
-        255
-      ],
-      "diffuse_alpha": [
-        0,
-        0
-      ],
-      "rgb_mean_error": [
-        0.39598894119262695,
-        0.37375926971435547,
-        0.4035823345184326
-      ],
-      "source_sha256": "17c46f64f0316ee8180d14f125d2b90443a0a9c2ba485bb36f065c5da0686f11"
-    },
-    {
-      "file": "Up_Skin.dds",
-      "format": "BC7_UNORM_SRGB",
-      "source_alpha": [
-        0,
-        255
-      ],
-      "diffuse_alpha": [
-        0,
-        0
-      ],
-      "rgb_mean_error": [
-        0.3835580348968506,
-        0.36386585235595703,
-        0.39118528366088867
-      ],
-      "source_sha256": "b57d03d3f360cc1e49f1a5e25d86e6939dcb90594f128c9bd2ecee048b414cf8"
-    }
-  ],
-  "pose_checks": {
-    "count": 18,
-    "edges_above_2x": 0,
-    "worst_edge_ratio": 1.9623857706883823,
-    "collision_tested": false
-  },
-  "transparency": {
-    "continuous_RGBM_composite": true,
-    "opacity": 0.825,
-    "source_opacity_spatial_variation_preserved": false,
-    "source_mean_from_UV_samples": 0.8250173422176401,
-    "native_pipeline_game_verified": false
-  },
-  "face": "Source face geometry retained; native face resource captured/restored/skipped around installed Texture++ override. Game confirmation pending.",
-  "outfit_coverage": [
-    {
-      "outfit": "Default Neuvillette",
-      "status": "candidate_pending_user_observation"
-    },
-    {
-      "outfit": "NeuvilletteCostumeWinter",
-      "status": "not_covered_no_verified_mesh_reference"
-    }
-  ],
-  "runtime_test": "Not performed; user observations are acceptance evidence.",
+  "source_palette": 529,
+  "native_palette": 116,
+  "coplanar_triangles_removed": 10633,
+  "package_report": "NaturalPackageValidation.json",
+  "binding_report": "NaturalBinding.json",
+  "pose_report": "NaturalPoseValidation.json",
+  "retarget_shader_report": "RetargetValidation.json",
+  "editor_report": "EditorValidation.json",
+  "pose_cases": 12,
+  "max_edge_ratio": 1.6870932434801376,
+  "edges_above_2x": 0,
+  "unchanged_material_assets_verified_by_hash": 17,
+  "material_shader_validation": "ShaderValidation.json from v0.1 applies to unchanged FabricComposite and cutout implementation; actual game shadows unverified.",
+  "texture_validation": "TextureValidation.json from v0.1 applies to byte-identical 16 DDS files.",
+  "actual_game_tested": false,
   "known_limits": [
-    "117 PMX shape keys retained in hidden original mesh, not connected to native game facial expressions.",
-    "Native hair/coat matrices reused; no new runtime collisions or PMX physics.",
-    "Editor pivots are estimated from native vertex weight bands.",
-    "Neutral LightMap is a placeholder; no authored face SDF, AO or full MMD material recreation.",
-    "Alpha fabric uses sampled mean opacity rather than the source spatial alpha field.",
-    "Offline validation does not prove current game draw matches or all action/outfit compatibility."
-  ],
-  "shader_validation": "PASS: DXBC assembly, D3D11 WARP, 21 RGBM color cases, two TPS/Cart patch orders; actual game match pending.",
-  "cutout_mask_slot": 74,
-  "diffuse_alpha_zero_all_mips": true
+    "Original long train extends below feet; no compression was applied.",
+    "No game facial animation or new cloth collision physics.",
+    "Current game execution, shadows and all real actions require user observation."
+  ]
 }

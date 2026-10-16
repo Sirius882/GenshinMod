@@ -105,8 +105,8 @@
     "name": "Cart_Body_15",
     "material_index": 15,
     "diffuse_source": "F:\\GenshinMod\\Models\\cartethyiaBig\\textures\\Up_Skin.png",
-    "vertex_count": 10190,
-    "index_count": 54042,
+    "vertex_count": 5238,
+    "index_count": 28014,
     "index_offset": 63810
   },
   {
@@ -117,7 +117,7 @@
     "diffuse_source": "F:\\GenshinMod\\Models\\cartethyiaBig\\textures\\Down_D.png",
     "vertex_count": 2186,
     "index_count": 7980,
-    "index_offset": 117852
+    "index_offset": 91824
   },
   {
     "part": "Body",
@@ -125,9 +125,9 @@
     "name": "Cart_Body_17",
     "material_index": 17,
     "diffuse_source": "F:\\GenshinMod\\Models\\cartethyiaBig\\textures\\Down_Metal.png",
-    "vertex_count": 7138,
-    "index_count": 19902,
-    "index_offset": 125832
+    "vertex_count": 5646,
+    "index_count": 14034,
+    "index_offset": 99804
   },
   {
     "part": "Body",
@@ -137,7 +137,7 @@
     "diffuse_source": "F:\\GenshinMod\\Models\\cartethyiaBig\\textures\\Down_D.png",
     "vertex_count": 480,
     "index_count": 960,
-    "index_offset": 145734
+    "index_offset": 113838
   },
   {
     "part": "Body",
@@ -147,7 +147,7 @@
     "diffuse_source": "F:\\GenshinMod\\Models\\cartethyiaBig\\textures\\Down_D.png",
     "vertex_count": 3118,
     "index_count": 8952,
-    "index_offset": 146694
+    "index_offset": 114798
   },
   {
     "part": "Body",
@@ -157,7 +157,7 @@
     "diffuse_source": "F:\\GenshinMod\\Models\\cartethyiaBig\\textures\\Down_D.png",
     "vertex_count": 268,
     "index_count": 1050,
-    "index_offset": 155646
+    "index_offset": 123750
   },
   {
     "part": "Body",
@@ -165,9 +165,9 @@
     "name": "Cart_Body_21",
     "material_index": 21,
     "diffuse_source": "F:\\GenshinMod\\Models\\cartethyiaBig\\textures\\Down_D.png",
-    "vertex_count": 4369,
-    "index_count": 11127,
-    "index_offset": 156696
+    "vertex_count": 4368,
+    "index_count": 11124,
+    "index_offset": 124800
   },
   {
     "part": "Body",
@@ -177,7 +177,7 @@
     "diffuse_source": "F:\\GenshinMod\\Models\\cartethyiaBig\\textures\\Down_D.png",
     "vertex_count": 6403,
     "index_count": 20334,
-    "index_offset": 167823
+    "index_offset": 135924
   },
   {
     "part": "Body",
@@ -187,7 +187,7 @@
     "diffuse_source": "F:\\GenshinMod\\Models\\cartethyiaBig\\textures\\Bangs_D.png",
     "vertex_count": 6422,
     "index_count": 19545,
-    "index_offset": 188157
+    "index_offset": 156258
   },
   {
     "part": "Dress",

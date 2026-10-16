@@ -1,0 +1,13 @@
+{
+  "date": "2026-10-16",
+  "version": "0.1",
+  "status": "rejected_by_user",
+  "feedback": "人物明显变形、出现大量影子错误。顶点绑定要自然，不要强行拉伸。",
+  "binding_requirement": "所有的顶点绑定方式，不要让我给的模型改变身体结构比例去贴合那维莱特的模型，而是反过来。",
+  "evidence": [
+    "C:/Users/qhd/Videos/Captures/原神 2026_10_16 15_04_00.png",
+    "C:/Users/qhd/Videos/Captures/摄像 - 文件资源管理器 2026_10_16 15_03_51.png"
+  ],
+  "package_git_commit": "8c6de19",
+  "offline_validation_did_not_predict_game_acceptance": true
+}
