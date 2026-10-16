@@ -1,0 +1,15 @@
+{
+  "date": "2026-10-16",
+  "config_roundtrip_lf_crlf": true,
+  "duplicate_config_rejected": true,
+  "helper_only_reads_resources": true,
+  "capture_priority_before_existing_face_hide": true,
+  "accepted_package_unchanged_and_repo_live_equal": true,
+  "native_face_capture_received": false,
+  "game_or_gimi_binary_modified": false,
+  "capture_config_prepared": true,
+  "helper_repo_live_sha256": "ee74bf5538d6f22ced598800ff8c71952e2519ab588aea4dff63270b540dca39",
+  "previous_settings_saved_without_credentials": true,
+  "original_lumine_mod_still_disabled": true,
+  "delivery_limits": "Native GIMI mod interfaces only; no game or GIMI binary changes; capture tooling is authoring-only."
+}
