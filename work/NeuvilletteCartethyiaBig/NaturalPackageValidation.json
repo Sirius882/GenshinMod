@@ -1,5 +1,5 @@
 {
-  "version": "0.4",
+  "version": "0.5",
   "source_palette": 529,
   "native_palette": 116,
   "export_vertices": 70867,
@@ -38,5 +38,16 @@
   "waist_changed_blend_records": 310,
   "cloth_bones": 278,
   "lower_cloth_without_upper_rotation": 245,
-  "native_rasterizer_state_preserved_material_draws": 25
+  "native_rasterizer_state_preserved_material_draws": 25,
+  "front_strip_changed_blend_records": 2312,
+  "front_strip_changed_materials": [
+    11,
+    16
+  ],
+  "front_free_hem_roots_reparented": 8,
+  "runtime_files_changed_from_v04": [
+    "NeuvilletteBlend.buf",
+    "NeuvilletteCartethyiaBig.ini",
+    "SourceRig.buf"
+  ]
 }

@@ -1,5 +1,5 @@
 {
-  "version": "0.4",
+  "version": "0.5",
   "D3DCompile": "PASS",
   "D3D11_WARP": "PASS",
   "source_bones": 529,
@@ -87,6 +87,51 @@
     {
       "case": "upper_and_hem",
       "max_gpu_error": 1.400006184315572e-07,
+      "source_joint_continuity": true
+    },
+    {
+      "case": "front_inward",
+      "max_gpu_error": 1.253124414235529e-07,
+      "source_joint_continuity": true
+    },
+    {
+      "case": "front_outward",
+      "max_gpu_error": 1.253124414235529e-07,
+      "source_joint_continuity": true
+    },
+    {
+      "case": "bend_forward",
+      "max_gpu_error": 1.500626078260181e-07,
+      "source_joint_continuity": true
+    },
+    {
+      "case": "bend_back",
+      "max_gpu_error": 1.498552854584112e-07,
+      "source_joint_continuity": true
+    },
+    {
+      "case": "twist_left",
+      "max_gpu_error": 1.400006184315572e-07,
+      "source_joint_continuity": true
+    },
+    {
+      "case": "twist_right",
+      "max_gpu_error": 1.400006184315572e-07,
+      "source_joint_continuity": true
+    },
+    {
+      "case": "front_inward_bend",
+      "max_gpu_error": 1.500626078260181e-07,
+      "source_joint_continuity": true
+    },
+    {
+      "case": "front_inward_twist",
+      "max_gpu_error": 1.241051459707071e-07,
+      "source_joint_continuity": true
+    },
+    {
+      "case": "front_alternating",
+      "max_gpu_error": 1.253124414235529e-07,
       "source_joint_continuity": true
     }
   ],

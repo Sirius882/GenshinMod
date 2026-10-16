@@ -1,5 +1,5 @@
 {
-  "version": "0.4",
+  "version": "0.5",
   "cloth_bones": 278,
   "short_skirt_roots_reparented": 15,
   "lower_cloth_bones_without_upper_rotation": 245,
@@ -40,5 +40,8 @@
   "waist_changed_materials": [
     12
   ],
-  "source_arm_alignment_unchanged": true
+  "source_arm_alignment_unchanged": true,
+  "front_strip_binding": "FrontStripBinding.json",
+  "front_free_hem_roots_reparented": 8,
+  "prior_v04_short_skirt_and_back_train_binding_preserved": true
 }

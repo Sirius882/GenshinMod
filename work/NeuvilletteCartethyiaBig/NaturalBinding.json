@@ -1,8 +1,8 @@
 {
-  "version": "0.4",
+  "version": "0.5",
   "uniform_scale": 0.73,
   "geometry": "Every remaining vertex equals the user source position times one global scale; no per-axis or per-bone fitting.",
-  "weights": "Original PMX weights with local pelvis/thigh and elbow transition smoothing; source geometry and joint pivots are unchanged.",
+  "weights": "Original PMX weights with existing pelvis/thigh, elbow, shoulder ornament and waist smoothing; v0.5 front cloth uses front torso barycentric support fading to pelvis-supported native front-coat motion. Source geometry and joint pivots unchanged.",
   "source_palette": 529,
   "native_palette": 116,
   "max_source_position_error": 5.960464477539063e-08,
@@ -5534,7 +5534,7 @@
     {
       "index": 314,
       "name": "Dress_A_6_1.L",
-      "parent": 312,
+      "parent": 0,
       "pivot_game": [
         0.10647918283939362,
         1.1677662134170532,
@@ -5551,7 +5551,7 @@
     {
       "index": 315,
       "name": "Dress_A_6_1.R",
-      "parent": 313,
+      "parent": 0,
       "pivot_game": [
         -0.10647918283939362,
         1.1677662134170532,
@@ -5704,7 +5704,7 @@
     {
       "index": 324,
       "name": "Dress_B_1_1.L",
-      "parent": 312,
+      "parent": 0,
       "pivot_game": [
         0.07561074942350388,
         1.148201823234558,
@@ -5721,7 +5721,7 @@
     {
       "index": 325,
       "name": "Dress_B_1_1.R",
-      "parent": 313,
+      "parent": 0,
       "pivot_game": [
         -0.07561074942350388,
         1.148201823234558,
@@ -5872,7 +5872,7 @@
     {
       "index": 334,
       "name": "Dress_C_1_1.L",
-      "parent": 312,
+      "parent": 0,
       "pivot_game": [
         0.14773321151733398,
         1.1572068929672241,
@@ -5889,7 +5889,7 @@
     {
       "index": 335,
       "name": "Dress_C_1_1.R",
-      "parent": 313,
+      "parent": 0,
       "pivot_game": [
         -0.14773321151733398,
         1.1572068929672241,
@@ -6670,7 +6670,7 @@
     {
       "index": 383,
       "name": "Piao_A_6.L",
-      "parent": 382,
+      "parent": 0,
       "pivot_game": [
         0.10253988206386566,
         1.1649187803268433,
@@ -6823,7 +6823,7 @@
     {
       "index": 392,
       "name": "Piao_A_6.R",
-      "parent": 391,
+      "parent": 0,
       "pivot_game": [
         -0.10253988206386566,
         1.1649187803268433,
@@ -9348,5 +9348,16 @@
       1.33
     ],
     "positions_unchanged": true
-  }
+  },
+  "front_strip_waist_roots": [
+    "Dress_A_6_1.L",
+    "Dress_A_6_1.R",
+    "Dress_B_1_1.L",
+    "Dress_B_1_1.R",
+    "Dress_C_1_1.L",
+    "Dress_C_1_1.R",
+    "Piao_A_6.L",
+    "Piao_A_6.R"
+  ],
+  "front_strip_binding": "FrontStripBinding.json"
 }
