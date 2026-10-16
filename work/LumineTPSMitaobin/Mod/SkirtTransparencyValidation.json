@@ -763,7 +763,7 @@
     "reason": "PS callback runs after VS-dispatched mod draw; opaque fallback prevented effect."
   },
   "resources": "One transient FLOAT16 color1 target and one copy of native background color1, resized by native descriptors; not saved to disk.",
-  "status": "activation_fixed_pending_game_observation",
+  "status": "user_accepted_skirt_transparency",
   "activation": "Material37 direct native o4==1334.76 test, same installed TexFx native MRT filter; independent of pixel ShaderRegex pre/post variable timing.",
   "previous_version_user_result": "v0.7.7 rejected as opaque",
   "activation_regression": {
@@ -783,5 +783,21 @@
     "limits": "Native RGBM convention uses existing reference; actual TPS packing and final HDR unobserved. This mixes native color targets before postprocessing; depth/material classification stays the front fabric. Complex overlaps and all dynamic poses need game observation.",
     "current_candidate_DXBC_assembly": true,
     "current_candidate_HDR_GPU_cases": 21
+  },
+  "user_acceptance": {
+    "date": "2026-10-16",
+    "version": "0.7.8",
+    "implementation_commit": "c98da83",
+    "source": "Direct user game observation in this conversation",
+    "feedback": "这个半透明方案很好，记录到文档。",
+    "result": "skirt_transparency_user_accepted",
+    "scope": "Current LumineTPS mitaobin skirt material37 continuous30% transparency visual appearance.",
+    "not_established": [
+      "Right-side skirt shape separately accepted",
+      "All dynamic poses free from clipping",
+      "All HDR scenes quantitatively verified",
+      "Universal shader RGBM layout or other-character compatibility"
+    ],
+    "document": "docs/LumineTPS半透明方案.md"
   }
 }

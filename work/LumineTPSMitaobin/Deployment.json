@@ -3,7 +3,7 @@
   "version": "0.7.8",
   "source": "F:\\GenshinMod\\work\\LumineTPSMitaobin\\Mod",
   "destination": "E:\\GIMI\\Mods\\LumineTPSMitaobin",
-  "status": "deployed_activation_fix_and_right_skirt_lift_pending_game_observation",
+  "status": "skirt_transparency_user_accepted_right_skirt_shape_not_separately_confirmed",
   "game_draw_verified": false,
   "game_motion_tested": false,
   "native_mod_disabled": "E:\\GIMI\\Mods\\DISABLED_LumineTPS",
@@ -122,8 +122,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 15938,
-      "sha256": "d3b1da37746045359703e37e1fc77f81e856438411a2810746697ed46736cfde"
+      "bytes": 16289,
+      "sha256": "275eace5cdab595d54a0a63af411738f0c3aded79c952956e655fb477a988861"
     },
     {
       "path": "RenderFix.json",
@@ -167,8 +167,8 @@
     },
     {
       "path": "SkirtTransparencyValidation.json",
-      "bytes": 19139,
-      "sha256": "c98f729a4d9d3cdc7f1d109acfe5c4461887daa22ff90ea40146e50030bd1212"
+      "bytes": 19854,
+      "sha256": "8dde9ca9b2570d2bc4f0c5a065a9bdc998a67b4a22f0ae1052c80b4b8783a5fc"
     },
     {
       "path": "Textures/Alpha_D.dds",
@@ -267,12 +267,14 @@
     },
     {
       "path": "Validation.json",
-      "bytes": 16227,
-      "sha256": "356895ce5eaccc6c00a71b1a44b8576b33e582c7a22b17c61f65cf0574fce9f0"
+      "bytes": 16644,
+      "sha256": "e82ddb1e312d7ceead8ee1cf348f16d1a66eb78929ab3f2036336ad5b3034027"
     }
   ],
   "skirt_transparency": 0.3,
   "skirt_material_index": 37,
   "skirt_transparency_method": "continuous_native_RGBM_blend_direct_MRT_activation",
-  "right_skirt_lift_degrees": 10
+  "right_skirt_lift_degrees": 10,
+  "skirt_transparency_user_accepted": true,
+  "skirt_transparency_acceptance": "SkirtTransparencyAcceptance.json"
 }
