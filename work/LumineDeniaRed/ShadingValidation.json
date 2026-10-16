@@ -1,364 +1,60 @@
 {
-  "candidate": "v0.22",
+  "candidate": "v0.22-r1",
   "date": "2026-10-16",
-  "status": "offline_checks_passed_game_pending",
-  "rejected_v021": "User confirms all shading lost and model flat; LightMap G=255 reverted.",
-  "vertex_colors": {
-    "25": {
-      "rgba": [
-        255,
-        102,
-        128,
-        41
-      ],
-      "export_vertices": 12134
-    },
-    "27": {
-      "rgba": [
-        255,
-        102,
-        128,
-        41
-      ],
-      "export_vertices": 5879
-    },
-    "0": {
-      "rgba": [
-        255,
-        128,
-        128,
-        41
-      ],
-      "export_vertices": 256
-    },
-    "3": {
-      "rgba": [
-        255,
-        128,
-        128,
-        41
-      ],
-      "export_vertices": 140
-    },
-    "4": {
-      "rgba": [
-        255,
-        128,
-        128,
-        41
-      ],
-      "export_vertices": 340
-    },
-    "5": {
-      "rgba": [
-        255,
-        128,
-        128,
-        41
-      ],
-      "export_vertices": 14
-    },
-    "6": {
-      "rgba": [
-        255,
-        128,
-        128,
-        41
-      ],
-      "export_vertices": 170
-    },
-    "7": {
-      "rgba": [
-        255,
-        128,
-        128,
-        41
-      ],
-      "export_vertices": 276
-    },
-    "8": {
-      "rgba": [
-        255,
-        128,
-        128,
-        41
-      ],
-      "export_vertices": 744
-    },
-    "9": {
-      "rgba": [
-        255,
-        128,
-        128,
-        41
-      ],
-      "export_vertices": 136
-    },
-    "10": {
-      "rgba": [
-        255,
-        128,
-        128,
-        41
-      ],
-      "export_vertices": 64
-    },
-    "11": {
-      "rgba": [
-        255,
-        128,
-        128,
-        41
-      ],
-      "export_vertices": 1261
-    },
-    "15": {
-      "rgba": [
-        255,
-        128,
-        128,
-        41
-      ],
-      "export_vertices": 1829
-    },
-    "20": {
-      "rgba": [
-        255,
-        128,
-        128,
-        41
-      ],
-      "export_vertices": 3100
-    },
-    "21": {
-      "rgba": [
-        255,
-        128,
-        128,
-        41
-      ],
-      "export_vertices": 3980
-    },
-    "22": {
-      "rgba": [
-        255,
-        128,
-        128,
-        41
-      ],
-      "export_vertices": 5355
-    },
-    "23": {
-      "rgba": [
-        255,
-        128,
-        128,
-        41
-      ],
-      "export_vertices": 1446
-    },
-    "24": {
-      "rgba": [
-        255,
-        128,
-        128,
-        41
-      ],
-      "export_vertices": 7268
-    },
-    "29": {
-      "rgba": [
-        255,
-        128,
-        128,
-        41
-      ],
-      "export_vertices": 654
-    },
-    "12": {
-      "rgba": [
-        255,
-        128,
-        128,
-        41
-      ],
-      "export_vertices": 14271
-    },
-    "13": {
-      "rgba": [
-        255,
-        128,
-        128,
-        41
-      ],
-      "export_vertices": 3618
-    },
-    "14": {
-      "rgba": [
-        255,
-        128,
-        128,
-        41
-      ],
-      "export_vertices": 1220
-    },
-    "16": {
-      "rgba": [
-        255,
-        128,
-        128,
-        41
-      ],
-      "export_vertices": 12341
-    },
-    "17": {
-      "rgba": [
-        255,
-        128,
-        128,
-        41
-      ],
-      "export_vertices": 902
-    },
-    "18": {
-      "rgba": [
-        255,
-        128,
-        128,
-        41
-      ],
-      "export_vertices": 111
-    },
-    "19": {
-      "rgba": [
-        255,
-        128,
-        128,
-        41
-      ],
-      "export_vertices": 1079
-    }
-  },
-  "vertex_color_bytes_changed": 157176,
-  "UVs_unchanged": true,
-  "R_A_unchanged": true,
-  "lightmap_rgba": {
-    "Cloth": [
-      0,
-      128,
-      0,
-      0
-    ],
-    "Hair": [
-      0,
-      128,
-      0,
-      0
-    ],
-    "Skin": [
-      0,
-      128,
-      0,
-      255
-    ],
-    "BodySkin": "RGB=(0,128,0), A=255 in flesh-colored atlas islands and 0 elsewhere; used only by Body22."
-  },
-  "source_body_skin_mask_pixels": 2739770,
-  "source_body_skin_mask_dimensions": [
-    2048,
-    2048
-  ],
-  "new_shader_code": false,
-  "native_shadow_ramp_and_cast_shadow_resources_preserved": true,
-  "game_acceptance": "pending",
-  "root_cause_status": "Confirmed malformed vertex-color data and collapsed material classes; contribution of each to the reported hard line remains to be verified in game.",
-  "editor_reopen": {
-    "color_objects": 26,
-    "unchanged_geometry_weights_normals_UV_shape_key_meshes": 29,
-    "blend_sha256": "3192f53059076561bc604cfe339ad85ca664568999abdba3005ba26ec888f742"
-  },
-  "unchanged_geometry_skinning_shader_buffers_sha256": {
+  "status": "failed_shading_trials_rolled_back_original_hard_line_unresolved",
+  "user_result_v022": "被搞坏了。阴影线的问题没找到解决方法吗？",
+  "restored_reference": "9a78933 v0.20 model and rendering assets",
+  "ini_reference": "ad9cb3e with failed mouth runtime already removed; only version comment changed",
+  "asset_equality_to_v020": {
     "HairBlend.buf": "803bde6621b0a9f373b80a813761a95ac5c2d01c90cc4826083cdc00807d66fa",
-    "HairRibbonSkinning.hlsl": "6178f2d115c186a3028620481be0b7d4493995fc28eb0b5262d235a8eeeb1f58",
     "HairTransforms.buf": "0b40dfb344b5fbb21c2f2baac277813e752503faac184d7e80c1fcbbe0078aa3",
     "TravelerGirlBlend.buf": "e67daf716201993a3d015b6f7054d80bc3eb50177905389ae8f22a04e1fb787d",
     "TravelerGirlBody.ib": "707393de44ee04d2ac015384d7a186a356ca2563ea400a3f9afcfe0eafd25276",
     "TravelerGirlDress.ib": "bae75b794196e1929ad6d4d96b443c50c69524327f4084dfad2f7b5f14a1355b",
     "TravelerGirlHead.ib": "f03de264014e5fe9efa0b75f4491f788be0afcec92d7d6df4c765d25b337476f",
-    "TravelerGirlPosition.buf": "ea84c8469db7faad22c6f1cf706f6510f157a7e6420ec60cb331ef9e2c1de8b0"
+    "TravelerGirlPosition.buf": "ea84c8469db7faad22c6f1cf706f6510f157a7e6420ec60cb331ef9e2c1de8b0",
+    "TravelerGirlTexcoord.buf": "034381ada7e2cfe0fbb642e177d2335d10b5de455e7e9c4ec789ac0d0ce86146",
+    "Textures/fur2.dds": "7c98dcdb6dc1095f2501011148c1d9448661b61a918f9ea06c36d2d4ca4664a7",
+    "Textures/LightMapCloth.dds": "9a3a97ad83e039019d458ee64e762ba772bae936c8bfa2395ef32cb6bd7834e4",
+    "Textures/LightMapHair.dds": "9a3a97ad83e039019d458ee64e762ba772bae936c8bfa2395ef32cb6bd7834e4",
+    "Textures/LightMapSkin.dds": "9a3a97ad83e039019d458ee64e762ba772bae936c8bfa2395ef32cb6bd7834e4",
+    "Textures/TexFxFur.dds": "690f69ade63b5b98b431c95cd24e1e35bdaac613b3632230c40460ef27496245",
+    "Textures/TexFxUp.dds": "799a3e0befaf588105cd68ad956743747aa39296aa8dae7d027cb9781558e61c",
+    "Textures/T_R2T1DaniyaMd10011Bangs01_DH.dds": "6edfe9f68f7abf8ba9f6d4dcf5925e7620139a796d472cc38de332aebf30ab8e",
+    "Textures/T_R2T1DaniyaMd10011Cloth_D.dds": "66c1906ac3f86db48fcb498e79b8c99afb879599c419ff83b2bdc69a90138b6a",
+    "Textures/T_R2T1DaniyaMd10011Down01_D.dds": "9a4d1e2dbc2f2446956f4ac3d094efe6f45dfa47680ee68d92bfcb512df6ac18",
+    "Textures/T_R2T1DaniyaMd10011Eye1_D.dds": "0595ba4e177573f5e7291ef2236a6a4341917ff20541ff1b76cd19941c561cc5",
+    "Textures/T_R2T1DaniyaMd10011Face01_D.dds": "2bfe52cec33804b2c4c41db42ed98bb05504419754019f783511af7029a41d9e",
+    "Textures/T_R2T1DaniyaMd10011Fur_D2.dds": "eec91f5af464dd338e88c7bc0050fdcc0843b33ee97724739346f494e657af86",
+    "Textures/T_R2T1DaniyaMd10011Hair01_D.dds": "dcc13323f8b4c4ed802d92f084dca67ce103f10632d7afc7d663162f70478b75",
+    "Textures/T_R2T1DaniyaMd10011Up01_D.dds": "1892047cdeefb993ce5eeaf115828203033ace37fe9f7e847a10da2e77c77c13"
   },
-  "eye_mouth_lash_materials_preserve_old_alpha_zero": [
+  "blend_equal_to_v020": "cbbfadd9a3f34f098e2f06391bd0e0f6feeee8326d580838029167ee05d2f358",
+  "lightmap_rgba": [
     0,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10
+    128,
+    0,
+    0
   ],
-  "skin_materials": {
-    "11": "face skin A=255",
-    "22": "UV masked body skin A=255, boots A=0"
-  },
-  "mip_checks": [
+  "vertex_color_rgba": [
+    255,
+    170,
+    188,
+    41
+  ],
+  "mouth_runtime_enabled": false,
+  "hard_shadow_line_solved": false,
+  "game_acceptance": "rollback_not_yet_observed_by_user",
+  "failed_candidates": [
     {
-      "texture": "Cloth",
-      "mips": 7,
-      "format": "BC7_UNORM",
-      "G_restored_to_neutral": true
+      "version": "v0.21",
+      "result": "All shading removed; user rejected."
     },
     {
-      "texture": "Hair",
-      "mips": 7,
-      "format": "BC7_UNORM",
-      "G_restored_to_neutral": true
-    },
-    {
-      "texture": "Skin",
-      "mips": 7,
-      "format": "BC7_UNORM",
-      "G_restored_to_neutral": true
-    },
-    {
-      "texture": "BodySkin",
-      "mips": 10,
-      "format": "R8G8B8A8_UNORM",
-      "G_restored_to_neutral": true
+      "version": "v0.22",
+      "result": "User screenshot shows worse bands, hair and fur artifacts; user rejected."
     }
   ],
-  "native_pipeline_evidence": {
-    "log": "E:/GIMI/FrameAnalysis-2026-10-16-123447/log.txt",
-    "body_draw": 47,
-    "body_vs": "95aa6cdb84eb7b99",
-    "body_ps": "20872172fd23eeed",
-    "body_slots": {
-      "t0": "LightMap after NNFix LDX",
-      "t1": "Diffuse after NNFix LDX",
-      "t2": "b0e08915 MetalMap preserved",
-      "t4": "7eb5b84e native ShadowRamp preserved"
-    },
-    "ORFix_current": "0.9.19, observed locally; previous documentation named 0.9.18; not changed by this task",
-    "native_body_lightmap_skin_rgba": [
-      0,
-      128,
-      0,
-      255
-    ],
-    "shader_bytecode_available": false,
-    "public_reconstructions_not_equivalent": "HoyoToon and PrimoToon differ in AO threshold equations; neither proves current game exact computation."
-  },
-  "source_evidence_sha256": {
-    "TravelerGirlBodyLightMap.dds": "6fa5cc2de7fea40e5361e41c5966fc1a68305275fe66aa99920b4dfa903189b2",
-    "TravelerGirlDressLightMap.dds": "6fa5cc2de7fea40e5361e41c5966fc1a68305275fe66aa99920b4dfa903189b2",
-    "TravelerGirlBodyShadowRamp.jpg": "a893961df85585cfe8afd69ea09ea410184cf2de8cc7315d24162fa1adb134ce",
-    "PrimoToon-main.hlsl": "106e69f10d0621e3ed118a17fea7b09e9812aed2f9d3f52f86c192d104b309b6"
-  },
-  "remaining_risks": [
-    "Hard-line removal unverified; no current body PS bytecode was captured.",
-    "Skin A changes shadow and outline palette; Body22 flesh classification is texture-based and may classify tiny colored shoe details as skin.",
-    "Denia face still uses body shader, not native face SDF.",
-    "Vertex G calibration can change transition width; it does not independently prove elimination of the reported edge."
-  ]
+  "evidence_limit": "Public shader reconstructions and native attribute differences did not establish the cause of this line. Existing capture logs identify draw and resource bindings but do not include current body pixel shader bytecode.",
+  "next_diagnostic_boundary": "Identify the actual operation producing the edge before another rendering change; do not bundle speculative material and color edits."
 }
