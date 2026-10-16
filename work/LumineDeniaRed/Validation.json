@@ -1,6 +1,6 @@
 {
   "date": "2026-10-16",
-  "status": "offline_chest_binding_and_mouth_resource_flow_checked_game_pending",
+  "status": "offline_lightmap_threshold_trial_checked_game_pending",
   "source_pmx": "F:\\GenshinMod\\Models\\deniaRed\\deniaRed.pmx",
   "vertices": 78588,
   "triangles": 100062,
@@ -134,8 +134,8 @@
     "F:\\GenshinMod\\Models\\deniaRed\\TEX\\T_R2T1DaniyaMd10011Up01_D.png",
     "F:\\GenshinMod\\Models\\deniaRed\\TEX\\fur2.png"
   ],
-  "physics": "Native ordinary Lumine skinning; long hair reuses both rear ribbon chains relative to head, with direct-ribbon fallback. Source PMX rigid bodies not simulated.",
-  "runtime_test": "v0.20: chest bow and shoulder knots follow adjacent bodice/straps, rather than skirt groups 82/89/96. 23 synthetic attachment samples and saved-scene reopen passed. Native speech hook revised after v0.19 no-effect feedback: stable captured mouth IB identity, completed VB copy at Present, explicit raw views/bind flags. Six WARP resource-copy/compute/VB tests passed; game execution still unverified.",
+  "physics": "Native ordinary Lumine skinning; v0.18 posterior Dress13 surface contacts drive virtual hair 114-125, with continuous posterior-skirt fallback. Source PMX rigid bodies not simulated.",
+  "runtime_test": "User stopped mouth animation after unsuccessful v0.19/v0.20. Runtime mouth hooks/assets removed; previous chest bindings retained. LightMap G only changes 128 to 255 for cloth/skin/hair to bypass the suspected extra material toon threshold. Offline DDS/mip/resource/unchanged-buffer checks passed. Actual hard-line removal and remaining soft shadows require user observation.",
   "outfit_coverage": [
     {
       "target": "TravelerGirl / installed LumineMod target",
@@ -151,7 +151,7 @@
     "Denia long hair and cape have more source bones than native Lumine; mappings are many-to-one.",
     "LightMaps are constant per category placeholders, not a baked AO/SDF reconstruction.",
     "Actual Denia face is restored; native speech, jaw, blink and gaze deformation are not connected to Denia topology.",
-    "Stable original-face suppression is a source-checked candidate; no game draw execution has been observed."
+    "v0.21 removes the material toon threshold using LightMap G=255; resulting soft shadows and possible loss of self/cast attenuation are unverified in game."
   ],
   "editor_pose_check": {
     "state": "pass",
@@ -186,7 +186,7 @@
     },
     "limitation": "Uses estimated editor pivots; this does not simulate game physics or validate actual game bone transforms."
   },
-  "candidate": "v0.20",
+  "candidate": "v0.21",
   "game_history": [
     {
       "candidate": "v0.1",
@@ -440,6 +440,19 @@
       "date": "2026-10-16",
       "state": "offline_chest_binding_and_revised_mouth_resource_flow_passed_game_pending",
       "details": "ChestOrnamentValidation.json and MouthAnimationValidation.json"
+    },
+    {
+      "candidate": "v0.20",
+      "date": "2026-10-16",
+      "state": "mouth_unsuccessful_user_abandoned",
+      "user_feedback": "口型没做好，不做了。",
+      "chest_ornament_acceptance": "not separately confirmed by user"
+    },
+    {
+      "candidate": "v0.21",
+      "date": "2026-10-16",
+      "state": "lightmap_threshold_trial_offline_pass_game_pending",
+      "details": "ShadingValidation.json; only LightMap G changes, mouth runtime removed"
     }
   ],
   "facial_animation": {
@@ -447,15 +460,16 @@
     "source_mouth_vertices_mapped": 1108,
     "editable_shape_values": 0,
     "saved_file_reopen_check": "pass",
-    "runtime_bridge": "v0.20: native mouth IB identifies completed sample, Present copy/compute prepares next frame on actual Denia geometry",
-    "speech_and_jaw_game_acceptance": "pending_user_observation_after_v020_resource_flow_revision",
-    "details": "../FaceAnimation/README.md and MouthAnimationValidation.json",
+    "runtime_bridge": "Removed in v0.21 at user request; static actual Denia face follows head group 4.",
+    "speech_and_jaw_game_acceptance": "failed_no_visible_effect_user_stopped",
+    "details": "../FaceAnimation/README.md; MouthAnimationValidation.json is historical only",
     "source_morph_runtime_state": "57 source morphs preserved on five Denia face meshes; only rest geometry exported",
     "source_morph_collection": "TravelerGirlBody",
     "face_shape": "actual DeniaRed PMX geometry",
-    "latency_frames": 1,
+    "latency_frames": 0,
     "eyes_brows_connected": false,
-    "previous_candidate_game_result": "v0.19 no visible change reported by user"
+    "previous_candidate_game_result": "v0.19/v0.20 mouth did not work according to user",
+    "runtime_enabled": false
   },
   "face_hide_fix": "FaceHideValidation.json; capture native cdabcf6f before Texture++, restore same resource before skipping each original draw.",
   "drawn_vertices": 78588,
@@ -745,7 +759,7 @@
     "changed_fallback_hair_records": 9725,
     "game_acceptance": "pending"
   },
-  "native_speech_transfer": "MouthAnimationValidation.json",
+  "native_speech_transfer": "disabled_by_user_request; MouthAnimationValidation.json retains failed experiment record",
   "chest_ornament_binding": {
     "candidate": "v0.20",
     "details": "ChestOrnamentValidation.json",
@@ -755,5 +769,34 @@
     "max_contact_distance_change_m": 0.00045140274421015536,
     "geometry_unchanged": true,
     "game_acceptance": "pending"
+  },
+  "shading_fix": {
+    "candidate": "v0.21",
+    "details": "ShadingValidation.json",
+    "old_lightmap_rgba": [
+      0,
+      128,
+      0,
+      0
+    ],
+    "new_lightmap_rgba": [
+      0,
+      255,
+      0,
+      0
+    ],
+    "unchanged": [
+      "Diffuse RGB and alpha",
+      "TexFx masks",
+      "vertex colors",
+      "normals",
+      "geometry",
+      "weights",
+      "indices",
+      "GIMI core"
+    ],
+    "cause_status": "Suspected extra material toon attenuation, consistent with resource analysis and public shader reconstruction; current-game PS not captured.",
+    "game_acceptance": "pending",
+    "risk": "May reduce form shading or self/cast shadows using the same G control; soft boundary retention unverified."
   }
 }

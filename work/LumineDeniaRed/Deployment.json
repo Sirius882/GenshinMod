@@ -1,9 +1,9 @@
 {
   "date": "2026-10-16",
-  "candidate": "v0.20",
+  "candidate": "v0.21",
   "source": "F:\\GenshinMod\\work\\LumineDeniaRed\\Mod",
   "destination": "E:\\GIMI\\Mods\\LumineDeniaRed",
-  "file_count": 41,
+  "file_count": 39,
   "files": [
     {
       "path": "AccessoryFitValidation.json",
@@ -52,8 +52,8 @@
     },
     {
       "path": "LumineDeniaRed.ini",
-      "size": 12924,
-      "sha256": "9fba680ca078053d715f5268558e3e325ba31f7da6780da09d136f81cf8ac417"
+      "size": 10650,
+      "sha256": "1697a6ba5b91fabd9bfe14d9708c239a3b28bfff641e3fb0a897248ca26504cd"
     },
     {
       "path": "MirrorBindingValidation.json",
@@ -61,34 +61,24 @@
       "sha256": "abff0f21460b981ad6b591b42fb0245b4b1111d648a94ea8e6f20f09f1a2a761"
     },
     {
-      "path": "MouthAnimation.hlsl",
-      "size": 1594,
-      "sha256": "0521a8c226e1a3218fa7ade737114658d6dc5bd68f923129d88421bc555128a5"
-    },
-    {
       "path": "MouthAnimationValidation.json",
-      "size": 5326,
-      "sha256": "b5207830c537e0dfe9e5df5e00452ae577ffc296593d7f11048842d98235f35b"
-    },
-    {
-      "path": "MouthMap.buf",
-      "size": 66192,
-      "sha256": "d965a85653c71cd3cbc3ec626fb21405e6e7ee8e01563f35e03b58fcf7a6fe92"
-    },
-    {
-      "path": "MouthNeutral.buf",
-      "size": 35080,
-      "sha256": "2c5db5fb88edd60c11356a6baf8c682baef233c4876afa246e3bc33418bb7add"
+      "size": 5521,
+      "sha256": "df2fcffa87444d77c7974c0b073febde87c7068d20cb84f236bb34421df6cf32"
     },
     {
       "path": "README.md",
-      "size": 15138,
-      "sha256": "17f5e30b481d7fd245a6d23e47e67700d2a02a7f5fdd0ec988d52ff3db0d1e18"
+      "size": 16389,
+      "sha256": "988c6601cb71dfd9656167cf4fc7ece90c9e36ca8bdfc83d467cc7720b597c00"
     },
     {
       "path": "RibbonBindingValidation.json",
       "size": 32388,
       "sha256": "2b6d496ea5e471f4614f4ea662cb455a4373d877dd94f7550edd5d8fb3192941"
+    },
+    {
+      "path": "ShadingValidation.json",
+      "size": 6075,
+      "sha256": "a1f2d03f03ae1be76bb00e9288a7c84b10bec94c6b694ec3f5abf6e0c1af26c7"
     },
     {
       "path": "SkirtBindingValidation.json",
@@ -108,17 +98,17 @@
     {
       "path": "Textures/LightMapCloth.dds",
       "size": 5636,
-      "sha256": "9a3a97ad83e039019d458ee64e762ba772bae936c8bfa2395ef32cb6bd7834e4"
+      "sha256": "9857ad5cd684135b0058e5845cef320ba2123052eaba0ea76ee9ffb753917259"
     },
     {
       "path": "Textures/LightMapHair.dds",
       "size": 5636,
-      "sha256": "9a3a97ad83e039019d458ee64e762ba772bae936c8bfa2395ef32cb6bd7834e4"
+      "sha256": "9857ad5cd684135b0058e5845cef320ba2123052eaba0ea76ee9ffb753917259"
     },
     {
       "path": "Textures/LightMapSkin.dds",
       "size": 5636,
-      "sha256": "9a3a97ad83e039019d458ee64e762ba772bae936c8bfa2395ef32cb6bd7834e4"
+      "sha256": "9857ad5cd684135b0058e5845cef320ba2123052eaba0ea76ee9ffb753917259"
     },
     {
       "path": "Textures/T_R2T1DaniyaMd10011Bangs01_DH.dds",
@@ -207,23 +197,29 @@
     },
     {
       "path": "Validation.json",
-      "size": 28853,
-      "sha256": "9e76605acea6860c26ab75dc2250d91047f546975f48be9dcd0f3305558a48e7"
+      "size": 30200,
+      "sha256": "aed7d1977f27b795061b8c1a1a9663b0453f7cdddbf7bf2b5fbe402e4ad74130"
     }
   ],
   "changed_this_deployment": [
-    "ChestOrnamentValidation.json",
-    "HairBlend.buf",
     "LumineDeniaRed.ini",
     "MouthAnimationValidation.json",
     "README.md",
-    "TravelerGirlBlend.buf",
+    "ShadingValidation.json",
+    "Textures/LightMapCloth.dds",
+    "Textures/LightMapHair.dds",
+    "Textures/LightMapSkin.dds",
     "Validation.json"
+  ],
+  "removed_this_deployment": [
+    "MouthAnimation.hlsl",
+    "MouthMap.buf",
+    "MouthNeutral.buf"
   ],
   "repo_live_byte_equal": true,
   "game_acceptance": "pending_user_observation",
-  "previous_candidate_game_result": "v0.19 mouth no visible change reported",
-  "gimi_dll_or_game_files_changed": false,
   "original_lumine_disabled": true,
+  "gimi_dll_or_game_files_changed": false,
+  "other_mod_inis_unchanged": true,
   "old_candidates_retained_by_git_only": true
 }

@@ -1,12 +1,12 @@
 {
   "date": "2026-10-16",
-  "status": "v020_native_resource_flow_revised_game_unverified",
+  "status": "abandoned_at_user_request_after_game_failure",
   "source_pmx": "Models/deniaRed/deniaRed.pmx",
   "source_scale": 0.08,
   "axis_mapping": "v0.8 PMX dx,dy,dz -> editor .08dx,.08dy,-.08dz; v0.10 additionally reflects local X, so mouth deltas use -.08dx,.08dy,-.08dz.",
   "mouth_morph_count": 57,
   "source_mouth_vertices": 1108,
-  "runtime_binding": "v0.20: mouth topology identification, completed native VB copy at Present, explicit raw views; actual Denia geometry and head4 skinning retained. v0.19 user reported no effect; game speech/jaw acceptance pending.",
+  "runtime_binding": "v0.21 static actual Denia face, head group 4; native speech bridge removed.",
   "objects": [
     {
       "object": "DeniaRed_Body_04",
@@ -137045,5 +137045,7 @@
     "native_runtime_bridge": "Historical v0.10 appearance reflection had no runtime speech bridge; current v0.20 runtime state is recorded at top-level runtime_binding."
   },
   "source_mapping_date": "2026-10-14",
-  "source_morph_authoring_candidate": "v0.10"
+  "source_morph_authoring_candidate": "v0.10",
+  "user_feedback": "口型没做好，不做了。",
+  "runtime_enabled": false
 }

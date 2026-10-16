@@ -1,7 +1,7 @@
 {
   "candidate": "v0.20",
   "date": "2026-10-16",
-  "status": "revised_resource_flow_offline_checked_game_unverified",
+  "status": "abandoned_user_request_after_no_visible_effect",
   "native_vertices": 877,
   "mapped_vertices": 1379,
   "counts": {
@@ -160,5 +160,10 @@
     "transfer": "copy completed native resource and dispatch at Present",
     "views": "explicit raw SRV/UAV; map stride 16; output VB/SRV/UAV flags explicit"
   },
-  "blender_preview_v019": "Historical preview proves mapping only; v0.19 user game feedback was no visible change."
+  "blender_preview_v019": "Historical preview proves mapping only; v0.19 user game feedback was no visible change.",
+  "runtime_enabled": false,
+  "user_feedback_date": "2026-10-16",
+  "user_feedback": "口型没做好，不做了。",
+  "runtime_assets_removed_in": "v0.21",
+  "historical_validation_only": true
 }

@@ -1,0 +1,156 @@
+{
+  "candidate": "v0.21",
+  "date": "2026-10-16",
+  "status": "offline_validated_game_pending",
+  "cause_status": "Leading mechanism supported by resource values and public shader reconstruction; exact current-game PS cause not captured or proven.",
+  "observations": {
+    "lightmaps_all_materials_old_rgba": [
+      0,
+      128,
+      0,
+      0
+    ],
+    "vertex_color_bytes_all_exported_vertices": [
+      255,
+      170,
+      188,
+      41
+    ],
+    "vertex_color_changed": false,
+    "skin_leg_seam_max_normal_difference": 0.006185299716889858,
+    "skin_leg_height_range_m": [
+      0.18,
+      0.7
+    ]
+  },
+  "change": "Change only LightMap G from 128 to 255, bypassing the material toon threshold. R/B/A unchanged. No postprocess, exposure, normal, vertex color, global shader, GIMI core or game edits.",
+  "textures": [
+    {
+      "file": "Textures/LightMapCloth.dds",
+      "format": "BC7_UNORM linear DXGI 98",
+      "all_mip_rgba": [
+        0,
+        255,
+        0,
+        0
+      ],
+      "levels": 7,
+      "only_semantic_channel_changed": "G",
+      "previous_rgba": [
+        0,
+        128,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "Textures/LightMapSkin.dds",
+      "format": "BC7_UNORM linear DXGI 98",
+      "all_mip_rgba": [
+        0,
+        255,
+        0,
+        0
+      ],
+      "levels": 7,
+      "only_semantic_channel_changed": "G",
+      "previous_rgba": [
+        0,
+        128,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "Textures/LightMapHair.dds",
+      "format": "BC7_UNORM linear DXGI 98",
+      "all_mip_rgba": [
+        0,
+        255,
+        0,
+        0
+      ],
+      "levels": 7,
+      "only_semantic_channel_changed": "G",
+      "previous_rgba": [
+        0,
+        128,
+        0,
+        0
+      ]
+    }
+  ],
+  "reference_curve_check": {
+    "source": "https://github.com/Hoyotoon/HoyoToon/blob/main/Shaders/Genshin%20Impact/Includes/HoyoToonGenshin-common.hlsl",
+    "function": "shadow_area_ramp",
+    "vertex_ao": 1.0,
+    "vertex_ramp_width": 0.6666666666666666,
+    "test_light_area": 0.55,
+    "sampled_normal_dot_light_count": 20001,
+    "old_shadow_threshold": 0.5000076893502499,
+    "new_shadow_threshold": 1.0,
+    "old_ramp_range": [
+      0.5909143336478976,
+      1.0
+    ],
+    "new_ramp_range": [
+      1.0,
+      1.0
+    ],
+    "scope": "Analytical reproduction of a public reconstructed shader, not current game execution. HoyoToon shadow_color also suppresses casted attenuation when G>0.8; native game shadow preservation is unverified."
+  },
+  "mouth_runtime_removed": [
+    "MouthAnimation.hlsl",
+    "MouthMap.buf",
+    "MouthNeutral.buf"
+  ],
+  "mouth_user_result": "User reports mouth still not working and asks to stop. No further lip animation work.",
+  "preserved": [
+    "All vertex/weight/UV/index buffers",
+    "Hair Dress13 runtime compute path",
+    "v0.20 chest ornament bindings",
+    "Accepted actual Denia face geometry and original-face suppression",
+    "Diffuse RGB/alpha and TexFx masks",
+    "Editable blend and Models source materials"
+  ],
+  "risk": "G=255 intentionally removes material toon attenuation. It can reduce form shading or cast/self shadows in shader branches tied to the same channel; retaining the user desired soft boundary must be judged in game.",
+  "game_acceptance": "pending_user_observation_after_F10",
+  "source_references": [
+    {
+      "url": "https://gamebanana.com/tuts/19171",
+      "description": "Lightmap tutorial: G affects apparent illumination; white removes directional material attenuation; tutorial is author experimentation."
+    },
+    {
+      "url": "https://github.com/Hoyotoon/HoyoToon/blob/main/Shaders/Genshin%20Impact/Includes/HoyoToonGenshin-common.hlsl",
+      "local_read_sha256": "52c5e0fb5d6ab941c13652648de9eacd784a9ae9fd132048ff2c93d98ceee902",
+      "description": "Primary shader reconstruction source: shadow_area_ramp, shadow_area_transition, shadow_color, CalcLighting."
+    },
+    {
+      "url": "https://github.com/Hoyotoon/HoyoToon/blob/main/Shaders/Genshin%20Impact/Includes/HoyoToonGenshin-program.hlsl",
+      "local_read_sha256": "83b29ac462c0bd1f9c574ffa6b7752b7ea6064a868aca9d7bbe514b81352f3e1",
+      "description": "shadow_color receives LightMap G, vertex R AO and vertex G transition width."
+    }
+  ],
+  "comparison_images": [
+    "C:\\Users\\qhd\\Videos\\Captures\\原神 2026_10_16 14_45_45.png",
+    "C:\\Users\\qhd\\Videos\\Captures\\原神 2026_10_16 14_51_33.png",
+    "C:\\Users\\qhd\\Videos\\Captures\\Screenshot 2026_10_16 14_50_56.png",
+    "C:\\Users\\qhd\\Videos\\Captures\\原神 2026_10_16 14_46_17.png",
+    "C:\\Users\\qhd\\Videos\\Captures\\原神 2026_10_16 14_46_28.png"
+  ],
+  "candidate_scope": "A single-channel material correction trial, deployed for user observation. This report does not establish runtime success or guarantee preservation of every native cast shadow.",
+  "unchanged_model_buffers_sha256": {
+    "HairBlend.buf": "803bde6621b0a9f373b80a813761a95ac5c2d01c90cc4826083cdc00807d66fa",
+    "HairTransforms.buf": "0b40dfb344b5fbb21c2f2baac277813e752503faac184d7e80c1fcbbe0078aa3",
+    "TravelerGirlBlend.buf": "e67daf716201993a3d015b6f7054d80bc3eb50177905389ae8f22a04e1fb787d",
+    "TravelerGirlBody.ib": "707393de44ee04d2ac015384d7a186a356ca2563ea400a3f9afcfe0eafd25276",
+    "TravelerGirlDress.ib": "bae75b794196e1929ad6d4d96b443c50c69524327f4084dfad2f7b5f14a1355b",
+    "TravelerGirlHead.ib": "f03de264014e5fe9efa0b75f4491f788be0afcec92d7d6df4c765d25b337476f",
+    "TravelerGirlPosition.buf": "ea84c8469db7faad22c6f1cf706f6510f157a7e6420ec60cb331ef9e2c1de8b0",
+    "TravelerGirlTexcoord.buf": "034381ada7e2cfe0fbb642e177d2335d10b5de455e7e9c4ec789ac0d0ce86146"
+  },
+  "blend_unchanged_sha256": "cbbfadd9a3f34f098e2f06391bd0e0f6feeee8326d580838029167ee05d2f358",
+  "render_draw_and_texture_commands_unchanged": true,
+  "repo_live_byte_equal": true,
+  "deploy_file_count": 39
+}
