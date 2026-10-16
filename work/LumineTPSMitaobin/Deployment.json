@@ -1,14 +1,14 @@
 {
   "date": "2026-10-16",
-  "version": "0.7.8",
+  "version": "0.7.9",
   "source": "F:\\GenshinMod\\work\\LumineTPSMitaobin\\Mod",
   "destination": "E:\\GIMI\\Mods\\LumineTPSMitaobin",
-  "status": "skirt_transparency_user_accepted_right_skirt_shape_not_separately_confirmed",
+  "status": "deployed_15_percent_transparency_and_pendant_cloth_binding_pending_game",
   "game_draw_verified": false,
   "game_motion_tested": false,
   "native_mod_disabled": "E:\\GIMI\\Mods\\DISABLED_LumineTPS",
-  "authoring_project": "LumineTPSMitaobin_RightSkirtLift.blend",
-  "authoring_sha256": "95ed85c6b3ece9459008956cb829ab006f5ef692589cfa58d6ddc868dbf21fdf",
+  "authoring_project": "LumineTPSMitaobin_PendantInsideSkirt.blend",
+  "authoring_sha256": "a45fa914474bcbc1e30fde60943690097378f668f0f07e55f6c4442b080eeb54",
   "files": [
     {
       "path": "BraidBalanceValidation.json",
@@ -18,7 +18,7 @@
     {
       "path": "BraidBlend.buf",
       "bytes": 2336096,
-      "sha256": "15653974ecc0225a6f04afea8ecd98a5ac1970f574abfda105bd82b3f11fbad1"
+      "sha256": "877d7fa9458c6750ffda0dc3b88a9037f943145e0f230d0b8788530490521cd4"
     },
     {
       "path": "BraidLiftValidation.json",
@@ -78,12 +78,12 @@
     {
       "path": "LumineTPSBodyBlend.buf",
       "bytes": 2336096,
-      "sha256": "80f181e2feaaa456230d0c7ac59dcd49e7919154482ddc250b03b39699c73a36"
+      "sha256": "3637eea1bd09f98fa7658109c790e204b4e564e29db6f1980a948d01de2901ef"
     },
     {
       "path": "LumineTPSBodyPosition.buf",
       "bytes": 2920120,
-      "sha256": "1a95001cc33dc5ade0a3533e294172633526faf08dcd385dd7f018dcb18761f0"
+      "sha256": "d2f7e761ed608eca49249e5ad333ab47cb27b3ead53e1db046b769a6b5ab5a8d"
     },
     {
       "path": "LumineTPSBodyTexcoord.buf",
@@ -112,8 +112,8 @@
     },
     {
       "path": "LumineTPSMitaobin.ini",
-      "bytes": 33436,
-      "sha256": "8ffc9c59b43f8426d4ecf0d071d16eb2a8f1b5f8dea2b4c84e482e2e16d7efc1"
+      "bytes": 33440,
+      "sha256": "56e34dc0769bc4c21e8820570b88bd55438d7661fd0890c264b8b82165848e91"
     },
     {
       "path": "MirrorValidation.json",
@@ -121,9 +121,14 @@
       "sha256": "f6f836ad569e235c5fa84c42ef5f6bb34fe05e8d5d8701aa30b6f3ca5b8a16c9"
     },
     {
+      "path": "PendantSkirtBindingValidation.json",
+      "bytes": 7142,
+      "sha256": "c76d77ecadd810df862151b3ee99ecfe1d7ed9bf9410a7d9f6475e86f5afbe98"
+    },
+    {
       "path": "README.md",
-      "bytes": 16289,
-      "sha256": "275eace5cdab595d54a0a63af411738f0c3aded79c952956e655fb477a988861"
+      "bytes": 18752,
+      "sha256": "62a4b14f1945437183f57d7bd32197474fe6a9150857d108a349d8995bb07979"
     },
     {
       "path": "RenderFix.json",
@@ -157,8 +162,8 @@
     },
     {
       "path": "SkirtComposite.hlsl",
-      "bytes": 1312,
-      "sha256": "5185c7bb40d00fa19de32ec51327fbf4c2422d4b8e67552a1aef24a8bd8642cd"
+      "bytes": 1354,
+      "sha256": "2bbce1fa41d0c01ebb04ef7b07bb2d74907e0f137d505730beb0ac38bcdba592"
     },
     {
       "path": "SkirtNaturalValidation.json",
@@ -167,8 +172,8 @@
     },
     {
       "path": "SkirtTransparencyValidation.json",
-      "bytes": 19854,
-      "sha256": "8dde9ca9b2570d2bc4f0c5a065a9bdc998a67b4a22f0ae1052c80b4b8783a5fc"
+      "bytes": 20410,
+      "sha256": "061f98410863a638d04626c475811066c08dc283c3fb4badc785a5f8246a889e"
     },
     {
       "path": "Textures/Alpha_D.dds",
@@ -267,14 +272,15 @@
     },
     {
       "path": "Validation.json",
-      "bytes": 16644,
-      "sha256": "e82ddb1e312d7ceead8ee1cf348f16d1a66eb78929ab3f2036336ad5b3034027"
+      "bytes": 17778,
+      "sha256": "9610928a48bf6be97f658d697cf1fc0af9fbd8776e2faa2480682d93263273b8"
     }
   ],
-  "skirt_transparency": 0.3,
+  "skirt_transparency": 0.15,
   "skirt_material_index": 37,
   "skirt_transparency_method": "continuous_native_RGBM_blend_direct_MRT_activation",
   "right_skirt_lift_degrees": 10,
-  "skirt_transparency_user_accepted": true,
-  "skirt_transparency_acceptance": "SkirtTransparencyAcceptance.json"
+  "skirt_transparency_user_accepted": false,
+  "skirt_transparency_acceptance": "SkirtTransparencyAcceptance.json",
+  "skirt_transparency_prior_accepted_version": "0.7.8"
 }

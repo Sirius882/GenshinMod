@@ -1,11 +1,11 @@
 {
-  "version": "0.7.8",
+  "version": "0.7.9",
   "date": "2026-10-16",
   "scope": "Skirt fabric material37 only,13200 indices from227670; other shared-mask material draws unchanged.",
-  "requested_transparency": 0.3,
-  "requested_opacity": 0.7,
-  "fully_covered_texel_opacity": 0.7,
-  "interpretation": "Thirty percent color transparency over the existing native G-buffer; fixed 0.7 blend factor. Existing mask identifies fully transparent source cutouts; it no longer controls fractional blending.",
+  "requested_transparency": 0.15,
+  "requested_opacity": 0.85,
+  "fully_covered_texel_opacity": 0.85,
+  "interpretation": "15 percent background contribution and85 percent foreground opacity. Existing RGBM linear blend and native MRT activation preserved.",
   "mask_red_formula": "round(255*0.3 + old_red*0.7)",
   "mask_format": "Legacy DDS R8G8B8A8_UNORM,2048x2048,12 mips",
   "mask_gba_zero": true,
@@ -167,7 +167,7 @@
       {
         "opacity": 0,
         "target1": [
-          0.699999988079071,
+          0.8500000238418579,
           4.5,
           1.7999999523162842,
           0.15000000596046448
@@ -180,24 +180,24 @@
         ]
       },
       {
-        "opacity": 0.7,
+        "opacity": 0.85,
         "target1": [
-          0.699999988079071,
+          0.8500000238418579,
           4.5,
           1.7999999523162842,
           0.15000000596046448
         ],
         "target2": [
-          1.284000039100647,
-          0.17400000989437103,
-          0.6159999966621399,
+          1.5419999361038208,
+          0.16200000047683716,
+          0.7854999899864197,
           4.5
         ]
       },
       {
         "opacity": 1,
         "target1": [
-          0.699999988079071,
+          0.8500000238418579,
           4.5,
           1.7999999523162842,
           0.15000000596046448
@@ -205,7 +205,7 @@
         "target2": [
           1.7999999523162842,
           0.15000000596046448,
-          0.699999988079071,
+          0.8500000238418579,
           4.5
         ]
       }
@@ -229,7 +229,7 @@
   "blend_targets": {
     "1": "No packed-channel hardware blend; SkirtComposite.hlsl decodes, blends radiance, and re-encodes RGBM.",
     "2": {
-      "RGB": "ADD BLEND_FACTOR INV_BLEND_FACTOR",
+      "RGB": "ADD BLEND_FACTOR INV_BLEND_FACTOR at0.85 foreground",
       "alpha": "ADD ONE ZERO"
     }
   },
@@ -259,7 +259,7 @@
         "foreground": [
           0.1,
           0.4,
-          0.7
+          0.85
         ],
         "background": [
           0.6,
@@ -282,30 +282,30 @@
         "foreground": [
           0.1,
           0.4,
-          0.7
+          0.85
         ],
         "background": [
           0.6,
           0.2,
           0.1
         ],
-        "opacity": 0.7,
+        "opacity": 0.85,
         "decoded_GPU": [
-          0.2500000298023224,
-          0.3400000035762787,
-          0.5199999809265137
+          0.17500001192092896,
+          0.3700000047683716,
+          0.7375000715255737
         ],
         "expected_linear": [
-          0.25,
-          0.33999999999999997,
-          0.5199999999999999
+          0.17500000000000002,
+          0.37000000000000005,
+          0.7374999999999999
         ]
       },
       {
         "foreground": [
           0.1,
           0.4,
-          0.7
+          0.85
         ],
         "background": [
           0.6,
@@ -316,12 +316,12 @@
         "decoded_GPU": [
           0.10000000149011612,
           0.4000000059604645,
-          0.699999988079071
+          0.8500000238418579
         ],
         "expected_linear": [
           0.1,
           0.4,
-          0.7
+          0.85
         ]
       },
       {
@@ -358,16 +358,16 @@
           0.03,
           20
         ],
-        "opacity": 0.7,
+        "opacity": 0.85,
         "decoded_GPU": [
-          0.706000011122295,
-          0.07900000127659182,
-          6.07000101088893
+          0.8530000315935399,
+          0.0895000034765909,
+          3.0849992019750516
         ],
         "expected_linear": [
-          0.706,
-          0.07899999999999999,
-          6.070000000000001
+          0.853,
+          0.08950000000000001,
+          3.0850000000000004
         ]
       },
       {
@@ -427,16 +427,16 @@
           0.23,
           0.42
         ],
-        "opacity": 0.7,
+        "opacity": 0.85,
         "decoded_GPU": [
-          0.12900000288387511,
-          1.3289999527967185,
-          3.2759999585756994
+          0.1395000101367043,
+          1.564500167414389,
+          3.888000177861688
         ],
         "expected_linear": [
-          0.129,
-          1.329,
-          3.276
+          0.1395,
+          1.5645,
+          3.888
         ]
       },
       {
@@ -496,16 +496,16 @@
           0.01,
           0.01
         ],
-        "opacity": 0.7,
+        "opacity": 0.85,
         "decoded_GPU": [
-          14.003000301620716,
-          1.4030000195807995,
-          0.03799999815539245
+          17.00150161057536,
+          1.701500119857049,
+          0.04399999953065901
         ],
         "expected_linear": [
-          14.003,
-          1.4029999999999998,
-          0.038
+          17.0015,
+          1.7015,
+          0.044000000000000004
         ]
       },
       {
@@ -565,16 +565,16 @@
           2,
           1
         ],
-        "opacity": 0.7,
+        "opacity": 0.85,
         "decoded_GPU": [
-          0.9000000953674316,
-          0.6000000238418579,
-          0.30000001192092896
+          0.4499998092651367,
+          0.2999999523162842,
+          0.1499999761581421
         ],
         "expected_linear": [
-          0.9000000000000001,
-          0.6000000000000001,
-          0.30000000000000004
+          0.45000000000000007,
+          0.30000000000000004,
+          0.15000000000000002
         ]
       },
       {
@@ -634,7 +634,7 @@
           0,
           0
         ],
-        "opacity": 0.7,
+        "opacity": 0.85,
         "decoded_GPU": [
           0.0,
           0.0,
@@ -703,16 +703,16 @@
           0.1,
           0.2
         ],
-        "opacity": 0.7,
+        "opacity": 0.85,
         "decoded_GPU": [
-          0.3100000321865082,
-          0.17000000178813934,
-          0.3400000035762787
+          0.20499998331069946,
+          0.1850000023841858,
+          0.3700000047683716
         ],
         "expected_linear": [
-          0.31000000000000005,
-          0.16999999999999998,
-          0.33999999999999997
+          0.20500000000000002,
+          0.18500000000000003,
+          0.37000000000000005
         ]
       },
       {
@@ -743,14 +743,14 @@
     "all_pixels_uniform": true,
     "packed_brightness_blending_regression_caught": {
       "wrong_decoded": [
-        2.9190584599002056,
-        0.2936565307724825,
-        1.5422699274069345
+        1.9663074024464375,
+        0.197116448125034,
+        0.5435302471033497
       ],
       "correct_linear": [
-        0.706,
-        0.07899999999999999,
-        6.07
+        0.853,
+        0.08950000000000001,
+        3.085
       ]
     },
     "float16_layer_and_negative_clear_marker_verified": true,
@@ -763,7 +763,7 @@
     "reason": "PS callback runs after VS-dispatched mod draw; opaque fallback prevented effect."
   },
   "resources": "One transient FLOAT16 color1 target and one copy of native background color1, resized by native descriptors; not saved to disk.",
-  "status": "user_accepted_skirt_transparency",
+  "status": "15_percent_parameter_change_pending_user_observation",
   "activation": "Material37 direct native o4==1334.76 test, same installed TexFx native MRT filter; independent of pixel ShaderRegex pre/post variable timing.",
   "previous_version_user_result": "v0.7.7 rejected as opaque",
   "activation_regression": {
@@ -799,5 +799,15 @@
       "Universal shader RGBM layout or other-character compatibility"
     ],
     "document": "docs/LumineTPS半透明方案.md"
+  },
+  "user_acceptance_scope": "Existing user_acceptance concerns v0.7.8 rendering at30 percent transparency; v0.7.9 parameter/accessory changes are pending.",
+  "mask_usage": "Existing mask retained bit-identical: only full transparency cutouts are used; fractional red values do not set the blend factor.",
+  "parameter_change": {
+    "from_transparency": 0.3,
+    "to_transparency": 0.15,
+    "INI_MRT2_factor": 0.85,
+    "SkirtComposite_default_opacity": 0.85,
+    "DDS_changed": false,
+    "accepted_path_unchanged": true
   }
 }

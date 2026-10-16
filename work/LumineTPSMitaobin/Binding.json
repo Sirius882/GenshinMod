@@ -4331,5 +4331,15 @@
       0.035,
       0
     ]
+  },
+  "pendant_skirt_binding_v079": {
+    "object": "Mitaobin_BodyB_30",
+    "source_surface": "Mitaobin_BodyB_37",
+    "source_vertices": 1821,
+    "method": "Radial corresponding skirt triangles; barycentric cloth weights, largest4 normalized, identical welded seam weights. Entire accessory fitted into the inner covered band with one affine map; skirt geometry and weights unchanged.",
+    "runtime_and_fallback_updated": true,
+    "validation": "PendantSkirtBindingValidation.json",
+    "authoring_project": "LumineTPSMitaobin_PendantInsideSkirt.blend",
+    "game_verified": false
   }
 }
