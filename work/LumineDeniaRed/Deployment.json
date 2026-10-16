@@ -1,6 +1,6 @@
 {
   "date": "2026-10-16",
-  "candidate": "v0.22-r1",
+  "candidate": "v0.23",
   "source": "F:\\GenshinMod\\work\\LumineDeniaRed\\Mod",
   "destination": "E:\\GIMI\\Mods\\LumineDeniaRed",
   "file_count": 39,
@@ -52,8 +52,8 @@
     },
     {
       "path": "LumineDeniaRed.ini",
-      "size": 10644,
-      "sha256": "c50d2431e0c460cc90a79d6bccb8a1e0037b924a5f7f5cc90b4f5243002c7de1"
+      "size": 10890,
+      "sha256": "b6ce874999670322c8d7267cd0cc96bfafcf51c961fa9a9cb4d09275515d23f9"
     },
     {
       "path": "MirrorBindingValidation.json",
@@ -67,8 +67,8 @@
     },
     {
       "path": "README.md",
-      "size": 15936,
-      "sha256": "3c92548a6a0c2a4643f6a43beb66d20c5c04e3694b8bbec26eeb565945794327"
+      "size": 16166,
+      "sha256": "8959cf9b6462d34b205e17dcdfd81f084f66e258b3f5570f5ad1aea091249cf4"
     },
     {
       "path": "RibbonBindingValidation.json",
@@ -77,8 +77,8 @@
     },
     {
       "path": "ShadingValidation.json",
-      "size": 3763,
-      "sha256": "d0d9771e66a219e0ec04cade6b0ca22ddb480e5d395490d2e98c6c9d8c54a383"
+      "size": 4199,
+      "sha256": "17fc033b34fbbce447ce9073090f65ad0ea99aa3438cb6c992f44da60c410695"
     },
     {
       "path": "SkirtBindingValidation.json",
@@ -197,23 +197,19 @@
     },
     {
       "path": "Validation.json",
-      "size": 30087,
-      "sha256": "2f216ff7e10b969b6106cd77c3dc4fe6c4d48ca4f0a8241d63adf2681283e9df"
+      "size": 30313,
+      "sha256": "0497a2b2877b5d82e94cb63f521afe5e1f3e4f601d8632ddb2f63f9d9079c263"
     }
   ],
   "changed_this_deployment": [
     "LumineDeniaRed.ini",
     "README.md",
     "ShadingValidation.json",
-    "TravelerGirlTexcoord.buf",
-    "Validation.json",
-    "Textures/LightMapSkin.dds"
+    "Validation.json"
   ],
-  "removed_this_deployment": [
-    "Textures/LightMapBodySkin.dds"
-  ],
+  "removed_this_deployment": [],
   "repo_live_byte_equal": true,
-  "game_acceptance": "rollback_not_yet_observed",
+  "game_acceptance": "pending_original_mod_ini_comparison",
   "original_lumine_disabled": true,
   "gimi_dll_or_game_files_changed": false,
   "hard_line_solved": false

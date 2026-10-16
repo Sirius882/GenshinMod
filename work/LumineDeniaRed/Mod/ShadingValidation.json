@@ -1,12 +1,57 @@
 {
-  "candidate": "v0.22-r1",
+  "candidate": "v0.23",
   "date": "2026-10-16",
-  "status": "failed_shading_trials_rolled_back_original_hard_line_unresolved",
-  "user_result_v022": "被搞坏了。阴影线的问题没找到解决方法吗？",
-  "restored_reference": "9a78933 v0.20 model and rendering assets",
-  "ini_reference": "ad9cb3e with failed mouth runtime already removed; only version comment changed",
-  "asset_equality_to_v020": {
+  "status": "original_mod_ini_comparison_pending_game",
+  "reference_ini": "E:\\GIMI\\Mods\\DISABLED_LumineMod\\TravelerGirl.ini",
+  "reference_ini_sha256": "cd4e92f5dbc49485bbe669eec2c7f05c18fc6bffa826e3dcb1e337cf4009d003",
+  "baseline_ini_sha256": "c50d2431e0c460cc90a79d6bccb8a1e0037b924a5f7f5cc90b4f5243002c7de1",
+  "moved_body_materials_to_dress": [
+    15,
+    20,
+    21,
+    22,
+    23,
+    24,
+    29
+  ],
+  "native_passes": {
+    "Head": {
+      "draws": 1,
+      "indices": 52638
+    },
+    "Body": {
+      "draws": 11,
+      "indices": 39240
+    },
+    "Dress": {
+      "draws": 14,
+      "indices": 208308
+    }
+  },
+  "original_template_exception": "Denia face, iris and bangs retain the accepted Body path and NNFix.",
+  "ps_t_input": "t0=Diffuse,t1=LightMap; Head/Dress use original ORFix traveler detection; face keeps NNFix.",
+  "native_auxiliary_textures": "No explicit t2 or t4 override; native resources preserved by existing ORFix.",
+  "draws": 26,
+  "triangles": 100062,
+  "all_index_ranges_valid": true,
+  "runtime_assets_other_than_ini_unchanged": true,
+  "mouth_runtime_enabled": false,
+  "hard_shadow_line_solved": false,
+  "game_acceptance": "pending",
+  "risk": "Changing the torso draw pass may change native material constants, shadow/reflection and outline behavior. Must compare in game.",
+  "failed_candidates": [
+    {
+      "version": "v0.21",
+      "result": "All shading removed; user rejected."
+    },
+    {
+      "version": "v0.22",
+      "result": "User screenshot shows worse bands, hair and fur artifacts; user rejected."
+    }
+  ],
+  "runtime_asset_sha256": {
     "HairBlend.buf": "803bde6621b0a9f373b80a813761a95ac5c2d01c90cc4826083cdc00807d66fa",
+    "HairRibbonSkinning.hlsl": "6178f2d115c186a3028620481be0b7d4493995fc28eb0b5262d235a8eeeb1f58",
     "HairTransforms.buf": "0b40dfb344b5fbb21c2f2baac277813e752503faac184d7e80c1fcbbe0078aa3",
     "TravelerGirlBlend.buf": "e67daf716201993a3d015b6f7054d80bc3eb50177905389ae8f22a04e1fb787d",
     "TravelerGirlBody.ib": "707393de44ee04d2ac015384d7a186a356ca2563ea400a3f9afcfe0eafd25276",
@@ -29,32 +74,5 @@
     "Textures/T_R2T1DaniyaMd10011Hair01_D.dds": "dcc13323f8b4c4ed802d92f084dca67ce103f10632d7afc7d663162f70478b75",
     "Textures/T_R2T1DaniyaMd10011Up01_D.dds": "1892047cdeefb993ce5eeaf115828203033ace37fe9f7e847a10da2e77c77c13"
   },
-  "blend_equal_to_v020": "cbbfadd9a3f34f098e2f06391bd0e0f6feeee8326d580838029167ee05d2f358",
-  "lightmap_rgba": [
-    0,
-    128,
-    0,
-    0
-  ],
-  "vertex_color_rgba": [
-    255,
-    170,
-    188,
-    41
-  ],
-  "mouth_runtime_enabled": false,
-  "hard_shadow_line_solved": false,
-  "game_acceptance": "rollback_not_yet_observed_by_user",
-  "failed_candidates": [
-    {
-      "version": "v0.21",
-      "result": "All shading removed; user rejected."
-    },
-    {
-      "version": "v0.22",
-      "result": "User screenshot shows worse bands, hair and fur artifacts; user rejected."
-    }
-  ],
-  "evidence_limit": "Public shader reconstructions and native attribute differences did not establish the cause of this line. Existing capture logs identify draw and resource bindings but do not include current body pixel shader bytecode.",
-  "next_diagnostic_boundary": "Identify the actual operation producing the edge before another rendering change; do not bundle speculative material and color edits."
+  "ini_sha256": "b6ce874999670322c8d7267cd0cc96bfafcf51c961fa9a9cb4d09275515d23f9"
 }

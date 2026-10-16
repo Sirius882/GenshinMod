@@ -1,6 +1,6 @@
-> 2026-10-16：当前 v0.22-r1 仅撤回失败的两轮阴影试验，恢复修改阴影前的模型与渲染数据，口型继续停用。原多余硬阴影线尚未解决。
+> 2026-10-16：当前 v0.23 是按用户要求套用原 LumineMod INI 分层的对照版：主体七个材质改在 Dress 段绘制，Head/Dress 使用原 Mod 的 ORFix 调用；Denia 脸、虹膜和刘海仍保留已接受的 Body 路径。只改运行 INI，模型、权重、贴图和顶点色不改。阴影线是否改善及其他渲染是否正常，等待游戏观察；口型继续停用。
 
-# Lumine → Denia Red（回退 v0.22-r1）
+# Lumine → Denia Red（INI 分层对照 v0.23）
 
 2026-10-14 制作并修正渲染。目标为原 `E:\GIMI\Mods\LumineMod` 使用的 TravelerGirl 资源；不覆盖 `LumineTPS`。
 

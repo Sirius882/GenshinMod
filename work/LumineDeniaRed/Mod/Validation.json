@@ -1,6 +1,6 @@
 {
   "date": "2026-10-16",
-  "status": "failed_shading_trials_rolled_back_original_hard_line_unresolved",
+  "status": "original_mod_ini_comparison_pending_game",
   "source_pmx": "F:\\GenshinMod\\Models\\deniaRed\\deniaRed.pmx",
   "vertices": 78588,
   "triangles": 100062,
@@ -786,10 +786,24 @@
     "game_acceptance": "pending"
   },
   "shading_fix": {
-    "candidate": "v0.22-r1",
+    "candidate": "v0.23",
     "details": "ShadingValidation.json",
-    "state": "rollback_only_not_a_fix",
+    "state": "original_mod_ini_comparison",
     "hard_line_solved": false,
-    "game_acceptance": "rollback_pending"
+    "game_acceptance": "pending",
+    "native_passes": {
+      "Head": {
+        "draws": 1,
+        "indices": 52638
+      },
+      "Body": {
+        "draws": 11,
+        "indices": 39240
+      },
+      "Dress": {
+        "draws": 14,
+        "indices": 208308
+      }
+    }
   }
 }
