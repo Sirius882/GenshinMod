@@ -1,14 +1,14 @@
 {
-  "date": "2026-10-15",
-  "version": "0.7.7",
+  "date": "2026-10-16",
+  "version": "0.7.8",
   "source": "F:\\GenshinMod\\work\\LumineTPSMitaobin\\Mod",
   "destination": "E:\\GIMI\\Mods\\LumineTPSMitaobin",
-  "status": "deployed_smooth_RGBM_transparency_pending_game_observation",
+  "status": "deployed_activation_fix_and_right_skirt_lift_pending_game_observation",
   "game_draw_verified": false,
   "game_motion_tested": false,
   "native_mod_disabled": "E:\\GIMI\\Mods\\DISABLED_LumineTPS",
-  "authoring_project": "LumineTPSMitaobin_RootClearance.blend",
-  "authoring_sha256": "4150d54e9dc9d99b46d5e463f0c2d7fb4e6ba82f639f525334bcad716dea2638",
+  "authoring_project": "LumineTPSMitaobin_RightSkirtLift.blend",
+  "authoring_sha256": "95ed85c6b3ece9459008956cb829ab006f5ef692589cfa58d6ddc868dbf21fdf",
   "files": [
     {
       "path": "BraidBalanceValidation.json",
@@ -83,7 +83,7 @@
     {
       "path": "LumineTPSBodyPosition.buf",
       "bytes": 2920120,
-      "sha256": "fe4b187d4d737f528ed9851fca7ea69b8508dfd91d0070bd3a156e73a27c8c97"
+      "sha256": "1a95001cc33dc5ade0a3533e294172633526faf08dcd385dd7f018dcb18761f0"
     },
     {
       "path": "LumineTPSBodyTexcoord.buf",
@@ -112,8 +112,8 @@
     },
     {
       "path": "LumineTPSMitaobin.ini",
-      "bytes": 33871,
-      "sha256": "5977d77056865036cf20c99d2de40603a0305e5ac87bc1912f56e1c6f6177f85"
+      "bytes": 33436,
+      "sha256": "8ffc9c59b43f8426d4ecf0d071d16eb2a8f1b5f8dea2b4c84e482e2e16d7efc1"
     },
     {
       "path": "MirrorValidation.json",
@@ -122,8 +122,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 13715,
-      "sha256": "b6b23d7b349c8679d5666ecf02a78aaa6014f5735451cded8da7dc302f3f8b4f"
+      "bytes": 15938,
+      "sha256": "d3b1da37746045359703e37e1fc77f81e856438411a2810746697ed46736cfde"
     },
     {
       "path": "RenderFix.json",
@@ -146,6 +146,11 @@
       "sha256": "7838450b0f056536e6ff65e078f236adc2ff750e016ab77e8c6d2265e491b087"
     },
     {
+      "path": "RightSkirtLiftValidation.json",
+      "bytes": 2336,
+      "sha256": "c8c6307ef2f3ace2af61a06fea08358ad8732b065592a6c27bd375b17c40d6a7"
+    },
+    {
       "path": "RootClearanceValidation.json",
       "bytes": 1905,
       "sha256": "1156926fcbaade3c302a23d7cd5392e41ad42c13b38c212cbb6c6a656390236e"
@@ -162,8 +167,8 @@
     },
     {
       "path": "SkirtTransparencyValidation.json",
-      "bytes": 18163,
-      "sha256": "84abe8c410ecd7c6b2b628912e6b187b3442c01ef0f592697ca385980b76e0cc"
+      "bytes": 19139,
+      "sha256": "c98f729a4d9d3cdc7f1d109acfe5c4461887daa22ff90ea40146e50030bd1212"
     },
     {
       "path": "Textures/Alpha_D.dds",
@@ -262,11 +267,12 @@
     },
     {
       "path": "Validation.json",
-      "bytes": 15706,
-      "sha256": "5038f7d9c0dfa63601004cde8020c74e9313f9706989348b81ed457a0464d221"
+      "bytes": 16227,
+      "sha256": "356895ce5eaccc6c00a71b1a44b8576b33e582c7a22b17c61f65cf0574fce9f0"
     }
   ],
   "skirt_transparency": 0.3,
   "skirt_material_index": 37,
-  "skirt_transparency_method": "continuous_native_RGBM_radiance_blend"
+  "skirt_transparency_method": "continuous_native_RGBM_blend_direct_MRT_activation",
+  "right_skirt_lift_degrees": 10
 }

@@ -1,6 +1,6 @@
 {
-  "version": "0.7.7",
-  "date": "2026-10-15",
+  "version": "0.7.8",
+  "date": "2026-10-16",
   "scope": "Skirt fabric material37 only,13200 indices from227670; other shared-mask material draws unchanged.",
   "requested_transparency": 0.3,
   "requested_opacity": 0.7,
@@ -138,7 +138,7 @@
   "resource_sha256": "38368ee4244e2e093db665d74a3bc24abfd3d7cda963f916c028b82c7c6cf169",
   "original_shared_mask_sha256": "180c521a2941a53d75450b2f703d3eae80febe4ac4330ea57b7244dfe59517a3",
   "game_rendering_verified": false,
-  "limits": "Not physically exact forward transparency: native front-surface depth and material classification remain. Actual game RGBM match, complex overlap and final lighting/HDR need observation. Unknown RGBM packing is drawn opaque, without decoding. Fully transparent source cutouts retained; fractional edges use fixed opacity0.7.",
+  "limits": "Native RGBM convention uses existing reference; actual TPS packing and final HDR unobserved. This mixes native color targets before postprocessing; depth/material classification stays the front fabric. Complex overlaps and all dynamic poses need game observation.",
   "method": "Continuous pre-scene native MRT color blend; RGBM color1 decoded to linear radiance, blended at opacity0.7 and re-encoded; linear color2 hardware-blended at0.7. No dither/late RGB overlay.",
   "cause_assessment": "User rejected UV coverage because of moire. Legacy TexFx code demonstrates pre-lighting color mixing; new path uses D3D11 independent MRT blending instead of the current TexFx raw RGB late overlay.",
   "lighting_fix": "Capture native color1 into a FLOAT16 target, preserve original background color1; decode RGBM as rgb*max(1,20*a^2), blend linear radiance, and re-encode before native scene processing. Keep all other native outputs; color2 alpha metadata remains native.",
@@ -759,12 +759,29 @@
     "actual_game_HDR_verified": false
   },
   "RGBM_gate_validation": {
-    "native_reference": true,
-    "TexFx_wrapped_native_reference": true,
-    "different_HDR_multiplier_rejected": true,
-    "different_output_layout_rejected": true,
-    "unknown_layout_fallback": "native opaque draw",
-    "pattern": "(?s)dcl_output\\ho0\\.xyzw\\ndcl_output\\ho1\\.xyzw\\ndcl_output\\ho2\\.xyzw\\ndcl_output\\ho3\\.x\\ndcl_output\\ho4\\.x\\ndcl_output\\ho5\\.x\\n.*?mul_sat\\hr\\d+\\.[xyzw],\\hr\\d+\\.[xyzw],\\hl\\(0\\.050000\\)\\n\\h*sqrt\\h(?:o1|r\\d+)\\.[xyzw],\\hr\\d+\\.[xyzw]\\n"
+    "removed": true,
+    "reason": "PS callback runs after VS-dispatched mod draw; opaque fallback prevented effect."
   },
-  "resources": "One transient FLOAT16 color1 target and one copy of native background color1, resized by native descriptors; not saved to disk."
+  "resources": "One transient FLOAT16 color1 target and one copy of native background color1, resized by native descriptors; not saved to disk.",
+  "status": "activation_fixed_pending_game_observation",
+  "activation": "Material37 direct native o4==1334.76 test, same installed TexFx native MRT filter; independent of pixel ShaderRegex pre/post variable timing.",
+  "previous_version_user_result": "v0.7.7 rejected as opaque",
+  "activation_regression": {
+    "version": "0.7.8",
+    "date": "2026-10-16",
+    "root_cause": "GIMI VS checktextureoverride runs mod draw before pixel ShaderRegex callback sets the v0.7.7 flag; the flag is zero at the material draw and reset post-draw. Strict layout matching could also reject newer variants.",
+    "installed_GIMI_vertex_stage_dispatch_verified": true,
+    "upstream_DLL_VS_before_PS_verified": true,
+    "old_inactive_flag_failure_reproduced": true,
+    "new_activation_independent_of_shader_callback_flag": true,
+    "native_render_target_filter_preserved": true,
+    "other_material_instructions_unchanged": true,
+    "requested_transparency": 0.3,
+    "opacity": 0.7,
+    "moire_dither_used": false,
+    "game_verified": false,
+    "limits": "Native RGBM convention uses existing reference; actual TPS packing and final HDR unobserved. This mixes native color targets before postprocessing; depth/material classification stays the front fabric. Complex overlaps and all dynamic poses need game observation.",
+    "current_candidate_DXBC_assembly": true,
+    "current_candidate_HDR_GPU_cases": 21
+  }
 }
