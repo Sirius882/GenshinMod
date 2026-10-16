@@ -1,14 +1,19 @@
 {
   "date": "2026-10-16",
-  "candidate": "v0.19",
+  "candidate": "v0.20",
   "source": "F:\\GenshinMod\\work\\LumineDeniaRed\\Mod",
   "destination": "E:\\GIMI\\Mods\\LumineDeniaRed",
-  "file_count": 40,
+  "file_count": 41,
   "files": [
     {
       "path": "AccessoryFitValidation.json",
       "size": 29947,
       "sha256": "c7526961394725ed1bded69cd2b5857dd4dcbe3fdce984552c5b3e84e7eeb18b"
+    },
+    {
+      "path": "ChestOrnamentValidation.json",
+      "size": 15066,
+      "sha256": "dafbeff75ea38b5997b2a74b1a68b6a04e5045f02e3a9877a706595516c0faca"
     },
     {
       "path": "ClaspBindingValidation.json",
@@ -18,7 +23,7 @@
     {
       "path": "HairBlend.buf",
       "size": 2514816,
-      "sha256": "5f1003cfa91983e10a563f3e8f33e6b945a71b225e5521de5c2fd8c90daa2b68"
+      "sha256": "803bde6621b0a9f373b80a813761a95ac5c2d01c90cc4826083cdc00807d66fa"
     },
     {
       "path": "HairFurValidation.json",
@@ -47,8 +52,8 @@
     },
     {
       "path": "LumineDeniaRed.ini",
-      "size": 12384,
-      "sha256": "456ace7a9e00662ea3dd6bf1bd7f4ad0c00db69ad21769e41c9144235bed3d34"
+      "size": 12924,
+      "sha256": "9fba680ca078053d715f5268558e3e325ba31f7da6780da09d136f81cf8ac417"
     },
     {
       "path": "MirrorBindingValidation.json",
@@ -62,8 +67,8 @@
     },
     {
       "path": "MouthAnimationValidation.json",
-      "size": 3393,
-      "sha256": "742ef4d5afaa678fb0093ab076c1e1312b7b506546dc1fd10d1f48fdeaab4fad"
+      "size": 5326,
+      "sha256": "b5207830c537e0dfe9e5df5e00452ae577ffc296593d7f11048842d98235f35b"
     },
     {
       "path": "MouthMap.buf",
@@ -77,8 +82,8 @@
     },
     {
       "path": "README.md",
-      "size": 14491,
-      "sha256": "d15ebe86aac84e6de217d3d387877c4691f0fdf01cf2de50dba1a2fa17ec4493"
+      "size": 15138,
+      "sha256": "17f5e30b481d7fd245a6d23e47e67700d2a02a7f5fdd0ec988d52ff3db0d1e18"
     },
     {
       "path": "RibbonBindingValidation.json",
@@ -173,7 +178,7 @@
     {
       "path": "TravelerGirlBlend.buf",
       "size": 2514816,
-      "sha256": "99de4b796f2712f8906818d57388b2677de9293e09d12a7b8440f9e16a423bfa"
+      "sha256": "e67daf716201993a3d015b6f7054d80bc3eb50177905389ae8f22a04e1fb787d"
     },
     {
       "path": "TravelerGirlBody.ib",
@@ -202,12 +207,23 @@
     },
     {
       "path": "Validation.json",
-      "size": 27814,
-      "sha256": "b648c10a33d7aae03984287fdcdd2412bbdfb87e94b84bbe3113da30e129bce1"
+      "size": 28853,
+      "sha256": "9e76605acea6860c26ab75dc2250d91047f546975f48be9dcd0f3305558a48e7"
     }
   ],
+  "changed_this_deployment": [
+    "ChestOrnamentValidation.json",
+    "HairBlend.buf",
+    "LumineDeniaRed.ini",
+    "MouthAnimationValidation.json",
+    "README.md",
+    "TravelerGirlBlend.buf",
+    "Validation.json"
+  ],
   "repo_live_byte_equal": true,
-  "game_speech_jaw_acceptance": "pending_user_observation",
+  "game_acceptance": "pending_user_observation",
+  "previous_candidate_game_result": "v0.19 mouth no visible change reported",
   "gimi_dll_or_game_files_changed": false,
-  "previous_candidate": "v0.18 retained by Git, no extra active candidate folder"
+  "original_lumine_disabled": true,
+  "old_candidates_retained_by_git_only": true
 }

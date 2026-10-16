@@ -1,7 +1,7 @@
 {
-  "candidate": "v0.19",
+  "candidate": "v0.20",
   "date": "2026-10-16",
-  "status": "offline_checks_pending_game",
+  "status": "revised_resource_flow_offline_checked_game_unverified",
   "native_vertices": 877,
   "mapped_vertices": 1379,
   "counts": {
@@ -97,9 +97,68 @@
       "all_preview_vertices_match_runtime": true
     }
   ],
-  "blender_source_unchanged_sha256": "086cbeb0b1acb31bfc6d8b145c59546d7a2fbef4e66f8566d31ad157cd481751",
   "gimi_dll_unchanged_sha256": "ea97846af4610b9af42beddccd7f22a5e73e85b25669cd4391ea8000962fdd7d",
   "gimi_binary_or_game_files_modified": false,
   "native_resource_types_present_in_installed_gimi": true,
-  "present_cache_first_frame_and_missing_sample_fallback": "pass"
+  "present_cache_first_frame_and_missing_sample_fallback": "pass",
+  "previous_candidate_game_result": {
+    "candidate": "v0.19",
+    "result": "user_reported_no_visible_change",
+    "exact_failed_stage": "not established by the two pre-v0.19 captures"
+  },
+  "resource_flow": {
+    "candidate": "v0.20",
+    "execution": "D3D11 WARP resource flow; not GIMI INI execution in game",
+    "D3DCompile": "PASS",
+    "cases": [
+      {
+        "case": "neutral",
+        "max_error": 0.0,
+        "dynamic_vb_raw_copy_and_uav_vb_roundtrip": true
+      },
+      {
+        "case": "speech",
+        "max_error": 1.1920928955078125e-07,
+        "dynamic_vb_raw_copy_and_uav_vb_roundtrip": true
+      },
+      {
+        "case": "neutral_after_speech",
+        "max_error": 0.0,
+        "dynamic_vb_raw_copy_and_uav_vb_roundtrip": true
+      },
+      {
+        "case": "repeat_speech",
+        "max_error": 1.1920928955078125e-07,
+        "dynamic_vb_raw_copy_and_uav_vb_roundtrip": true
+      },
+      {
+        "case": "rigid_translation",
+        "max_error": 1.1920928955078125e-07,
+        "dynamic_vb_raw_copy_and_uav_vb_roundtrip": true
+      },
+      {
+        "case": "wrong_native_size",
+        "max_error": 0.0,
+        "dynamic_vb_raw_copy_and_uav_vb_roundtrip": true
+      }
+    ],
+    "explicit_raw_views": true,
+    "raw_buffer_structure_stride": 40,
+    "map_typed_stride": 16,
+    "native_write_discard_then_copy": true,
+    "output_bind_flags": [
+      "vertex_buffer",
+      "shader_resource",
+      "unordered_access"
+    ]
+  },
+  "runtime_identification": {
+    "face_texture": "cdabcf6f",
+    "mouth_index_buffer": "3049e662",
+    "dynamic_vb_hash_used_for_gate": false,
+    "capture": "ref vb0 during native face/IB match",
+    "transfer": "copy completed native resource and dispatch at Present",
+    "views": "explicit raw SRV/UAV; map stride 16; output VB/SRV/UAV flags explicit"
+  },
+  "blender_preview_v019": "Historical preview proves mapping only; v0.19 user game feedback was no visible change."
 }

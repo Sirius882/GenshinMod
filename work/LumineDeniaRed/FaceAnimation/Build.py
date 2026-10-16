@@ -274,7 +274,7 @@ def build():
     rest_length = np.linalg.norm(pos[edges[:, 0], :3]-pos[edges[:, 1], :3], axis=1)
     new_length = np.linalg.norm(opened[edges[:, 0], :3]-opened[edges[:, 1], :3], axis=1)
     edge_ratio = new_length[rest_length > .0001]/rest_length[rest_length > .0001]
-    report = {'candidate': 'v0.19', 'date': '2026-10-16', 'status': 'offline_checks_pending_game',
+    report = {'candidate': 'v0.20', 'date': '2026-10-16', 'status': 'offline_mapping_checks_only_runtime_game_unverified',
               'native_vertices': 877, 'mapped_vertices': len(mapping), 'counts': counts,
               'native_to_denia_displacement': '(-nativeZ, -nativeX, nativeY) * anatomical scale',
               'scale': [sx, sy, sz], 'anchors': [130, 239, 463],

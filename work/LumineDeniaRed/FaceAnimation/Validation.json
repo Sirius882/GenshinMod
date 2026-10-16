@@ -1,7 +1,7 @@
 {
-  "candidate": "v0.19",
+  "candidate": "v0.20",
   "date": "2026-10-16",
-  "status": "offline_checks_pending_game",
+  "status": "offline_mapping_checks_only_runtime_game_unverified",
   "native_vertices": 877,
   "mapped_vertices": 1379,
   "counts": {
@@ -38,5 +38,8 @@
   "map_sha256": "d965a85653c71cd3cbc3ec626fb21405e6e7ee8e01563f35e03b58fcf7a6fe92",
   "latency_frames": 1,
   "game_tested": false,
-  "limits": "Two captured expressions validate the transfer, not all phonemes. Rest normals retained; eyes/brows remain the accepted static Denia geometry."
+  "limits": "Two captured expressions validate the transfer, not all phonemes. Rest normals retained; eyes/brows remain the accepted static Denia geometry.",
+  "mapping_unchanged_from_v019": true,
+  "previous_candidate_game_result": "v0.19 user reported no visible change",
+  "runtime_flow_validation": "../Mod/MouthAnimationValidation.json"
 }

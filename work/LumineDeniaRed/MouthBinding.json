@@ -1,12 +1,12 @@
 {
   "date": "2026-10-16",
-  "status": "source_morphs_preserved_native_speech_bridge_offline_passed_pending_game",
+  "status": "v020_native_resource_flow_revised_game_unverified",
   "source_pmx": "Models/deniaRed/deniaRed.pmx",
   "source_scale": 0.08,
   "axis_mapping": "v0.8 PMX dx,dy,dz -> editor .08dx,.08dy,-.08dz; v0.10 additionally reflects local X, so mouth deltas use -.08dx,.08dy,-.08dz.",
   "mouth_morph_count": 57,
   "source_mouth_vertices": 1108,
-  "runtime_binding": "v0.19: native mouth displacement transfer runs before head4 skinning on actual Denia geometry; source PMX morphs remain authoring data; game speech/jaw observation pending; one-frame latency",
+  "runtime_binding": "v0.20: mouth topology identification, completed native VB copy at Present, explicit raw views; actual Denia geometry and head4 skinning retained. v0.19 user reported no effect; game speech/jaw acceptance pending.",
   "objects": [
     {
       "object": "DeniaRed_Body_04",
@@ -137026,9 +137026,9 @@
     "editor_open_A_preview_inspected": true,
     "source_ids_rechecked_after_face_restore": true
   },
-  "candidate": "v0.10",
+  "candidate": "v0.20",
   "source_morph_collection": "TravelerGirlBody",
-  "game_test": "speech and jaw not implemented; not accepted",
+  "game_test": "v0.19 user reported no effect; v0.20 resource flow revised, game speech/jaw not yet accepted",
   "source_restore_checks_candidate": "v0.8",
   "appearance_transform": {
     "local_xyz_scale": [
@@ -137042,7 +137042,8 @@
       1
     ],
     "source_ids": "unchanged",
-    "native_runtime_bridge": "still unimplemented"
+    "native_runtime_bridge": "Historical v0.10 appearance reflection had no runtime speech bridge; current v0.20 runtime state is recorded at top-level runtime_binding."
   },
-  "source_mapping_date": "2026-10-14"
+  "source_mapping_date": "2026-10-14",
+  "source_morph_authoring_candidate": "v0.10"
 }
