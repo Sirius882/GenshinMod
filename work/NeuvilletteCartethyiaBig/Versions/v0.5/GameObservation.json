@@ -1,0 +1,6 @@
+{
+  "date": "2026-10-17",
+  "user_feedback": "把v0.4的边缘绘制改动回退一下，这样改后变得更奇怪了。你需要对照这个文件调整\"E:\\GIMI\\Mods\\NeuvilletteCartethyiaBig\\NeuvilletteCartethyiaBig.ini\"，特别是ps-t参数，保证渲染层级正确。",
+  "reference": "C:\\Users\\qhd\\AppData\\Local\\Temp\\Neuvillette.ini",
+  "other_v05_binding_acceptance_not_inferred": true
+}

@@ -1,42 +1,12 @@
 {
-  "version": "0.4",
-  "material_draws_preserving_native_rasterizer_state": 25,
-  "cull_only_override": "none",
-  "preserved_native_states": [
-    "MultisampleEnable",
-    "AntialiasedLineEnable",
-    "DepthClipEnable",
-    "DepthBias",
-    "ScissorEnable",
-    "FrontCounterClockwise"
-  ],
-  "coverage_masks": [
-    {
-      "texture": "Cloth_Metal_Cutout.dds",
-      "source_partial_alpha_texels": 43861,
-      "output_partial_red_texels": 50694,
-      "mean_error": 0.01855015754699707,
-      "mip_chain_retained": true
-    },
-    {
-      "texture": "Up_Skin_Cutout.dds",
-      "source_partial_alpha_texels": 55619,
-      "output_partial_red_texels": 81129,
-      "mean_error": 0.036009788513183594,
-      "mip_chain_retained": true
-    },
-    {
-      "texture": "Down_Metal_Cutout.dds",
-      "source_partial_alpha_texels": 59832,
-      "output_partial_red_texels": 95242,
-      "mean_error": 0.05725717544555664,
-      "mip_chain_retained": true
-    }
-  ],
-  "new_antialiasing_algorithm_added": false,
-  "multisample_antialiasing_not_enabled_on_single_sample_targets": true,
-  "actual_game_aa_verified": false,
-  "limit": "Native postprocessing and sample count remain game controlled; grayscale masks still use native cutout threshold, not fractional transparency.",
-  "rasterizer_preservation_is_not_proof_of_triangle_antialiasing": true,
-  "full_in_game_edge_quality_acceptance": "pending user observation; no independent full-scene or object-specific AA postprocess was added"
+  "version": "0.6",
+  "date": "2026-10-17",
+  "status": "v04_edge_changes_reverted_at_user_request",
+  "user_feedback": "v0.4 edge drawing became stranger; revert and compare supplied Neuvillette.ini",
+  "rasterizer_state_merge_count": 0,
+  "geometry_custom_shaders_keep_v03_cull_none": true,
+  "coverage_mask_source": "cf0fc79 / v0.3, three files byte identical",
+  "historical_report": "Versions/v0.5/EdgeValidation.json",
+  "render_validation": "RenderValidation.json",
+  "actual_game_aa_verified": false
 }

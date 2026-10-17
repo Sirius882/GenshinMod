@@ -1,0 +1,25 @@
+{
+  "from": "Blender X,Y,Z-up",
+  "to": "game X,Y-up,Z",
+  "row_rotation": [
+    [
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0
+    ]
+  ],
+  "position_normal_tangent_transformed": true,
+  "determinant": 1,
+  "index_winding_and_tangent_handedness_preserved": true,
+  "roundtrip_check": "PASS"
+}

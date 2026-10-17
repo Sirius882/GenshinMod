@@ -1,0 +1,305 @@
+{
+  "version": "0.6",
+  "date": "2026-10-17",
+  "reference": "Reference/Neuvillette/UserReference_2026-10-17.ini",
+  "reference_sha256": "0a2c10187893f4a15b5b8829f8925cfd4de316ea763fe7505daabca31091584f",
+  "installed_ORFix_sha256": "890116a18bd3cf3ac78f70cc457f7ebd71eafb9e8ec24b87fff260b28bf6c7c9",
+  "primary_guide": "https://github.com/leotorrez/LeoTools/blob/main/guides/ORFixGuide.md",
+  "rasterizer_merges_removed": 25,
+  "coverage_masks_restored_from": "cf0fc79 v0.3; all three SHA256 equal archived v0.3 deployment",
+  "body_inputs": [
+    "flat NormalMap",
+    "source Diffuse",
+    "NeutralLightMap"
+  ],
+  "head_dress_inputs": [
+    "source Diffuse",
+    "NeutralLightMap"
+  ],
+  "flat_normal_rgba": [
+    128,
+    128,
+    0,
+    255
+  ],
+  "native_reference_normal_uses_RG_and_zero_B": true,
+  "material_checks": [
+    {
+      "material": 23,
+      "part": "Head",
+      "diffuse": "ResourceCartHair_D",
+      "fix": "NNFix"
+    },
+    {
+      "material": 0,
+      "part": "Body",
+      "diffuse": "ResourceCartFace_D",
+      "fix": "ORFix"
+    },
+    {
+      "material": 2,
+      "part": "Body",
+      "diffuse": "ResourceCartFace_D",
+      "fix": "ORFix"
+    },
+    {
+      "material": 3,
+      "part": "Body",
+      "diffuse": "ResourceCartFace_D",
+      "fix": "ORFix"
+    },
+    {
+      "material": 4,
+      "part": "Body",
+      "diffuse": "ResourceCartFace_D",
+      "fix": "ORFix"
+    },
+    {
+      "material": 5,
+      "part": "Body",
+      "diffuse": "ResourceCartFace_D",
+      "fix": "ORFix"
+    },
+    {
+      "material": 6,
+      "part": "Body",
+      "diffuse": "ResourceCartEye_D",
+      "fix": "ORFix"
+    },
+    {
+      "material": 10,
+      "part": "Body",
+      "diffuse": "ResourceCartUp_D",
+      "fix": "ORFix"
+    },
+    {
+      "material": 13,
+      "part": "Body",
+      "diffuse": "ResourceCartUp_D",
+      "fix": "ORFix"
+    },
+    {
+      "material": 14,
+      "part": "Body",
+      "diffuse": "ResourceCartUp_Metal",
+      "fix": "ORFix"
+    },
+    {
+      "material": 15,
+      "part": "Body",
+      "diffuse": "ResourceCartUp_Skin",
+      "fix": "ORFix"
+    },
+    {
+      "material": 16,
+      "part": "Body",
+      "diffuse": "ResourceCartDown_D",
+      "fix": "ORFix"
+    },
+    {
+      "material": 17,
+      "part": "Body",
+      "diffuse": "ResourceCartDown_Metal",
+      "fix": "ORFix"
+    },
+    {
+      "material": 18,
+      "part": "Body",
+      "diffuse": "ResourceCartDown_D",
+      "fix": "ORFix"
+    },
+    {
+      "material": 19,
+      "part": "Body",
+      "diffuse": "ResourceCartDown_D",
+      "fix": "ORFix"
+    },
+    {
+      "material": 20,
+      "part": "Body",
+      "diffuse": "ResourceCartDown_D",
+      "fix": "ORFix"
+    },
+    {
+      "material": 21,
+      "part": "Body",
+      "diffuse": "ResourceCartDown_D",
+      "fix": "ORFix"
+    },
+    {
+      "material": 22,
+      "part": "Body",
+      "diffuse": "ResourceCartDown_D",
+      "fix": "ORFix"
+    },
+    {
+      "material": 25,
+      "part": "Body",
+      "diffuse": "ResourceCartBangs_D",
+      "fix": "ORFix"
+    },
+    {
+      "material": 8,
+      "part": "Dress",
+      "diffuse": "ResourceCartCloth_D",
+      "fix": "NNFix"
+    },
+    {
+      "material": 9,
+      "part": "Dress",
+      "diffuse": "ResourceCartCloth_Metal",
+      "fix": "NNFix"
+    },
+    {
+      "material": 11,
+      "part": "Dress",
+      "diffuse": "ResourceCartUp_D",
+      "fix": "NNFix"
+    },
+    {
+      "material": 12,
+      "part": "Dress",
+      "diffuse": "ResourceCartUp_D",
+      "fix": "NNFix"
+    },
+    {
+      "material": 27,
+      "part": "Dress",
+      "diffuse": "ResourceCartAlpha_D",
+      "fix": "NNFix"
+    }
+  ],
+  "installed_fix_symbolic_cases": [
+    {
+      "case": "native_NDL",
+      "body_result": [
+        "N",
+        "D",
+        "L"
+      ]
+    },
+    {
+      "case": "normal_LND",
+      "body_result": [
+        "L",
+        "N",
+        "D"
+      ],
+      "v05_body_error_reproduced": "NNFix leaves LightMap in the normal slot"
+    },
+    {
+      "case": "outline_DL",
+      "body_result": [
+        "D",
+        "L",
+        "aux2"
+      ]
+    },
+    {
+      "case": "reflection_DL",
+      "body_result": [
+        "D",
+        "L",
+        "aux2"
+      ]
+    },
+    {
+      "case": "shadow",
+      "body_result": [
+        "D",
+        "aux1",
+        "aux2"
+      ]
+    },
+    {
+      "case": "AA",
+      "body_result": [
+        "D",
+        "aux1",
+        "aux2"
+      ]
+    },
+    {
+      "case": "LDX",
+      "body_result": [
+        "L",
+        "D",
+        "aux2"
+      ]
+    },
+    {
+      "case": "face",
+      "body_result": [
+        "L",
+        "D",
+        "aux2"
+      ]
+    },
+    {
+      "case": "normal_slot5",
+      "body_result": [
+        "L",
+        "D",
+        "aux2"
+      ]
+    },
+    {
+      "case": "normal_slot7",
+      "body_result": [
+        "L",
+        "D",
+        "aux2"
+      ]
+    },
+    {
+      "case": "normal_slot9",
+      "body_result": [
+        "L",
+        "D",
+        "aux2"
+      ]
+    }
+  ],
+  "original_draw_order_and_IB_ranges_preserved": true,
+  "texture_slot_save_restore_checked": {
+    "Head_Dress": [
+      0,
+      1,
+      2,
+      69,
+      70,
+      71,
+      74
+    ],
+    "Body": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      69,
+      70,
+      71,
+      74
+    ]
+  },
+  "all_geometry_weights_skinning_and_editor_project_unchanged": true,
+  "changed_existing_runtime_files": [
+    "NeuvilletteCartethyiaBig.ini",
+    "Textures\\Cloth_Metal_Cutout.dds",
+    "Textures\\Down_Metal_Cutout.dds",
+    "Textures\\Up_Skin_Cutout.dds"
+  ],
+  "new_runtime_files": [
+    "Textures\\BodyNormalMap.dds"
+  ],
+  "offline_status": "PASS",
+  "actual_game_rendering_verified": false,
+  "limits": "Symbolic resource routing verifies the installed ORFix command logic, not game shader execution; actual layer/depth/shadow appearance requires user observation."
+}

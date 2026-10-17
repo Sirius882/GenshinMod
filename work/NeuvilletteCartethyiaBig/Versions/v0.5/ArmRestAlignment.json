@@ -1,0 +1,199 @@
+{
+  "version": "0.3",
+  "method": "Planar arm rest-basis rotation measured from the native authoring reference. Source pivots, bone lengths, positions, normals and UVs are unchanged. Only 507 shoulder-ornament weight records are smoothed.",
+  "native_reference": "Reference/Neuvillette/NeuvilletteBody-vb0=cad3a022.txt",
+  "reference_is_not_live_idle_capture": true,
+  "sides": [
+    {
+      "side": "R",
+      "segments": [
+        {
+          "segment": "upper",
+          "source_bones": [
+            "腕.R",
+            "ひじ.R"
+          ],
+          "source_direction_game": [
+            -0.8479332083815979,
+            -0.5300973194920722,
+            0.0024710303538797284
+          ],
+          "native_reference_axis_game": [
+            -0.48511887851805574,
+            -0.8605962833493012,
+            -0.1550280967784653
+          ],
+          "native_axis_source_groups": [
+            62,
+            63
+          ],
+          "weight_threshold": 0.8,
+          "sample_count": 54,
+          "correction_game_z_degrees": 28.57786599164467,
+          "native_angle_from_down_degrees": 29.40999410314167
+        },
+        {
+          "segment": "fore",
+          "source_bones": [
+            "ひじ.R",
+            "手首.R"
+          ],
+          "source_direction_game": [
+            -0.8329440206556984,
+            -0.5533491486313602,
+            -0.002996358267662109
+          ],
+          "native_reference_axis_game": [
+            -0.5802529374405516,
+            -0.8141521092640048,
+            0.021514450320268115
+          ],
+          "native_axis_source_groups": [
+            84
+          ],
+          "weight_threshold": 0.5,
+          "sample_count": 155,
+          "correction_game_z_degrees": 20.924959638361102,
+          "native_angle_from_down_degrees": 35.477786136673664
+        }
+      ]
+    },
+    {
+      "side": "L",
+      "segments": [
+        {
+          "segment": "upper",
+          "source_bones": [
+            "腕.L",
+            "ひじ.L"
+          ],
+          "source_direction_game": [
+            0.8479332083815979,
+            -0.5300973194920722,
+            0.0024710303538797284
+          ],
+          "native_reference_axis_game": [
+            0.48511887851805574,
+            -0.8605962833493012,
+            -0.1550280967784653
+          ],
+          "native_axis_source_groups": [
+            65,
+            66
+          ],
+          "weight_threshold": 0.8,
+          "sample_count": 54,
+          "correction_game_z_degrees": -28.57786599164468,
+          "native_angle_from_down_degrees": 29.40999410314167
+        },
+        {
+          "segment": "fore",
+          "source_bones": [
+            "ひじ.L",
+            "手首.L"
+          ],
+          "source_direction_game": [
+            0.8329440240578851,
+            -0.5533491508915327,
+            -0.002994994804145101
+          ],
+          "native_reference_axis_game": [
+            0.5802529374405516,
+            -0.8141521092640049,
+            0.021514450320268115
+          ],
+          "native_axis_source_groups": [
+            103
+          ],
+          "weight_threshold": 0.5,
+          "sample_count": 155,
+          "correction_game_z_degrees": -20.924959638361088,
+          "native_angle_from_down_degrees": 35.477786136673664
+        }
+      ]
+    }
+  ],
+  "affected_source_bones": [
+    "腕.R",
+    "腕捩.R",
+    "ひじ.R",
+    "Armor_1",
+    "Armor_2",
+    "Armor_3",
+    "Armor_4",
+    "腕.L",
+    "腕捩.L",
+    "ひじ.L",
+    "Armor_5",
+    "手捩.L",
+    "手首.L",
+    "中指０.L",
+    "手捩.R",
+    "手首.R",
+    "中指０.R",
+    "中指１.L",
+    "中指１.R",
+    "中指２.L",
+    "中指２.R",
+    "中指３.L",
+    "中指３.R",
+    "人指０.L",
+    "人指０.R",
+    "人指１.L",
+    "人指１.R",
+    "人指２.L",
+    "人指２.R",
+    "人指３.L",
+    "人指３.R",
+    "小指０.L",
+    "小指０.R",
+    "小指１.L",
+    "小指１.R",
+    "小指２.L",
+    "小指２.R",
+    "小指３.L",
+    "小指３.R",
+    "手捩1.L",
+    "手捩1.R",
+    "手捩2.L",
+    "手捩2.R",
+    "手捩3.L",
+    "手捩3.R",
+    "腕捩1.L",
+    "腕捩1.R",
+    "腕捩2.L",
+    "腕捩2.R",
+    "腕捩3.L",
+    "腕捩3.R",
+    "薬指０.L",
+    "薬指０.R",
+    "薬指１.L",
+    "薬指１.R",
+    "薬指２.L",
+    "薬指２.R",
+    "薬指３.L",
+    "薬指３.R",
+    "親指０.L",
+    "親指０.R",
+    "親指１.L",
+    "親指１.R",
+    "親指２.L",
+    "親指２.R"
+  ],
+  "affected_count": 65,
+  "scope": "Upper arms, forearms, twist helpers, palms, fingers and attached armor inherit the matching correction. Shoulder/clavicle pivots stay fixed.",
+  "runtime_order": "native_delta_rotation * source_to_native_arm_rest_rotation",
+  "actual_game_verified": false,
+  "ornament_weight_transition": "NaturalBinding.json: arm_ornament_transition_smoothing",
+  "checks": {
+    "source_position_normal_tangent_buffer_byte_identical_to_v02": true,
+    "source_texcoords_and_all_indices_byte_identical_to_v02": true,
+    "blend_records_changed": 507,
+    "changed_materials": [
+      21
+    ],
+    "same_synthetic_idle_upper_and_forearm_angle_degrees": 8,
+    "same_synthetic_idle_bone_lengths_preserved": true,
+    "actual_game_retest": false
+  }
+}

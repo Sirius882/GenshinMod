@@ -1,0 +1,23 @@
+{
+  "repository": "SilentNightSound/GI-Model-Importer-Assets",
+  "source": "https://github.com/SilentNightSound/GI-Model-Importer-Assets/tree/main/PlayerCharacterData/Neuvillette",
+  "retrieved": "2026-10-16",
+  "authority": "Community authoring reference, not a capture from the current game session.",
+  "files": {
+    "hash.json": "1e056c63ce72f9ba449a36cf1c591899167941751d467e7436c9bf6174ecda77",
+    "NeuvilletteBody-ib=f055eadd.txt": "8f1650ff31ca62dd2e1fbd51e05dc0d855a7d9019557e934369cc31e5275d801",
+    "NeuvilletteBody-vb0=cad3a022.txt": "a448de71595ee87c17ec5879667ed063f01c48402e9efc2291d1b73955ddde74",
+    "NeuvilletteBodyDiffuse.dds": "8c0b527b7140291b428a392fb013ae54a751751b0e944703531a2f476fc79247",
+    "NeuvilletteBodyLightMap.dds": "0bfb6fe7aa2349d437055483002bb90cdca5faa5f1e7e9b5bab398243c5a8f1e",
+    "NeuvilletteBodyNormalMap.dds": "890dc0ba27ef3813d82244402e1c36e8333e8ef9b14b0b1cfbf2bedbf200d340",
+    "NeuvilletteDress-ib=f055eadd.txt": "4c22338c2c07780ca740bb599fb35d7c47ebae4f5fc1276abddf44167ba7035f",
+    "NeuvilletteDress-vb0=cad3a022.txt": "a448de71595ee87c17ec5879667ed063f01c48402e9efc2291d1b73955ddde74",
+    "NeuvilletteDressDiffuse.dds": "8c0b527b7140291b428a392fb013ae54a751751b0e944703531a2f476fc79247",
+    "NeuvilletteDressLightMap.dds": "0bfb6fe7aa2349d437055483002bb90cdca5faa5f1e7e9b5bab398243c5a8f1e",
+    "NeuvilletteFaceHeadDiffuse.dds": "894d540b7aca5051bbc34b1a015628db0f8cff7039775fa9150b4ebb36e51c18",
+    "NeuvilletteHead-ib=f055eadd.txt": "f368b3353865e2139874d78a54447770cdd97baafbd2f3dd09fff84949d9350c",
+    "NeuvilletteHead-vb0=cad3a022.txt": "a448de71595ee87c17ec5879667ed063f01c48402e9efc2291d1b73955ddde74",
+    "NeuvilletteHeadDiffuse.dds": "6620bdf7c749082264765e8e37c8b1caf638038b648d3b3fffa6cd77151317d3",
+    "NeuvilletteHeadLightMap.dds": "7747437d125fc0dce7d89fc32fd9e46ad3122926835db1411ef30f9a39517346"
+  }
+}
