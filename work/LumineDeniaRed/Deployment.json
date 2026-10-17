@@ -67,8 +67,8 @@
     },
     {
       "path": "README.md",
-      "size": 16166,
-      "sha256": "8959cf9b6462d34b205e17dcdfd81f084f66e258b3f5570f5ad1aea091249cf4"
+      "size": 16156,
+      "sha256": "ff04c31ced306d0b2993f5f48133b7295737449d098a5a24de98404a52bfab6d"
     },
     {
       "path": "RibbonBindingValidation.json",
@@ -77,8 +77,8 @@
     },
     {
       "path": "ShadingValidation.json",
-      "size": 4199,
-      "sha256": "17fc033b34fbbce447ce9073090f65ad0ea99aa3438cb6c992f44da60c410695"
+      "size": 4547,
+      "sha256": "9e9493fa24560128c8696d092bf0db745e25c20ccf22efd04d51a534dc2698e0"
     },
     {
       "path": "SkirtBindingValidation.json",
@@ -197,20 +197,25 @@
     },
     {
       "path": "Validation.json",
-      "size": 30313,
-      "sha256": "0497a2b2877b5d82e94cb63f521afe5e1f3e4f601d8632ddb2f63f9d9079c263"
+      "size": 30676,
+      "sha256": "553a05fe5fe4836f76b28b5a5094f1fc722412bd1b1a84a29ae6fea5c4341868"
     }
   ],
   "changed_this_deployment": [
-    "LumineDeniaRed.ini",
     "README.md",
     "ShadingValidation.json",
     "Validation.json"
   ],
   "removed_this_deployment": [],
   "repo_live_byte_equal": true,
-  "game_acceptance": "pending_original_mod_ini_comparison",
+  "game_acceptance": "accepted_by_user",
   "original_lumine_disabled": true,
   "gimi_dll_or_game_files_changed": false,
-  "hard_line_solved": false
+  "hard_line_solved": true,
+  "acceptance": {
+    "date": "2026-10-17",
+    "source": "direct_user_game_observation",
+    "quote": "效果可以了。记入单独的经验文档",
+    "scope": "v0.23 shading result accepted in observed game conditions; not exhaustive lighting/pose/version coverage"
+  }
 }
