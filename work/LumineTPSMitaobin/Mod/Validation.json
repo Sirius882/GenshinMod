@@ -1,7 +1,7 @@
 {
-  "date": "2026-10-16",
+  "date": "2026-11-04",
   "version": "0.7.9",
-  "status": "deployed_15_percent_transparency_and_inside_pendant_binding_pending_game",
+  "status": "deployed_30_percent_transparency_restored_pendant_binding_preserved_pending_game",
   "target": "LumineTPS / original WarfareLumine target, separate from ordinary TravelerGirl",
   "source_pmx": "Models/mitaobin/mitaobin.pmx",
   "source_pmx_sha256": "adbff656b33a07d981ebc212b1baa535ba13391d61ec0ee560b086daf236ce2c",
@@ -488,6 +488,12 @@
       "date": "2026-10-16",
       "result": "new_parameters_and_accessory_clipping_request",
       "feedback": "调节为15%透明；Mitaobin_BodyB_30需保持裙内，与附近裙面顶点绑定联动。"
+    },
+    {
+      "date": "2026-11-04",
+      "version": "0.7.9",
+      "result": "parameter_restore_requested",
+      "feedback": "透明度改回30%吧"
     }
   ],
   "render_changes": [
@@ -499,7 +505,8 @@
     "v0.7.6: material37 uses native deferred coverage transparency; other six TexFx material draws unchanged.",
     "v0.7.7: material37 continuous RGBM radiance decode/blend/re-encode and native MRT2 color blend; no dither. Unsupported RGBM layouts fall back to opaque.",
     "v0.7.8: native MRT test directly activates material37 continuous blend inside GIMI VS-dispatched draw; removed the later PS callback flag dependency. Existing RGBM radiance handling retained; no screen-door dither.",
-    "v0.7.9: skirt material37 transparency0.15, foreground0.85 in MRT2 factors and RGBM composite; accepted continuous rendering algorithm unchanged."
+    "v0.7.9: skirt material37 transparency0.15, foreground0.85 in MRT2 factors and RGBM composite; accepted continuous rendering algorithm unchanged.",
+    "2026-11-04: restore material37 transparency30 percent,opacity0.7 in shader and four MRT blend factors; v0.7.9 pendant geometry and runtime/fallback weights preserved."
   ],
   "head_face_validation": "HeadFaceValidation.json",
   "head_native_face_hash": "a0bde18c",

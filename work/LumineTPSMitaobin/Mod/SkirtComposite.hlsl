@@ -15,7 +15,7 @@ float4 EncodeNativeColor(float3 color)
 }
 
 #ifndef SKIRT_OPACITY
-#define SKIRT_OPACITY 0.85
+#define SKIRT_OPACITY 0.7
 #endif
 
 #ifdef VERTEX_SHADER

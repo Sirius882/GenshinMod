@@ -4,7 +4,7 @@
 
 成功实现提交：`c98da83`。项目成品位于 `work/LumineTPSMitaobin/Mod`，交付位于 `E:\GIMI\Mods\LumineTPSMitaobin`。目标是 LumineTPS，不能与普通荧 TravelerGirl 混用编号、材质段或哈希。
 
-2026-10-16 后续按用户要求，v0.7.9 将当前裙布参数改为 **15%透明、85%不透明**，保持本页记载的已验收绘制方式。当前参数与挂件联动的游戏反馈待确认；下文 30% 是 v0.7.8 的历史验收值。调整比例必须同时修改 `SkirtComposite.hlsl` 的 `SKIRT_OPACITY` 和 `CustomShaderMitaobinSkirtSmooth` 的四个 `blend_factor`，当前均为 `0.85`；不要改 LightMap/Diffuse alpha，原遮罩仅继续用于完全镂空。
+2026-10-16 的 v0.7.9 曾改为15%透明；2026-11-04按用户要求恢复 **30%透明、70%不透明**，保留v0.7.9的挂件内收及裙面绑定。调整比例须同时修改 `SkirtComposite.hlsl` 的 `SKIRT_OPACITY` 与 `CustomShaderMitaobinSkirtSmooth` 的四个 `blend_factor`，当前均为 `0.7`。本次仅恢复参数、未新增游戏复测；不要改 LightMap/Diffuse alpha，原遮罩仍仅用于完全镂空。
 
 ## 使用范围
 

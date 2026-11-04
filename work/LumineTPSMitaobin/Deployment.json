@@ -1,9 +1,9 @@
 {
-  "date": "2026-10-16",
+  "date": "2026-11-04",
   "version": "0.7.9",
   "source": "F:\\GenshinMod\\work\\LumineTPSMitaobin\\Mod",
   "destination": "E:\\GIMI\\Mods\\LumineTPSMitaobin",
-  "status": "deployed_15_percent_transparency_and_pendant_cloth_binding_pending_game",
+  "status": "deployed_30_percent_transparency_restored_pendant_binding_preserved_pending_game",
   "game_draw_verified": false,
   "game_motion_tested": false,
   "native_mod_disabled": "E:\\GIMI\\Mods\\DISABLED_LumineTPS",
@@ -112,8 +112,8 @@
     },
     {
       "path": "LumineTPSMitaobin.ini",
-      "bytes": 33440,
-      "sha256": "56e34dc0769bc4c21e8820570b88bd55438d7661fd0890c264b8b82165848e91"
+      "bytes": 32441,
+      "sha256": "ae5d4d6a2117ee32bfe3c7f31919dced49dbb50a917e258e10d2cb7916f41de1"
     },
     {
       "path": "MirrorValidation.json",
@@ -127,8 +127,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 18752,
-      "sha256": "62a4b14f1945437183f57d7bd32197474fe6a9150857d108a349d8995bb07979"
+      "bytes": 19167,
+      "sha256": "2413cb30f77e5cd2be207f8fe63ee090e5ef8789e863d25740900105750e1d0f"
     },
     {
       "path": "RenderFix.json",
@@ -162,8 +162,8 @@
     },
     {
       "path": "SkirtComposite.hlsl",
-      "bytes": 1354,
-      "sha256": "2bbce1fa41d0c01ebb04ef7b07bb2d74907e0f137d505730beb0ac38bcdba592"
+      "bytes": 1312,
+      "sha256": "5185c7bb40d00fa19de32ec51327fbf4c2422d4b8e67552a1aef24a8bd8642cd"
     },
     {
       "path": "SkirtNaturalValidation.json",
@@ -172,8 +172,8 @@
     },
     {
       "path": "SkirtTransparencyValidation.json",
-      "bytes": 20410,
-      "sha256": "061f98410863a638d04626c475811066c08dc283c3fb4badc785a5f8246a889e"
+      "bytes": 20196,
+      "sha256": "c8d240ba87b1b255cd36aaf9e0a04d32a15c574e39db601fba0b80bceaa5410d"
     },
     {
       "path": "Textures/Alpha_D.dds",
@@ -272,11 +272,11 @@
     },
     {
       "path": "Validation.json",
-      "bytes": 17778,
-      "sha256": "9610928a48bf6be97f658d697cf1fc0af9fbd8776e2faa2480682d93263273b8"
+      "bytes": 17595,
+      "sha256": "8ee6259bba46e5cd83978af78f4943a1a6c89a0d79908b093478c6443db695d3"
     }
   ],
-  "skirt_transparency": 0.15,
+  "skirt_transparency": 0.3,
   "skirt_material_index": 37,
   "skirt_transparency_method": "continuous_native_RGBM_blend_direct_MRT_activation",
   "right_skirt_lift_degrees": 10,

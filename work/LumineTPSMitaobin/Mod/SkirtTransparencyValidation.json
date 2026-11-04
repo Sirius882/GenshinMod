@@ -1,11 +1,11 @@
 {
   "version": "0.7.9",
-  "date": "2026-10-16",
+  "date": "2026-11-04",
   "scope": "Skirt fabric material37 only,13200 indices from227670; other shared-mask material draws unchanged.",
-  "requested_transparency": 0.15,
-  "requested_opacity": 0.85,
-  "fully_covered_texel_opacity": 0.85,
-  "interpretation": "15 percent background contribution and85 percent foreground opacity. Existing RGBM linear blend and native MRT activation preserved.",
+  "requested_transparency": 0.3,
+  "requested_opacity": 0.7,
+  "fully_covered_texel_opacity": 0.7,
+  "interpretation": "30 percent background contribution,70 percent foreground opacity; accepted continuous RGBM rendering path retained.",
   "mask_red_formula": "round(255*0.3 + old_red*0.7)",
   "mask_format": "Legacy DDS R8G8B8A8_UNORM,2048x2048,12 mips",
   "mask_gba_zero": true,
@@ -229,7 +229,7 @@
   "blend_targets": {
     "1": "No packed-channel hardware blend; SkirtComposite.hlsl decodes, blends radiance, and re-encodes RGBM.",
     "2": {
-      "RGB": "ADD BLEND_FACTOR INV_BLEND_FACTOR at0.85 foreground",
+      "RGB": "ADD BLEND_FACTOR INV_BLEND_FACTOR at0.7 foreground",
       "alpha": "ADD ONE ZERO"
     }
   },
@@ -763,7 +763,7 @@
     "reason": "PS callback runs after VS-dispatched mod draw; opaque fallback prevented effect."
   },
   "resources": "One transient FLOAT16 color1 target and one copy of native background color1, resized by native descriptors; not saved to disk.",
-  "status": "15_percent_parameter_change_pending_user_observation",
+  "status": "30_percent_restored_with_v079_pendant_binding_pending_observation",
   "activation": "Material37 direct native o4==1334.76 test, same installed TexFx native MRT filter; independent of pixel ShaderRegex pre/post variable timing.",
   "previous_version_user_result": "v0.7.7 rejected as opaque",
   "activation_regression": {
@@ -800,14 +800,28 @@
     ],
     "document": "docs/LumineTPS半透明方案.md"
   },
-  "user_acceptance_scope": "Existing user_acceptance concerns v0.7.8 rendering at30 percent transparency; v0.7.9 parameter/accessory changes are pending.",
+  "user_acceptance_scope": "Historical user acceptance covers v0.7.8 at30 percent. Current restore retains v0.7.9 pendant binding; no new game observation claimed.",
   "mask_usage": "Existing mask retained bit-identical: only full transparency cutouts are used; fractional red values do not set the blend factor.",
   "parameter_change": {
-    "from_transparency": 0.3,
-    "to_transparency": 0.15,
-    "INI_MRT2_factor": 0.85,
-    "SkirtComposite_default_opacity": 0.85,
+    "date": "2026-11-04",
+    "from_transparency": 0.15,
+    "to_transparency": 0.3,
+    "INI_MRT2_factor": 0.7,
+    "SkirtComposite_default_opacity": 0.7,
     "DDS_changed": false,
-    "accepted_path_unchanged": true
-  }
+    "accepted_path_unchanged": true,
+    "pendant_binding_preserved": true
+  },
+  "parameter_change_history": [
+    {
+      "date": "2026-10-16",
+      "from_transparency": 0.3,
+      "to_transparency": 0.15,
+      "INI_MRT2_factor": 0.85,
+      "SkirtComposite_default_opacity": 0.85,
+      "DDS_changed": false,
+      "accepted_path_unchanged": true
+    }
+  ],
+  "current_parameter_verification": "INI four factors and shader default all0.7; every geometry/weight/texture buffer and authoring project unchanged. No new GPU or game test for this scalar restore; previous tests retained as historical evidence."
 }
