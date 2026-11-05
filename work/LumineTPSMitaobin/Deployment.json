@@ -1,9 +1,9 @@
 {
-  "date": "2026-11-04",
-  "version": "0.7.9",
+  "date": "2026-11-05",
+  "version": "0.7.10",
   "source": "F:\\GenshinMod\\work\\LumineTPSMitaobin\\Mod",
   "destination": "E:\\GIMI\\Mods\\LumineTPSMitaobin",
-  "status": "deployed_30_percent_transparency_restored_pendant_binding_preserved_pending_game",
+  "status": "deployed_skirt_underside_candidate_pending_user_observation",
   "game_draw_verified": false,
   "game_motion_tested": false,
   "native_mod_disabled": "E:\\GIMI\\Mods\\DISABLED_LumineTPS",
@@ -112,8 +112,8 @@
     },
     {
       "path": "LumineTPSMitaobin.ini",
-      "bytes": 32441,
-      "sha256": "ae5d4d6a2117ee32bfe3c7f31919dced49dbb50a917e258e10d2cb7916f41de1"
+      "bytes": 33648,
+      "sha256": "219c7d0e2a3c03281f6f2bfa5be7dc12d88d1fcb2f53952633a2d83d1c3b020a"
     },
     {
       "path": "MirrorValidation.json",
@@ -127,8 +127,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 19167,
-      "sha256": "2413cb30f77e5cd2be207f8fe63ee090e5ef8789e863d25740900105750e1d0f"
+      "bytes": 20974,
+      "sha256": "ad9e39d36e0895dfc4bc51dae0706f38663921d622439d1778ecb0ed92a4cabc"
     },
     {
       "path": "RenderFix.json",
@@ -172,8 +172,13 @@
     },
     {
       "path": "SkirtTransparencyValidation.json",
-      "bytes": 20196,
-      "sha256": "c8d240ba87b1b255cd36aaf9e0a04d32a15c574e39db601fba0b80bceaa5410d"
+      "bytes": 21385,
+      "sha256": "3326538e459f1cbd39c3ab6e41163a515ec6ec5a2f24dc4fc081e0757e52a765"
+    },
+    {
+      "path": "SkirtUndersideValidation.json",
+      "bytes": 5143,
+      "sha256": "86d447fc8e9570bcd973ed16ecf08b1a86235958730492140f4a52bd5c0cd25c"
     },
     {
       "path": "Textures/Alpha_D.dds",
@@ -272,8 +277,8 @@
     },
     {
       "path": "Validation.json",
-      "bytes": 17595,
-      "sha256": "8ee6259bba46e5cd83978af78f4943a1a6c89a0d79908b093478c6443db695d3"
+      "bytes": 18674,
+      "sha256": "f084c035bdc12c9b04b4027616f0ef04b93f77ae65ecebda5997cd96a3f174f8"
     }
   ],
   "skirt_transparency": 0.3,
@@ -282,5 +287,6 @@
   "right_skirt_lift_degrees": 10,
   "skirt_transparency_user_accepted": false,
   "skirt_transparency_acceptance": "SkirtTransparencyAcceptance.json",
-  "skirt_transparency_prior_accepted_version": "0.7.8"
+  "skirt_transparency_prior_accepted_version": "0.7.8",
+  "skirt_underside_validation": "SkirtUndersideValidation.json"
 }

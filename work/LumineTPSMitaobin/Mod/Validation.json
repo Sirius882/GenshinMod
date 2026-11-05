@@ -1,7 +1,7 @@
 {
-  "date": "2026-11-04",
-  "version": "0.7.9",
-  "status": "deployed_30_percent_transparency_restored_pendant_binding_preserved_pending_game",
+  "date": "2026-11-05",
+  "version": "0.7.10",
+  "status": "deployed_two_sided_skirt_and_outline_hull_guard_pending_game",
   "target": "LumineTPS / original WarfareLumine target, separate from ordinary TravelerGirl",
   "source_pmx": "Models/mitaobin/mitaobin.pmx",
   "source_pmx_sha256": "adbff656b33a07d981ebc212b1baa535ba13391d61ec0ee560b086daf236ce2c",
@@ -360,7 +360,7 @@
       "reset_max_error": 0.0
     }
   ],
-  "runtime_test": "21 opacity0.85 HDR GPU cases and native MRT/cutout tests passed;28 synthetic cloth/accessory poses had zero detected triangle intersections. Runtime/fallback weights and scoped exported records checked. Actual game observation pending.",
+  "runtime_test": "Six both-winding HDR GPU cases passed with current composite shader; old one-sided missing-color regression reproduced. No game underside verification.",
   "outfit_coverage": [
     {
       "target": "LumineTPS Bangs/Body/Eyes",
@@ -494,6 +494,16 @@
       "version": "0.7.9",
       "result": "parameter_restore_requested",
       "feedback": "透明度改回30%吧"
+    },
+    {
+      "version": "0.7.9",
+      "date": "2026-11-05",
+      "result": "black_skirt_underside",
+      "feedback": "裙子的下表面是错误的黑色，尝试修复。",
+      "images": [
+        "C:\\Users\\qhd\\Pictures\\Screenshots\\Snipaste_2026-11-05_21-28-02.png",
+        "C:\\Users\\qhd\\Pictures\\Screenshots\\Snipaste_2026-11-05_21-30-25.png"
+      ]
     }
   ],
   "render_changes": [
@@ -506,7 +516,8 @@
     "v0.7.7: material37 continuous RGBM radiance decode/blend/re-encode and native MRT2 color blend; no dither. Unsupported RGBM layouts fall back to opaque.",
     "v0.7.8: native MRT test directly activates material37 continuous blend inside GIMI VS-dispatched draw; removed the later PS callback flag dependency. Existing RGBM radiance handling retained; no screen-door dither.",
     "v0.7.9: skirt material37 transparency0.15, foreground0.85 in MRT2 factors and RGBM composite; accepted continuous rendering algorithm unchanged.",
-    "2026-11-04: restore material37 transparency30 percent,opacity0.7 in shader and four MRT blend factors; v0.7.9 pendant geometry and runtime/fallback weights preserved."
+    "2026-11-04: restore material37 transparency30 percent,opacity0.7 in shader and four MRT blend factors; v0.7.9 pendant geometry and runtime/fallback weights preserved.",
+    "v0.7.10: material37 native color cull=none; skip only recognized outline VS37730.0/37730.3. Accepted30% RGBM blend,all geometry,weights,UV,indices,textures and other material commands preserved."
   ],
   "head_face_validation": "HeadFaceValidation.json",
   "head_native_face_hash": "a0bde18c",
@@ -525,5 +536,6 @@
   "skirt_transparency_user_accepted": false,
   "skirt_transparency_acceptance": "Historical v0.7.8 record; current0.7.9 pending user observation",
   "pendant_skirt_binding_validation": "PendantSkirtBindingValidation.json",
-  "skirt_transparency_prior_acceptance": "SkirtTransparencyAcceptance.json: v0.7.8 at30 percent, accepted rendering path retained."
+  "skirt_transparency_prior_acceptance": "SkirtTransparencyAcceptance.json: v0.7.8 at30 percent, accepted rendering path retained.",
+  "skirt_underside_validation": "SkirtUndersideValidation.json"
 }

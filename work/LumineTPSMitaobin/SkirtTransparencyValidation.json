@@ -1,6 +1,6 @@
 {
-  "version": "0.7.9",
-  "date": "2026-11-04",
+  "version": "0.7.10",
+  "date": "2026-11-05",
   "scope": "Skirt fabric material37 only,13200 indices from227670; other shared-mask material draws unchanged.",
   "requested_transparency": 0.3,
   "requested_opacity": 0.7,
@@ -763,7 +763,7 @@
     "reason": "PS callback runs after VS-dispatched mod draw; opaque fallback prevented effect."
   },
   "resources": "One transient FLOAT16 color1 target and one copy of native background color1, resized by native descriptors; not saved to disk.",
-  "status": "30_percent_restored_with_v079_pendant_binding_pending_observation",
+  "status": "30_percent_preserved_two_sided_underside_candidate_pending_game",
   "activation": "Material37 direct native o4==1334.76 test, same installed TexFx native MRT filter; independent of pixel ShaderRegex pre/post variable timing.",
   "previous_version_user_result": "v0.7.7 rejected as opaque",
   "activation_regression": {
@@ -823,5 +823,17 @@
       "accepted_path_unchanged": true
     }
   ],
-  "current_parameter_verification": "INI four factors and shader default all0.7; every geometry/weight/texture buffer and authoring project unchanged. No new GPU or game test for this scalar restore; previous tests retained as historical evidence."
+  "current_parameter_verification": "INI four factors and shader default all0.7; every geometry/weight/texture buffer and authoring project unchanged. No new GPU or game test for this scalar restore; previous tests retained as historical evidence.",
+  "skirt_underside_validation": "SkirtUndersideValidation.json",
+  "two_sided_change": {
+    "native_color_cull": "none",
+    "outline_hull_omitted_for_VS": [
+      37730.0,
+      37730.3
+    ],
+    "opacity_unchanged": 0.7,
+    "composite_shader_unchanged": true,
+    "GPU_validation": "SkirtUndersideValidation.json",
+    "game_verified": false
+  }
 }
