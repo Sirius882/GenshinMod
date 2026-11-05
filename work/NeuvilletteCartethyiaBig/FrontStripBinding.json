@@ -1,5 +1,5 @@
 {
-  "version": "0.7",
+  "version": "0.8",
   "body_reference_material": 10,
   "affected_materials": [
     11,
@@ -49,5 +49,11 @@
     "11": 1308,
     "16": 392
   },
-  "historical_v05_statistics": "processed_vertices_before_export, changed_export_blend_records and four-weight counts describe the archived v0.5 transfer; current seam counts are v07_changed_export_records."
+  "historical_v05_statistics": "processed_vertices_before_export, changed_export_blend_records and four-weight counts describe the archived v0.5 transfer; current seam counts are v07_changed_export_records.",
+  "front_layer_binding": "FrontLayerBinding.json",
+  "front_layer_validation": "FrontLayerValidation.json",
+  "v08_changed_export_records": {
+    "11": 2110
+  },
+  "v07_continuous_profile_alone_failed_in_game": true
 }

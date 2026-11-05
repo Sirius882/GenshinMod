@@ -1,5 +1,5 @@
 {
-  "version": "0.7",
+  "version": "0.8",
   "saved_project_reopened": true,
   "project": "NeuvilletteCartethyiaBig_Natural.blend",
   "visible_export_meshes": 24,
@@ -11,8 +11,9 @@
   "geometry_uniform_scale": 0.73,
   "source_vertex_max_error": 5.960464477539063e-08,
   "vertex_count_before_export_seams": 70283,
-  "project_sha256": "903270c8f8373fa8eaf1d671863041f7ab9daceef0ebb95cee8cf21a79a96420",
+  "project_sha256": "b826183489a7573794c05cd41d3182dfe85f7dca8b039195efb670517584516a",
   "game_validation": false,
   "front_strip_weights_valid": true,
-  "front_strip_seam_report": "FrontStripSeamValidation.json"
+  "front_strip_seam_report": "FrontStripSeamValidation.json",
+  "front_layer_report": "FrontLayerValidation.json"
 }

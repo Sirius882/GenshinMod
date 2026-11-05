@@ -373,5 +373,8 @@
     "NeuvilletteCartethyiaBig.ini version comment only"
   ],
   "skin_shader_and_metadata_byte_unchanged": true,
-  "render_slots_and_all_textures_byte_unchanged": true
+  "render_slots_and_all_textures_byte_unchanged": true,
+  "game_result": "user reported still broken",
+  "superseded_by": "FrontLayerValidation.json",
+  "missing_v07_check": "White/blue inter-layer triangle intersection; edge stretch and upper-torso rays alone were insufficient."
 }

@@ -1,5 +1,5 @@
 {
-  "version": "0.7",
+  "version": "0.8",
   "source_palette": 529,
   "native_palette": 116,
   "export_vertices": 70867,
@@ -73,5 +73,11 @@
   "front_strip_seam_changed_records": {
     "16": 392,
     "11": 1308
-  }
+  },
+  "front_layer_binding": "FrontLayerBinding.json",
+  "front_layer_validation": "FrontLayerValidation.json",
+  "runtime_files_changed_from_v07": [
+    "NeuvilletteBlend.buf",
+    "NeuvilletteCartethyiaBig.ini version comment only"
+  ]
 }

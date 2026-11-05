@@ -1,6 +1,6 @@
 {
   "date": "2026-11-05",
-  "version": "0.7",
+  "version": "0.8",
   "status": "offline_pass_pending_game_observation",
   "target": "Neuvillette default outfit",
   "source_pmx": "Models/cartethyiaBig/cartethyiaBig.pmx",
@@ -15,10 +15,10 @@
   "coplanar_triangles_removed": 10633,
   "package_report": "NaturalPackageValidation.json",
   "binding_report": "NaturalBinding.json",
-  "pose_report": "FrontStripSeamValidation.json",
+  "pose_report": "FrontLayerValidation.json",
   "retarget_shader_report": "RetargetValidation.json",
   "editor_report": "EditorValidation.json",
-  "pose_cases": 11,
+  "pose_cases": 30,
   "max_edge_ratio": 1.7942685123344493,
   "edges_above_2x": 0,
   "unchanged_material_assets_verified_by_hash": 15,
@@ -34,7 +34,7 @@
   "arm_rest_basis_corrected_source_bones": 65,
   "arm_ornament_changed_blend_records": 507,
   "geometry_buffers_byte_identical_to_v02": true,
-  "game_acceptance": "pending_user_front_strip_seam_observation",
+  "game_acceptance": "pending_user_v08_front_layer_observation; v07 rejected",
   "cloth_binding_report": "ClothBinding.json",
   "edge_report": "EdgeValidation.json",
   "waist_changed_export_blend_records": 310,
@@ -52,13 +52,17 @@
   "geometry_and_textures_byte_identical_to_v04": false,
   "render_report": "RenderValidation.json",
   "geometry_skinning_byte_identical_to_v05": false,
-  "prior_pose_checks_reused_without_rerun": "26 v0.5 pose and WARP cases remain applicable because geometry, weights and retarget shader/metadata are byte unchanged.",
   "edge_changes_reverted": true,
   "front_strip_seam_report": "FrontStripSeamValidation.json",
-  "current_pose_checks_scope": "11 new synthetic cases on materials 11 and 16; earlier 26-case evidence retained only for unchanged materials and unchanged skinning shader.",
+  "current_pose_checks_scope": "30 CPU cases checking actual exported white/blue topology, inter-layer triangle intersections, edge stretch and upper-torso rays. Other meshes and the GPU skinning shader remain byte unchanged.",
   "geometry_rig_shader_and_render_configuration_unchanged_from_v06": true,
   "front_strip_seam_changed_records": {
     "16": 392,
     "11": 1308
+  },
+  "front_layer_binding": "FrontLayerBinding.json",
+  "front_layer_validation": "FrontLayerValidation.json",
+  "front_layer_changed_export_records": {
+    "11": 2110
   }
 }

@@ -1,15 +1,13 @@
 {
-  "version": "0.7",
-  "current_front_strip_report": "FrontStripSeamValidation.json",
-  "case_count": 11,
+  "version": "0.8",
+  "current_report": "FrontLayerValidation.json",
+  "case_count": 30,
   "checked_materials": [
     11,
     16
   ],
+  "white_blue_intersections": 0,
   "max_edge_ratio": 1.7942685123344493,
   "edges_above_2x": 0,
-  "all_edge_lengths_checked": true,
-  "prior_unchanged_material_report": "Versions/v0.6/NaturalPoseValidation.json",
-  "prior_gpu_shader_report": "RetargetValidation.json unchanged shader and rig metadata",
   "actual_game_tested": false
 }
