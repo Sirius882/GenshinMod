@@ -1,9 +1,9 @@
 {
   "date": "2026-11-05",
-  "candidate": "v0.24",
+  "candidate": "v0.25",
   "source": "F:\\GenshinMod\\work\\LumineDeniaRed\\Mod",
   "destination": "E:\\GIMI\\Mods\\LumineDeniaRed",
-  "file_count": 40,
+  "file_count": 46,
   "files": [
     {
       "path": "AccessoryFitValidation.json",
@@ -24,6 +24,11 @@
       "path": "FurUpdateValidation.json",
       "size": 1125,
       "sha256": "7f19260069986cfe767bd30924efbbe140b1fb87ac091b03246d6f2517e95016"
+    },
+    {
+      "path": "HDRValidation.json",
+      "size": 18249,
+      "sha256": "0293cc2db25432e495ab5db219a7ae2900e640650d25f9db2de98c102022baeb"
     },
     {
       "path": "HairBlend.buf",
@@ -57,8 +62,8 @@
     },
     {
       "path": "LumineDeniaRed.ini",
-      "size": 10979,
-      "sha256": "c66c5d7c165edada97da5974aed51e51374864e2ec29d8e4fe531385e5433b2d"
+      "size": 11459,
+      "sha256": "a679934c8b16f5289c6fe2d77ab829151040292293bb1cc1435bb0da23294968"
     },
     {
       "path": "MirrorBindingValidation.json",
@@ -72,8 +77,8 @@
     },
     {
       "path": "README.md",
-      "size": 16400,
-      "sha256": "c4ce814e30a195ebe7b57d9712e5818533d75888915a49f4c1d58cdf514e6fb7"
+      "size": 16697,
+      "sha256": "50a842b16bb33aef83d1f924c9608d7ebadc04f23e272d693d1aad4cb356a625"
     },
     {
       "path": "RibbonBindingValidation.json",
@@ -114,6 +119,31 @@
       "path": "Textures/LightMapSkin.dds",
       "size": 5636,
       "sha256": "9a3a97ad83e039019d458ee64e762ba772bae936c8bfa2395ef32cb6bd7834e4"
+    },
+    {
+      "path": "Textures/LightMapSpecBangs01.dds",
+      "size": 5592532,
+      "sha256": "90325efd2500db8fb3ba59653f589d698feb8e2a48c55e5fdb9253c9440a189a"
+    },
+    {
+      "path": "Textures/LightMapSpecCloth.dds",
+      "size": 5592532,
+      "sha256": "14db2dc695ecbd11295609becc8bf08cc6aa5ebc5d5e6b7fdf0930d56341f99c"
+    },
+    {
+      "path": "Textures/LightMapSpecDown01.dds",
+      "size": 5592532,
+      "sha256": "ebb7ec5137cdeaab39ae81c1cb96502627b86a8d876f44c9c4c8810f3c76195a"
+    },
+    {
+      "path": "Textures/LightMapSpecHair01.dds",
+      "size": 5592532,
+      "sha256": "de3db9e1e8aa6d099a0045fcdf7b05517d416cc4a30229013e2092f18f06ee8a"
+    },
+    {
+      "path": "Textures/LightMapSpecUp01.dds",
+      "size": 5592532,
+      "sha256": "3ed0c9378f84af6e6c49b6899a565bcedef104f4e0f93439ab270182e0e78305"
     },
     {
       "path": "Textures/T_R2T1DaniyaMd10011Bangs01_DH.dds",
@@ -207,13 +237,18 @@
     }
   ],
   "changed_this_deployment": [
+    "HDRValidation.json",
     "LumineDeniaRed.ini",
     "README.md",
-    "FurUpdateValidation.json"
+    "Textures/LightMapSpecBangs01.dds",
+    "Textures/LightMapSpecCloth.dds",
+    "Textures/LightMapSpecDown01.dds",
+    "Textures/LightMapSpecHair01.dds",
+    "Textures/LightMapSpecUp01.dds"
   ],
   "removed_this_deployment": [],
   "repo_live_byte_equal": true,
-  "game_acceptance": "pending_fur_update_test",
+  "game_acceptance": "pending_HDR_material_test",
   "original_lumine_disabled": true,
   "gimi_dll_or_game_files_changed": false,
   "hard_line_solved": true,
