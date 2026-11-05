@@ -1,9 +1,9 @@
 {
-  "date": "2026-10-16",
-  "candidate": "v0.23",
+  "date": "2026-11-05",
+  "candidate": "v0.24",
   "source": "F:\\GenshinMod\\work\\LumineDeniaRed\\Mod",
   "destination": "E:\\GIMI\\Mods\\LumineDeniaRed",
-  "file_count": 39,
+  "file_count": 40,
   "files": [
     {
       "path": "AccessoryFitValidation.json",
@@ -19,6 +19,11 @@
       "path": "ClaspBindingValidation.json",
       "size": 64887,
       "sha256": "ec571c92eef2224260c92e64b59192b95802e7acec3112fc597f1a77a0947fab"
+    },
+    {
+      "path": "FurUpdateValidation.json",
+      "size": 1125,
+      "sha256": "7f19260069986cfe767bd30924efbbe140b1fb87ac091b03246d6f2517e95016"
     },
     {
       "path": "HairBlend.buf",
@@ -52,8 +57,8 @@
     },
     {
       "path": "LumineDeniaRed.ini",
-      "size": 10890,
-      "sha256": "b6ce874999670322c8d7267cd0cc96bfafcf51c961fa9a9cb4d09275515d23f9"
+      "size": 10979,
+      "sha256": "c66c5d7c165edada97da5974aed51e51374864e2ec29d8e4fe531385e5433b2d"
     },
     {
       "path": "MirrorBindingValidation.json",
@@ -67,8 +72,8 @@
     },
     {
       "path": "README.md",
-      "size": 16156,
-      "sha256": "ff04c31ced306d0b2993f5f48133b7295737449d098a5a24de98404a52bfab6d"
+      "size": 16400,
+      "sha256": "c4ce814e30a195ebe7b57d9712e5818533d75888915a49f4c1d58cdf514e6fb7"
     },
     {
       "path": "RibbonBindingValidation.json",
@@ -202,13 +207,13 @@
     }
   ],
   "changed_this_deployment": [
+    "LumineDeniaRed.ini",
     "README.md",
-    "ShadingValidation.json",
-    "Validation.json"
+    "FurUpdateValidation.json"
   ],
   "removed_this_deployment": [],
   "repo_live_byte_equal": true,
-  "game_acceptance": "accepted_by_user",
+  "game_acceptance": "pending_fur_update_test",
   "original_lumine_disabled": true,
   "gimi_dll_or_game_files_changed": false,
   "hard_line_solved": true,
