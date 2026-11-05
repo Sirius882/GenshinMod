@@ -1,5 +1,5 @@
 {
-  "version": "0.6",
+  "version": "0.7",
   "source_palette": 529,
   "native_palette": 116,
   "export_vertices": 70867,
@@ -64,5 +64,14 @@
   "head_dress_texture_input_slots": [
     "Diffuse",
     "LightMap"
-  ]
+  ],
+  "front_strip_seam_report": "FrontStripSeamValidation.json",
+  "runtime_files_changed_from_v06": [
+    "NeuvilletteBlend.buf",
+    "NeuvilletteCartethyiaBig.ini version comment only"
+  ],
+  "front_strip_seam_changed_records": {
+    "16": 392,
+    "11": 1308
+  }
 }

@@ -1,5 +1,5 @@
 {
-  "version": "0.5",
+  "version": "0.7",
   "uniform_scale": 0.73,
   "geometry": "Every remaining vertex equals the user source position times one global scale; no per-axis or per-bone fitting.",
   "weights": "Original PMX weights with existing pelvis/thigh, elbow, shoulder ornament and waist smoothing; v0.5 front cloth uses front torso barycentric support fading to pelvis-supported native front-coat motion. Source geometry and joint pivots unchanged.",
@@ -9359,5 +9359,6 @@
     "Piao_A_6.L",
     "Piao_A_6.R"
   ],
-  "front_strip_binding": "FrontStripBinding.json"
+  "front_strip_binding": "FrontStripBinding.json",
+  "front_strip_seam_binding": "FrontStripSeamBinding.json"
 }

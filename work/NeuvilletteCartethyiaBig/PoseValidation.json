@@ -1,10 +1,15 @@
 {
-  "version": "0.5",
-  "current_report": "NaturalPoseValidation.json",
-  "case_count": 26,
-  "max_edge_ratio": 1.9324639543264432,
+  "version": "0.7",
+  "current_front_strip_report": "FrontStripSeamValidation.json",
+  "case_count": 11,
+  "checked_materials": [
+    11,
+    16
+  ],
+  "max_edge_ratio": 1.7942685123344493,
   "edges_above_2x": 0,
-  "front_strip_contact_report": "FrontStripValidation.json",
-  "historical_report": "Versions/v0.4/PoseValidation.json",
+  "all_edge_lengths_checked": true,
+  "prior_unchanged_material_report": "Versions/v0.6/NaturalPoseValidation.json",
+  "prior_gpu_shader_report": "RetargetValidation.json unchanged shader and rig metadata",
   "actual_game_tested": false
 }

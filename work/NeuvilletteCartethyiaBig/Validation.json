@@ -1,6 +1,6 @@
 {
-  "date": "2026-10-17",
-  "version": "0.6",
+  "date": "2026-11-05",
+  "version": "0.7",
   "status": "offline_pass_pending_game_observation",
   "target": "Neuvillette default outfit",
   "source_pmx": "Models/cartethyiaBig/cartethyiaBig.pmx",
@@ -15,11 +15,11 @@
   "coplanar_triangles_removed": 10633,
   "package_report": "NaturalPackageValidation.json",
   "binding_report": "NaturalBinding.json",
-  "pose_report": "NaturalPoseValidation.json",
+  "pose_report": "FrontStripSeamValidation.json",
   "retarget_shader_report": "RetargetValidation.json",
   "editor_report": "EditorValidation.json",
-  "pose_cases": 26,
-  "max_edge_ratio": 1.9324639543264432,
+  "pose_cases": 11,
+  "max_edge_ratio": 1.7942685123344493,
   "edges_above_2x": 0,
   "unchanged_material_assets_verified_by_hash": 15,
   "material_shader_validation": "Body inputs now Normal/Diffuse/LightMap plus ORFix; Head/Dress retain Diffuse/LightMap plus NNFix. 24 material mappings and 11 symbolic installed-ORFix cases passed. Geometry shader code unchanged; actual rendering pending.",
@@ -34,7 +34,7 @@
   "arm_rest_basis_corrected_source_bones": 65,
   "arm_ornament_changed_blend_records": 507,
   "geometry_buffers_byte_identical_to_v02": true,
-  "game_acceptance": "pending_user_edge_rollback_and_material_slot_observation",
+  "game_acceptance": "pending_user_front_strip_seam_observation",
   "cloth_binding_report": "ClothBinding.json",
   "edge_report": "EdgeValidation.json",
   "waist_changed_export_blend_records": 310,
@@ -51,7 +51,14 @@
   "front_free_hem_roots_reparented": 8,
   "geometry_and_textures_byte_identical_to_v04": false,
   "render_report": "RenderValidation.json",
-  "geometry_skinning_byte_identical_to_v05": true,
+  "geometry_skinning_byte_identical_to_v05": false,
   "prior_pose_checks_reused_without_rerun": "26 v0.5 pose and WARP cases remain applicable because geometry, weights and retarget shader/metadata are byte unchanged.",
-  "edge_changes_reverted": true
+  "edge_changes_reverted": true,
+  "front_strip_seam_report": "FrontStripSeamValidation.json",
+  "current_pose_checks_scope": "11 new synthetic cases on materials 11 and 16; earlier 26-case evidence retained only for unchanged materials and unchanged skinning shader.",
+  "geometry_rig_shader_and_render_configuration_unchanged_from_v06": true,
+  "front_strip_seam_changed_records": {
+    "16": 392,
+    "11": 1308
+  }
 }

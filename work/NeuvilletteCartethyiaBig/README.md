@@ -1,12 +1,19 @@
 # Neuvillette → cartethyiaBig
 
-2026-10-17，v0.6 回退 v0.4 边缘改动，并按用户提供的 `Neuvillette.ini` 修正材质槽位。替换那维莱特默认服装，当前渲染结果待用户游戏复测。历史反馈及报告保存在 `Versions/v0.1` 至 `v0.5`；本轮不推定此前绑定或其他渲染项目已验收。
+2026-11-05，v0.7 修正胸前白蓝衣带在腰部交界的错层和撕裂。身体比例、现有裙摆运动和 v0.6 渲染槽位修正保留。游戏效果待本轮用户复测，历史版本保存在 `Versions/` 与停用交付包。
 
 ## 使用
 
-仓库成品 `Mod/`，部署目录 `E:\GIMI\Mods\NeuvilletteCartethyiaBig`。按 F10 重载后切换角色。上一版完整备份为 `E:\GIMI\Mods\DISABLED_NeuvilletteCartethyiaBig_v0_5`，更早停用包也保留。冬装未覆盖。
+仓库成品 `Mod/`，部署目录 `E:\GIMI\Mods\NeuvilletteCartethyiaBig`。按 F10 重载后切换角色。上一版完整备份为 `E:\GIMI\Mods\DISABLED_NeuvilletteCartethyiaBig_v0_6`，更早停用包也保留。冬装未覆盖。
 
 ## 本次修正
+
+- 白色衣带的正反面、饰边和正面蓝色衬层，在源统一缩放高度 0.98–1.30 米间共用连续纵向支撑权重，两端 4 厘米渐变回原绑定。移除过渡区对不同胸前父链的跳变依赖，下端继续保留衣摆运动。只改材质 11 的 1,308 和材质 16 的 392 条权重记录。
+- 没有移动、缩放或焊接任何顶点，身体比例及衣带源厚度不变；位置、法线、切线、UV、索引、骨骼元数据、计算着色器、全部 DDS 和 v0.6 的渲染槽位均保持字节一致。INI 仅更新版本注释。
+- 11 组当前 CPU 合成姿势（含 35 度躯干弯曲/扭转与 40 度衣摆组合）检查了所有衣带边，包括小于 1 毫米的边。最大边长比由 2.2823 降为 1.7943，无超过两倍的边，胸前射线采样未检出超过 1 毫米的穿入。正面、侧面和斜侧预览检查了弯腰时的完整衣带，保存重开工程后复核权重和源坐标。
+- 这是当前权重的 CPU 与编辑器证据；既有 GPU 着色器未变，本次不把旧版 26 组权重测试当成新版全套动作已通过。
+
+## 保留的 v0.6 渲染修正
 
 - 移除 v0.4 增加的全部 25 处 `rasterizer_state_merge = true`，保留 v0.3 的双面绘制配置。三张镂空遮罩按 `cf0fc79` 恢复，与 v0.3 交付哈希逐项相同。
 - 用户参考保存为 `Reference/Neuvillette/UserReference_2026-10-17.ini`。对照 Head/Body/Dress 的 first index 和贴图槽：Head、Dress 维持 `t0=Diffuse、t1=LightMap` 与 `NNFix`；Body 的 18 个材质改为 `t0=NormalMap、t1=Diffuse、t2=LightMap` 与 `ORFix`。这里是 Fix 调用前的输入；最终槽位随实际 shader 分支重排。
@@ -41,6 +48,8 @@ v0.3 手臂初始方向校正约为上臂 28.58°、前臂 20.92°，左右镜�
 
 | 文件 | 检查内容 |
 | --- | --- |
+| FrontStripSeamBinding.json | 连续纵向权重曲线、过渡高度与保留范围 |
+| FrontStripSeamValidation.json | 本轮 11 组衣带姿势、v0.6 对照和实际验证边界 |
 | FrontStripBinding.json | 两层正面布条的贴胸支撑、腰部自由链和修改范围 |
 | FrontStripValidation.json | v0.4 对照与本版胸前穿入采样、预览检查边界 |
 | ClothBinding.json | 裙根、上身影响衰减、腰部过渡及改变范围 |
@@ -49,7 +58,7 @@ v0.3 手臂初始方向校正约为上臂 28.58°、前臂 20.92°，左右镜�
 | NaturalBinding.json | 源坐标、运行时骨骼层级、驱动映射与局部权重修正 |
 | ArmRestAlignment.json | v0.3 手臂校正依据，保持有效 |
 | RetargetValidation.json | 26 组 D3D11 WARP 与 CPU 对照、关节连续性及独立上身/下摆动作 |
-| NaturalPoseValidation.json | 26 组姿势，忽略短于 1 mm 的边；最大边长比 1.9325，无超过两倍的边 |
+| NaturalPoseValidation.json | v0.5 的历史全模型检查；当前衣带以 FrontStripSeamValidation 为准 |
 | EditorValidation.json | 保存重开后的坐标、权重、形态键、贴图路径 |
 | NaturalPackageValidation.json | 导出、元数据、资源引用及修改范围 |
 | Deployment.json | 交付逐文件 SHA256、旧包备份、其他 Mod 配置保持 |
@@ -65,3 +74,7 @@ v0.4 的 SourceRig.buf 每骨骼四个 float4：源关节/父索引、原生驱�
 胸前布条及裙摆真实跑跳、普攻、重击、战技、爆发时的自然程度、所有部件边缘抗锯齿、阴影及 v0.3 手臂动作仍以用户游戏观察为准。无需截图或帧抓取才能反馈。
 
 源长后摆静止时最低点原本约低于脚底 0.71 米，本版保留长度，可能穿地。未新增碰撞物理或游戏表情；沿用中性 LightMap，未制作完整面部 SDF。半透明披片仍用平均不透明度 0.825，并非逐像素排序透明。
+
+## 可复用制作脚本
+
+`scripts/` 保留本项目需要复用的修复、权重导出与验证工具，不依赖 `.cache/`。均由主 agent 通过 Blender MCP 执行；执行前设置 `sys.dont_write_bytecode=True`，并把该目录加入 `sys.path`。`repair_front_seams.py` 只对 Git `bb7bc0f` 的 v0.6 Natural.blend 基线运行一次，当前工程已应用修复，不应重复执行。`export_front_weights.py` 只更新两份前衣带材质的权重缓冲，不重新排列几何；`validate_front_seams.py` 可对当前工程复用，会从 Git 读取旧版权重做比较。`cloth_pose_checks.py` 提供与当前未变计算着色器相同的源关节 CPU 参考及合成姿势。临时预览、日志和一次性发布脚本仍放 `.cache/`。
