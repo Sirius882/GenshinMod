@@ -1,6 +1,6 @@
 {
-  "version": "0.7.10",
-  "date": "2026-11-05",
+  "version": "0.7.11",
+  "date": "2026-12-18",
   "scope": "Skirt fabric material37 only,13200 indices from227670; other shared-mask material draws unchanged.",
   "requested_transparency": 0.3,
   "requested_opacity": 0.7,
@@ -762,8 +762,8 @@
     "removed": true,
     "reason": "PS callback runs after VS-dispatched mod draw; opaque fallback prevented effect."
   },
-  "resources": "One transient FLOAT16 color1 target and one copy of native background color1, resized by native descriptors; not saved to disk.",
-  "status": "30_percent_preserved_two_sided_underside_candidate_pending_game",
+  "resources": "FLOAT16 skirt layer, saved o1 background and R8 background class. Current o3 is referenced after the skirt draw.",
+  "status": "skirt_scene_background_fix_pending_game",
   "activation": "Material37 direct native o4==1334.76 test, same installed TexFx native MRT filter; independent of pixel ShaderRegex pre/post variable timing.",
   "previous_version_user_result": "v0.7.7 rejected as opaque",
   "activation_regression": {
@@ -835,5 +835,29 @@
     "composite_shader_unchanged": true,
     "GPU_validation": "SkirtUndersideValidation.json",
     "game_verified": false
+  },
+  "scene_background_fix": {
+    "shader_sha256": "84973d7f32e021ce3d5ee69cf8f4e929fc0c967b2ac738744b23ccab3735ad30",
+    "classification": "Only expand background RGBM when both o3 tags match, are nonzero and peak RGB is within half a UNORM8 step of 1. Otherwise use raw RGB.",
+    "test": "tools/Validation/test_tps_skirt_rendering.py",
+    "HDR_cases": 6,
+    "scene_cases": 18,
+    "white_background_regression": {
+      "tag": 0,
+      "alpha": 1.0,
+      "winding": 0,
+      "decoded": [
+        0.754931628704071,
+        0.4539794921875,
+        0.5378906726837158
+      ],
+      "legacy": [
+        6.454931640625,
+        6.1539794921875,
+        6.237890625
+      ]
+    },
+    "game_verified": false,
+    "limits": "Synthetic input only. No measured scene tags. Different-class HDR can be attenuated and unrelated matching tags may still be ambiguous."
   }
 }

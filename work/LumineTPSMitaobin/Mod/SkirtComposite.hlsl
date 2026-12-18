@@ -2,6 +2,8 @@
 // Keep this pass before scene lighting/tone mapping; the game owns display transfer.
 Texture2D<float4> SkirtColor : register(t75);
 Texture2D<float4> BackgroundColor : register(t76);
+Texture2D<float> BackgroundClass : register(t77);
+Texture2D<float> SkirtClass : register(t78);
 
 float3 DecodeNativeColor(float4 packed)
 {
@@ -35,7 +37,15 @@ float4 main(float4 position : SV_Position) : SV_Target0
     float4 background = BackgroundColor.Load(int3(pixel, 0));
     if (SKIRT_OPACITY <= 0.0) return background;
     if (SKIRT_OPACITY >= 1.0) return skirt;
-    return EncodeNativeColor(lerp(DecodeNativeColor(background),
+    // Scene materials can use alpha for unrelated data. RGBM peaks above 1
+    // always have a normalized channel at 1, even after UNORM storage.
+    float frontClass = SkirtClass.Load(int3(pixel, 0));
+    float backClass = BackgroundClass.Load(int3(pixel, 0));
+    float peak = max(background.r, max(background.g, background.b));
+    bool sameClass = frontClass > 0.0 && frontClass == backClass;
+    float3 behind = sameClass && peak >= 1.0 - 0.5 / 255.0
+                  ? DecodeNativeColor(background) : background.rgb;
+    return EncodeNativeColor(lerp(behind,
                                  DecodeNativeColor(skirt), SKIRT_OPACITY));
 }
 #endif

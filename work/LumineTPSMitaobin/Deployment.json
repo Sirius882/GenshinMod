@@ -1,14 +1,14 @@
 {
-  "date": "2026-11-05",
-  "version": "0.7.10",
+  "date": "2026-12-18",
+  "version": "0.7.11",
   "source": "F:\\GenshinMod\\work\\LumineTPSMitaobin\\Mod",
   "destination": "E:\\GIMI\\Mods\\LumineTPSMitaobin",
-  "status": "deployed_skirt_underside_candidate_pending_user_observation",
+  "status": "skirt_scene_background_fix_pending_game",
   "game_draw_verified": false,
   "game_motion_tested": false,
   "native_mod_disabled": "E:\\GIMI\\Mods\\DISABLED_LumineTPS",
   "authoring_project": "LumineTPSMitaobin_PendantInsideSkirt.blend",
-  "authoring_sha256": "a45fa914474bcbc1e30fde60943690097378f668f0f07e55f6c4442b080eeb54",
+  "authoring_sha256": "c3685417533a7346921a390e2819b867a9fe8056d68a05bc25fd9e52571b118f",
   "files": [
     {
       "path": "BraidBalanceValidation.json",
@@ -58,12 +58,12 @@
     {
       "path": "LumineTPSBangsPosition.buf",
       "bytes": 174080,
-      "sha256": "87e5684468faf454334bdb9c4397fce6fd38c3a780e515a371fed3f80e7f5ed3"
+      "sha256": "d7a27b17a4ba5224928bf25921f2dd366350d38347a75d3502b39a173339bc86"
     },
     {
       "path": "LumineTPSBangsTexcoord.buf",
       "bytes": 52224,
-      "sha256": "79905dac879bf48927a5b1eb3aa21435081b46bd058de267219c6b2f7f230ef3"
+      "sha256": "48cf95d09e8110e8df09b01443e939387e82ed0ee4d160e9afe6b2c328c6b4df"
     },
     {
       "path": "LumineTPSBodyA.ib",
@@ -83,12 +83,12 @@
     {
       "path": "LumineTPSBodyPosition.buf",
       "bytes": 2920120,
-      "sha256": "d2f7e761ed608eca49249e5ad333ab47cb27b3ead53e1db046b769a6b5ab5a8d"
+      "sha256": "c09fdc8a06ba93447ed2ef984f393d548e01cfea47f18efd18b9e2bab9063213"
     },
     {
       "path": "LumineTPSBodyTexcoord.buf",
       "bytes": 2628108,
-      "sha256": "6ca137cc03c6df59654d6d0736a1db062cfe840606aef7b72ba071661b3d2215"
+      "sha256": "b76eac184d17e00b4c4b9838688bf2b396cb819af185e0f5951ada129520ac02"
     },
     {
       "path": "LumineTPSEyesA.ib",
@@ -103,17 +103,17 @@
     {
       "path": "LumineTPSEyesPosition.buf",
       "bytes": 14400,
-      "sha256": "3396cbd45e490d2e77149bbba7f186ab6967d7306f89d6667125b7bfc6ed2e41"
+      "sha256": "d31c5ee6fd2f5c8dc97d550e3250c7e7f2385bb4a890ba8dcc9f8c092a657170"
     },
     {
       "path": "LumineTPSEyesTexcoord.buf",
       "bytes": 4320,
-      "sha256": "d272b68fcb042dfccc9b7f102422d9d696a9e6a102ac20099493399a28546449"
+      "sha256": "a0aad29a55fd9fa5ce8aba5da1543b2da94940ff31c03e0519987a08246d0af2"
     },
     {
       "path": "LumineTPSMitaobin.ini",
-      "bytes": 33648,
-      "sha256": "219c7d0e2a3c03281f6f2bfa5be7dc12d88d1fcb2f53952633a2d83d1c3b020a"
+      "bytes": 34199,
+      "sha256": "72e7748a853161a3938092aea7a331915df8c4db8a4d2db5693bc1e88debeffc"
     },
     {
       "path": "MirrorValidation.json",
@@ -127,8 +127,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 20974,
-      "sha256": "ad9e39d36e0895dfc4bc51dae0706f38663921d622439d1778ecb0ed92a4cabc"
+      "bytes": 21471,
+      "sha256": "dc8cad0c432f8ddbc573d6601f4629a77426eac119ba710ec803a43f81b177ed"
     },
     {
       "path": "RenderFix.json",
@@ -162,8 +162,8 @@
     },
     {
       "path": "SkirtComposite.hlsl",
-      "bytes": 1312,
-      "sha256": "5185c7bb40d00fa19de32ec51327fbf4c2422d4b8e67552a1aef24a8bd8642cd"
+      "bytes": 1910,
+      "sha256": "84973d7f32e021ce3d5ee69cf8f4e929fc0c967b2ac738744b23ccab3735ad30"
     },
     {
       "path": "SkirtNaturalValidation.json",
@@ -172,8 +172,8 @@
     },
     {
       "path": "SkirtTransparencyValidation.json",
-      "bytes": 21385,
-      "sha256": "3326538e459f1cbd39c3ab6e41163a515ec6ec5a2f24dc4fc081e0757e52a765"
+      "bytes": 21376,
+      "sha256": "3eb71f6b950a2da1e004a5d00bbccba7b4b1fd2d1072136e753dc7dd0083cefb"
     },
     {
       "path": "SkirtUndersideValidation.json",
@@ -253,7 +253,7 @@
     {
       "path": "Textures/LightMapFace.dds",
       "bytes": 21972,
-      "sha256": "d479ed5f3330fa4da6b2945e03c22537349cd3b95eee6b9d2e585b80aaf4abaa"
+      "sha256": "ebeb51f3dc28189bb42d48fbd3055f4f847a6162563230faa4becb2ee6c6eff5"
     },
     {
       "path": "Textures/LightMapHair.dds",
@@ -263,7 +263,7 @@
     {
       "path": "Textures/LightMapSkin.dds",
       "bytes": 21972,
-      "sha256": "d479ed5f3330fa4da6b2945e03c22537349cd3b95eee6b9d2e585b80aaf4abaa"
+      "sha256": "ebeb51f3dc28189bb42d48fbd3055f4f847a6162563230faa4becb2ee6c6eff5"
     },
     {
       "path": "Textures/SkirtGauze_Opacity.dds",
@@ -277,8 +277,8 @@
     },
     {
       "path": "Validation.json",
-      "bytes": 18674,
-      "sha256": "f084c035bdc12c9b04b4027616f0ef04b93f77ae65ecebda5997cd96a3f174f8"
+      "bytes": 18410,
+      "sha256": "c29c2b744c845cdf24f002f205d2bfb361fd4c92ea2676894057fd05b2bf23d7"
     }
   ],
   "skirt_transparency": 0.3,
@@ -288,5 +288,20 @@
   "skirt_transparency_user_accepted": false,
   "skirt_transparency_acceptance": "SkirtTransparencyAcceptance.json",
   "skirt_transparency_prior_accepted_version": "0.7.8",
-  "skirt_underside_validation": "SkirtUndersideValidation.json"
+  "skirt_underside_validation": "SkirtUndersideValidation.json",
+  "preexisting_worktree_changes": {
+    "runtime_files": [
+      "LumineTPSBangsPosition.buf",
+      "LumineTPSBangsTexcoord.buf",
+      "LumineTPSBodyPosition.buf",
+      "LumineTPSBodyTexcoord.buf",
+      "LumineTPSEyesPosition.buf",
+      "LumineTPSEyesTexcoord.buf",
+      "LumineTPSMitaobin.ini",
+      "Textures/LightMapFace.dds",
+      "Textures/LightMapSkin.dds"
+    ],
+    "authoring_project": "LumineTPSMitaobin_PendantInsideSkirt.blend",
+    "note": "The manifest describes the installed worktree, including pre-existing local edits outside the skirt fix."
+  }
 }

@@ -1,6 +1,6 @@
 """GPU regression for TPS skirt culling and native RGBM transparency; uses Windows D3D11 WARP.
 
-Run with the mod directory as the first argument. Disposable results go to project .cache.
+Run with the mod directory as the first argument. Disposable results go to project temp.
 """
 import ctypes as C
 import hashlib
@@ -13,7 +13,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[2]
 MOD = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / 'work/LumineTPSMitaobin/Mod'
-CACHE = ROOT / '.cache/LumineTPSMitaobin/render-regression'
+CACHE = ROOT / 'temp/LumineTPSMitaobin/render-regression'
 CACHE.mkdir(parents=True, exist_ok=True)
 P, U, I, F, Z = C.c_void_p, C.c_uint, C.c_int32, C.c_float, C.c_size_t
 
@@ -87,8 +87,9 @@ def texture(fmt=2, rgba=None, staging=False):
     if rgba is None:
         initial = None
     else:
-        width = 8 if fmt == 10 else 16
-        memory = C.create_string_buffer(struct.pack('<4e' if fmt == 10 else '<4f', *rgba) * SIZE * SIZE)
+        pixel = bytes([round(rgba[0] * 255)]) if fmt == 61 else struct.pack('<4e' if fmt == 10 else '<4f', *rgba)
+        width = len(pixel)
+        memory = C.create_string_buffer(pixel * SIZE * SIZE)
         data = Data(C.cast(memory, P), SIZE * width, SIZE * SIZE * width)
         initial = C.byref(data)
     check(method(device, 5, I, C.POINTER(TexDesc), C.POINTER(Data), C.POINTER(P))(device, C.byref(desc), initial, C.byref(result)), 'Texture')
@@ -118,6 +119,13 @@ assert all(float(re.search(r'^blend_factor\[' + str(c) + r'\]\s*=\s*([\d.]+)', b
 composite = (MOD / 'SkirtComposite.hlsl').read_bytes()
 assert float(re.search(rb'^#define SKIRT_OPACITY ([\d.]+)', composite, re.M)[1]) == opacity == .7
 assert 'if vs != 037730.0 && vs != 037730.3' in ini
+commands = ini.split('[CommandListMitaobinSkirtSmooth]')[1].split('[CustomShaderMitaobinSkirtComposite]')[0]
+assert commands.index('ResourceMitaobinSkirtBackgroundClass = copy o3') < commands.index('run = CustomShaderMitaobinSkirtSmooth') < commands.index('ResourceMitaobinSkirtFrontClass = ref o3') < commands.index('run = BuiltInCommandListUnbindAllRenderTargets')
+for slot, resource in [(77, 'BackgroundClass'), (78, 'FrontClass')]:
+    save = commands.index(f'ResourceMitaobinSkirtPreviousT{slot} = ref ps-t{slot}')
+    bind = commands.index(f'ps-t{slot} = ResourceMitaobinSkirt{resource}')
+    restore = commands.index(f'ps-t{slot} = ref ResourceMitaobinSkirtPreviousT{slot}')
+    assert save < bind < commands.index('run = CustomShaderMitaobinSkirtComposite') < restore
 vertex_source = b'void main(uint id:SV_VertexID,out float4 p:SV_Position){float2 uv=float2((id<<1)&2,id&2); p=float4(uv*2-1,0,1); FLIP }'
 vertices = [shader(vertex_source.replace(b'FLIP', b''), 'vs_5_0'), shader(vertex_source.replace(b'FLIP', b'p.x=-p.x;'), 'vs_5_0')]
 composite_vs = shader(b'#define VERTEX_SHADER\n' + composite, 'vs_5_0')
@@ -163,21 +171,23 @@ def pixels(tex, fmt=2):
     return struct.unpack_from('<4f' if fmt == 2 else '<4e', data)
 
 
-def render(front, background, winding, cull):
+def render(front, background, winding, cull, *, scene_alpha=None, back_class=4):
     targets = [texture(rgba=(.08, .12, .16, .9)) for _ in range(6)]
-    bg = texture(rgba=encode(background))
+    bg = texture(rgba=encode(background) if scene_alpha is None else (*background, scene_alpha))
+    bg_class = texture(61, (back_class / 255,))
+    front_class = texture(61)
     layer = texture(10)
     rtvs = [view(t, 9) for t in targets]
     layer_rtv = view(layer, 9)
     method(context, 50, None, P, C.POINTER(F))(context, layer_rtv, (F * 4)(0, 0, 0, -1))
     packed = ','.join(f'{x:.9f}' for x in encode(front))
     source = ('void main(out float4 a:SV_Target0,out float4 b:SV_Target1,out float4 c:SV_Target2,out float d:SV_Target3,out float e:SV_Target4,out float f:SV_Target5){'
-              'a=float4(.3,.4,.8,.6);b=float4(' + packed + ');c=float4(.9,.4,.2,.37);d=.2;e=.1;f=.3;}').encode()
+              'a=float4(.3,.4,.8,.6);b=float4(' + packed + ');c=float4(.9,.4,.2,.37);d=4.0/255.0;e=.1;f=.3;}').encode()
     native_ps = shader(source, 'ps_5_0')
-    draw(vertices[winding], native_ps, cull, [rtvs[0], layer_rtv] + rtvs[2:], blend)
-    method(context, 8, None, U, U, C.POINTER(P))(context, 75, 2, (P * 2)(view(layer, 7), view(bg, 7)))
+    draw(vertices[winding], native_ps, cull, [rtvs[0], layer_rtv, rtvs[2], view(front_class, 9)] + rtvs[4:], blend)
+    method(context, 8, None, U, U, C.POINTER(P))(context, 75, 4, (P * 4)(view(layer, 7), view(bg, 7), view(bg_class, 7), view(front_class, 7)))
     draw(composite_vs, composite_ps, 1, [rtvs[1]])
-    method(context, 8, None, U, U, C.POINTER(P))(context, 75, 2, (P * 2)(None, None))
+    method(context, 8, None, U, U, C.POINTER(P))(context, 75, 4, (P * 4)())
     return [pixels(t) for t in targets], pixels(layer, 10)
 
 
@@ -192,11 +202,24 @@ for fg, bg in [((.8, .25, .4), (.1, .2, .3)), ((1, .1, .1), (.02, .03, 20)), ((2
         assert all(abs(a - b) < 2e-6 for a, b in zip(got[0], (.3, .4, .8, .6)))
         assert all(abs(a - b) < 2e-6 for a, b in zip(got[2], (.9 * .7 + .08 * .3, .4 * .7 + .12 * .3, .2 * .7 + .16 * .3, .37)))
         cases.append(dict(winding=winding,foreground=fg,background=bg,decoded=actual,expected=expected))
+scene_cases = []
+for bg, tag in [((1., 1., 1.), 0), ((.6, .7, 1.), 2), ((.24, .3, .45), 4)]:
+    for winding in [0, 1]:
+        for alpha in [0., .5, 1.]:
+            got, packed = render((.65, .22, .34), bg, winding, 1, scene_alpha=alpha, back_class=tag)
+            actual = decode(got[1])
+            expected = tuple(.7 * a + .3 * b for a, b in zip(decode(packed), bg))
+            assert max(abs(a-b) for a, b in zip(actual, expected)) < 3e-5, (actual, expected)
+            legacy = tuple(.7 * a + .3 * b for a, b in zip(decode(packed), decode((*bg, alpha))))
+            if tag == 0 and alpha == 1.:
+                assert min(legacy) > 6 and max(actual) < 1, 'White scene regression'
+            scene_cases.append(dict(tag=tag, alpha=alpha, winding=winding, decoded=actual, legacy=legacy))
 old = [render((.8, .25, .4), (.1, .2, .3), winding, 3) for winding in [0, 1]]
 assert sum(all(abs(a - b) < 2e-6 for a, b in zip(result[0][0], (.08, .12, .16, .9))) for result in old) == 1, 'Old back-face culling regression not reproduced'
+assert all(abs(a-b) < 2e-6 for a, b in zip(next(outputs[1] for outputs, layer in old if layer[3] < 0), (.08, .12, .16, .9)))
 report = dict(D3D11_WARP=True,actual_composite_shader_sha256=hashlib.sha256(composite).hexdigest(),opacity=opacity,
-              both_windings_HDR_cases=cases,old_one_sided_color_missing_reproduced=True,
+              both_windings_HDR_cases=cases,scene_cases=scene_cases,old_one_sided_color_missing_reproduced=True,
               native_normals_and_material_metadata_preserved=True,continuous_pixels_no_dither=True,
               limits='Synthetic native MRT fixture, no game shader execution or real depth/stencil/outline identification. Game underside appearance remains unverified.')
 (CACHE / 'result.json').write_text(json.dumps(report, indent=2), encoding='utf-8')
-print('PASS:two-sided native color,6 HDR/front-back GPU cases,old culled-back regression,native normals/material metadata and continuous70/30 blend.')
+print(f'PASS: {len(cases)} HDR and {len(scene_cases)} scene cases, both windings, uncovered pixels and 70/30 blend.')
