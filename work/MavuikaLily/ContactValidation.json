@@ -29,7 +29,14 @@
       "tail / Sleeve": 0,
       "tail / hem": 0,
       "Locks / hem": 0,
-      "Locks / coat_top": 0
+      "Locks / coat_top": 0,
+      "Locks / Veil": 0,
+      "tail / Coat": 0,
+      "Locks / upper": 0,
+      "Veil / upper": 0,
+      "Veil / Sleeve": 0,
+      "Veil / BackClasps": 0,
+      "Veil / rear": 0
     },
     "bend-30": {
       "braid / upper": 0,
@@ -56,9 +63,16 @@
       "tail / leg": 0,
       "tail / arm": 0,
       "tail / Sleeve": 0,
-      "tail / hem": 95,
-      "Locks / hem": 22,
-      "Locks / coat_top": 0
+      "tail / hem": 0,
+      "Locks / hem": 0,
+      "Locks / coat_top": 0,
+      "Locks / Veil": 0,
+      "tail / Coat": 0,
+      "Locks / upper": 0,
+      "Veil / upper": 0,
+      "Veil / Sleeve": 0,
+      "Veil / BackClasps": 0,
+      "Veil / rear": 0
     },
     "twist-35": {
       "braid / upper": 0,
@@ -87,38 +101,16 @@
       "tail / Sleeve": 0,
       "tail / hem": 0,
       "Locks / hem": 0,
-      "Locks / coat_top": 0
+      "Locks / coat_top": 0,
+      "Locks / Veil": 0,
+      "tail / Coat": 0,
+      "Locks / upper": 0,
+      "Veil / upper": 0,
+      "Veil / Sleeve": 0,
+      "Veil / BackClasps": 0,
+      "Veil / rear": 0
     },
     "turn-50": {
-      "braid / upper": 0,
-      "braid / coat_top": 0,
-      "braid / chest_decoration": 0,
-      "braid / front_strip": 0,
-      "BraidFlowers / chest_decoration": 0,
-      "hem / thigh": 0,
-      "front / thigh": 0,
-      "front_weights / thigh": 0,
-      "rear_weights / thigh": 0,
-      "chest_decoration / coat_top": 84,
-      "front_strip / coat_top": 37,
-      "BraidFlowers / coat_top": 0,
-      "BraidFlowers / upper": 0,
-      "Sleeve / arm": 0,
-      "Lining / arm": 0,
-      "Glass / coat_top": 0,
-      "Glass / arm": 0,
-      "hem / leg": 0,
-      "front / leg": 0,
-      "rear / leg": 0,
-      "rear_weights / leg": 0,
-      "tail / leg": 0,
-      "tail / arm": 0,
-      "tail / Sleeve": 283,
-      "tail / hem": 0,
-      "Locks / hem": 0,
-      "Locks / coat_top": 0
-    },
-    "hair-24": {
       "braid / upper": 0,
       "braid / coat_top": 0,
       "braid / chest_decoration": 0,
@@ -145,7 +137,50 @@
       "tail / Sleeve": 0,
       "tail / hem": 0,
       "Locks / hem": 0,
-      "Locks / coat_top": 0
+      "Locks / coat_top": 0,
+      "Locks / Veil": 0,
+      "tail / Coat": 0,
+      "Locks / upper": 0,
+      "Veil / upper": 0,
+      "Veil / Sleeve": 0,
+      "Veil / BackClasps": 0,
+      "Veil / rear": 0
+    },
+    "nod-24": {
+      "braid / upper": 0,
+      "braid / coat_top": 0,
+      "braid / chest_decoration": 0,
+      "braid / front_strip": 0,
+      "BraidFlowers / chest_decoration": 0,
+      "hem / thigh": 0,
+      "front / thigh": 0,
+      "front_weights / thigh": 0,
+      "rear_weights / thigh": 0,
+      "chest_decoration / coat_top": 84,
+      "front_strip / coat_top": 37,
+      "BraidFlowers / coat_top": 0,
+      "BraidFlowers / upper": 0,
+      "Sleeve / arm": 0,
+      "Lining / arm": 0,
+      "Glass / coat_top": 0,
+      "Glass / arm": 0,
+      "hem / leg": 0,
+      "front / leg": 0,
+      "rear / leg": 0,
+      "rear_weights / leg": 0,
+      "tail / leg": 0,
+      "tail / arm": 0,
+      "tail / Sleeve": 0,
+      "tail / hem": 0,
+      "Locks / hem": 0,
+      "Locks / coat_top": 0,
+      "Locks / Veil": 0,
+      "tail / Coat": 0,
+      "Locks / upper": 0,
+      "Veil / upper": 0,
+      "Veil / Sleeve": 0,
+      "Veil / BackClasps": 0,
+      "Veil / rear": 0
     },
     "wrist-28": {
       "braid / upper": 0,
@@ -174,7 +209,14 @@
       "tail / Sleeve": 0,
       "tail / hem": 0,
       "Locks / hem": 0,
-      "Locks / coat_top": 0
+      "Locks / coat_top": 0,
+      "Locks / Veil": 0,
+      "tail / Coat": 0,
+      "Locks / upper": 0,
+      "Veil / upper": 0,
+      "Veil / Sleeve": 0,
+      "Veil / BackClasps": 0,
+      "Veil / rear": 0
     },
     "leg-32": {
       "braid / upper": 0,
@@ -203,7 +245,14 @@
       "tail / Sleeve": 0,
       "tail / hem": 0,
       "Locks / hem": 0,
-      "Locks / coat_top": 0
+      "Locks / coat_top": 0,
+      "Locks / Veil": 0,
+      "tail / Coat": 0,
+      "Locks / upper": 0,
+      "Veil / upper": 0,
+      "Veil / Sleeve": 0,
+      "Veil / BackClasps": 0,
+      "Veil / rear": 0
     },
     "stride-1": {
       "braid / upper": 0,
@@ -232,7 +281,14 @@
       "tail / Sleeve": 0,
       "tail / hem": 0,
       "Locks / hem": 0,
-      "Locks / coat_top": 0
+      "Locks / coat_top": 0,
+      "Locks / Veil": 0,
+      "tail / Coat": 0,
+      "Locks / upper": 0,
+      "Veil / upper": 0,
+      "Veil / Sleeve": 0,
+      "Veil / BackClasps": 0,
+      "Veil / rear": 0
     },
     "run-1": {
       "braid / upper": 0,
@@ -261,7 +317,14 @@
       "tail / Sleeve": 0,
       "tail / hem": 0,
       "Locks / hem": 0,
-      "Locks / coat_top": 0
+      "Locks / coat_top": 0,
+      "Locks / Veil": 0,
+      "tail / Coat": 0,
+      "Locks / upper": 0,
+      "Veil / upper": 0,
+      "Veil / Sleeve": 0,
+      "Veil / BackClasps": 0,
+      "Veil / rear": 0
     },
     "turn_sway-1": {
       "braid / upper": 0,
@@ -287,10 +350,17 @@
       "rear_weights / leg": 0,
       "tail / leg": 0,
       "tail / arm": 0,
-      "tail / Sleeve": 58,
+      "tail / Sleeve": 0,
       "tail / hem": 0,
       "Locks / hem": 0,
-      "Locks / coat_top": 6
+      "Locks / coat_top": 0,
+      "Locks / Veil": 0,
+      "tail / Coat": 0,
+      "Locks / upper": 0,
+      "Veil / upper": 0,
+      "Veil / Sleeve": 0,
+      "Veil / BackClasps": 0,
+      "Veil / rear": 0
     },
     "bend30": {
       "braid / upper": 0,
@@ -319,7 +389,14 @@
       "tail / Sleeve": 0,
       "tail / hem": 0,
       "Locks / hem": 0,
-      "Locks / coat_top": 0
+      "Locks / coat_top": 0,
+      "Locks / Veil": 0,
+      "tail / Coat": 0,
+      "Locks / upper": 0,
+      "Veil / upper": 0,
+      "Veil / Sleeve": 0,
+      "Veil / BackClasps": 0,
+      "Veil / rear": 0
     },
     "twist35": {
       "braid / upper": 0,
@@ -348,38 +425,16 @@
       "tail / Sleeve": 0,
       "tail / hem": 0,
       "Locks / hem": 0,
-      "Locks / coat_top": 0
+      "Locks / coat_top": 0,
+      "Locks / Veil": 0,
+      "tail / Coat": 0,
+      "Locks / upper": 0,
+      "Veil / upper": 0,
+      "Veil / Sleeve": 0,
+      "Veil / BackClasps": 0,
+      "Veil / rear": 0
     },
     "turn50": {
-      "braid / upper": 0,
-      "braid / coat_top": 0,
-      "braid / chest_decoration": 0,
-      "braid / front_strip": 0,
-      "BraidFlowers / chest_decoration": 0,
-      "hem / thigh": 0,
-      "front / thigh": 0,
-      "front_weights / thigh": 0,
-      "rear_weights / thigh": 0,
-      "chest_decoration / coat_top": 84,
-      "front_strip / coat_top": 37,
-      "BraidFlowers / coat_top": 0,
-      "BraidFlowers / upper": 0,
-      "Sleeve / arm": 0,
-      "Lining / arm": 0,
-      "Glass / coat_top": 0,
-      "Glass / arm": 0,
-      "hem / leg": 0,
-      "front / leg": 0,
-      "rear / leg": 0,
-      "rear_weights / leg": 0,
-      "tail / leg": 0,
-      "tail / arm": 0,
-      "tail / Sleeve": 283,
-      "tail / hem": 0,
-      "Locks / hem": 0,
-      "Locks / coat_top": 22
-    },
-    "hair24": {
       "braid / upper": 0,
       "braid / coat_top": 0,
       "braid / chest_decoration": 0,
@@ -406,7 +461,50 @@
       "tail / Sleeve": 0,
       "tail / hem": 0,
       "Locks / hem": 0,
-      "Locks / coat_top": 0
+      "Locks / coat_top": 0,
+      "Locks / Veil": 0,
+      "tail / Coat": 0,
+      "Locks / upper": 0,
+      "Veil / upper": 0,
+      "Veil / Sleeve": 0,
+      "Veil / BackClasps": 0,
+      "Veil / rear": 0
+    },
+    "nod24": {
+      "braid / upper": 0,
+      "braid / coat_top": 0,
+      "braid / chest_decoration": 0,
+      "braid / front_strip": 0,
+      "BraidFlowers / chest_decoration": 0,
+      "hem / thigh": 0,
+      "front / thigh": 0,
+      "front_weights / thigh": 0,
+      "rear_weights / thigh": 0,
+      "chest_decoration / coat_top": 84,
+      "front_strip / coat_top": 37,
+      "BraidFlowers / coat_top": 0,
+      "BraidFlowers / upper": 0,
+      "Sleeve / arm": 0,
+      "Lining / arm": 0,
+      "Glass / coat_top": 0,
+      "Glass / arm": 0,
+      "hem / leg": 0,
+      "front / leg": 0,
+      "rear / leg": 0,
+      "rear_weights / leg": 0,
+      "tail / leg": 0,
+      "tail / arm": 0,
+      "tail / Sleeve": 0,
+      "tail / hem": 0,
+      "Locks / hem": 0,
+      "Locks / coat_top": 0,
+      "Locks / Veil": 0,
+      "tail / Coat": 0,
+      "Locks / upper": 0,
+      "Veil / upper": 0,
+      "Veil / Sleeve": 0,
+      "Veil / BackClasps": 0,
+      "Veil / rear": 0
     },
     "wrist28": {
       "braid / upper": 0,
@@ -435,7 +533,14 @@
       "tail / Sleeve": 0,
       "tail / hem": 0,
       "Locks / hem": 0,
-      "Locks / coat_top": 0
+      "Locks / coat_top": 0,
+      "Locks / Veil": 0,
+      "tail / Coat": 0,
+      "Locks / upper": 0,
+      "Veil / upper": 0,
+      "Veil / Sleeve": 0,
+      "Veil / BackClasps": 0,
+      "Veil / rear": 0
     },
     "leg32": {
       "braid / upper": 0,
@@ -464,7 +569,14 @@
       "tail / Sleeve": 0,
       "tail / hem": 0,
       "Locks / hem": 0,
-      "Locks / coat_top": 0
+      "Locks / coat_top": 0,
+      "Locks / Veil": 0,
+      "tail / Coat": 0,
+      "Locks / upper": 0,
+      "Veil / upper": 0,
+      "Veil / Sleeve": 0,
+      "Veil / BackClasps": 0,
+      "Veil / rear": 0
     },
     "stride1": {
       "braid / upper": 0,
@@ -493,7 +605,14 @@
       "tail / Sleeve": 0,
       "tail / hem": 0,
       "Locks / hem": 0,
-      "Locks / coat_top": 0
+      "Locks / coat_top": 0,
+      "Locks / Veil": 0,
+      "tail / Coat": 0,
+      "Locks / upper": 0,
+      "Veil / upper": 0,
+      "Veil / Sleeve": 0,
+      "Veil / BackClasps": 0,
+      "Veil / rear": 0
     },
     "run1": {
       "braid / upper": 0,
@@ -522,7 +641,14 @@
       "tail / Sleeve": 0,
       "tail / hem": 0,
       "Locks / hem": 0,
-      "Locks / coat_top": 0
+      "Locks / coat_top": 0,
+      "Locks / Veil": 0,
+      "tail / Coat": 0,
+      "Locks / upper": 0,
+      "Veil / upper": 0,
+      "Veil / Sleeve": 0,
+      "Veil / BackClasps": 0,
+      "Veil / rear": 0
     },
     "turn_sway1": {
       "braid / upper": 0,
@@ -548,10 +674,17 @@
       "rear_weights / leg": 0,
       "tail / leg": 0,
       "tail / arm": 0,
-      "tail / Sleeve": 58,
+      "tail / Sleeve": 0,
       "tail / hem": 0,
       "Locks / hem": 0,
-      "Locks / coat_top": 74
+      "Locks / coat_top": 0,
+      "Locks / Veil": 0,
+      "tail / Coat": 0,
+      "Locks / upper": 0,
+      "Veil / upper": 0,
+      "Veil / Sleeve": 0,
+      "Veil / BackClasps": 0,
+      "Veil / rear": 0
     },
     "elbow30": {
       "braid / upper": 0,
@@ -580,7 +713,14 @@
       "tail / Sleeve": 0,
       "tail / hem": 0,
       "Locks / hem": 0,
-      "Locks / coat_top": 0
+      "Locks / coat_top": 0,
+      "Locks / Veil": 0,
+      "tail / Coat": 0,
+      "Locks / upper": 0,
+      "Veil / upper": 0,
+      "Veil / Sleeve": 0,
+      "Veil / BackClasps": 0,
+      "Veil / rear": 0
     },
     "elbow64": {
       "braid / upper": 0,
@@ -609,7 +749,14 @@
       "tail / Sleeve": 0,
       "tail / hem": 0,
       "Locks / hem": 0,
-      "Locks / coat_top": 0
+      "Locks / coat_top": 0,
+      "Locks / Veil": 0,
+      "tail / Coat": 0,
+      "Locks / upper": 0,
+      "Veil / upper": 0,
+      "Veil / Sleeve": 0,
+      "Veil / BackClasps": 0,
+      "Veil / rear": 0
     },
     "elbow92": {
       "braid / upper": 0,
@@ -638,7 +785,14 @@
       "tail / Sleeve": 0,
       "tail / hem": 0,
       "Locks / hem": 0,
-      "Locks / coat_top": 0
+      "Locks / coat_top": 0,
+      "Locks / Veil": 0,
+      "tail / Coat": 0,
+      "Locks / upper": 0,
+      "Veil / upper": 0,
+      "Veil / Sleeve": 0,
+      "Veil / BackClasps": 0,
+      "Veil / rear": 0
     },
     "lift30": {
       "braid / upper": 0,
@@ -667,7 +821,14 @@
       "tail / Sleeve": 0,
       "tail / hem": 0,
       "Locks / hem": 0,
-      "Locks / coat_top": 0
+      "Locks / coat_top": 0,
+      "Locks / Veil": 0,
+      "tail / Coat": 0,
+      "Locks / upper": 0,
+      "Veil / upper": 0,
+      "Veil / Sleeve": 0,
+      "Veil / BackClasps": 0,
+      "Veil / rear": 0
     },
     "lift60": {
       "braid / upper": 0,
@@ -696,7 +857,14 @@
       "tail / Sleeve": 0,
       "tail / hem": 0,
       "Locks / hem": 0,
-      "Locks / coat_top": 0
+      "Locks / coat_top": 0,
+      "Locks / Veil": 0,
+      "tail / Coat": 0,
+      "Locks / upper": 0,
+      "Veil / upper": 0,
+      "Veil / Sleeve": 0,
+      "Veil / BackClasps": 0,
+      "Veil / rear": 0
     },
     "lift105": {
       "braid / upper": 0,
@@ -725,7 +893,14 @@
       "tail / Sleeve": 0,
       "tail / hem": 0,
       "Locks / hem": 0,
-      "Locks / coat_top": 0
+      "Locks / coat_top": 0,
+      "Locks / Veil": 0,
+      "tail / Coat": 0,
+      "Locks / upper": 0,
+      "Veil / upper": 0,
+      "Veil / Sleeve": 0,
+      "Veil / BackClasps": 0,
+      "Veil / rear": 0
     },
     "idle": {
       "braid / upper": 0,
@@ -754,7 +929,14 @@
       "tail / Sleeve": 0,
       "tail / hem": 0,
       "Locks / hem": 0,
-      "Locks / coat_top": 0
+      "Locks / coat_top": 0,
+      "Locks / Veil": 0,
+      "tail / Coat": 0,
+      "Locks / upper": 0,
+      "Veil / upper": 0,
+      "Veil / Sleeve": 0,
+      "Veil / BackClasps": 0,
+      "Veil / rear": 0
     },
     "grip": {
       "braid / upper": 0,
@@ -783,7 +965,14 @@
       "tail / Sleeve": 0,
       "tail / hem": 0,
       "Locks / hem": 0,
-      "Locks / coat_top": 0
+      "Locks / coat_top": 0,
+      "Locks / Veil": 0,
+      "tail / Coat": 0,
+      "Locks / upper": 0,
+      "Veil / upper": 0,
+      "Veil / Sleeve": 0,
+      "Veil / BackClasps": 0,
+      "Veil / rear": 0
     },
     "cast": {
       "braid / upper": 0,
@@ -812,7 +1001,14 @@
       "tail / Sleeve": 0,
       "tail / hem": 0,
       "Locks / hem": 0,
-      "Locks / coat_top": 0
+      "Locks / coat_top": 0,
+      "Locks / Veil": 0,
+      "tail / Coat": 0,
+      "Locks / upper": 0,
+      "Veil / upper": 0,
+      "Veil / Sleeve": 0,
+      "Veil / BackClasps": 0,
+      "Veil / rear": 0
     },
     "ride": {
       "braid / upper": 0,
@@ -841,7 +1037,14 @@
       "tail / Sleeve": 0,
       "tail / hem": 0,
       "Locks / hem": 0,
-      "Locks / coat_top": 0
+      "Locks / coat_top": 0,
+      "Locks / Veil": 0,
+      "tail / Coat": 0,
+      "Locks / upper": 0,
+      "Veil / upper": 0,
+      "Veil / Sleeve": 0,
+      "Veil / BackClasps": 0,
+      "Veil / rear": 0
     }
   },
   "fallback_controls": {
@@ -872,7 +1075,14 @@
       "tail / Sleeve": 0,
       "tail / hem": 0,
       "Locks / hem": 0,
-      "Locks / coat_top": 0
+      "Locks / coat_top": 0,
+      "Locks / Veil": 0,
+      "tail / Coat": 0,
+      "Locks / upper": 0,
+      "Veil / upper": 0,
+      "Veil / Sleeve": 0,
+      "Veil / BackClasps": 0,
+      "Veil / rear": 0
     },
     "run1": {
       "braid / upper": 0,
@@ -901,7 +1111,14 @@
       "tail / Sleeve": 0,
       "tail / hem": 0,
       "Locks / hem": 0,
-      "Locks / coat_top": 0
+      "Locks / coat_top": 0,
+      "Locks / Veil": 0,
+      "tail / Coat": 0,
+      "Locks / upper": 0,
+      "Veil / upper": 0,
+      "Veil / Sleeve": 0,
+      "Veil / BackClasps": 0,
+      "Veil / rear": 0
     },
     "ride": {
       "braid / upper": 0,
@@ -930,7 +1147,14 @@
       "tail / Sleeve": 0,
       "tail / hem": 0,
       "Locks / hem": 0,
-      "Locks / coat_top": 0
+      "Locks / coat_top": 0,
+      "Locks / Veil": 0,
+      "tail / Coat": 0,
+      "Locks / upper": 0,
+      "Veil / upper": 0,
+      "Veil / Sleeve": 0,
+      "Veil / BackClasps": 0,
+      "Veil / rear": 0
     }
   }
 }

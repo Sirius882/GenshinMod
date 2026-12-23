@@ -9,6 +9,8 @@ MOD=WORK/'Mod'
 TMP=ROOT/'temp/MavuikaLily/utility'
 TMP.mkdir(parents=True,exist_ok=True)
 rows=json.loads((WORK/'Binding.json').read_text(encoding='utf8'))['materials']
+assert all(r['part']=='Body' for r in rows), 'Rebuild the combined Body streams before packaging'
+assert {'Locks','Veil'} <= {r['name'] for r in rows if r['section']=='Body'}
 tex=json.loads((WORK/'Textures.json').read_text(encoding='utf8'))['materials']
 for name,rgba in {'FlatNormal':(128,102,128,118),'Skin':(1,128,0,255),'Cloth':(12,128,16,0),
                   'Metal':(156,128,104,0),'Hair':(28,128,38,0),'Eye':(0,128,0,126)}.items():
@@ -18,7 +20,7 @@ for name,rgba in {'FlatNormal':(128,102,128,118),'Skin':(1,128,0,255),'Cloth':(1
                     '-f','R8G8B8A8_UNORM','-o',MOD/'Textures',path],check=True,stdout=subprocess.DEVNULL)
     assert Image.open(MOD/'Textures'/(name+'.dds')).getpixel((0,0))==rgba
 SLOTS=[*range(10),11,69,70,71,74,79]
-lines=['; Mavuika -> Lily / local candidate 0.1.0 / see project README for credits',
+lines=['; Mavuika -> Lily / local candidate 0.1.1 / see project README for credits',
        'namespace = MavuikaLily']
 def block(key,*cmd):
     lines.extend(['','['+key+']',*cmd])
@@ -28,12 +30,16 @@ def draw(row):return f'drawindexed = {row["count"]}, {row["first"]}, 0'
 def custom(label,*args):block('CustomShaderLily'+label,*args)
 def command(label,*args):block('CommandListLily'+label,*args)
 
+# ORFix assigns 037730.1 to both this FX shader and ordinary reflections.
+# Preserve that filter exactly. Mark only the matching draw, make no global skip.
+block('Constants','global $lily_outline_fx = 0')
+block('ShaderOverrideLilyMavuikaFX','hash = 886b5d38f494fda4','allow_duplicate_hash = true',
+      'filter_index = 037730.1','pre $lily_outline_fx = 1','post $lily_outline_fx = 0')
 for part,(_,hp,hb,ht,hl,hi,sections) in TARGETS.items():
     n=sum(r['vertices'] for r in rows if r['part']==part)
     target(part+'Position',hp,'vb0 = ResourceLily'+part+'Position')
     target(part+'Texcoord',ht,'vb1 = ResourceLily'+part+'Texcoord')
-    if part=='Body':
-        target('BodyBlend',hb,'handling = skip','vb1 = ResourceLilyBodyFallback',
+    target('BodyBlend',hb,'handling = skip','vb1 = ResourceLilyBodyFallback',
             'if vs == 12345564',
             '    ResourceLilyBones = ref vs-t0',
             '    if ResourceLilyBones !== null',
@@ -43,11 +49,11 @@ for part,(_,hp,hb,ht,hl,hi,sections) in TARGETS.items():
             '        vs-t0 = ref ResourceLilyPanelBones','        vb1 = ResourceLilyBodyBlend',
             '    endif','endif',f'draw = {n}, 0',
             'if vs == 12345564','    if ResourceLilyBones !== null','        vs-t0 = ref ResourceLilyBones','    endif','endif')
-    else:target('HairBlend',hb,'handling = skip','vb1 = ResourceLilyHairBlend',f'draw = {n}, 0')
     target(part+'VertexLimitRaise',hl,f'override_vertex_count = {n}','override_byte_stride = 40')
     target(part+'IB',hi,'handling = skip')
     for first,label in sections.items():
-        target(part+label,hi,f'match_first_index = {first}',f'ib = ResourceLily{part}{label}IB',
+        target(part+label,hi,f'match_first_index = {first}',
+               'if vs != 037730.3 && $lily_outline_fx == 0',f'ib = ResourceLily{part}{label}IB',
                'run = CommandListLilySave')
         for row in rows:
             if row['part']!=part or row['section']!=label:continue
@@ -55,10 +61,10 @@ for part,(_,hp,hb,ht,hl,hi,sections) in TARGETS.items():
             light='Skin' if m in (9,15) else 'Eye' if m<9 else 'Hair' if m in (21,23) else 'Metal' if m in (19,25,28) else 'Cloth'
             lines.extend([f'; {name} / PMX {m}','run = CommandListLilyReset',
                          'ps-t0 = ResourceLilyFlatNormal','ps-t1 = ResourceLily'+Path(t['diffuse']).stem,'ps-t2 = ResourceLily'+light])
-            if part=='Body':lines.append('ps-t6 = null' if label=='Dress' else 'ps-t8 = null')
+            lines.append('ps-t6 = null' if label=='Dress' else 'ps-t8 = null')
             lines.append('run = CommandListLilyShade')
             if t['mask']:
-                lines.append('if vs != 037730.0 && vs != 037730.3')
+                lines.append('if vs != 037730.0')
                 if m==16:
                     lines.extend(['ps-t79 = ResourceLilyMask16','run = CustomShaderLilyStar','ps-t79 = null'])
                 else:
@@ -67,9 +73,10 @@ for part,(_,hp,hb,ht,hl,hi,sections) in TARGETS.items():
                 lines.append('endif')
             else:
                 # Use native culling for the expanded outline hull and double-sided material passes.
-                lines.extend(['if vs == 037730.0 || vs == 037730.3',draw(row),'else','run = CustomShaderLily'+name,'endif'])
-        lines.append('run = CommandListLilyRestore')
+                lines.extend(['if vs == 037730.0',draw(row),'else','run = CustomShaderLily'+name,'endif'])
+        lines.extend(['run = CommandListLilyRestore','endif'])
 target('HelmetOff','8f86c652','handling = skip')
+target('HairOff','f6c93dd3','handling = skip')
 target('Hair2Off','5bee95b2','handling = skip')
 target('FaceCapture','3a7e93c8','match_priority = -2','ResourceLilyOriginalFace = ref this')
 target('FaceHide','3a7e93c8','match_priority = 2','this = ref ResourceLilyOriginalFace','handling = skip')
@@ -78,13 +85,14 @@ command('Save',*[f'ResourceLilyT{n} = ref ps-t{n}' for n in SLOTS])
 command('Restore',r'run = CommandList\TexFx\ClearInstanceValues',*[f'ps-t{n} = ref ResourceLilyT{n}' for n in SLOTS])
 command('Reset','run = CommandListLilyRestore',*[f'ps-t{n} = null' for n in SLOTS if n>=69])
 command('Shade',r'run = CommandList\global\ORFix\ORFix','if vs == 037730.2','    if ps == 037740',
-    '        ps-t9 = null','    else','        ps-t7 = null','    endif','endif')
+    '        ps-t9 = null','    else','        ps-t7 = null','    endif',
+    'elif vs == 037730.4','    ps-t8 = null','elif vs == 037730.6','    ps-t5 = null','endif')
 for n in SLOTS:resource(f'T{n}')
 custom('Skirt','cs = Skirt.hlsl','cs-t0 = ref ResourceLilyBones','cs-u0 = ResourceLilyPanelBones','dispatch = 2, 1, 1','cs-u0 = null','cs-t0 = null')
 for label in ['Bones','PrevCS','PrevUAV']:resource(label)
 resource('PanelBones','type = RWBuffer','format = R32G32B32A32_FLOAT','array = 276')
 for part,(_,hp,hb,ht,hl,hi,sections) in TARGETS.items():
-    for suffix,stride in [('Position',40),('Texcoord',12),('Blend',32)]+([('Fallback',32)] if part=='Body' else []):
+    for suffix,stride in [('Position',40),('Texcoord',12),('Blend',32),('Fallback',32)]:
         resource(part+suffix,'type = Buffer','stride = '+str(stride),'filename = '+part+suffix+'.buf')
     for label in sections.values():
         resource(part+label+'IB','type = Buffer','format = DXGI_FORMAT_R32_UINT','filename = '+part+label+'.ib')

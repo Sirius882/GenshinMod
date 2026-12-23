@@ -13,20 +13,25 @@ import numpy as np
 
 
 WORK = Path(__file__).resolve().parents[1]
-# MavuikaMod/Mavuika.ini. These are separate skinning palettes.
+# Lily uses the same Body palette and IB draws in both skill states.
 TARGETS = {
     "Body": (92, "80b13a2f", "00088f8d", "3af262c1", "00323c91", "43f8af29",
              {0: "Head", 16914: "Body", 42618: "Dress"}),
-    "Hair": (43, "039618b0", "64424fcd", "8403fb71", "890ec94f", "f6c93dd3", {0: "Head"}),
 }
+FX_FLAG = "$lily_outline_fx"
+HAIR_STREAM_HASHES = {"039618b0", "64424fcd", "8403fb71", "890ec94f",
+                      "834cea18", "8b254dde", "02c6dd96", "ddeec9b7"}
+HIDDEN_IBS = ("f6c93dd3", "5bee95b2", "8f86c652")
 SLOT = re.compile(r"(?:ps|vs|cs)-[tu]\d+")
 ORFIX = r"commandlist\global\orfix\orfix"
 # ORFix can rewrite different slots on Mavuika's normal, outline, tattoo and LOD passes.
 ORFIX_SLOTS = {f"ps-t{i}" for i in (*range(10), 11)}
 # The same VS, PS and MRT test values apply throughout one indexed draw call.
 PASSES = {
-    shader + output: {"vs": vs, "ps": ps, "o4": o4}
-    for shader, vs, ps in (("", 0, 0), ("tattoo_", 37730.2, 0), ("dress_tattoo_", 37730.2, 37740))
+    shader + output: {"vs": vs, "ps": ps, "o4": o4, FX_FLAG: 0}
+    for shader, vs, ps in (("", 0, 0), ("tattoo_", 37730.2, 0), ("dress_tattoo_", 37730.2, 37740),
+                           ("body_tattoo_", 37730.4, 0), ("face_tattoo_", 37730.6, 0),
+                           ("reflection_", 37730.1, 0))
     for output, o4 in (("mrt", 1334.76), ("fallback", 0))
 }
 # A non-target draw can follow a target draw that left a valid saved resource.
@@ -56,7 +61,8 @@ def parse_ini(path):
             section = line[1:-1].strip().lower()
             require(section not in sections, f"line {n}: duplicate [{section}]")
             sections[section] = []
-        elif section.startswith(("resource", "textureoverride", "commandlist", "customshader")):
+        elif section.startswith(("resource", "textureoverride", "commandlist", "customshader",
+                                 "shaderoverride", "constants")):
             if re.match(r"^(?:if|elif|else|endif)\b", line, re.I):
                 key, _, value = line.partition(" ")
             else:
@@ -85,7 +91,7 @@ def condition(expr, context):
             ref, op = resource.groups()
             require(ref in context, f"unknown resource test {term!r}")
             return context[ref] == (op == "!==")
-        match = re.fullmatch(r"\s*(vs|ps|o4)\s*(==|!=)\s*(\d+(?:\.\d+)?)\s*", term)
+        match = re.fullmatch(r"\s*(vs|ps|o4|\$lily_outline_fx)\s*(==|!=)\s*(\d+(?:\.\d+)?)\s*", term)
         require(match, f"unsupported filter test {term!r}")
         key, op, value = match.groups()
         return (context[key] == float(value)) == (op == "==")
@@ -234,16 +240,43 @@ def check_draws(lines, path, ref, vertices, referenced):
             "restored_slots": check_slots(lines, path.name)}
 
 
+def check_materials(selected, context, label):
+    """Compare pre-ORFix materials and the mask actually active at each draw."""
+    slots, draws = {}, []
+    expected_clear = {37730.2: "ps-t9" if context["ps"] == 37740 else "ps-t7",
+                      37730.4: "ps-t8", 37730.6: "ps-t5"}.get(context["vs"])
+    material = None
+    for key, value in selected:
+        if key.startswith("ps-t"):
+            slots[key] = value
+        elif key == "run" and value == ORFIX:
+            material = tuple(slots.get(f"ps-t{i}") for i in range(3))
+            require(all(v and v.startswith("resourcelily") for v in material), f"{label}: missing material")
+            if expected_clear:
+                # A null before ORFix does not prevent it from restoring a tattoo texture.
+                slots[expected_clear] = "ORFix"
+        elif key == "drawindexed":
+            require(material is not None, f"{label}: missing ORFix")
+            if expected_clear:
+                require(slots.get(expected_clear) == "null", f"{label}: tattoo active on {expected_clear}")
+            draws.append((value, material, slots.get("ps-t79")))
+            material = None
+    return draws
+
+
 def check_passes(lines, path, ref, vertices, referenced):
-    results, summary = {}, None
+    results, summary, baseline = {}, None, None
     for name, context in PASSES.items():
         selected = list(select_path(lines, context))
         try:
             result = check_draws(selected, path, ref, vertices, referenced)
+            materials = check_materials(selected, context, path.name)
         except ValueError as exc:
             raise ValueError(f"{name}: {exc}") from exc
         if summary is None:
             summary = result
+            baseline = materials
+        require(materials == baseline, f"{path.name}: {name} draw materials differ from the MRT path")
         require(result["draws_first_count"] == summary["draws_first_count"],
                 f"{path.name}: {name} draw ranges differ from the MRT path")
         composites = [v for k, v in selected if k == "draw"]
@@ -253,15 +286,30 @@ def check_passes(lines, path, ref, vertices, referenced):
         require(not composites or context["o4"] == 1334.76, f"{path.name}: unexpected non-MRT composite")
         results[name] = {"indices": result["indices"], "composites": len(composites),
                          "restored_slot_count": len(result["restored_slots"])}
+    # Native outlines draw opaque segments only. Both flame passes must leave
+    # the original IB skipped and issue no replacements, even with MRT bound.
+    for name, vs, mark in (("outline", 37730.0, 0), ("flame", 37730.3, 0), ("mavuika_fx", 37730.1, 1)):
+        context = {"vs": vs, "ps": 0, "o4": 1334.76, FX_FLAG: mark}
+        selected = list(select_path(lines, context))
+        if name == "outline":
+            expected = [entry for entry in baseline if entry[2] == "null"]
+            require(expected and check_materials(selected, context, path.name) == expected,
+                    f"{path.name}: opaque outline ranges or materials changed")
+            require(not any(k in ("draw", "cull") for k, _ in selected),
+                    f"{path.name}: unexpected outline composite or culling override")
+            check_slots(selected, path.name)
+        else:
+            require(all(k in ("hash", "match_first_index") for k, _ in selected),
+                    f"{path.name}: {name} still executes a replacement command")
+        results[name] = {"indexed_draws": sum(k == "drawindexed" for k, _ in selected)}
     summary["passes"] = results
     return summary
 
 
 def check_skinning(sections, files, prefix, lines, position, texcoord, palette):
     """Check the live VB1 and bone source at the shared draw, including both fallbacks."""
-    passes = BODY_PASSES if prefix == "Body" else {"native": {"vs": 0}}
     streams, checks = {}, {}
-    for case, context in passes.items():
+    for case, context in BODY_PASSES.items():
         label = f"{prefix}/{case}"
         selected = list(select_path(lines, context))
         draws = [i for i, (key, _) in enumerate(selected) if key == "draw"]
@@ -329,6 +377,19 @@ def validate(mod_dir=WORK / "Mod"):
     report = {"status": "PASS", "runtime_verified": False,
               "scope": "Static package checks only. External command lists are not executed.",
               "targets": dict(by_hash), "palettes": {}, "index_buffers": {}}
+    require(sections.get("constants") == [("global " + FX_FLAG, "0")], "missing default FX flag")
+    marker = [("hash", "886b5d38f494fda4"), ("allow_duplicate_hash", "true"),
+              ("filter_index", "037730.1"), ("pre " + FX_FLAG, "1"), ("post " + FX_FLAG, "0")]
+    require([lines for name, lines in sections.items() if name.startswith("shaderoverride")] == [marker],
+            "FX marker must retain ORFix's filter and affect one shader draw only")
+    require(not HAIR_STREAM_HASHES.intersection(by_hash), "unexpected native hair stream override")
+    require(not any(p.suffix.lower() in {".buf", ".ib"} and p.name.lower().startswith("hair")
+                    for p in mod.rglob("*")), "obsolete separate hair buffers in runtime package")
+    for h in HIDDEN_IBS:
+        require(set(overrides[h]) == {-1} and override(h) == [("hash", h), ("handling", "skip")],
+                f"native hair or helmet {h} must be skipped without redraw")
+    report["skill_fx"] = {"hidden_ibs": HIDDEN_IBS, "outline_marker": marker[0][1],
+                          "ordinary_reflection_preserved": True, "body_hair_materials": {}}
     for prefix, (palette, hp, hb, ht, hl, hi, parts) in TARGETS.items():
         pos = buffer(sections, files, dict(override(hp)).get("vb0", ""), prefix + "Position.buf", 40)
         tex = buffer(sections, files, dict(override(ht)).get("vb1", ""), prefix + "Texcoord.buf", 12)
@@ -348,10 +409,18 @@ def validate(mod_dir=WORK / "Mod"):
             ref = next((v for k, v in lines if k == "ib"), "")
             path = buffer(sections, files, ref, filename)
             report["index_buffers"][filename] = check_passes(lines, path, ref, n, referenced)
+            if part == "Body":
+                normal = list(select_path(lines, PASSES["fallback"]))
+                entries = check_materials(normal, PASSES["fallback"], filename)
+                for name, diffuse, light, mask in (("locks", "m23", "hair", "null"),
+                                                   ("veil", "m29", "cloth", "resourcelilymask29")):
+                    shader = "customshaderlily" + name
+                    segment = dict(sections.get(shader, ())).get("drawindexed")
+                    material = ("resourcelilyflatnormal", "resourcelily" + diffuse, "resourcelily" + light)
+                    require(segment and entries.count((segment, material, mask)) == 1,
+                            f"{name} must draw once on the permanent Body IB with its own material")
+                    report["skill_fx"]["body_hair_materials"][name] = segment
         info["unused_vertices"] = int((~referenced).sum())
-
-    for h in ("5bee95b2", "8f86c652"):
-        require(("handling", "skip") in override(h), f"missing skip for {h}")
     capture = override("3a7e93c8", -2)
     hide = override("3a7e93c8", 2)
     face = next((k for k, v in capture if k.startswith("resource") and v == "ref this"), None)

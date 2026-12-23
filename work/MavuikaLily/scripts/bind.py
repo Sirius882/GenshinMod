@@ -240,7 +240,7 @@ def map_body():
         v=np.where(bottles==b)[0]
         assert len(v)==538 and np.max(np.ptp(B[v],axis=0))<1e-9
         anchors['bottles'][str(b)]=dict(vertices=len(v),weights=weights(B[v[0]]))
-    # Body-bound crown and head flowers remain visible on a hair-only variant.
+    # Separate the plait and rear lock using their source PMX chains.
     g=f[mat==23]
     movable=involved(g,479,484).max(1)>1e-6
     braid=involved(g,496,502).max(1)>1e-6
@@ -272,24 +272,24 @@ def map_body():
 def weights(r):
     return {str(z):round(float(r[z]),6) for z in np.where(r>1e-6)[0]}
 def map_hair(g):
-    v=np.unique(g)
-    # The rear lock remains on the native rear hair chain.
-    back=involved(v,478,484)
-    H[v,42]=1
-    rear=v[back>0]
-    H[rear]=mix(H[rear],table(p[rear,1],[9.52,11.05,12.45,14.0,16.18,17.6],[9,8,7,6,5,42],43),np.clip(involved(rear,478,484),0,1))
-    # The upper veil is sewn to the crown. Separate tails use their own side of
-    # the main rear hair chains. Center vertices continuously bridge both sides.
+    # Both layers live on Body so the native skill hair switch, cloth motion
+    # and flame material can never substitute an alternate mesh for Lily's.
+    rear=np.unique(g)
     v=np.where(veil)[0]
-    x,y,z=p[v].T
-    side=smooth(x,-1.55,1.55)
-    knots=[5.0,7.0,9.0,10.6,12.65,14.95,16.95]
-    H[v]=mix(table(y,knots,[10,9,8,7,6,5,42],43),table(y,knots,[24,23,22,21,20,19,42],43),side)
-    # Split boundary must be on the rigid head. Hair 42 and Body 44 are the same head.
-    boundary=np.intersect1d(np.unique(g),np.where(B[:,44]==1)[0])
+    boundary=np.intersect1d(rear,np.where(B[:,44]==1)[0])
     seam=set(map(tuple,np.round(p[boundary],5)))
-    boundary=np.array([z for z in np.unique(g) if tuple(p[z].round(5)) in seam])
-    H[boundary]=0;H[boundary,42]=1
+    boundary=np.array([z for z in rear if tuple(p[z].round(5)) in seam])
+    # The roots follow the head, then transfer twist at the nape and fall
+    # down the back. A wide veil spans both sides without inheriting arm swing.
+    links=[32,90,91,67,44]
+    B[rear]=table(q[rear,1],[.91,1.116,1.33,1.451,1.55],links)
+    # Dampen torso yaw below the waist. The two light tails settle toward the
+    # pelvis frame instead of swinging across the path of the trailing heel.
+    y=q[v,1]
+    low=table(y,[.76,.988,1.182,1.35],[23,32,90,91])
+    high=table(y,[1.16,1.36,1.57],[91,67,44])
+    B[v]=mix(low,high,smooth(y,1.16,1.47))
+    rigid(boundary,44)
     # Open the drape behind the shoulders. Both layers rotate together from
     # the nape. Keep the seam fixed and relax the long tips toward gravity.
     moving=np.union1d(rear,v)
@@ -303,6 +303,25 @@ def map_hair(g):
     pivot=np.array([0.,1.53,-.088])
     q[moving]=tilt(q[moving]-pivot)+pivot
     normal[moving]=tilt(normal[moving])
+    # At the waist the lower lock runs along the inside of the left panel.
+    # Give the two layers the same response to torso twist at this crossing.
+    y=q[rear,1]
+    B[rear]=mix(B[rear],table(y,[.76,.988,1.182,1.35],[23,32,90,91]),smooth(y,1.30,1.13))
+    # Leave room for the bare shoulder and the metal ends of the rear belt.
+    def clearances(xyz):
+        x,y,z=xyz.T
+        drape=veil[moving]
+        dx=np.clip(x/.06,-1,1)*.060*smooth(y,1.07,.735)
+        shoulder=.031*smooth(y,1.55,1.455)*smooth(y,1.22,1.375)*smooth(z,-.142,-.064)
+        outer=.035*smooth(y,1.28,.90)+.012*smooth(y,1.59,1.51)*smooth(y,1.24,1.42)
+        return xyz+np.column_stack([dx*drape,np.zeros_like(y),-np.where(drape,outer,shoulder)])
+    # Apply the inverse transpose to the existing smooth/split normals.
+    u=q[moving]
+    eps=.00001
+    jt=np.stack([(clearances(u+d)-clearances(u-d))/(2*eps) for d in eps*np.eye(3)],axis=1)
+    assert np.linalg.det(jt).min()>.2
+    normal[moving]=norm(np.linalg.solve(jt,normal[moving,:,None])[:,:,0])
+    q[moving]=clearances(u)
     anchors['hair']={'boundary_vertices':len(boundary),'rear_vertices':len(rear),'veil_vertices':len(v),'flowers':len(verts[10])}
 
 def weld(v,W):
@@ -356,7 +375,9 @@ def export(part,sections,W):
             start+=g.size;offset+=len(v)
         np.concatenate(ib).astype('<u4').tofile(MOD/(part+section+'.ib'))
     v=np.concatenate(indices);g=np.concatenate(full)
-    assert len(v)==len(np.unique(v))
+    # Duplicate the 53 shared PMX vertices at the crown / locks draw split.
+    u,count=np.unique(v,return_counts=True)
+    assert np.sum(count==2)==53 and count.max()==2 and np.all(W[u[count==2],44]==1)
     P=q[v];N=normal[v];U=uv[v]
     PNT=np.c_[P,N,tangent(P,N,U,g)].astype('<f4')
     PNT.tofile(MOD/(part+'Position.buf'))
@@ -397,7 +418,7 @@ if __name__=='__main__':
     vm=np.full(len(p),-1,int)
     for m,v in verts.items():vm[v]=m
     q=to_game(p); normal=n*[1,1,-1]
-    B=np.zeros((len(p),92));H=np.zeros((len(p),43))
+    B=np.zeros((len(p),92))
     veil=np.zeros(len(p),bool);bottles=np.zeros(len(p),int);leg_data=[]
     anchors={'bottles':{}}
     crown,locks=map_body()
@@ -407,17 +428,16 @@ if __name__=='__main__':
     body={'Head':[entry(20,'HeadFlowers'),entry(18,'VeilComb')],
         'Body':[entry(15,'SkinBoots'),entry(9,'Face'),entry(0,'Sclera'),entry(8,'LidWhite'),
                 entry(1,'Iris'),entry(3,'EyeLight'),entry(4,'Teeth'),entry(5,'Tongue'),entry(6,'BrowMouth'),
-                entry(7,'Lashes'),entry(21,'Bangs'),entry(23,'CrownBraid',crown),entry(10,'BraidFlowers')],
+                entry(7,'Lashes'),entry(21,'Bangs'),entry(23,'CrownBraid',crown),entry(10,'BraidFlowers'),
+                entry(23,'Locks',locks),entry(29,'Veil',train)],
         'Dress':[entry(11,'Coat'),entry(12,'BeltLoop'),entry(14,'Lining'),entry(13,'Sleeve'),entry(17,'BowPendants'),
                  entry(19,'BackClasps'),entry(25,'BottleCaps'),entry(26,'BeltLiquid'),entry(27,'WristLiquid'),
                  entry(16,'Star'),entry(28,'Glass'),entry(29,'SkirtRibbons',dress)]}
-    hair={'Head':[entry(23,'Locks',locks),entry(29,'Veil',train)]}
-    for sections,W in [(body,B),(hair,H)]:
-        for entries in sections.values():
-            for mid,name,g in entries:
-                v=np.unique(g)
-                assert np.allclose(W[v].sum(1),1,atol=1e-5),(mid,name,v[W[v].sum(1)<.99][:6],W[v].sum(1).min(),W[v].sum(1).max())
-                weld(v,W)
+    for entries in body.values():
+        for mid,name,g in entries:
+            v=np.unique(g)
+            assert np.allclose(B[v].sum(1),1,atol=1e-5),(mid,name,v[B[v].sum(1)<.99][:6],B[v].sum(1).min(),B[v].sum(1).max())
+            weld(v,B)
     joint_table=anchors['finger_pivots']['70']
     # Positive-X source, mirrored by the shader for the opposite hand.
     shader=MOD/'Skirt.hlsl'
@@ -427,9 +447,9 @@ if __name__=='__main__':
         shader_tail=shader_tail.split('// finger pivots end')[1]
         init=',\n'.join('    float3('+','.join(map(str,point))+')' for point in joint_table)
         shader.write_text(pre+'// finger pivots begin\nstatic const float3 fingerPivot[15]={\n'+init+'\n};\n// finger pivots end'+shader_tail,encoding='ascii')
-    rows=export('Body',body,B)+export('Hair',hair,H)
+    rows=export('Body',body,B)
     assert sum(r['count'] for r in rows)==158814*3
     anchors['materials']=rows
     anchors['source_scale']=SCALE
     (WORK/'Binding.json').write_text(json.dumps(anchors,indent=2,ensure_ascii=False)+'\n',encoding='utf8')
-    print([(a,sum(r['vertices'] for r in rows if r['part']==a)) for a in ['Body','Hair']],anchors['hair'],anchors['bottles'])
+    print([(a,sum(r['vertices'] for r in rows if r['part']==a)) for a in ['Body']],anchors['hair'],anchors['bottles'])

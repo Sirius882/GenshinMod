@@ -13,7 +13,7 @@
   "unchanged_native_bones_per_case": 58,
   "tolerance": 3e-05,
   "fingers": {
-    "binding_sha256": "b89d31d70eb513b5dc41a40c919dadec48d9e61746b77b32255832410328b432",
+    "binding_sha256": "aa0cfad4c8b9eaa9c473c9cb90968a987dd10c665ed113542babec13a69364f8",
     "positive_x_constants_exact": true,
     "negative_x_mirror_max_distance_m": 1.2688577540324948e-06,
     "negative_x_mirror_tolerance_m": 2e-06,

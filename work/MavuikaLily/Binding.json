@@ -378,11 +378,31 @@
       "count": 40608
     },
     {
+      "id": 23,
+      "name": "Locks",
+      "part": "Body",
+      "section": "Body",
+      "offset": 72823,
+      "vertices": 3661,
+      "first": 321813,
+      "count": 17091
+    },
+    {
+      "id": 29,
+      "name": "Veil",
+      "part": "Body",
+      "section": "Body",
+      "offset": 76484,
+      "vertices": 1928,
+      "first": 338904,
+      "count": 10254
+    },
+    {
       "id": 11,
       "name": "Coat",
       "part": "Body",
       "section": "Dress",
-      "offset": 72823,
+      "offset": 78412,
       "vertices": 15220,
       "first": 0,
       "count": 55380
@@ -392,7 +412,7 @@
       "name": "BeltLoop",
       "part": "Body",
       "section": "Dress",
-      "offset": 88043,
+      "offset": 93632,
       "vertices": 88,
       "first": 55380,
       "count": 336
@@ -402,7 +422,7 @@
       "name": "Lining",
       "part": "Body",
       "section": "Dress",
-      "offset": 88131,
+      "offset": 93720,
       "vertices": 942,
       "first": 55716,
       "count": 4662
@@ -412,7 +432,7 @@
       "name": "Sleeve",
       "part": "Body",
       "section": "Dress",
-      "offset": 89073,
+      "offset": 94662,
       "vertices": 2772,
       "first": 60378,
       "count": 10530
@@ -422,7 +442,7 @@
       "name": "BowPendants",
       "part": "Body",
       "section": "Dress",
-      "offset": 91845,
+      "offset": 97434,
       "vertices": 4107,
       "first": 70908,
       "count": 13122
@@ -432,7 +452,7 @@
       "name": "BackClasps",
       "part": "Body",
       "section": "Dress",
-      "offset": 95952,
+      "offset": 101541,
       "vertices": 2818,
       "first": 84030,
       "count": 9210
@@ -442,7 +462,7 @@
       "name": "BottleCaps",
       "part": "Body",
       "section": "Dress",
-      "offset": 98770,
+      "offset": 104359,
       "vertices": 1002,
       "first": 93240,
       "count": 2664
@@ -452,7 +472,7 @@
       "name": "BeltLiquid",
       "part": "Body",
       "section": "Dress",
-      "offset": 99772,
+      "offset": 105361,
       "vertices": 136,
       "first": 95904,
       "count": 384
@@ -462,7 +482,7 @@
       "name": "WristLiquid",
       "part": "Body",
       "section": "Dress",
-      "offset": 99908,
+      "offset": 105497,
       "vertices": 68,
       "first": 96288,
       "count": 192
@@ -472,7 +492,7 @@
       "name": "Star",
       "part": "Body",
       "section": "Dress",
-      "offset": 99976,
+      "offset": 105565,
       "vertices": 110,
       "first": 96480,
       "count": 486
@@ -482,7 +502,7 @@
       "name": "Glass",
       "part": "Body",
       "section": "Dress",
-      "offset": 100086,
+      "offset": 105675,
       "vertices": 408,
       "first": 96966,
       "count": 1152
@@ -492,30 +512,10 @@
       "name": "SkirtRibbons",
       "part": "Body",
       "section": "Dress",
-      "offset": 100494,
+      "offset": 106083,
       "vertices": 1809,
       "first": 98118,
       "count": 7314
-    },
-    {
-      "id": 23,
-      "name": "Locks",
-      "part": "Hair",
-      "section": "Head",
-      "offset": 0,
-      "vertices": 3661,
-      "first": 0,
-      "count": 17091
-    },
-    {
-      "id": 29,
-      "name": "Veil",
-      "part": "Hair",
-      "section": "Head",
-      "offset": 3661,
-      "vertices": 1928,
-      "first": 17091,
-      "count": 10254
     }
   ],
   "source_scale": 0.091

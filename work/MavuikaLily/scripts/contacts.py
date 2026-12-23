@@ -40,6 +40,8 @@ select('rear','SkirtRibbons',(z<=.08)&(y<1.045))
 x,y,z=pos['Veil'].T
 select('tail','Veil',y<1.26)
 pairs+=[(k,'leg') for k in ['hem','front','rear','rear_weights','tail']]+[('tail','arm'),('tail','Sleeve'),('tail','hem'),('Locks','hem'),('Locks','coat_top')]
+pairs += [('Locks','Veil'),('tail','Coat'),('Locks','upper'),('Veil','upper'),
+          ('Veil','Sleeve'),('Veil','BackClasps'),('Veil','rear')]
 def crosses(a,b):
     for tri,other in ((a,b),(b,a)):
         for n in range(3):

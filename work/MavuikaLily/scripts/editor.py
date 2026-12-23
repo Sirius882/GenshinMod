@@ -49,7 +49,7 @@ def setup():
     for obj in list(scene.objects):bpy.data.objects.remove(obj,do_unlink=True)
     for mat in list(bpy.data.materials):
         if mat.name.startswith('Lily '):bpy.data.materials.remove(mat)
-    for part in ['Body','Hair']:
+    for part in dict.fromkeys(row['part'] for row in ROWS):
         p,t,i,w=read(part)
         maps=np.load(WORK/(part+'Map.npz'))
         for row in ROWS:
@@ -74,7 +74,7 @@ def setup():
             scene.collection.objects.link(obj)
             mesh.materials.append(material(mid))
             obj['lily_section']=row['section'];obj['palette']=part;obj['first_vertex']=k;obj['pmx_material']=mid
-            for group in range(92 if part=='Body' else 43):
+            for group in range(92):
                 vg=obj.vertex_groups.new(name=str(group))
                 vid,col=np.where((i[v]==group)&(w[v]>0))
                 if not len(vid):continue
@@ -147,7 +147,7 @@ def _save_scene():
     bpy.ops.wm.save_as_mainfile(filepath=str(MODEL),compress=True)
 def verify():
     result=[]
-    for part in ['Body','Hair']:
+    for part in dict.fromkeys(row['part'] for row in ROWS):
         p,t,i,w=read(part)
         used=0
         for row in ROWS:
