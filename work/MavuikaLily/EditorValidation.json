@@ -1,0 +1,16 @@
+{
+  "reopened": true,
+  "palettes": [
+    [
+      "Body",
+      102303
+    ],
+    [
+      "Hair",
+      5589
+    ]
+  ],
+  "meshes": 29,
+  "position_uv_index_weight_match": true,
+  "game_tested": false
+}

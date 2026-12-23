@@ -1,0 +1,10 @@
+{
+  "active": "E:\\GIMI\\Mods\\MavuikaLily",
+  "package_manifest": "PackageValidation.json",
+  "verified_sha256_files": 37,
+  "disabled": "E:\\GIMI\\Mods\\DISABLED_MavuikaMod",
+  "original_files_preserved": 34,
+  "original_ini_sha256": "980e58000e1dd50d85ee0b0f87fbe547f25cda6e218cbdb23db6cddec2aeea46",
+  "external_face_override": "E:\\GIMI\\Mods\\Texture++ Core 4K\\Base_4X\\Base_4X.ini",
+  "game_verified": false
+}

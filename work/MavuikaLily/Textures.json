@@ -1,0 +1,557 @@
+{
+  "source": "Models/Lily/Lily.pmx",
+  "pmx_sha256": "af71116f6f51eaa8249221105c8bf4b956e45e7c3dfadb4919aa87e267194bb2",
+  "status": "offline_verified",
+  "runtime_verified": false,
+  "overlay_by_material": {
+    "1": 2,
+    "21": 22,
+    "23": 24
+  },
+  "omitted_expression_cards": [
+    30,
+    31,
+    32,
+    33
+  ],
+  "mask_encoding": "TexFx linear R = 255 - source alpha, GBA = 0",
+  "materials": {
+    "0": {
+      "name": "bai",
+      "png": "M00.png",
+      "diffuse": "M00.dds",
+      "mask": null
+    },
+    "1": {
+      "name": "eye",
+      "png": "M00.png",
+      "diffuse": "M00.dds",
+      "mask": null
+    },
+    "3": {
+      "name": "hi",
+      "png": "M00.png",
+      "diffuse": "M00.dds",
+      "mask": null
+    },
+    "4": {
+      "name": "teeth",
+      "png": "M04.png",
+      "diffuse": "M04.dds",
+      "mask": null
+    },
+    "5": {
+      "name": "舌头",
+      "png": "M04.png",
+      "diffuse": "M04.dds",
+      "mask": null
+    },
+    "6": {
+      "name": "眉口",
+      "png": "M04.png",
+      "diffuse": "M04.dds",
+      "mask": null
+    },
+    "7": {
+      "name": "睫毛",
+      "png": "M04.png",
+      "diffuse": "M04.dds",
+      "mask": null
+    },
+    "8": {
+      "name": "bai2",
+      "png": "M04.png",
+      "diffuse": "M04.dds",
+      "mask": null
+    },
+    "9": {
+      "name": "face",
+      "png": "M04.png",
+      "diffuse": "M04.dds",
+      "mask": null
+    },
+    "10": {
+      "name": "辫子花",
+      "png": "M10.png",
+      "diffuse": "M10.dds",
+      "mask": null
+    },
+    "11": {
+      "name": "MI_Cloth1",
+      "png": "M11.png",
+      "diffuse": "M11.dds",
+      "mask": null
+    },
+    "12": {
+      "name": "新規",
+      "png": "M11.png",
+      "diffuse": "M11.dds",
+      "mask": null
+    },
+    "13": {
+      "name": "袖子",
+      "png": "M11.png",
+      "diffuse": "M11.dds",
+      "mask": null
+    },
+    "14": {
+      "name": "袖子内",
+      "png": "M11.png",
+      "diffuse": "M11.dds",
+      "mask": null
+    },
+    "15": {
+      "name": "MI_Down1",
+      "png": "M15.png",
+      "diffuse": "M15.dds",
+      "mask": null
+    },
+    "16": {
+      "name": "heng",
+      "png": "M16.png",
+      "diffuse": "M16.dds",
+      "mask": "Mask16.dds"
+    },
+    "17": {
+      "name": "MI_Up1",
+      "png": "M17.png",
+      "diffuse": "M17.dds",
+      "mask": null
+    },
+    "18": {
+      "name": "头花上",
+      "png": "M17.png",
+      "diffuse": "M17.dds",
+      "mask": null
+    },
+    "19": {
+      "name": "金属",
+      "png": "M17.png",
+      "diffuse": "M17.dds",
+      "mask": null
+    },
+    "20": {
+      "name": "头花",
+      "png": "M17.png",
+      "diffuse": "M17.dds",
+      "mask": null
+    },
+    "21": {
+      "name": "MI_Bangs1",
+      "png": "M21.png",
+      "diffuse": "M21.dds",
+      "mask": null
+    },
+    "23": {
+      "name": "MI_Hair1",
+      "png": "M23.png",
+      "diffuse": "M23.dds",
+      "mask": null
+    },
+    "25": {
+      "name": "MI_jinshu1",
+      "png": "M25.png",
+      "diffuse": "M25.dds",
+      "mask": null
+    },
+    "26": {
+      "name": "MI_yeti02",
+      "png": "M26.png",
+      "diffuse": "M26.dds",
+      "mask": null
+    },
+    "27": {
+      "name": "MI_yeti03",
+      "png": "M26.png",
+      "diffuse": "M26.dds",
+      "mask": null
+    },
+    "28": {
+      "name": "MI_boli1",
+      "png": "M28.png",
+      "diffuse": "M28.dds",
+      "mask": "Mask28.dds"
+    },
+    "29": {
+      "name": "MI_Alpha1",
+      "png": "M29.png",
+      "diffuse": "M29.dds",
+      "mask": "Mask29.dds"
+    }
+  },
+  "files": {
+    "M00.png": {
+      "sha256": "5d98535f97a6a9a560fed8d7759d633dd659f50af0089206b707716b6347bdf2",
+      "source": "T_R2T1LiliMd10011Eye_D_noalpha.png",
+      "overlay": "hi li.png",
+      "source_alpha_range": [
+        255,
+        255
+      ]
+    },
+    "M00.dds": {
+      "sha256": "0742cb3ec71a8d58e5e71dd8c8c2984a94b1400c66f2c08febe9bb94621b2827",
+      "size": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "format": "BC7_UNORM_SRGB",
+      "zero_channels_all_mips": "A",
+      "mean_abs_error_rgba_8bit": [
+        0.121624,
+        0.099469,
+        0.128285,
+        0.0
+      ]
+    },
+    "M04.png": {
+      "sha256": "e4bc020f20e24c5027004f007cf36a95caed97f3e6eb3421d70379424e264bf8",
+      "source": "T_R2T1LiliMd10011Face_D_noalpha.png",
+      "overlay": null,
+      "source_alpha_range": [
+        255,
+        255
+      ]
+    },
+    "M04.dds": {
+      "sha256": "04a59670a5e2fc03b900d88d815ead97116d2c6320027a2b89f4a63590baeaf8",
+      "size": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "format": "BC7_UNORM_SRGB",
+      "zero_channels_all_mips": "A",
+      "mean_abs_error_rgba_8bit": [
+        0.135844,
+        0.101326,
+        0.134667,
+        0.0
+      ]
+    },
+    "M10.png": {
+      "sha256": "a24c1b08fd8b393c19f612bb09d97b0fb15ee4cfae6aafaf294237b5d49253f4",
+      "source": "T_S_NH_FemaleMS_009_Down_D_noalpha.png",
+      "overlay": null,
+      "source_alpha_range": [
+        255,
+        255
+      ]
+    },
+    "M10.dds": {
+      "sha256": "c8bab12235221566a160832073ef690dc5ff2816fd1ac0d0e1da4363b45a8407",
+      "size": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "format": "BC7_UNORM_SRGB",
+      "zero_channels_all_mips": "A",
+      "mean_abs_error_rgba_8bit": [
+        0.197482,
+        0.18667,
+        0.203705,
+        0.0
+      ]
+    },
+    "M11.png": {
+      "sha256": "bae2825ddc1f8a24ceb42755a2ac9349b4142a4b45b76889e43453279ff4d8b2",
+      "source": "T_R2T1LiliMd10011Cloth_D_noalpha.png",
+      "overlay": null,
+      "source_alpha_range": [
+        255,
+        255
+      ]
+    },
+    "M11.dds": {
+      "sha256": "6586787512467df5aae6a0978ede2facb330b52c6657b0ff4e9a513bda0fc215",
+      "size": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "format": "BC7_UNORM_SRGB",
+      "zero_channels_all_mips": "A",
+      "mean_abs_error_rgba_8bit": [
+        0.322057,
+        0.2752,
+        0.347143,
+        0.0
+      ]
+    },
+    "M15.png": {
+      "sha256": "c078910d84745daaddc27f6464bcba03eebe07ed774dc9436cc443f1e33c1a9c",
+      "source": "T_R2T1LiliMd10011Down_D_noalpha.png",
+      "overlay": null,
+      "source_alpha_range": [
+        255,
+        255
+      ]
+    },
+    "M15.dds": {
+      "sha256": "8d5debcc1acb031f746c01c6f6bccca5dd531d145d322b4d1d5e4bc13067c8de",
+      "size": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "format": "BC7_UNORM_SRGB",
+      "zero_channels_all_mips": "A",
+      "mean_abs_error_rgba_8bit": [
+        0.320796,
+        0.300733,
+        0.328141,
+        0.0
+      ]
+    },
+    "M16.png": {
+      "sha256": "ede2cbdd39497d06649c78a957bbf9704b75dc04cc5005018b930c0183c3e621",
+      "source": "xing 5.png",
+      "overlay": null,
+      "source_alpha_range": [
+        0,
+        255
+      ]
+    },
+    "M16.dds": {
+      "sha256": "3603b7db0ea901d3ba4dbfefabb78c441ae35865891745d1bf1e47ce359ea283",
+      "size": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "format": "BC7_UNORM_SRGB",
+      "zero_channels_all_mips": "A",
+      "mean_abs_error_rgba_8bit": [
+        0.006769,
+        0.006747,
+        0.006769,
+        0.0
+      ]
+    },
+    "Mask16.dds": {
+      "sha256": "1cf77e69ad96343e1c20dd49e084becc5a87950998374c8bdfd913ae925df2d3",
+      "size": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "format": "BC7_UNORM",
+      "zero_channels_all_mips": "GBA",
+      "mean_abs_error_rgba_8bit": [
+        0.004757,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "M17.png": {
+      "sha256": "94832e83c097593c18c3f7ef641526bae0cd241e57ef9fc711ab0cf2f5e4b6e5",
+      "source": "T_R2T1LiliMd10011Up_D_noalpha.png",
+      "overlay": null,
+      "source_alpha_range": [
+        255,
+        255
+      ]
+    },
+    "M17.dds": {
+      "sha256": "58db2ca44d7cf270eab7fd5fc1a5a50707733dc99e7faf0f862d4288d2af9ae5",
+      "size": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "format": "BC7_UNORM_SRGB",
+      "zero_channels_all_mips": "A",
+      "mean_abs_error_rgba_8bit": [
+        0.344944,
+        0.302001,
+        0.38321,
+        0.0
+      ]
+    },
+    "M21.png": {
+      "sha256": "9a2d4f74bddfd4f50791ced455edc4bb2abb3ecf782bfe5b0166bfd0fa4fd6d2",
+      "source": "T_S_NH_FemaleMS_009_Bangs_D_noalpha2.png",
+      "overlay": "T_S_NH_FemaleMS_009_Bangs_D_hi.png",
+      "source_alpha_range": [
+        255,
+        255
+      ]
+    },
+    "M21.dds": {
+      "sha256": "38ac41649dbee2f22c5f20da39c535bc2945513b5d810e013f04eb6405494ef5",
+      "size": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "format": "BC7_UNORM_SRGB",
+      "zero_channels_all_mips": "A",
+      "mean_abs_error_rgba_8bit": [
+        0.223257,
+        0.214396,
+        0.219508,
+        0.0
+      ]
+    },
+    "M23.png": {
+      "sha256": "df35e4a2200b493707c335611788b2e81cc08a65e5207dd7d9598de86bd4fc75",
+      "source": "T_S_NH_FemaleMS_009_Hair_D_hi.png",
+      "overlay": "T_S_NH_FemaleMS_009_Hair_D_hihi.png",
+      "source_alpha_range": [
+        255,
+        255
+      ]
+    },
+    "M23.dds": {
+      "sha256": "674ec0bf587d3015dbc96f5dad0c6869f0ad7765b82ff88a0d59fbdf9ba8b772",
+      "size": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "format": "BC7_UNORM_SRGB",
+      "zero_channels_all_mips": "A",
+      "mean_abs_error_rgba_8bit": [
+        0.221569,
+        0.219078,
+        0.219603,
+        0.0
+      ]
+    },
+    "M25.png": {
+      "sha256": "1038b5545258509e915f9942a542226b922ef5f3962eaa69af46ebecd8f369ba",
+      "source": "T_ELiliPingziMd10011Jinshu_D_noalpha.png",
+      "overlay": null,
+      "source_alpha_range": [
+        255,
+        255
+      ]
+    },
+    "M25.dds": {
+      "sha256": "8ea37ad88b7b581f3da021fd58b3b628cb988cfea259f17d70d39d3795b5b76f",
+      "size": [
+        1024,
+        1024
+      ],
+      "mips": 11,
+      "format": "BC7_UNORM_SRGB",
+      "zero_channels_all_mips": "A",
+      "mean_abs_error_rgba_8bit": [
+        0.156746,
+        0.116292,
+        0.118485,
+        0.0
+      ]
+    },
+    "M26.png": {
+      "sha256": "2c5d793d0e9adee3b21b9620e81398cf92b9da9235b42d929b28e9cfc7b9e77e",
+      "source": "yeti.png",
+      "overlay": null,
+      "source_alpha_range": [
+        255,
+        255
+      ]
+    },
+    "M26.dds": {
+      "sha256": "d57c568bec081878666004286160cbfb7eff65e5abc8ee335f71d87ccc0126eb",
+      "size": [
+        1024,
+        1024
+      ],
+      "mips": 11,
+      "format": "BC7_UNORM_SRGB",
+      "zero_channels_all_mips": "A",
+      "mean_abs_error_rgba_8bit": [
+        0.145844,
+        0.146592,
+        0.193411,
+        0.0
+      ]
+    },
+    "M28.png": {
+      "sha256": "52b5cf9e839ab04e60d8b2343b95bdc0b4095861271aea1984c1d0ce33628942",
+      "source": "T_ELiliPingziMd10011Boli_D.png",
+      "overlay": null,
+      "source_alpha_range": [
+        0,
+        102
+      ]
+    },
+    "M28.dds": {
+      "sha256": "79248d6bf22abec474a45c580dbdd7d4d3567a3ab2e02b783e69ae38525081a8",
+      "size": [
+        1024,
+        1024
+      ],
+      "mips": 11,
+      "format": "BC7_UNORM_SRGB",
+      "zero_channels_all_mips": "A",
+      "mean_abs_error_rgba_8bit": [
+        0.000998,
+        0.000998,
+        0.000998,
+        0.0
+      ]
+    },
+    "Mask28.dds": {
+      "sha256": "3ab53785ac89909b3c5ff4821e5e5304ced3122c51b9acb3f0ce74746b1858ef",
+      "size": [
+        1024,
+        1024
+      ],
+      "mips": 11,
+      "format": "BC7_UNORM",
+      "zero_channels_all_mips": "GBA",
+      "mean_abs_error_rgba_8bit": [
+        0.006834,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "M29.png": {
+      "sha256": "5105f0c3b5a4305a154e8d86029ec33b0ef3cc0fd8bd235adbafb4621625f511",
+      "source": "T_R2T1LiliMd10011Alpha_D2.png",
+      "overlay": null,
+      "source_alpha_range": [
+        0,
+        235
+      ]
+    },
+    "M29.dds": {
+      "sha256": "fa47ac54c33cd22b4ed9c755c6cd3f29760dc70f3bff4dff324465fe3c80a0c9",
+      "size": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "format": "BC7_UNORM_SRGB",
+      "zero_channels_all_mips": "A",
+      "mean_abs_error_rgba_8bit": [
+        0.322282,
+        0.277297,
+        0.336178,
+        0.0
+      ]
+    },
+    "Mask29.dds": {
+      "sha256": "b83db120211fa2f2afc8faae5afce771b4b9ed069feeb6e308f213077b010bbe",
+      "size": [
+        2048,
+        2048
+      ],
+      "mips": 12,
+      "format": "BC7_UNORM",
+      "zero_channels_all_mips": "GBA",
+      "mean_abs_error_rgba_8bit": [
+        0.006343,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  }
+}
