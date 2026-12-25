@@ -1,0 +1,68 @@
+{
+  "version": "0.7.2",
+  "additional_right_root_rotation_degrees": 30,
+  "pivot_game_xyz": [
+    0.09646597504615784,
+    1.2998793125152588,
+    -0.07314510643482208
+  ],
+  "rotation_game_xyz": [
+    [
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.8660254037844387,
+      -0.49999999999999994
+    ],
+    [
+      0.0,
+      0.49999999999999994,
+      0.8660254037844387
+    ]
+  ],
+  "source_vertices": {
+    "LumineTPSBodyB": 5975,
+    "Mitaobin_BodyB_19": 77
+  },
+  "runtime_changed_records": 6052,
+  "runtime_draw_changes": [
+    {
+      "material": 15,
+      "records_changed": 5975
+    },
+    {
+      "material": 19,
+      "records_changed": 77
+    }
+  ],
+  "max_source_edge_length_error": 1.0500699135522137e-07,
+  "exported_position_agreement_max_error": 5.959533178057086e-08,
+  "root_pivot_unchanged": true,
+  "left_braid_and_nonhair_preserved": true,
+  "indices_uv_weights_preserved": true,
+  "motion_parameters_unchanged": true,
+  "right_tip_before": [
+    0.1346045434474945,
+    0.9029343883036233,
+    -0.31751861178495844
+  ],
+  "right_tip_after": [
+    0.1346045434474945,
+    1.078301676919762,
+    -0.4832512321857103
+  ],
+  "body_position_before_sha256": "f7710c0c3c67c880cbbb8cb6efdce58f4ee14611d00cfbf8c255ddd45d3b6f01",
+  "body_position_sha256": "1f93dc8897a485e4002f14f1d74d18175519487fed00adb195e479d621e1959a",
+  "unchanged_motion_files_sha256": {
+    "BraidTransforms.buf": "903054601558117e8a7604bf895361046a0b889aad936ad1ad3c7ad6dd56ac63",
+    "BraidBlend.buf": "15653974ecc0225a6f04afea8ecd98a5ac1970f574abfda105bd82b3f11fbad1",
+    "LumineTPSBodyBlend.buf": "80f181e2feaaa456230d0c7ac59dcd49e7919154482ddc250b03b39699c73a36",
+    "RibbonSkinning.hlsl": "2902fc5fb1bcdad0fa21a0c4df17743e91fb92528f5b0d6bef74939cb12afd45",
+    "LumineTPSMitaobin.ini": "ce313928ec715a4fb85357ebcb773af6f1d3b25eae5b3737625d66c07f2fc1b9"
+  },
+  "game_motion_tested": false,
+  "new_collision_system": false
+}

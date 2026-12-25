@@ -1,0 +1,228 @@
+{
+  "version": "0.7.9",
+  "date": "2026-10-16",
+  "object": "Mitaobin_BodyB_30",
+  "cloth": "Mitaobin_BodyB_37",
+  "source_vertices": 1821,
+  "runtime_records": 1824,
+  "method": "Radial corresponding skirt triangles; barycentric cloth weights, largest4 normalized, identical welded seam weights. Entire accessory fitted into the inner covered band with one affine map; skirt geometry and weights unchanged.",
+  "fit": {
+    "radial_scale": 0.75,
+    "vertical_range": [
+      0.79,
+      0.99
+    ],
+    "source_vertical_range": [
+      0.7044593095779419,
+      1.0195355415344238
+    ],
+    "rest_radial_clearance": [
+      0.00625024478136843,
+      0.03944868290253148
+    ],
+    "max_displacement": 0.09871128474359818,
+    "source_edge_length_ratio": [
+      0.6348346997956024,
+      0.7499999664425205
+    ]
+  },
+  "export_position_agreement_error": 2.97976330276839e-08,
+  "new_weight_groups": [
+    "100",
+    "102",
+    "104",
+    "106",
+    "108",
+    "109",
+    "110",
+    "2",
+    "55",
+    "56",
+    "96",
+    "97"
+  ],
+  "max_dropped_barycentric_weight": 0.19364036811409768,
+  "before_weight_groups": [
+    "2",
+    "55",
+    "56"
+  ],
+  "pose_checks": [
+    {
+      "pose": "rest",
+      "nearest_outside_max": 0.0183662667172886,
+      "anchor_outside_max": -0.0058718062027595394,
+      "triangle_intersections": 0
+    },
+    {
+      "pose": "all_cloth_X_-30",
+      "nearest_outside_max": 0.018366157878044263,
+      "anchor_outside_max": 0.02019628438580634,
+      "triangle_intersections": 0
+    },
+    {
+      "pose": "all_cloth_X_-15",
+      "nearest_outside_max": 0.01836621346034195,
+      "anchor_outside_max": 0.007797132052138136,
+      "triangle_intersections": 0
+    },
+    {
+      "pose": "all_cloth_X_15",
+      "nearest_outside_max": 0.018366321259136155,
+      "anchor_outside_max": 0.01999935505422172,
+      "triangle_intersections": 0
+    },
+    {
+      "pose": "all_cloth_X_30",
+      "nearest_outside_max": 0.027431795452151873,
+      "anchor_outside_max": 0.027618624309470523,
+      "triangle_intersections": 0
+    },
+    {
+      "pose": "all_cloth_Y_-30",
+      "nearest_outside_max": 0.01415308496749552,
+      "anchor_outside_max": 0.018943918696085207,
+      "triangle_intersections": 0
+    },
+    {
+      "pose": "all_cloth_Y_-15",
+      "nearest_outside_max": 0.01836626153439444,
+      "anchor_outside_max": 0.016279901936154743,
+      "triangle_intersections": 0
+    },
+    {
+      "pose": "all_cloth_Y_15",
+      "nearest_outside_max": 0.0213664661863498,
+      "anchor_outside_max": 0.019748441667077992,
+      "triangle_intersections": 0
+    },
+    {
+      "pose": "all_cloth_Y_30",
+      "nearest_outside_max": 0.025997307020369762,
+      "anchor_outside_max": 0.027241784671185005,
+      "triangle_intersections": 0
+    },
+    {
+      "pose": "all_cloth_Z_-30",
+      "nearest_outside_max": 0.0026862692138063067,
+      "anchor_outside_max": 0.008345405252699637,
+      "triangle_intersections": 0
+    },
+    {
+      "pose": "all_cloth_Z_-15",
+      "nearest_outside_max": 0.008547761759068991,
+      "anchor_outside_max": 0.005033551091161121,
+      "triangle_intersections": 0
+    },
+    {
+      "pose": "all_cloth_Z_15",
+      "nearest_outside_max": 0.020009245103148443,
+      "anchor_outside_max": -0.0023705774063317135,
+      "triangle_intersections": 0
+    },
+    {
+      "pose": "all_cloth_Z_30",
+      "nearest_outside_max": 0.02304110805850035,
+      "anchor_outside_max": 0.002961293741748131,
+      "triangle_intersections": 0
+    },
+    {
+      "pose": "isolated_100_-20",
+      "nearest_outside_max": 0.017408672660220975,
+      "anchor_outside_max": 0.004555303507725382,
+      "triangle_intersections": 0
+    },
+    {
+      "pose": "isolated_100_20",
+      "nearest_outside_max": 0.0026862485209500856,
+      "anchor_outside_max": -0.00456492341891021,
+      "triangle_intersections": 0
+    },
+    {
+      "pose": "isolated_102_-20",
+      "nearest_outside_max": 0.011208144737873727,
+      "anchor_outside_max": 0.00576931688905135,
+      "triangle_intersections": 0
+    },
+    {
+      "pose": "isolated_102_20",
+      "nearest_outside_max": 0.015011429280924334,
+      "anchor_outside_max": -0.0058718062027595394,
+      "triangle_intersections": 0
+    },
+    {
+      "pose": "isolated_104_-20",
+      "nearest_outside_max": 0.021086072759538187,
+      "anchor_outside_max": -0.001715505126870292,
+      "triangle_intersections": 0
+    },
+    {
+      "pose": "isolated_104_20",
+      "nearest_outside_max": 0.010569305764826495,
+      "anchor_outside_max": -0.00557159135455186,
+      "triangle_intersections": 0
+    },
+    {
+      "pose": "isolated_106_-20",
+      "nearest_outside_max": 0.025431267596293668,
+      "anchor_outside_max": 0.0004086600461267109,
+      "triangle_intersections": 0
+    },
+    {
+      "pose": "isolated_106_20",
+      "nearest_outside_max": 0.006582016699495622,
+      "anchor_outside_max": -0.00282461486215232,
+      "triangle_intersections": 0
+    },
+    {
+      "pose": "isolated_108_-20",
+      "nearest_outside_max": 0.018343155363676186,
+      "anchor_outside_max": -0.005882372258989633,
+      "triangle_intersections": 0
+    },
+    {
+      "pose": "isolated_108_20",
+      "nearest_outside_max": 0.011977531430911747,
+      "anchor_outside_max": -0.005850921672482585,
+      "triangle_intersections": 0
+    },
+    {
+      "pose": "isolated_110_-20",
+      "nearest_outside_max": 0.011977531430911747,
+      "anchor_outside_max": -0.005757488250268862,
+      "triangle_intersections": 0
+    },
+    {
+      "pose": "isolated_110_20",
+      "nearest_outside_max": 0.028325592468611376,
+      "anchor_outside_max": -0.004386629730638672,
+      "triangle_intersections": 0
+    },
+    {
+      "pose": "alternating_chain_-25",
+      "nearest_outside_max": 0.005449187414699066,
+      "anchor_outside_max": 0.005184247836683286,
+      "triangle_intersections": 0
+    },
+    {
+      "pose": "alternating_chain_25",
+      "nearest_outside_max": 0.014397261647421805,
+      "anchor_outside_max": -0.0040215296900329035,
+      "triangle_intersections": 0
+    },
+    {
+      "pose": "independent_leg_run",
+      "nearest_outside_max": 0.00784153457282642,
+      "anchor_outside_max": 0.009462585174035882,
+      "triangle_intersections": 0
+    }
+  ],
+  "all_pose_triangle_intersections_zero": true,
+  "planar_anchor_stress_limit": "Extreme isolated-bone rotations can put a point outside its original triangle plane; curved/folded cloth has other covering triangles. This sign is not treated as an inside-volume proof.",
+  "other_39_materials_geometry_and_weights_unchanged": true,
+  "indices_uv_unchanged": true,
+  "both_runtime_and_fallback_weights_updated": true,
+  "no_collision_solver_added": true,
+  "game_verified": false,
+  "limits": "Native4-weight skinning approximation, not exact dynamic collision. Synthetic poses and static clearance do not prove all future game poses; user observation required."
+}

@@ -1,0 +1,1683 @@
+{
+  "candidate": "v0.17",
+  "date": "2026-10-15",
+  "status": "offline_binding_checks_pending_game_observation",
+  "pose_families": 11,
+  "pose_samples": 21,
+  "tests": {
+    "neutral": [
+      {
+        "fraction": 1.0,
+        "objects": {
+          "DeniaRed_Dress_16": {
+            "before": {
+              "min_edge_ratio": 0.9999980147118895,
+              "max_edge_ratio": 1.0000033964466013,
+              "p99_edge_ratio": 1.000000067310829,
+              "max_displacement_m": 6.155189738369847e-08
+            },
+            "after": {
+              "min_edge_ratio": 0.9999781406055415,
+              "max_edge_ratio": 1.000013606235632,
+              "p99_edge_ratio": 1.0000046490489392,
+              "max_displacement_m": 1.1920928955078125e-07
+            }
+          },
+          "DeniaRed_Dress_17": {
+            "before": {
+              "min_edge_ratio": 0.9999982875244126,
+              "max_edge_ratio": 1.0000017729578343,
+              "p99_edge_ratio": 1.0000001637196416,
+              "max_displacement_m": 6.155189738369847e-08
+            },
+            "after": {
+              "min_edge_ratio": 0.9999966884051642,
+              "max_edge_ratio": 1.0000042227521462,
+              "p99_edge_ratio": 1.000002049635916,
+              "max_displacement_m": 6.018390663491007e-08
+            }
+          },
+          "DeniaRed_Dress_13": {
+            "before": {
+              "min_edge_ratio": 0.9999792639215652,
+              "max_edge_ratio": 1.0000164727707685,
+              "p99_edge_ratio": 1.0000053126722819,
+              "max_displacement_m": 6.188917057900187e-08
+            },
+            "after": {
+              "min_edge_ratio": 0.999954636312903,
+              "max_edge_ratio": 1.0000828771948944,
+              "p99_edge_ratio": 1.0000119490176524,
+              "max_displacement_m": 1.2013700229374393e-07
+            }
+          },
+          "DeniaRed_Dress_14": {
+            "before": {
+              "min_edge_ratio": 0.9999942836066759,
+              "max_edge_ratio": 1.0000082167367712,
+              "p99_edge_ratio": 1.00000260675279,
+              "max_displacement_m": 6.188917057900187e-08
+            },
+            "after": {
+              "min_edge_ratio": 0.9999877833280083,
+              "max_edge_ratio": 1.0000078164818815,
+              "p99_edge_ratio": 1.000003708174858,
+              "max_displacement_m": 1.1921292747407888e-07
+            }
+          },
+          "TravelerGirlDress": {
+            "before": {
+              "min_edge_ratio": 0.9999671604058789,
+              "max_edge_ratio": 1.0000452562637618,
+              "p99_edge_ratio": 1.0000202629656403,
+              "max_displacement_m": 6.322027276634104e-08
+            },
+            "after": {
+              "min_edge_ratio": 0.9999490766400307,
+              "max_edge_ratio": 1.000045278653095,
+              "p99_edge_ratio": 1.0000225109304097,
+              "max_displacement_m": 6.322027276634104e-08
+            }
+          }
+        }
+      }
+    ],
+    "pelvis_forward": [
+      {
+        "fraction": 0.5,
+        "objects": {
+          "DeniaRed_Dress_16": {
+            "before": {
+              "min_edge_ratio": 0.6980424183455612,
+              "max_edge_ratio": 2.322276224045693,
+              "p99_edge_ratio": 2.25882645612888,
+              "max_displacement_m": 0.0577536952011979
+            },
+            "after": {
+              "min_edge_ratio": 0.6585534744619529,
+              "max_edge_ratio": 1.5350879958964825,
+              "p99_edge_ratio": 1.1701438512201416,
+              "max_displacement_m": 0.027862587215317754
+            }
+          },
+          "DeniaRed_Dress_17": {
+            "before": {
+              "min_edge_ratio": 0.9202799597017065,
+              "max_edge_ratio": 2.2402807276959433,
+              "p99_edge_ratio": 2.19435638731055,
+              "max_displacement_m": 0.057025012073605455
+            },
+            "after": {
+              "min_edge_ratio": 0.6508187407722628,
+              "max_edge_ratio": 1.5444401069092373,
+              "p99_edge_ratio": 1.2943952073451246,
+              "max_displacement_m": 0.028686352993073264
+            }
+          },
+          "DeniaRed_Dress_13": {
+            "before": {
+              "min_edge_ratio": 0.49221921788824535,
+              "max_edge_ratio": 2.237782478878328,
+              "p99_edge_ratio": 1.9273738753746996,
+              "max_displacement_m": 0.05422740817506326,
+              "center_pin_displacement_m": 0.05371554745050969
+            },
+            "after": {
+              "min_edge_ratio": 0.5883557903979172,
+              "max_edge_ratio": 1.4664514468459622,
+              "p99_edge_ratio": 1.1795370279045103,
+              "max_displacement_m": 0.020062575861412895,
+              "center_pin_displacement_m": 1.2013700229374393e-07
+            }
+          },
+          "DeniaRed_Dress_14": {
+            "before": {
+              "min_edge_ratio": 0.663646577632513,
+              "max_edge_ratio": 2.2271735972600037,
+              "p99_edge_ratio": 1.940534362539776,
+              "max_displacement_m": 0.05412060281199788
+            },
+            "after": {
+              "min_edge_ratio": 0.6232329838392496,
+              "max_edge_ratio": 1.3012733727527588,
+              "p99_edge_ratio": 1.2177804053178203,
+              "max_displacement_m": 0.019953768356866023
+            }
+          },
+          "TravelerGirlDress": {
+            "before": {
+              "min_edge_ratio": 0.9003618419618816,
+              "max_edge_ratio": 1.9272097843273879,
+              "p99_edge_ratio": 1.8516232540534245,
+              "max_displacement_m": 0.05133939138747381
+            },
+            "after": {
+              "min_edge_ratio": 0.9999490766400307,
+              "max_edge_ratio": 1.000045278653095,
+              "p99_edge_ratio": 1.0000225109304097,
+              "max_displacement_m": 6.322027276634104e-08
+            }
+          }
+        }
+      },
+      {
+        "fraction": 1.0,
+        "objects": {
+          "DeniaRed_Dress_16": {
+            "before": {
+              "min_edge_ratio": 0.5635475094952138,
+              "max_edge_ratio": 4.062511158259831,
+              "p99_edge_ratio": 3.8903094463838945,
+              "max_displacement_m": 0.11506784456292155
+            },
+            "after": {
+              "min_edge_ratio": 0.6728158124548482,
+              "max_edge_ratio": 2.083846497744249,
+              "p99_edge_ratio": 1.4396258942804685,
+              "max_displacement_m": 0.05551311454846163
+            }
+          },
+          "DeniaRed_Dress_17": {
+            "before": {
+              "min_edge_ratio": 0.8738112862848055,
+              "max_edge_ratio": 3.8903849325077684,
+              "p99_edge_ratio": 3.8294464382242013,
+              "max_displacement_m": 0.11361599249881205
+            },
+            "after": {
+              "min_edge_ratio": 0.6197355568340153,
+              "max_edge_ratio": 2.098117243389554,
+              "p99_edge_ratio": 1.5862929238356385,
+              "max_displacement_m": 0.05715437366275904
+            }
+          },
+          "DeniaRed_Dress_13": {
+            "before": {
+              "min_edge_ratio": 0.32818565320984283,
+              "max_edge_ratio": 3.5290698084857417,
+              "p99_edge_ratio": 3.195769028932991,
+              "max_displacement_m": 0.10804216156013272,
+              "center_pin_displacement_m": 0.10702222913122136
+            },
+            "after": {
+              "min_edge_ratio": 0.376444871566762,
+              "max_edge_ratio": 2.1538282633416483,
+              "p99_edge_ratio": 1.4742423033769538,
+              "max_displacement_m": 0.03997241337503052,
+              "center_pin_displacement_m": 1.2013700229374393e-07
+            }
+          },
+          "DeniaRed_Dress_14": {
+            "before": {
+              "min_edge_ratio": 0.5242555841457522,
+              "max_edge_ratio": 3.508510098522713,
+              "p99_edge_ratio": 3.2163497038240996,
+              "max_displacement_m": 0.10782921029249357
+            },
+            "after": {
+              "min_edge_ratio": 0.5593555831452921,
+              "max_edge_ratio": 1.7635247498500026,
+              "p99_edge_ratio": 1.4865545399687847,
+              "max_displacement_m": 0.039755714151992874
+            }
+          },
+          "TravelerGirlDress": {
+            "before": {
+              "min_edge_ratio": 0.7940041304758307,
+              "max_edge_ratio": 3.2114116024430928,
+              "p99_edge_ratio": 3.0417339363390594,
+              "max_displacement_m": 0.10228809001569293
+            },
+            "after": {
+              "min_edge_ratio": 0.9999490766400307,
+              "max_edge_ratio": 1.000045278653095,
+              "p99_edge_ratio": 1.0000225109304097,
+              "max_displacement_m": 6.322027276634104e-08
+            }
+          }
+        }
+      }
+    ],
+    "pelvis_backward": [
+      {
+        "fraction": 0.5,
+        "objects": {
+          "DeniaRed_Dress_16": {
+            "before": {
+              "min_edge_ratio": 0.5468576021488136,
+              "max_edge_ratio": 2.4882532252641996,
+              "p99_edge_ratio": 1.8712502736459746,
+              "max_displacement_m": 0.057753693185477115
+            },
+            "after": {
+              "min_edge_ratio": 0.5604899388750113,
+              "max_edge_ratio": 1.5775483455858343,
+              "p99_edge_ratio": 1.255605310090262,
+              "max_displacement_m": 0.027862585648494597
+            }
+          },
+          "DeniaRed_Dress_17": {
+            "before": {
+              "min_edge_ratio": 0.5286144363886037,
+              "max_edge_ratio": 1.8741058222496219,
+              "p99_edge_ratio": 1.7913604589187275,
+              "max_displacement_m": 0.0570250278950597
+            },
+            "after": {
+              "min_edge_ratio": 0.536939989269206,
+              "max_edge_ratio": 1.5770289372766237,
+              "p99_edge_ratio": 1.427614052300465,
+              "max_displacement_m": 0.028686368211366824
+            }
+          },
+          "DeniaRed_Dress_13": {
+            "before": {
+              "min_edge_ratio": 0.5878968657701824,
+              "max_edge_ratio": 1.839239578476922,
+              "p99_edge_ratio": 1.6056093612878044,
+              "max_displacement_m": 0.054227435010038634,
+              "center_pin_displacement_m": 0.05371554528325403
+            },
+            "after": {
+              "min_edge_ratio": 0.7709548688711183,
+              "max_edge_ratio": 1.664340200696538,
+              "p99_edge_ratio": 1.3955430616664783,
+              "max_displacement_m": 0.02006258093869681,
+              "center_pin_displacement_m": 1.2013700229374393e-07
+            }
+          },
+          "DeniaRed_Dress_14": {
+            "before": {
+              "min_edge_ratio": 0.571062806426383,
+              "max_edge_ratio": 1.8309679488041208,
+              "p99_edge_ratio": 1.644972994406699,
+              "max_displacement_m": 0.05412059313233861
+            },
+            "after": {
+              "min_edge_ratio": 0.7962110662939955,
+              "max_edge_ratio": 1.6588038011770379,
+              "p99_edge_ratio": 1.3922246704478494,
+              "max_displacement_m": 0.019953764528137487
+            }
+          },
+          "TravelerGirlDress": {
+            "before": {
+              "min_edge_ratio": 0.7737216394625782,
+              "max_edge_ratio": 1.6296449850673538,
+              "p99_edge_ratio": 1.5232909567499768,
+              "max_displacement_m": 0.05133941973200774
+            },
+            "after": {
+              "min_edge_ratio": 0.9999490766400307,
+              "max_edge_ratio": 1.000045278653095,
+              "p99_edge_ratio": 1.0000225109304097,
+              "max_displacement_m": 6.322027276634104e-08
+            }
+          }
+        }
+      },
+      {
+        "fraction": 1.0,
+        "objects": {
+          "DeniaRed_Dress_16": {
+            "before": {
+              "min_edge_ratio": 0.5848197326254927,
+              "max_edge_ratio": 4.419000871112809,
+              "p99_edge_ratio": 3.411521977516966,
+              "max_displacement_m": 0.11506786277370523
+            },
+            "after": {
+              "min_edge_ratio": 0.5654913777979329,
+              "max_edge_ratio": 2.2726196630799227,
+              "p99_edge_ratio": 1.5987955338992212,
+              "max_displacement_m": 0.05551312516491713
+            }
+          },
+          "DeniaRed_Dress_17": {
+            "before": {
+              "min_edge_ratio": 0.42934368445942284,
+              "max_edge_ratio": 3.4964390328878654,
+              "p99_edge_ratio": 3.3991009068582216,
+              "max_displacement_m": 0.11361600428215436
+            },
+            "after": {
+              "min_edge_ratio": 0.47090622485908923,
+              "max_edge_ratio": 2.2796760663188396,
+              "p99_edge_ratio": 1.9184163507357392,
+              "max_displacement_m": 0.057154385374689184
+            }
+          },
+          "DeniaRed_Dress_13": {
+            "before": {
+              "min_edge_ratio": 0.377331099985435,
+              "max_edge_ratio": 3.048489713171871,
+              "p99_edge_ratio": 2.725625739586211,
+              "max_displacement_m": 0.10804215186264121,
+              "center_pin_displacement_m": 0.10702223021898903
+            },
+            "after": {
+              "min_edge_ratio": 0.6115178736265378,
+              "max_edge_ratio": 2.3771420778525916,
+              "p99_edge_ratio": 1.8316169812980962,
+              "max_displacement_m": 0.039972425752693,
+              "center_pin_displacement_m": 1.2013700229374393e-07
+            }
+          },
+          "DeniaRed_Dress_14": {
+            "before": {
+              "min_edge_ratio": 0.39004301751771586,
+              "max_edge_ratio": 2.996979060713131,
+              "p99_edge_ratio": 2.721844421201974,
+              "max_displacement_m": 0.10782926427382773
+            },
+            "after": {
+              "min_edge_ratio": 0.640877471642323,
+              "max_edge_ratio": 2.364335012898603,
+              "p99_edge_ratio": 1.814214890416575,
+              "max_displacement_m": 0.03975566327333167
+            }
+          },
+          "TravelerGirlDress": {
+            "before": {
+              "min_edge_ratio": 0.54406053291638,
+              "max_edge_ratio": 2.779212609173597,
+              "p99_edge_ratio": 2.553059086896789,
+              "max_displacement_m": 0.10228808660135631
+            },
+            "after": {
+              "min_edge_ratio": 0.9999490766400307,
+              "max_edge_ratio": 1.000045278653095,
+              "p99_edge_ratio": 1.0000225109304097,
+              "max_displacement_m": 6.322027276634104e-08
+            }
+          }
+        }
+      }
+    ],
+    "pelvis_twist": [
+      {
+        "fraction": 0.5,
+        "objects": {
+          "DeniaRed_Dress_16": {
+            "before": {
+              "min_edge_ratio": 0.20971444153516103,
+              "max_edge_ratio": 3.0203204178353467,
+              "p99_edge_ratio": 1.897903365671511,
+              "max_displacement_m": 0.04593423515208255
+            },
+            "after": {
+              "min_edge_ratio": 0.11980556712221549,
+              "max_edge_ratio": 2.02083177974633,
+              "p99_edge_ratio": 1.407550215117777,
+              "max_displacement_m": 0.03867614167826971
+            }
+          },
+          "DeniaRed_Dress_17": {
+            "before": {
+              "min_edge_ratio": 0.047747028583951086,
+              "max_edge_ratio": 2.3244909913650083,
+              "p99_edge_ratio": 1.7991519649469472,
+              "max_displacement_m": 0.03982572153510389
+            },
+            "after": {
+              "min_edge_ratio": 0.1961059982359732,
+              "max_edge_ratio": 1.7629366232023809,
+              "p99_edge_ratio": 1.6468524117190793,
+              "max_displacement_m": 0.03580053326195166
+            }
+          },
+          "DeniaRed_Dress_13": {
+            "before": {
+              "min_edge_ratio": 0.22665669565591753,
+              "max_edge_ratio": 2.5895949868553756,
+              "p99_edge_ratio": 1.7551422811788224,
+              "max_displacement_m": 0.05043704035436082,
+              "center_pin_displacement_m": 0.04736687624913334
+            },
+            "after": {
+              "min_edge_ratio": 0.2568257063446099,
+              "max_edge_ratio": 2.03172572162557,
+              "p99_edge_ratio": 1.5431234677736252,
+              "max_displacement_m": 0.03343133825616532,
+              "center_pin_displacement_m": 1.2013700229374393e-07
+            }
+          },
+          "DeniaRed_Dress_14": {
+            "before": {
+              "min_edge_ratio": 0.1675356097823177,
+              "max_edge_ratio": 2.3239733740422808,
+              "p99_edge_ratio": 1.764398524090988,
+              "max_displacement_m": 0.04997235130684275
+            },
+            "after": {
+              "min_edge_ratio": 0.287477269613461,
+              "max_edge_ratio": 2.0081262794084456,
+              "p99_edge_ratio": 1.5873496153407696,
+              "max_displacement_m": 0.033563862701256025
+            }
+          },
+          "TravelerGirlDress": {
+            "before": {
+              "min_edge_ratio": 0.6208151697105836,
+              "max_edge_ratio": 1.882902338658932,
+              "p99_edge_ratio": 1.6046642246053864,
+              "max_displacement_m": 0.05282019270558336
+            },
+            "after": {
+              "min_edge_ratio": 0.9999490766400307,
+              "max_edge_ratio": 1.000045278653095,
+              "p99_edge_ratio": 1.0000225109304097,
+              "max_displacement_m": 6.322027276634104e-08
+            }
+          }
+        }
+      },
+      {
+        "fraction": 1.0,
+        "objects": {
+          "DeniaRed_Dress_16": {
+            "before": {
+              "min_edge_ratio": 0.12967492741510733,
+              "max_edge_ratio": 5.007745017007257,
+              "p99_edge_ratio": 3.0923893271858893,
+              "max_displacement_m": 0.09132243691528744
+            },
+            "after": {
+              "min_edge_ratio": 0.14066110636977788,
+              "max_edge_ratio": 3.0198430847800575,
+              "p99_edge_ratio": 1.902703821319772,
+              "max_displacement_m": 0.07689253266741922
+            }
+          },
+          "DeniaRed_Dress_17": {
+            "before": {
+              "min_edge_ratio": 0.1682816286147882,
+              "max_edge_ratio": 3.6454087162764144,
+              "p99_edge_ratio": 2.8905184995783566,
+              "max_displacement_m": 0.0791780218540595
+            },
+            "after": {
+              "min_edge_ratio": 0.20434551326162473,
+              "max_edge_ratio": 2.51070246169627,
+              "p99_edge_ratio": 2.275465193857641,
+              "max_displacement_m": 0.07117549735409728
+            }
+          },
+          "DeniaRed_Dress_13": {
+            "before": {
+              "min_edge_ratio": 0.09729995056826192,
+              "max_edge_ratio": 4.253056000451695,
+              "p99_edge_ratio": 2.820703579389614,
+              "max_displacement_m": 0.10027448689105203,
+              "center_pin_displacement_m": 0.09417067475177672
+            },
+            "after": {
+              "min_edge_ratio": 0.1913179014656479,
+              "max_edge_ratio": 3.053085040786137,
+              "p99_edge_ratio": 2.2183447094495863,
+              "max_displacement_m": 0.06646527465955979,
+              "center_pin_displacement_m": 1.2013700229374393e-07
+            }
+          },
+          "DeniaRed_Dress_14": {
+            "before": {
+              "min_edge_ratio": 0.10602491779175488,
+              "max_edge_ratio": 3.6601031886543316,
+              "p99_edge_ratio": 2.823165246631668,
+              "max_displacement_m": 0.09935064817964619
+            },
+            "after": {
+              "min_edge_ratio": 0.19141693897403134,
+              "max_edge_ratio": 3.0060960228264006,
+              "p99_edge_ratio": 2.273198961479758,
+              "max_displacement_m": 0.06672874236409466
+            }
+          },
+          "TravelerGirlDress": {
+            "before": {
+              "min_edge_ratio": 0.448952514077769,
+              "max_edge_ratio": 3.148556154002749,
+              "p99_edge_ratio": 2.763690117594947,
+              "max_displacement_m": 0.1050125184040226
+            },
+            "after": {
+              "min_edge_ratio": 0.9999490766400307,
+              "max_edge_ratio": 1.000045278653095,
+              "p99_edge_ratio": 1.0000225109304097,
+              "max_displacement_m": 6.322027276634104e-08
+            }
+          }
+        }
+      }
+    ],
+    "rear_ribbon": [
+      {
+        "fraction": 0.5,
+        "objects": {
+          "DeniaRed_Dress_16": {
+            "before": {
+              "min_edge_ratio": 0.9999980147118895,
+              "max_edge_ratio": 1.0000033964466013,
+              "p99_edge_ratio": 1.000000067310829,
+              "max_displacement_m": 6.155189738369847e-08
+            },
+            "after": {
+              "min_edge_ratio": 0.9999781406055415,
+              "max_edge_ratio": 1.000013606235632,
+              "p99_edge_ratio": 1.0000046490489392,
+              "max_displacement_m": 1.1920928955078125e-07
+            }
+          },
+          "DeniaRed_Dress_17": {
+            "before": {
+              "min_edge_ratio": 0.9999982875244126,
+              "max_edge_ratio": 1.0000017729578343,
+              "p99_edge_ratio": 1.0000001637196416,
+              "max_displacement_m": 6.155189738369847e-08
+            },
+            "after": {
+              "min_edge_ratio": 0.9999966884051642,
+              "max_edge_ratio": 1.0000042227521462,
+              "p99_edge_ratio": 1.000002049635916,
+              "max_displacement_m": 6.018390663491007e-08
+            }
+          },
+          "DeniaRed_Dress_13": {
+            "before": {
+              "min_edge_ratio": 0.9999792639215652,
+              "max_edge_ratio": 1.0000164727707685,
+              "p99_edge_ratio": 1.0000053126722819,
+              "max_displacement_m": 6.188917057900187e-08
+            },
+            "after": {
+              "min_edge_ratio": 0.999954636312903,
+              "max_edge_ratio": 1.0000828771948944,
+              "p99_edge_ratio": 1.0000119490176524,
+              "max_displacement_m": 1.2013700229374393e-07
+            }
+          },
+          "DeniaRed_Dress_14": {
+            "before": {
+              "min_edge_ratio": 0.9999942836066759,
+              "max_edge_ratio": 1.0000082167367712,
+              "p99_edge_ratio": 1.00000260675279,
+              "max_displacement_m": 6.188917057900187e-08
+            },
+            "after": {
+              "min_edge_ratio": 0.9999877833280083,
+              "max_edge_ratio": 1.0000078164818815,
+              "p99_edge_ratio": 1.000003708174858,
+              "max_displacement_m": 1.1921292747407888e-07
+            }
+          },
+          "TravelerGirlDress": {
+            "before": {
+              "min_edge_ratio": 0.9999671604058789,
+              "max_edge_ratio": 1.0000452562637618,
+              "p99_edge_ratio": 1.0000202629656403,
+              "max_displacement_m": 6.322027276634104e-08
+            },
+            "after": {
+              "min_edge_ratio": 0.9999490766400307,
+              "max_edge_ratio": 1.000045278653095,
+              "p99_edge_ratio": 1.0000225109304097,
+              "max_displacement_m": 6.322027276634104e-08
+            }
+          }
+        }
+      },
+      {
+        "fraction": 1.0,
+        "objects": {
+          "DeniaRed_Dress_16": {
+            "before": {
+              "min_edge_ratio": 0.9999980147118895,
+              "max_edge_ratio": 1.0000033964466013,
+              "p99_edge_ratio": 1.000000067310829,
+              "max_displacement_m": 6.155189738369847e-08
+            },
+            "after": {
+              "min_edge_ratio": 0.9999781406055415,
+              "max_edge_ratio": 1.000013606235632,
+              "p99_edge_ratio": 1.0000046490489392,
+              "max_displacement_m": 1.1920928955078125e-07
+            }
+          },
+          "DeniaRed_Dress_17": {
+            "before": {
+              "min_edge_ratio": 0.9999982875244126,
+              "max_edge_ratio": 1.0000017729578343,
+              "p99_edge_ratio": 1.0000001637196416,
+              "max_displacement_m": 6.155189738369847e-08
+            },
+            "after": {
+              "min_edge_ratio": 0.9999966884051642,
+              "max_edge_ratio": 1.0000042227521462,
+              "p99_edge_ratio": 1.000002049635916,
+              "max_displacement_m": 6.018390663491007e-08
+            }
+          },
+          "DeniaRed_Dress_13": {
+            "before": {
+              "min_edge_ratio": 0.9999792639215652,
+              "max_edge_ratio": 1.0000164727707685,
+              "p99_edge_ratio": 1.0000053126722819,
+              "max_displacement_m": 6.188917057900187e-08
+            },
+            "after": {
+              "min_edge_ratio": 0.999954636312903,
+              "max_edge_ratio": 1.0000828771948944,
+              "p99_edge_ratio": 1.0000119490176524,
+              "max_displacement_m": 1.2013700229374393e-07
+            }
+          },
+          "DeniaRed_Dress_14": {
+            "before": {
+              "min_edge_ratio": 0.9999942836066759,
+              "max_edge_ratio": 1.0000082167367712,
+              "p99_edge_ratio": 1.00000260675279,
+              "max_displacement_m": 6.188917057900187e-08
+            },
+            "after": {
+              "min_edge_ratio": 0.9999877833280083,
+              "max_edge_ratio": 1.0000078164818815,
+              "p99_edge_ratio": 1.000003708174858,
+              "max_displacement_m": 1.1921292747407888e-07
+            }
+          },
+          "TravelerGirlDress": {
+            "before": {
+              "min_edge_ratio": 0.9999671604058789,
+              "max_edge_ratio": 1.0000452562637618,
+              "p99_edge_ratio": 1.0000202629656403,
+              "max_displacement_m": 6.322027276634104e-08
+            },
+            "after": {
+              "min_edge_ratio": 0.9999490766400307,
+              "max_edge_ratio": 1.000045278653095,
+              "p99_edge_ratio": 1.0000225109304097,
+              "max_displacement_m": 6.322027276634104e-08
+            }
+          }
+        }
+      }
+    ],
+    "head_turn": [
+      {
+        "fraction": 0.5,
+        "objects": {
+          "DeniaRed_Dress_16": {
+            "before": {
+              "min_edge_ratio": 0.9999980147118895,
+              "max_edge_ratio": 1.0000033964466013,
+              "p99_edge_ratio": 1.000000067310829,
+              "max_displacement_m": 6.155189738369847e-08
+            },
+            "after": {
+              "min_edge_ratio": 0.9999781406055415,
+              "max_edge_ratio": 1.000013606235632,
+              "p99_edge_ratio": 1.0000046490489392,
+              "max_displacement_m": 1.1920928955078125e-07
+            }
+          },
+          "DeniaRed_Dress_17": {
+            "before": {
+              "min_edge_ratio": 0.9999982875244126,
+              "max_edge_ratio": 1.0000017729578343,
+              "p99_edge_ratio": 1.0000001637196416,
+              "max_displacement_m": 6.155189738369847e-08
+            },
+            "after": {
+              "min_edge_ratio": 0.9999966884051642,
+              "max_edge_ratio": 1.0000042227521462,
+              "p99_edge_ratio": 1.000002049635916,
+              "max_displacement_m": 6.018390663491007e-08
+            }
+          },
+          "DeniaRed_Dress_13": {
+            "before": {
+              "min_edge_ratio": 0.9999792639215652,
+              "max_edge_ratio": 1.0000164727707685,
+              "p99_edge_ratio": 1.0000053126722819,
+              "max_displacement_m": 6.188917057900187e-08
+            },
+            "after": {
+              "min_edge_ratio": 0.999954636312903,
+              "max_edge_ratio": 1.0000828771948944,
+              "p99_edge_ratio": 1.0000119490176524,
+              "max_displacement_m": 1.2013700229374393e-07
+            }
+          },
+          "DeniaRed_Dress_14": {
+            "before": {
+              "min_edge_ratio": 0.9999942836066759,
+              "max_edge_ratio": 1.0000082167367712,
+              "p99_edge_ratio": 1.00000260675279,
+              "max_displacement_m": 6.188917057900187e-08
+            },
+            "after": {
+              "min_edge_ratio": 0.9999877833280083,
+              "max_edge_ratio": 1.0000078164818815,
+              "p99_edge_ratio": 1.000003708174858,
+              "max_displacement_m": 1.1921292747407888e-07
+            }
+          },
+          "TravelerGirlDress": {
+            "before": {
+              "min_edge_ratio": 0.9999671604058789,
+              "max_edge_ratio": 1.0000452562637618,
+              "p99_edge_ratio": 1.0000202629656403,
+              "max_displacement_m": 6.322027276634104e-08
+            },
+            "after": {
+              "min_edge_ratio": 0.9999490766400307,
+              "max_edge_ratio": 1.000045278653095,
+              "p99_edge_ratio": 1.0000225109304097,
+              "max_displacement_m": 6.322027276634104e-08
+            }
+          }
+        }
+      },
+      {
+        "fraction": 1.0,
+        "objects": {
+          "DeniaRed_Dress_16": {
+            "before": {
+              "min_edge_ratio": 0.9999980147118895,
+              "max_edge_ratio": 1.0000033964466013,
+              "p99_edge_ratio": 1.000000067310829,
+              "max_displacement_m": 6.155189738369847e-08
+            },
+            "after": {
+              "min_edge_ratio": 0.9999781406055415,
+              "max_edge_ratio": 1.000013606235632,
+              "p99_edge_ratio": 1.0000046490489392,
+              "max_displacement_m": 1.1920928955078125e-07
+            }
+          },
+          "DeniaRed_Dress_17": {
+            "before": {
+              "min_edge_ratio": 0.9999982875244126,
+              "max_edge_ratio": 1.0000017729578343,
+              "p99_edge_ratio": 1.0000001637196416,
+              "max_displacement_m": 6.155189738369847e-08
+            },
+            "after": {
+              "min_edge_ratio": 0.9999966884051642,
+              "max_edge_ratio": 1.0000042227521462,
+              "p99_edge_ratio": 1.000002049635916,
+              "max_displacement_m": 6.018390663491007e-08
+            }
+          },
+          "DeniaRed_Dress_13": {
+            "before": {
+              "min_edge_ratio": 0.9999792639215652,
+              "max_edge_ratio": 1.0000164727707685,
+              "p99_edge_ratio": 1.0000053126722819,
+              "max_displacement_m": 6.188917057900187e-08
+            },
+            "after": {
+              "min_edge_ratio": 0.999954636312903,
+              "max_edge_ratio": 1.0000828771948944,
+              "p99_edge_ratio": 1.0000119490176524,
+              "max_displacement_m": 1.2013700229374393e-07
+            }
+          },
+          "DeniaRed_Dress_14": {
+            "before": {
+              "min_edge_ratio": 0.9999942836066759,
+              "max_edge_ratio": 1.0000082167367712,
+              "p99_edge_ratio": 1.00000260675279,
+              "max_displacement_m": 6.188917057900187e-08
+            },
+            "after": {
+              "min_edge_ratio": 0.9999877833280083,
+              "max_edge_ratio": 1.0000078164818815,
+              "p99_edge_ratio": 1.000003708174858,
+              "max_displacement_m": 1.1921292747407888e-07
+            }
+          },
+          "TravelerGirlDress": {
+            "before": {
+              "min_edge_ratio": 0.9999671604058789,
+              "max_edge_ratio": 1.0000452562637618,
+              "p99_edge_ratio": 1.0000202629656403,
+              "max_displacement_m": 6.322027276634104e-08
+            },
+            "after": {
+              "min_edge_ratio": 0.9999490766400307,
+              "max_edge_ratio": 1.000045278653095,
+              "p99_edge_ratio": 1.0000225109304097,
+              "max_displacement_m": 6.322027276634104e-08
+            }
+          }
+        }
+      }
+    ],
+    "run_left": [
+      {
+        "fraction": 0.5,
+        "objects": {
+          "DeniaRed_Dress_16": {
+            "before": {
+              "min_edge_ratio": 0.7924504235921549,
+              "max_edge_ratio": 1.77917470301793,
+              "p99_edge_ratio": 1.6510472565701324,
+              "max_displacement_m": 0.03213148152036762
+            },
+            "after": {
+              "min_edge_ratio": 0.6654702295525509,
+              "max_edge_ratio": 1.3200782425840774,
+              "p99_edge_ratio": 1.109463114459066,
+              "max_displacement_m": 0.020846721644057105
+            }
+          },
+          "DeniaRed_Dress_17": {
+            "before": {
+              "min_edge_ratio": 0.8281072621241177,
+              "max_edge_ratio": 1.72691096124997,
+              "p99_edge_ratio": 1.5782595760104638,
+              "max_displacement_m": 0.031836861641977215
+            },
+            "after": {
+              "min_edge_ratio": 0.6970370423168304,
+              "max_edge_ratio": 1.3202726172731583,
+              "p99_edge_ratio": 1.1862114027017567,
+              "max_displacement_m": 0.02069958344315491
+            }
+          },
+          "DeniaRed_Dress_13": {
+            "before": {
+              "min_edge_ratio": 0.6749200678485991,
+              "max_edge_ratio": 1.6718472486037586,
+              "p99_edge_ratio": 1.3941575057599942,
+              "max_displacement_m": 0.03235263799668179
+            },
+            "after": {
+              "min_edge_ratio": 0.6771338253072173,
+              "max_edge_ratio": 1.4290356514691762,
+              "p99_edge_ratio": 1.143117974118633,
+              "max_displacement_m": 0.016233176967719018
+            }
+          },
+          "DeniaRed_Dress_14": {
+            "before": {
+              "min_edge_ratio": 0.6962839662648334,
+              "max_edge_ratio": 1.6627836257415698,
+              "p99_edge_ratio": 1.4131569990374722,
+              "max_displacement_m": 0.032264118522920444
+            },
+            "after": {
+              "min_edge_ratio": 0.6777476223691921,
+              "max_edge_ratio": 1.2999736912404714,
+              "p99_edge_ratio": 1.160348782036819,
+              "max_displacement_m": 0.01621398178170777
+            }
+          },
+          "TravelerGirlDress": {
+            "before": {
+              "min_edge_ratio": 0.8787099071235531,
+              "max_edge_ratio": 1.471789817276104,
+              "p99_edge_ratio": 1.3533043333698356,
+              "max_displacement_m": 0.03144700948822382
+            },
+            "after": {
+              "min_edge_ratio": 0.9999490766400307,
+              "max_edge_ratio": 1.000045278653095,
+              "p99_edge_ratio": 1.0000225109304097,
+              "max_displacement_m": 6.322027276634104e-08
+            }
+          }
+        }
+      },
+      {
+        "fraction": 1.0,
+        "objects": {
+          "DeniaRed_Dress_16": {
+            "before": {
+              "min_edge_ratio": 0.6880868721284519,
+              "max_edge_ratio": 2.7955503886775857,
+              "p99_edge_ratio": 2.538968260624797,
+              "max_displacement_m": 0.06389444901130845
+            },
+            "after": {
+              "min_edge_ratio": 0.3847932830395001,
+              "max_edge_ratio": 1.6253523259907718,
+              "p99_edge_ratio": 1.2501022671637345,
+              "max_displacement_m": 0.041950161309369106
+            }
+          },
+          "DeniaRed_Dress_17": {
+            "before": {
+              "min_edge_ratio": 0.7450125629330909,
+              "max_edge_ratio": 2.640985470137035,
+              "p99_edge_ratio": 2.4164262811882553,
+              "max_displacement_m": 0.0631859218995392
+            },
+            "after": {
+              "min_edge_ratio": 0.45174311801944095,
+              "max_edge_ratio": 1.6269936770638163,
+              "p99_edge_ratio": 1.415549700632825,
+              "max_displacement_m": 0.04162702164079181
+            }
+          },
+          "DeniaRed_Dress_13": {
+            "before": {
+              "min_edge_ratio": 0.44851812416116993,
+              "max_edge_ratio": 2.528826744518523,
+              "p99_edge_ratio": 1.9686889735358652,
+              "max_displacement_m": 0.06468908060228672
+            },
+            "after": {
+              "min_edge_ratio": 0.37480883723381564,
+              "max_edge_ratio": 1.9220267649042477,
+              "p99_edge_ratio": 1.3160761852000957,
+              "max_displacement_m": 0.032590256439309635
+            }
+          },
+          "DeniaRed_Dress_14": {
+            "before": {
+              "min_edge_ratio": 0.5243801965247011,
+              "max_edge_ratio": 2.5183663010544364,
+              "p99_edge_ratio": 1.941206934230887,
+              "max_displacement_m": 0.0645123184197452
+            },
+            "after": {
+              "min_edge_ratio": 0.37556752365638807,
+              "max_edge_ratio": 1.6421349185559015,
+              "p99_edge_ratio": 1.3508084759298151,
+              "max_displacement_m": 0.03255769078440884
+            }
+          },
+          "TravelerGirlDress": {
+            "before": {
+              "min_edge_ratio": 0.8533058564081296,
+              "max_edge_ratio": 2.1706764133654337,
+              "p99_edge_ratio": 1.8649889893607596,
+              "max_displacement_m": 0.06275325808166603
+            },
+            "after": {
+              "min_edge_ratio": 0.9999490766400307,
+              "max_edge_ratio": 1.000045278653095,
+              "p99_edge_ratio": 1.0000225109304097,
+              "max_displacement_m": 6.322027276634104e-08
+            }
+          }
+        }
+      }
+    ],
+    "run_right": [
+      {
+        "fraction": 0.5,
+        "objects": {
+          "DeniaRed_Dress_16": {
+            "before": {
+              "min_edge_ratio": 0.7924437084063999,
+              "max_edge_ratio": 1.7791779408363806,
+              "p99_edge_ratio": 1.6510497454458821,
+              "max_displacement_m": 0.03213148152036762
+            },
+            "after": {
+              "min_edge_ratio": 0.6655092565183738,
+              "max_edge_ratio": 1.3200770948808136,
+              "p99_edge_ratio": 1.1031643295865192,
+              "max_displacement_m": 0.020846739967686757
+            }
+          },
+          "DeniaRed_Dress_17": {
+            "before": {
+              "min_edge_ratio": 0.8281097401066472,
+              "max_edge_ratio": 1.7269117185026042,
+              "p99_edge_ratio": 1.5782605514838,
+              "max_displacement_m": 0.031836861870516
+            },
+            "after": {
+              "min_edge_ratio": 0.6542617532190783,
+              "max_edge_ratio": 1.320272391705248,
+              "p99_edge_ratio": 1.1768757741991123,
+              "max_displacement_m": 0.020699620702398076
+            }
+          },
+          "DeniaRed_Dress_13": {
+            "before": {
+              "min_edge_ratio": 0.6749224808018,
+              "max_edge_ratio": 1.6718424351908578,
+              "p99_edge_ratio": 1.394157168377973,
+              "max_displacement_m": 0.03235263799668179
+            },
+            "after": {
+              "min_edge_ratio": 0.6771625342095451,
+              "max_edge_ratio": 1.4294320128322435,
+              "p99_edge_ratio": 1.143003647814543,
+              "max_displacement_m": 0.01623394614290698
+            }
+          },
+          "DeniaRed_Dress_14": {
+            "before": {
+              "min_edge_ratio": 0.6951653807200479,
+              "max_edge_ratio": 1.6627806340591351,
+              "p99_edge_ratio": 1.413156893579312,
+              "max_displacement_m": 0.03226403034746595
+            },
+            "after": {
+              "min_edge_ratio": 0.6777746387543608,
+              "max_edge_ratio": 1.3002487850680942,
+              "p99_edge_ratio": 1.160344686043484,
+              "max_displacement_m": 0.01621479898346482
+            }
+          },
+          "TravelerGirlDress": {
+            "before": {
+              "min_edge_ratio": 0.8787126248503648,
+              "max_edge_ratio": 1.4717975765349869,
+              "p99_edge_ratio": 1.353305623420057,
+              "max_displacement_m": 0.03144708665069258
+            },
+            "after": {
+              "min_edge_ratio": 0.9999490766400307,
+              "max_edge_ratio": 1.000045278653095,
+              "p99_edge_ratio": 1.0000225109304097,
+              "max_displacement_m": 6.322027276634104e-08
+            }
+          }
+        }
+      },
+      {
+        "fraction": 1.0,
+        "objects": {
+          "DeniaRed_Dress_16": {
+            "before": {
+              "min_edge_ratio": 0.6880857597051604,
+              "max_edge_ratio": 2.7955585104238847,
+              "p99_edge_ratio": 2.5389658972292213,
+              "max_displacement_m": 0.06389441917614484
+            },
+            "after": {
+              "min_edge_ratio": 0.38485607460393895,
+              "max_edge_ratio": 1.6253504102162726,
+              "p99_edge_ratio": 1.24956475848203,
+              "max_displacement_m": 0.041950187672681556
+            }
+          },
+          "DeniaRed_Dress_17": {
+            "before": {
+              "min_edge_ratio": 0.7450182905590897,
+              "max_edge_ratio": 2.640978346575622,
+              "p99_edge_ratio": 2.416438144919653,
+              "max_displacement_m": 0.06318592282075168
+            },
+            "after": {
+              "min_edge_ratio": 0.3986578103990822,
+              "max_edge_ratio": 1.6269932470560167,
+              "p99_edge_ratio": 1.4155497594347628,
+              "max_displacement_m": 0.0416270434894475
+            }
+          },
+          "DeniaRed_Dress_13": {
+            "before": {
+              "min_edge_ratio": 0.4403439366060057,
+              "max_edge_ratio": 2.528823342984139,
+              "p99_edge_ratio": 1.9687094346250427,
+              "max_displacement_m": 0.06468907250402692
+            },
+            "after": {
+              "min_edge_ratio": 0.37486602123842483,
+              "max_edge_ratio": 1.9228814330789419,
+              "p99_edge_ratio": 1.3157891929637147,
+              "max_displacement_m": 0.03259187249079627
+            }
+          },
+          "DeniaRed_Dress_14": {
+            "before": {
+              "min_edge_ratio": 0.5243508153538026,
+              "max_edge_ratio": 2.518362768630479,
+              "p99_edge_ratio": 1.9412317809139916,
+              "max_displacement_m": 0.06451202698521917
+            },
+            "after": {
+              "min_edge_ratio": 0.37562246344383343,
+              "max_edge_ratio": 1.6427335279552868,
+              "p99_edge_ratio": 1.350809970326224,
+              "max_displacement_m": 0.032559358788349084
+            }
+          },
+          "TravelerGirlDress": {
+            "before": {
+              "min_edge_ratio": 0.8533049198146254,
+              "max_edge_ratio": 2.1706898067839644,
+              "p99_edge_ratio": 1.8649923409593196,
+              "max_displacement_m": 0.06275340347714918
+            },
+            "after": {
+              "min_edge_ratio": 0.9999490766400307,
+              "max_edge_ratio": 1.000045278653095,
+              "p99_edge_ratio": 1.0000225109304097,
+              "max_displacement_m": 6.322027276634104e-08
+            }
+          }
+        }
+      }
+    ],
+    "skirt_sway": [
+      {
+        "fraction": 0.5,
+        "objects": {
+          "DeniaRed_Dress_16": {
+            "before": {
+              "min_edge_ratio": 0.6265072576645057,
+              "max_edge_ratio": 1.4497045389403687,
+              "p99_edge_ratio": 1.2511641759465684,
+              "max_displacement_m": 0.02573660563391836
+            },
+            "after": {
+              "min_edge_ratio": 0.7888329014171206,
+              "max_edge_ratio": 1.2087474029764056,
+              "p99_edge_ratio": 1.1190761902300295,
+              "max_displacement_m": 0.02573660563391836
+            }
+          },
+          "DeniaRed_Dress_17": {
+            "before": {
+              "min_edge_ratio": 0.67143487391802,
+              "max_edge_ratio": 1.3312466358648447,
+              "p99_edge_ratio": 1.2167850147544501,
+              "max_displacement_m": 0.024736043506948156
+            },
+            "after": {
+              "min_edge_ratio": 0.8229792705747451,
+              "max_edge_ratio": 1.1821884787519639,
+              "p99_edge_ratio": 1.1000246869012424,
+              "max_displacement_m": 0.024736043506948156
+            }
+          },
+          "DeniaRed_Dress_13": {
+            "before": {
+              "min_edge_ratio": 0.8340386038735563,
+              "max_edge_ratio": 1.2498845915603314,
+              "p99_edge_ratio": 1.1348049137786405,
+              "max_displacement_m": 0.025087788011937145
+            },
+            "after": {
+              "min_edge_ratio": 0.808836443553698,
+              "max_edge_ratio": 1.2894217139267508,
+              "p99_edge_ratio": 1.101669996941536,
+              "max_displacement_m": 0.025087788011937145
+            }
+          },
+          "DeniaRed_Dress_14": {
+            "before": {
+              "min_edge_ratio": 0.830869639152668,
+              "max_edge_ratio": 1.2122334729104813,
+              "p99_edge_ratio": 1.1377417316347846,
+              "max_displacement_m": 0.025087788011937145
+            },
+            "after": {
+              "min_edge_ratio": 0.8275752425048832,
+              "max_edge_ratio": 1.2069719218712756,
+              "p99_edge_ratio": 1.101669996941536,
+              "max_displacement_m": 0.025087788011937145
+            }
+          },
+          "TravelerGirlDress": {
+            "before": {
+              "min_edge_ratio": 0.9342715212984296,
+              "max_edge_ratio": 1.0901613613601018,
+              "p99_edge_ratio": 1.0471719480280661,
+              "max_displacement_m": 0.019675039352883523
+            },
+            "after": {
+              "min_edge_ratio": 0.9395190924748504,
+              "max_edge_ratio": 1.0376507105560882,
+              "p99_edge_ratio": 1.0320897131177864,
+              "max_displacement_m": 0.019675040774327242
+            }
+          }
+        }
+      },
+      {
+        "fraction": 1.0,
+        "objects": {
+          "DeniaRed_Dress_16": {
+            "before": {
+              "min_edge_ratio": 0.3827677357041417,
+              "max_edge_ratio": 1.95609723498101,
+              "p99_edge_ratio": 1.5793068771923011,
+              "max_displacement_m": 0.05100606479344131
+            },
+            "after": {
+              "min_edge_ratio": 0.6306953257362226,
+              "max_edge_ratio": 1.4807542118787662,
+              "p99_edge_ratio": 1.2734104402784385,
+              "max_displacement_m": 0.05100606479344131
+            }
+          },
+          "DeniaRed_Dress_17": {
+            "before": {
+              "min_edge_ratio": 0.3640301932710834,
+              "max_edge_ratio": 1.6904124763013901,
+              "p99_edge_ratio": 1.530285853577035,
+              "max_displacement_m": 0.04917180332738902
+            },
+            "after": {
+              "min_edge_ratio": 0.6491377379766958,
+              "max_edge_ratio": 1.3664270140641643,
+              "p99_edge_ratio": 1.210587017264758,
+              "max_displacement_m": 0.04917180332738902
+            }
+          },
+          "DeniaRed_Dress_13": {
+            "before": {
+              "min_edge_ratio": 0.7058847174762689,
+              "max_edge_ratio": 1.5289675343940348,
+              "p99_edge_ratio": 1.3423706794598744,
+              "max_displacement_m": 0.050473872078193024
+            },
+            "after": {
+              "min_edge_ratio": 0.6549381138785387,
+              "max_edge_ratio": 1.6205242833501214,
+              "p99_edge_ratio": 1.213908333856958,
+              "max_displacement_m": 0.050473872078193024
+            }
+          },
+          "DeniaRed_Dress_14": {
+            "before": {
+              "min_edge_ratio": 0.7047599238921034,
+              "max_edge_ratio": 1.459886019867161,
+              "p99_edge_ratio": 1.3392582989327282,
+              "max_displacement_m": 0.050473872078193024
+            },
+            "after": {
+              "min_edge_ratio": 0.6553106383667082,
+              "max_edge_ratio": 1.4503143670394916,
+              "p99_edge_ratio": 1.2118135879467835,
+              "max_displacement_m": 0.050473872078193024
+            }
+          },
+          "TravelerGirlDress": {
+            "before": {
+              "min_edge_ratio": 0.8716087782435973,
+              "max_edge_ratio": 1.208244440963465,
+              "p99_edge_ratio": 1.120730225437655,
+              "max_displacement_m": 0.039196549479227044
+            },
+            "after": {
+              "min_edge_ratio": 0.8818909354797027,
+              "max_edge_ratio": 1.0760205665953217,
+              "p99_edge_ratio": 1.0654408521297463,
+              "max_displacement_m": 0.03919661958835196
+            }
+          }
+        }
+      }
+    ],
+    "skirt_sway_reverse": [
+      {
+        "fraction": 0.5,
+        "objects": {
+          "DeniaRed_Dress_16": {
+            "before": {
+              "min_edge_ratio": 0.6753155099766304,
+              "max_edge_ratio": 1.6158889743821305,
+              "p99_edge_ratio": 1.508775052293877,
+              "max_displacement_m": 0.026070649331557633
+            },
+            "after": {
+              "min_edge_ratio": 0.8114518114514999,
+              "max_edge_ratio": 1.3905371761223126,
+              "p99_edge_ratio": 1.3243317820542388,
+              "max_displacement_m": 0.026070649331557633
+            }
+          },
+          "DeniaRed_Dress_17": {
+            "before": {
+              "min_edge_ratio": 0.6751697725098325,
+              "max_edge_ratio": 1.5574118230047347,
+              "p99_edge_ratio": 1.3106875303628673,
+              "max_displacement_m": 0.024909998081714714
+            },
+            "after": {
+              "min_edge_ratio": 0.8202390695806775,
+              "max_edge_ratio": 1.372795072358535,
+              "p99_edge_ratio": 1.17960144758302,
+              "max_displacement_m": 0.024909998081714714
+            }
+          },
+          "DeniaRed_Dress_13": {
+            "before": {
+              "min_edge_ratio": 0.811876391180178,
+              "max_edge_ratio": 1.208778104127839,
+              "p99_edge_ratio": 1.1444847449790174,
+              "max_displacement_m": 0.02532682662277336
+            },
+            "after": {
+              "min_edge_ratio": 0.8039450089038265,
+              "max_edge_ratio": 1.2818315823841064,
+              "p99_edge_ratio": 1.1016680699134966,
+              "max_displacement_m": 0.02532682662277336
+            }
+          },
+          "DeniaRed_Dress_14": {
+            "before": {
+              "min_edge_ratio": 0.83178800589885,
+              "max_edge_ratio": 1.2062994911525424,
+              "p99_edge_ratio": 1.1373611153790906,
+              "max_displacement_m": 0.02532682662277336
+            },
+            "after": {
+              "min_edge_ratio": 0.829197603159853,
+              "max_edge_ratio": 1.2015313115469832,
+              "p99_edge_ratio": 1.1016680699134966,
+              "max_displacement_m": 0.02532682662277336
+            }
+          },
+          "TravelerGirlDress": {
+            "before": {
+              "min_edge_ratio": 0.9362406368924698,
+              "max_edge_ratio": 1.0901151773266573,
+              "p99_edge_ratio": 1.058061255332866,
+              "max_displacement_m": 0.0197529402279511
+            },
+            "after": {
+              "min_edge_ratio": 0.9624604110664187,
+              "max_edge_ratio": 1.0622297450165328,
+              "p99_edge_ratio": 1.051696334651258,
+              "max_displacement_m": 0.019752909148557367
+            }
+          }
+        }
+      },
+      {
+        "fraction": 1.0,
+        "objects": {
+          "DeniaRed_Dress_16": {
+            "before": {
+              "min_edge_ratio": 0.3873286941740037,
+              "max_edge_ratio": 2.3452967137010656,
+              "p99_edge_ratio": 2.1409958057915115,
+              "max_displacement_m": 0.05233768151729735
+            },
+            "after": {
+              "min_edge_ratio": 0.6247672081800364,
+              "max_edge_ratio": 1.8507593063011143,
+              "p99_edge_ratio": 1.7195950794637038,
+              "max_displacement_m": 0.05233768151729735
+            }
+          },
+          "DeniaRed_Dress_17": {
+            "before": {
+              "min_edge_ratio": 0.3705966212761543,
+              "max_edge_ratio": 2.2265471849607894,
+              "p99_edge_ratio": 1.6192635519846317,
+              "max_displacement_m": 0.04986551276283027
+            },
+            "after": {
+              "min_edge_ratio": 0.6434406660637425,
+              "max_edge_ratio": 1.8226337408735018,
+              "p99_edge_ratio": 1.3613737624553024,
+              "max_displacement_m": 0.04986551276283027
+            }
+          },
+          "DeniaRed_Dress_13": {
+            "before": {
+              "min_edge_ratio": 0.7033241768153324,
+              "max_edge_ratio": 1.516717144595305,
+              "p99_edge_ratio": 1.322484474316513,
+              "max_displacement_m": 0.05095340931003577
+            },
+            "after": {
+              "min_edge_ratio": 0.6582518981358056,
+              "max_edge_ratio": 1.6049544658577841,
+              "p99_edge_ratio": 1.212613887995411,
+              "max_displacement_m": 0.05095340931003577
+            }
+          },
+          "DeniaRed_Dress_14": {
+            "before": {
+              "min_edge_ratio": 0.7020640095913325,
+              "max_edge_ratio": 1.5141467402761393,
+              "p99_edge_ratio": 1.311553578283492,
+              "max_displacement_m": 0.05095340931003577
+            },
+            "after": {
+              "min_edge_ratio": 0.6585312497186808,
+              "max_edge_ratio": 1.4575776375557892,
+              "p99_edge_ratio": 1.2141934645026722,
+              "max_displacement_m": 0.05095340931003577
+            }
+          },
+          "TravelerGirlDress": {
+            "before": {
+              "min_edge_ratio": 0.8751465924818663,
+              "max_edge_ratio": 1.2101403807761308,
+              "p99_edge_ratio": 1.1256826506283963,
+              "max_displacement_m": 0.03950640783474615
+            },
+            "after": {
+              "min_edge_ratio": 0.9251927671691962,
+              "max_edge_ratio": 1.1252542435021506,
+              "p99_edge_ratio": 1.1042092442661051,
+              "max_displacement_m": 0.03950627744105119
+            }
+          }
+        }
+      }
+    ],
+    "skirt_twist": [
+      {
+        "fraction": 0.5,
+        "objects": {
+          "DeniaRed_Dress_16": {
+            "before": {
+              "min_edge_ratio": 0.7396978431977805,
+              "max_edge_ratio": 1.2575125859922676,
+              "p99_edge_ratio": 1.196054745759331,
+              "max_displacement_m": 0.01070935307141917
+            },
+            "after": {
+              "min_edge_ratio": 0.8206024116334849,
+              "max_edge_ratio": 1.25453232438279,
+              "p99_edge_ratio": 1.1125965413298111,
+              "max_displacement_m": 0.01070935307141917
+            }
+          },
+          "DeniaRed_Dress_17": {
+            "before": {
+              "min_edge_ratio": 0.8618541353428333,
+              "max_edge_ratio": 1.1428226435953466,
+              "p99_edge_ratio": 1.125065661343243,
+              "max_displacement_m": 0.008399283501138728
+            },
+            "after": {
+              "min_edge_ratio": 0.8584466577392285,
+              "max_edge_ratio": 1.10914268664464,
+              "p99_edge_ratio": 1.0845211617283532,
+              "max_displacement_m": 0.008399283501138728
+            }
+          },
+          "DeniaRed_Dress_13": {
+            "before": {
+              "min_edge_ratio": 0.7854309799767549,
+              "max_edge_ratio": 1.2498519106064194,
+              "p99_edge_ratio": 1.127610704651024,
+              "max_displacement_m": 0.012653430182892712
+            },
+            "after": {
+              "min_edge_ratio": 0.8301809306401335,
+              "max_edge_ratio": 1.1366674497747855,
+              "p99_edge_ratio": 1.109433078250494,
+              "max_displacement_m": 0.012653430182892712
+            }
+          },
+          "DeniaRed_Dress_14": {
+            "before": {
+              "min_edge_ratio": 0.8447797688340719,
+              "max_edge_ratio": 1.2445141753212858,
+              "p99_edge_ratio": 1.150003236744562,
+              "max_displacement_m": 0.013163739559576806
+            },
+            "after": {
+              "min_edge_ratio": 0.8482356866650061,
+              "max_edge_ratio": 1.13391717730083,
+              "p99_edge_ratio": 1.1134568824877369,
+              "max_displacement_m": 0.013163739559576806
+            }
+          },
+          "TravelerGirlDress": {
+            "before": {
+              "min_edge_ratio": 0.9221427873252593,
+              "max_edge_ratio": 1.1286980306159398,
+              "p99_edge_ratio": 1.0945109429801365,
+              "max_displacement_m": 0.015784733065612743
+            },
+            "after": {
+              "min_edge_ratio": 0.9757185723873094,
+              "max_edge_ratio": 1.117959279729718,
+              "p99_edge_ratio": 1.0618762290735726,
+              "max_displacement_m": 0.015784425609606165
+            }
+          }
+        }
+      },
+      {
+        "fraction": 1.0,
+        "objects": {
+          "DeniaRed_Dress_16": {
+            "before": {
+              "min_edge_ratio": 0.6455373698149356,
+              "max_edge_ratio": 1.5342880441421254,
+              "p99_edge_ratio": 1.4083764109591386,
+              "max_displacement_m": 0.0214021763642074
+            },
+            "after": {
+              "min_edge_ratio": 0.6404962310221944,
+              "max_edge_ratio": 1.5136455272857068,
+              "p99_edge_ratio": 1.231892091146215,
+              "max_displacement_m": 0.0214021763642074
+            }
+          },
+          "DeniaRed_Dress_17": {
+            "before": {
+              "min_edge_ratio": 0.8080424117809143,
+              "max_edge_ratio": 1.3085301190316807,
+              "p99_edge_ratio": 1.2498327401073954,
+              "max_displacement_m": 0.01678561240486882
+            },
+            "after": {
+              "min_edge_ratio": 0.7164825762735519,
+              "max_edge_ratio": 1.2174880024134531,
+              "p99_edge_ratio": 1.1806138553991499,
+              "max_displacement_m": 0.01678561240486882
+            }
+          },
+          "DeniaRed_Dress_13": {
+            "before": {
+              "min_edge_ratio": 0.5953142255338286,
+              "max_edge_ratio": 1.4987846542518504,
+              "p99_edge_ratio": 1.269263876623544,
+              "max_displacement_m": 0.02528734332154546
+            },
+            "after": {
+              "min_edge_ratio": 0.6599100651815946,
+              "max_edge_ratio": 1.272623903953433,
+              "p99_edge_ratio": 1.2188215056253653,
+              "max_displacement_m": 0.02528734332154546
+            }
+          },
+          "DeniaRed_Dress_14": {
+            "before": {
+              "min_edge_ratio": 0.7135883518816769,
+              "max_edge_ratio": 1.4882171426013564,
+              "p99_edge_ratio": 1.2820552926370403,
+              "max_displacement_m": 0.026307175145102488
+            },
+            "after": {
+              "min_edge_ratio": 0.708673917726302,
+              "max_edge_ratio": 1.2602097396837284,
+              "p99_edge_ratio": 1.2199400276669772,
+              "max_displacement_m": 0.026307175145102488
+            }
+          },
+          "TravelerGirlDress": {
+            "before": {
+              "min_edge_ratio": 0.8552910783014763,
+              "max_edge_ratio": 1.2574673163979282,
+              "p99_edge_ratio": 1.1896352490627387,
+              "max_displacement_m": 0.03154513201071697
+            },
+            "after": {
+              "min_edge_ratio": 0.9525189689808374,
+              "max_edge_ratio": 1.2355499381040753,
+              "p99_edge_ratio": 1.1257440936636982,
+              "max_displacement_m": 0.03154451016595606
+            }
+          }
+        }
+      }
+    ]
+  },
+  "center_pin_vertices": 378,
+  "max_clasp_contact_gap_change_m": 0.0003523665029320881,
+  "max_plate_edge_relative_error": 0.0008065220968123121,
+  "max_connector_edge_ratio": 1.1153730359893403,
+  "max_four_weight_truncation": 0.12597039077724204,
+  "new_collision_solver": false,
+  "game_motion_tested": false,
+  "limits": [
+    "Bone pivots are estimated; synthetic poses do not prove game motion or collision success.",
+    "Four-weight skinning approximates cloth and dual-contact connector motion; connectors can stretch under opposed skirt rotations."
+  ],
+  "symmetric_clasp_binding_checked": true,
+  "center_pin_group0_motion_cancelled": true,
+  "whole_patch_deformation_limit": "Not all patch edges improve in every opposed synthetic skirt pose; maximum ratios remain recorded. This is not a collision or inextensibility pass.",
+  "changed_source_vertices": {
+    "DeniaRed_Dress_16": 428,
+    "DeniaRed_Dress_17": 112,
+    "DeniaRed_Dress_13": 668,
+    "DeniaRed_Dress_14": 265,
+    "TravelerGirlDress": 572
+  },
+  "changed_export_records": {
+    "DeniaRed_Dress_16": 442,
+    "DeniaRed_Dress_17": 122,
+    "DeniaRed_Dress_13": 672,
+    "DeniaRed_Dress_14": 269,
+    "TravelerGirlDress": 578
+  },
+  "total_changed_export_records": 2083,
+  "other_24_meshes_unchanged": true,
+  "all_29_mesh_geometry_UV_normals_shapes_sourceIDs_unchanged": true,
+  "all_other_export_weight_records_preserved": true,
+  "hair_and_back_fur_preserved": true,
+  "saved_blend_reopen": {
+    "meshes": 29,
+    "all_fingerprints_match": true,
+    "sha256": "a58db14512117374c2d86e666834bd7bf41df7059b9cb7901fa717e8b65156ad"
+  },
+  "binding_methods": {
+    "replace_rear_pelvis_pin_with_adjacent_skirt_binding": 260,
+    "smooth_posterior_cloth_chain_transition": 280,
+    "repaired_white_skirt_projection": 302,
+    "updated_upstream_pink_tail": 42,
+    "rigid_clasp_plate_follows_repaired_cloth_contact": 100,
+    "connector_follows_both_clasp_contacts": 224,
+    "lining_follows_repaired_pink_outer": 265,
+    "dependent_rear_strap_follows_repaired_pink": 302,
+    "dependent_rear_ring_pair": 270
+  },
+  "welded_seam_pair_checks": 1222,
+  "native_rear_ribbon_weights_absent_from_all_five_objects": true,
+  "hair_export_records_preserved": 12134,
+  "all_original_package_geometry_and_shader_files_preserved": true,
+  "source_binding_export_weights_match": true,
+  "weight_buffer_sha256": {
+    "HairBlend.buf": "0f4892d5d9a29619be9483972d89dac183aa56fd89eee8fef28c68fc2af8f2e6",
+    "TravelerGirlBlend.buf": "d269a3b960142215f7b0a7852ab922768931a284d61cea272203cd1c3e43bbff"
+  },
+  "preserved_geometry_sha256": {
+    "TravelerGirlPosition.buf": "ea84c8469db7faad22c6f1cf706f6510f157a7e6420ec60cb331ef9e2c1de8b0",
+    "TravelerGirlTexcoord.buf": "034381ada7e2cfe0fbb642e177d2335d10b5de455e7e9c4ec789ac0d0ce86146",
+    "TravelerGirlHead.ib": "f03de264014e5fe9efa0b75f4491f788be0afcec92d7d6df4c765d25b337476f",
+    "TravelerGirlBody.ib": "707393de44ee04d2ac015384d7a186a356ca2563ea400a3f9afcfe0eafd25276",
+    "TravelerGirlDress.ib": "bae75b794196e1929ad6d4d96b443c50c69524327f4084dfad2f7b5f14a1355b"
+  }
+}

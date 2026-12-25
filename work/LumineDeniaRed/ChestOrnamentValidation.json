@@ -1,0 +1,404 @@
+{
+  "candidate": "v0.20",
+  "date": "2026-10-16",
+  "source_vertices": 1466,
+  "components": 14,
+  "visible_ornaments": 3,
+  "method": "Nearest front garment/strap triangle; barycentric skin weights; original geometry retained.",
+  "pose_families": 12,
+  "pose_samples": 23,
+  "tests": {
+    "neutral": [
+      {
+        "fraction": 1.0,
+        "before": {
+          "max_contact_distance_change_m": 1.8028540289295736e-07,
+          "mean_contact_distance_change_m": 5.758386128914871e-09,
+          "max_displacement_m": 1.1944189326376765e-07
+        },
+        "after": {
+          "max_contact_distance_change_m": 1.886818163463616e-07,
+          "mean_contact_distance_change_m": 1.056967759616214e-08,
+          "max_displacement_m": 1.194999734487045e-07,
+          "min_edge_ratio": 0.9999209237091284,
+          "max_edge_ratio": 1.0001027982985584
+        }
+      }
+    ],
+    "bend_forward": [
+      {
+        "fraction": 0.5,
+        "before": {
+          "max_contact_distance_change_m": 0.036172363515304604,
+          "mean_contact_distance_change_m": 0.01720437616317547,
+          "max_displacement_m": 0.03877819805778763
+        },
+        "after": {
+          "max_contact_distance_change_m": 0.00010777786946121817,
+          "mean_contact_distance_change_m": 5.188314911708064e-06,
+          "max_displacement_m": 0.04274434170434424,
+          "min_edge_ratio": 0.8101318954808346,
+          "max_edge_ratio": 1.0033430954134777
+        }
+      },
+      {
+        "fraction": 1.0,
+        "before": {
+          "max_contact_distance_change_m": 0.07408140770365744,
+          "mean_contact_distance_change_m": 0.0382875621453637,
+          "max_displacement_m": 0.07494049741796889
+        },
+        "after": {
+          "max_contact_distance_change_m": 0.00031924692012470085,
+          "mean_contact_distance_change_m": 1.54812468151672e-05,
+          "max_displacement_m": 0.08350966751737861,
+          "min_edge_ratio": 0.6261283632036084,
+          "max_edge_ratio": 1.0068382892138357
+        }
+      }
+    ],
+    "lean_back": [
+      {
+        "fraction": 0.5,
+        "before": {
+          "max_contact_distance_change_m": 0.02797998162719948,
+          "mean_contact_distance_change_m": 0.013789646184842774,
+          "max_displacement_m": 0.029153316407284396
+        },
+        "after": {
+          "max_contact_distance_change_m": 3.302895211727483e-05,
+          "mean_contact_distance_change_m": 1.3580361285546183e-06,
+          "max_displacement_m": 0.031746176616253126,
+          "min_edge_ratio": 0.9978884600789796,
+          "max_edge_ratio": 1.1289144604923325
+        }
+      },
+      {
+        "fraction": 1.0,
+        "before": {
+          "max_contact_distance_change_m": 0.05850897269795102,
+          "mean_contact_distance_change_m": 0.03080710914144017,
+          "max_displacement_m": 0.05885836311372247
+        },
+        "after": {
+          "max_contact_distance_change_m": 0.0001194270038420639,
+          "mean_contact_distance_change_m": 2.7657910026749214e-06,
+          "max_displacement_m": 0.06377160462958234,
+          "min_edge_ratio": 0.9958888789341739,
+          "max_edge_ratio": 1.2598112901648808
+        }
+      }
+    ],
+    "twist_left": [
+      {
+        "fraction": 0.5,
+        "before": {
+          "max_contact_distance_change_m": 0.021727284800576563,
+          "mean_contact_distance_change_m": 0.008165934837193,
+          "max_displacement_m": 0.023834801812304435
+        },
+        "after": {
+          "max_contact_distance_change_m": 0.0001451212356191247,
+          "mean_contact_distance_change_m": 5.52510439815381e-06,
+          "max_displacement_m": 0.025292276854882913,
+          "min_edge_ratio": 0.7805806414661989,
+          "max_edge_ratio": 1.2149642221632193
+        }
+      },
+      {
+        "fraction": 1.0,
+        "before": {
+          "max_contact_distance_change_m": 0.043979036834214766,
+          "mean_contact_distance_change_m": 0.019950798693403837,
+          "max_displacement_m": 0.047386275073136225
+        },
+        "after": {
+          "max_contact_distance_change_m": 0.00045140274421015536,
+          "mean_contact_distance_change_m": 2.1464819457765997e-05,
+          "max_displacement_m": 0.05028388719136004,
+          "min_edge_ratio": 0.5679621443417301,
+          "max_edge_ratio": 1.4195595292777106
+        }
+      }
+    ],
+    "twist_right": [
+      {
+        "fraction": 0.5,
+        "before": {
+          "max_contact_distance_change_m": 0.021727482188771158,
+          "mean_contact_distance_change_m": 0.008165986524976998,
+          "max_displacement_m": 0.023834803970631244
+        },
+        "after": {
+          "max_contact_distance_change_m": 0.00014514607255114963,
+          "mean_contact_distance_change_m": 5.525066985282967e-06,
+          "max_displacement_m": 0.025292270238355348,
+          "min_edge_ratio": 0.780582480254445,
+          "max_edge_ratio": 1.2149654225624846
+        }
+      },
+      {
+        "fraction": 1.0,
+        "before": {
+          "max_contact_distance_change_m": 0.043979175314590176,
+          "mean_contact_distance_change_m": 0.019950951566196255,
+          "max_displacement_m": 0.04738627525547172
+        },
+        "after": {
+          "max_contact_distance_change_m": 0.0004513925428152113,
+          "mean_contact_distance_change_m": 2.1464682553343963e-05,
+          "max_displacement_m": 0.05028388719136004,
+          "min_edge_ratio": 0.5679668028579749,
+          "max_edge_ratio": 1.4195609128739013
+        }
+      }
+    ],
+    "side_bend": [
+      {
+        "fraction": 0.5,
+        "before": {
+          "max_contact_distance_change_m": 0.032792555426690524,
+          "mean_contact_distance_change_m": 0.01479858571241827,
+          "max_displacement_m": 0.02607765457827231
+        },
+        "after": {
+          "max_contact_distance_change_m": 2.6033778270597233e-05,
+          "mean_contact_distance_change_m": 4.5389857787350456e-07,
+          "max_displacement_m": 0.03740834127054184,
+          "min_edge_ratio": 0.948555253625004,
+          "max_edge_ratio": 1.0522341653223863
+        }
+      },
+      {
+        "fraction": 1.0,
+        "before": {
+          "max_contact_distance_change_m": 0.0666067940364792,
+          "mean_contact_distance_change_m": 0.03326095954742703,
+          "max_displacement_m": 0.05184925332206068
+        },
+        "after": {
+          "max_contact_distance_change_m": 5.7106527075342917e-05,
+          "mean_contact_distance_change_m": 9.102437998192778e-07,
+          "max_displacement_m": 0.07490080553027081,
+          "min_edge_ratio": 0.89873941945031,
+          "max_edge_ratio": 1.1044937148911969
+        }
+      }
+    ],
+    "shoulders_raise": [
+      {
+        "fraction": 0.5,
+        "before": {
+          "max_contact_distance_change_m": 0.002811675201131708,
+          "mean_contact_distance_change_m": 0.0004608572427662014,
+          "max_displacement_m": 1.1944189326376765e-07
+        },
+        "after": {
+          "max_contact_distance_change_m": 0.00010679384500226,
+          "mean_contact_distance_change_m": 1.2805418245536158e-05,
+          "max_displacement_m": 0.00446999192406334,
+          "min_edge_ratio": 0.7167755049556427,
+          "max_edge_ratio": 1.2712597245477537
+        }
+      },
+      {
+        "fraction": 1.0,
+        "before": {
+          "max_contact_distance_change_m": 0.004544840324804315,
+          "mean_contact_distance_change_m": 0.0006798648478665053,
+          "max_displacement_m": 1.1944189326376765e-07
+        },
+        "after": {
+          "max_contact_distance_change_m": 0.00033456969090247743,
+          "mean_contact_distance_change_m": 4.3838401948490065e-05,
+          "max_displacement_m": 0.008886787917831103,
+          "min_edge_ratio": 0.48234536232864705,
+          "max_edge_ratio": 1.5448118737738372
+        }
+      }
+    ],
+    "shoulders_forward": [
+      {
+        "fraction": 0.5,
+        "before": {
+          "max_contact_distance_change_m": 0.0033238339174478694,
+          "mean_contact_distance_change_m": 0.0006741816485065436,
+          "max_displacement_m": 1.1944189326376765e-07
+        },
+        "after": {
+          "max_contact_distance_change_m": 6.937150869451222e-05,
+          "mean_contact_distance_change_m": 8.260313302684052e-06,
+          "max_displacement_m": 0.004718431384435006,
+          "min_edge_ratio": 0.7606379771301072,
+          "max_edge_ratio": 1.315924803526291
+        }
+      },
+      {
+        "fraction": 1.0,
+        "before": {
+          "max_contact_distance_change_m": 0.007219537687976396,
+          "mean_contact_distance_change_m": 0.0014075655172695837,
+          "max_displacement_m": 1.1944189326376765e-07
+        },
+        "after": {
+          "max_contact_distance_change_m": 0.00018520947391989506,
+          "mean_contact_distance_change_m": 2.5400248743927346e-05,
+          "max_displacement_m": 0.009400966678809382,
+          "min_edge_ratio": 0.6286884527158974,
+          "max_edge_ratio": 1.6325070891380822
+        }
+      }
+    ],
+    "shoulders_opposed": [
+      {
+        "fraction": 0.5,
+        "before": {
+          "max_contact_distance_change_m": 0.00368880648941009,
+          "mean_contact_distance_change_m": 0.00040373646755642004,
+          "max_displacement_m": 1.1944189326376765e-07
+        },
+        "after": {
+          "max_contact_distance_change_m": 0.00013264788811383037,
+          "mean_contact_distance_change_m": 1.2617080324120185e-05,
+          "max_displacement_m": 0.008272212187998361,
+          "min_edge_ratio": 0.49218554271959075,
+          "max_edge_ratio": 1.5028311110151633
+        }
+      },
+      {
+        "fraction": 1.0,
+        "before": {
+          "max_contact_distance_change_m": 0.004826555344147561,
+          "mean_contact_distance_change_m": 0.00047082072542198127,
+          "max_displacement_m": 1.1944189326376765e-07
+        },
+        "after": {
+          "max_contact_distance_change_m": 0.000431248765741429,
+          "mean_contact_distance_change_m": 4.2201300920746124e-05,
+          "max_displacement_m": 0.01638742328070431,
+          "min_edge_ratio": 0.4187683138890792,
+          "max_edge_ratio": 2.011743119343302
+        }
+      }
+    ],
+    "skirt_only": [
+      {
+        "fraction": 0.5,
+        "before": {
+          "max_contact_distance_change_m": 0.07342007920616514,
+          "mean_contact_distance_change_m": 0.0364728897649587,
+          "max_displacement_m": 0.07647208207559805
+        },
+        "after": {
+          "max_contact_distance_change_m": 1.886818163463616e-07,
+          "mean_contact_distance_change_m": 1.056967759616214e-08,
+          "max_displacement_m": 1.194999734487045e-07,
+          "min_edge_ratio": 0.9999209237091284,
+          "max_edge_ratio": 1.0001027982985584
+        }
+      },
+      {
+        "fraction": 1.0,
+        "before": {
+          "max_contact_distance_change_m": 0.14361708253058358,
+          "mean_contact_distance_change_m": 0.07701556397206473,
+          "max_displacement_m": 0.15148095731411254
+        },
+        "after": {
+          "max_contact_distance_change_m": 1.886818163463616e-07,
+          "mean_contact_distance_change_m": 1.056967759616214e-08,
+          "max_displacement_m": 1.194999734487045e-07,
+          "min_edge_ratio": 0.9999209237091284,
+          "max_edge_ratio": 1.0001027982985584
+        }
+      }
+    ],
+    "ribbons_only": [
+      {
+        "fraction": 0.5,
+        "before": {
+          "max_contact_distance_change_m": 1.8028540289295736e-07,
+          "mean_contact_distance_change_m": 5.758386128914871e-09,
+          "max_displacement_m": 1.1944189326376765e-07
+        },
+        "after": {
+          "max_contact_distance_change_m": 1.886818163463616e-07,
+          "mean_contact_distance_change_m": 1.056967759616214e-08,
+          "max_displacement_m": 1.194999734487045e-07,
+          "min_edge_ratio": 0.9999209237091284,
+          "max_edge_ratio": 1.0001027982985584
+        }
+      },
+      {
+        "fraction": 1.0,
+        "before": {
+          "max_contact_distance_change_m": 1.8028540289295736e-07,
+          "mean_contact_distance_change_m": 5.758386128914871e-09,
+          "max_displacement_m": 1.1944189326376765e-07
+        },
+        "after": {
+          "max_contact_distance_change_m": 1.886818163463616e-07,
+          "mean_contact_distance_change_m": 1.056967759616214e-08,
+          "max_displacement_m": 1.194999734487045e-07,
+          "min_edge_ratio": 0.9999209237091284,
+          "max_edge_ratio": 1.0001027982985584
+        }
+      }
+    ],
+    "head_only": [
+      {
+        "fraction": 0.5,
+        "before": {
+          "max_contact_distance_change_m": 1.8028540289295736e-07,
+          "mean_contact_distance_change_m": 5.758386128914871e-09,
+          "max_displacement_m": 1.1944189326376765e-07
+        },
+        "after": {
+          "max_contact_distance_change_m": 1.886818163463616e-07,
+          "mean_contact_distance_change_m": 1.056967759616214e-08,
+          "max_displacement_m": 1.194999734487045e-07,
+          "min_edge_ratio": 0.9999209237091284,
+          "max_edge_ratio": 1.0001027982985584
+        }
+      },
+      {
+        "fraction": 1.0,
+        "before": {
+          "max_contact_distance_change_m": 1.8028540289295736e-07,
+          "mean_contact_distance_change_m": 5.758386128914871e-09,
+          "max_displacement_m": 1.1944189326376765e-07
+        },
+        "after": {
+          "max_contact_distance_change_m": 1.886818163463616e-07,
+          "mean_contact_distance_change_m": 1.056967759616214e-08,
+          "max_displacement_m": 1.194999734487045e-07,
+          "min_edge_ratio": 0.9999209237091284,
+          "max_edge_ratio": 1.0001027982985584
+        }
+      }
+    ]
+  },
+  "max_contact_distance_change_m": 0.00045140274421015536,
+  "max_anchor_interpolation_error_m": 0.0002443715226928543,
+  "max_skirt_or_ribbon_only_displacement_m": 1.194999734487045e-07,
+  "geometry_unchanged": true,
+  "game_motion_tested": false,
+  "limits": [
+    "Estimated editor bone pivots; attachment checks are not in-game collision proof.",
+    "No runtime collision solver; extreme untested game poses may still intersect."
+  ],
+  "saved_blend_reopen": {
+    "mesh_count": 29,
+    "all_fingerprints_match": true,
+    "all_geometry_unchanged": true,
+    "no_temporary_mouth_keys": true,
+    "sha256": "cbbfadd9a3f34f098e2f06391bd0e0f6feeee8326d580838029167ee05d2f358"
+  },
+  "source_vertices_considered": 1466,
+  "source_vertices_changed": 1146,
+  "changed_export_records": 1156,
+  "mapped_export_records": 1476,
+  "runtime_and_fallback_updated": true,
+  "other_28_meshes_unchanged": true,
+  "game_acceptance": "pending_user_observation"
+}

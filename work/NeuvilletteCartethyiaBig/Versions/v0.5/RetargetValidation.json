@@ -1,0 +1,146 @@
+{
+  "version": "0.5",
+  "D3DCompile": "PASS",
+  "D3D11_WARP": "PASS",
+  "source_bones": 529,
+  "cases": [
+    {
+      "case": "identity",
+      "max_gpu_error": 4.5908203877287335e-08,
+      "source_joint_continuity": true
+    },
+    {
+      "case": "translation",
+      "max_gpu_error": 6.290168474976099e-08,
+      "source_joint_continuity": true
+    },
+    {
+      "case": "whole_turn",
+      "max_gpu_error": 9.195008265905358e-08,
+      "source_joint_continuity": true
+    },
+    {
+      "case": "uniform_scale",
+      "max_gpu_error": 1.308972985558654e-07,
+      "source_joint_continuity": true
+    },
+    {
+      "case": "arms",
+      "max_gpu_error": 1.6603614239052433e-07,
+      "source_joint_continuity": true
+    },
+    {
+      "case": "legs",
+      "max_gpu_error": 4.5908203877287335e-08,
+      "source_joint_continuity": true
+    },
+    {
+      "case": "head",
+      "max_gpu_error": 8.907342696762299e-08,
+      "source_joint_continuity": true
+    },
+    {
+      "case": "cloth",
+      "max_gpu_error": 1.3069587323499832e-07,
+      "source_joint_continuity": true
+    },
+    {
+      "case": "elbows",
+      "max_gpu_error": 4.5908203877287335e-08,
+      "source_joint_continuity": true
+    },
+    {
+      "case": "knees",
+      "max_gpu_error": 4.5908203877287335e-08,
+      "source_joint_continuity": true
+    },
+    {
+      "case": "torso",
+      "max_gpu_error": 7.234086496499259e-08,
+      "source_joint_continuity": true
+    },
+    {
+      "case": "arbitrary_native_translations",
+      "max_gpu_error": 4.5908203877287335e-08,
+      "source_joint_continuity": true
+    },
+    {
+      "case": "idle_standing",
+      "max_gpu_error": 1.5632391370257182e-07,
+      "source_joint_continuity": true
+    },
+    {
+      "case": "idle_whole_turn",
+      "max_gpu_error": 1.5632391370257182e-07,
+      "source_joint_continuity": true
+    },
+    {
+      "case": "upper_body_only",
+      "max_gpu_error": 7.234086496499259e-08,
+      "source_joint_continuity": true
+    },
+    {
+      "case": "lower_hem_only",
+      "max_gpu_error": 1.400006184315572e-07,
+      "source_joint_continuity": true
+    },
+    {
+      "case": "upper_and_hem",
+      "max_gpu_error": 1.400006184315572e-07,
+      "source_joint_continuity": true
+    },
+    {
+      "case": "front_inward",
+      "max_gpu_error": 1.253124414235529e-07,
+      "source_joint_continuity": true
+    },
+    {
+      "case": "front_outward",
+      "max_gpu_error": 1.253124414235529e-07,
+      "source_joint_continuity": true
+    },
+    {
+      "case": "bend_forward",
+      "max_gpu_error": 1.500626078260181e-07,
+      "source_joint_continuity": true
+    },
+    {
+      "case": "bend_back",
+      "max_gpu_error": 1.498552854584112e-07,
+      "source_joint_continuity": true
+    },
+    {
+      "case": "twist_left",
+      "max_gpu_error": 1.400006184315572e-07,
+      "source_joint_continuity": true
+    },
+    {
+      "case": "twist_right",
+      "max_gpu_error": 1.400006184315572e-07,
+      "source_joint_continuity": true
+    },
+    {
+      "case": "front_inward_bend",
+      "max_gpu_error": 1.500626078260181e-07,
+      "source_joint_continuity": true
+    },
+    {
+      "case": "front_inward_twist",
+      "max_gpu_error": 1.241051459707071e-07,
+      "source_joint_continuity": true
+    },
+    {
+      "case": "front_alternating",
+      "max_gpu_error": 1.253124414235529e-07,
+      "source_joint_continuity": true
+    }
+  ],
+  "native_nonroot_translations_ignored": true,
+  "source_rest_geometry_unchanged": true,
+  "arm_rest_basis_aligned": true,
+  "idle_arm_angle_from_down_degrees": 8,
+  "idle_upper_and_forearm_length_preserved": true,
+  "source_joint_continuity": true,
+  "idle_reference": "Synthetic native arm matrices with 8-degree outward angle, not a captured game idle.",
+  "actual_game_execution_verified": false
+}

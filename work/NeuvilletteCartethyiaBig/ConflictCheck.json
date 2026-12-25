@@ -1,0 +1,15 @@
+{
+  "version": "0.8",
+  "date": "2026-10-16",
+  "active_full_model_conflicts": [],
+  "intentional_face_texture_overlap": [
+    {
+      "file": "Texture++ Core 4K\\Base_4X\\Base_4X.ini",
+      "section": "TextureOverrideCharacter_Male_Catalyst_Neuvillette_Tex_Face",
+      "hash": "81e80510"
+    }
+  ],
+  "handling": "Existing -2 capture/+2 identity restore and native face skip retained.",
+  "other_active_configs_snapshotted": 39,
+  "actual_game_draw_confirmed": false
+}

@@ -1,0 +1,15 @@
+{
+  "version": "0.8",
+  "current_binding": "NaturalBinding.json",
+  "historical_binding": "Versions/v0.1/Binding.json",
+  "geometry_policy": "Preserve source proportions. Retarget native rotations to source pivots. Only one uniform global scale is permitted.",
+  "arm_rest_alignment": "ArmRestAlignment.json",
+  "cloth_binding": "ClothBinding.json",
+  "edge_repair": "EdgeValidation.json",
+  "front_strip_binding": "FrontStripBinding.json",
+  "render_validation": "RenderValidation.json",
+  "model_binding_version": "0.8",
+  "front_strip_seam_report": "FrontStripSeamValidation.json",
+  "front_layer_binding": "FrontLayerBinding.json",
+  "front_layer_validation": "FrontLayerValidation.json"
+}

@@ -1,0 +1,4514 @@
+{
+  "target": "Neuvillette default outfit",
+  "source": "Models/cartethyiaBig/cartethyiaBig.pmx",
+  "source_vertices": 93200,
+  "source_morphs_retained_in_hidden_original": 117,
+  "runtime_facial_morphs": false,
+  "numeric_palette": 116,
+  "bone_mapping": [
+    {
+      "source_bone": "頭",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "Ear_2.L",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "Ear_1.L",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "Ear_3.L",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "Ear_2.R",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "Ear_1.R",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "Ear_3.R",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "目.L",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "目.R",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "M_DressTie_7",
+      "native_weights": {
+        "31": 0.8624719855605918,
+        "35": 0.06876402067848814,
+        "43": 0.06876399376092002
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "M_DressTie_6",
+      "native_weights": {
+        "31": 0.8273802316316998,
+        "35": 0.08630987684604008,
+        "43": 0.08630989152226015
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "M_DressTie_8",
+      "native_weights": {
+        "31": 0.6072904012536493,
+        "35": 0.19635481317600595,
+        "43": 0.1963547855703448
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_B_1.L",
+      "native_weights": {
+        "31": 0.24556839850641077,
+        "35": 0.3074803762306199,
+        "43": 0.4469512252629693
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "M_DressTie_4",
+      "native_weights": {
+        "108": 0.19365057578453693,
+        "31": 0.8063494242154631
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "M_DressTie_5",
+      "native_weights": {
+        "108": 0.18001028207632253,
+        "31": 0.8199897179236775
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_C_4.L",
+      "native_weights": {
+        "36": 0.036779156415894645,
+        "37": 0.09351889929251371,
+        "44": 0.2454902620795129,
+        "45": 0.6242116822120788
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_C_3.L",
+      "native_weights": {
+        "36": 0.024632845617756926,
+        "37": 0.09077474047996036,
+        "44": 0.18880932443941711,
+        "45": 0.6957830894628656
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_C_5.L",
+      "native_weights": {
+        "37": 0.04413486216883545,
+        "38": 0.007862546102000427,
+        "45": 0.8046547917106956,
+        "46": 0.1433478000184685
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_C_7.L",
+      "native_weights": {
+        "45": 0.57464902832153,
+        "46": 0.42535097167846997
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_C_6.L",
+      "native_weights": {
+        "45": 0.37680092136910626,
+        "46": 0.6231990786308937
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_C_8.L",
+      "native_weights": {
+        "46": 0.9728575056249444,
+        "47": 0.027142494375055573
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_C_9.L",
+      "native_weights": {
+        "46": 0.2752288486018325,
+        "47": 0.7247711513981675
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_B_3.L",
+      "native_weights": {
+        "35": 0.18732169877871085,
+        "36": 0.13794197652355622,
+        "43": 0.3885855205092501,
+        "44": 0.2861508041884828
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_B_4.L",
+      "native_weights": {
+        "35": 0.19389295265142814,
+        "36": 0.1379582279914151,
+        "43": 0.39038386768662137,
+        "44": 0.2777649516705354
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_C_1.L",
+      "native_weights": {
+        "36": 0.23914148321960207,
+        "37": 0.0017988678195691517,
+        "44": 0.7533924870688504,
+        "45": 0.00566716189197841
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "M_DressTie_10",
+      "native_weights": {
+        "31": 0.15706126920638563,
+        "35": 0.42146951210900646,
+        "43": 0.4214692186846079
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_B_2.L",
+      "native_weights": {
+        "35": 0.3414328020150452,
+        "36": 0.03946275672962372,
+        "43": 0.5549620079961753,
+        "44": 0.0641424332591557
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_B_5.L",
+      "native_weights": {
+        "35": 0.0700262764487519,
+        "36": 0.23150009121558526,
+        "43": 0.16221303645507348,
+        "44": 0.5362605958805894
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_B_6.L",
+      "native_weights": {
+        "36": 0.2738249700070063,
+        "37": 0.03796647232764566,
+        "44": 0.6044062218327765,
+        "45": 0.08380233583257155
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_C_2.L",
+      "native_weights": {
+        "36": 0.12975417633558087,
+        "37": 0.062351753962985944,
+        "44": 0.5456761767717896,
+        "45": 0.26221789292964365
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "M_DressTie_9",
+      "native_weights": {
+        "31": 0.4829390894982125,
+        "35": 0.25853042328287357,
+        "43": 0.2585304872189139
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "M_DressTie_1",
+      "native_weights": {
+        "108": 1.0
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "M_DressTie_2",
+      "native_weights": {
+        "108": 0.7315017993633562,
+        "31": 0.26849820063664376
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "M_DressTie_3",
+      "native_weights": {
+        "108": 0.5830385501568134,
+        "31": 0.41696144984318656
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_E_6.L",
+      "native_weights": {
+        "37": 0.13970608263017043,
+        "38": 0.20409963839946882,
+        "45": 0.26664574366223287,
+        "46": 0.3895485353081279
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_E_7.L",
+      "native_weights": {
+        "37": 0.16583565163006284,
+        "38": 0.1757986256242802,
+        "45": 0.31958300414082746,
+        "46": 0.3387827186048295
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_E_8.L",
+      "native_weights": {
+        "37": 0.0291958823001792,
+        "38": 0.3112285883032868,
+        "45": 0.05656728933205992,
+        "46": 0.6030082400644741
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_E_10.L",
+      "native_weights": {
+        "38": 0.2557468115753795,
+        "39": 0.10367229027381886,
+        "46": 0.45580916933818727,
+        "47": 0.1847717288126144
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_E_5.L",
+      "native_weights": {
+        "37": 0.3409053277335226,
+        "38": 0.034367361653679686,
+        "45": 0.5675149686919927,
+        "46": 0.05721234192080509
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_E_1.L",
+      "native_weights": {
+        "36": 0.39516983142702233,
+        "37": 0.04818535541535961,
+        "44": 0.4961467543593303,
+        "45": 0.060498058798287735
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_D_1.L",
+      "native_weights": {
+        "36": 0.30241303875917463,
+        "37": 0.06511443682139845,
+        "44": 0.5204180659941803,
+        "45": 0.11205445842524661
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_E_2.L",
+      "native_weights": {
+        "36": 0.2526242720093653,
+        "37": 0.1678774090353324,
+        "44": 0.34814448444778734,
+        "45": 0.23135383450751487
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_E_3.L",
+      "native_weights": {
+        "36": 0.09774693577087254,
+        "37": 0.3002392117818561,
+        "44": 0.14785692851418322,
+        "45": 0.45415692393308815
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_E_4.L",
+      "native_weights": {
+        "36": 0.09135272880714447,
+        "37": 0.30514952386099786,
+        "44": 0.1390437650145522,
+        "45": 0.46445398231730545
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_B_6.R",
+      "native_weights": {
+        "36": 0.6052984820922486,
+        "37": 0.08371010029114567,
+        "44": 0.27320796553199056,
+        "45": 0.03778345208461522
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_E_1.R",
+      "native_weights": {
+        "36": 0.5070508544866232,
+        "37": 0.05761161692698921,
+        "44": 0.39092073058656124,
+        "45": 0.044416797999826424
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_E_12.L",
+      "native_weights": {
+        "39": 0.38837252371013165,
+        "47": 0.6116274762898684
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_E_9.L",
+      "native_weights": {
+        "38": 0.20944730103434844,
+        "39": 0.15640645749448015,
+        "46": 0.36304183199131207,
+        "47": 0.27110440947985925
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_E_11.L",
+      "native_weights": {
+        "38": 0.00285770528590634,
+        "39": 0.3852282690944676,
+        "46": 0.004505882873828139,
+        "47": 0.6074081427457979
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_B_5.R",
+      "native_weights": {
+        "35": 0.16220251043262524,
+        "36": 0.5363915419119354,
+        "43": 0.06998170282864613,
+        "44": 0.23142424482679325
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_B_3.R",
+      "native_weights": {
+        "35": 0.3885670582618725,
+        "36": 0.28608565229511146,
+        "43": 0.18738417143240518,
+        "44": 0.13796311801061087
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_B_4.R",
+      "native_weights": {
+        "35": 0.3896778099356487,
+        "36": 0.2789634927989647,
+        "43": 0.1931127062079726,
+        "44": 0.13824599105741397
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_B_1.R",
+      "native_weights": {
+        "31": 0.2470085236334033,
+        "35": 0.44668488903538156,
+        "43": 0.30630658733121513
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_B_2.R",
+      "native_weights": {
+        "35": 0.5551476417875518,
+        "36": 0.06416556473610503,
+        "43": 0.3412447424532419,
+        "44": 0.0394420510231013
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_C_5.R",
+      "native_weights": {
+        "37": 0.808344743080279,
+        "38": 0.13992331283555343,
+        "45": 0.04409854870559028,
+        "46": 0.007633395378577226
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_C_3.R",
+      "native_weights": {
+        "36": 0.1856640116435981,
+        "37": 0.6987296207683587,
+        "44": 0.024269670417462353,
+        "45": 0.09133669717058089
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_C_7.R",
+      "native_weights": {
+        "37": 0.5804124441638873,
+        "38": 0.4192719194397047,
+        "45": 0.00018325713492799676,
+        "46": 0.00013237926148011205
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_C_4.R",
+      "native_weights": {
+        "36": 0.24494707244073607,
+        "37": 0.6243731041010692,
+        "44": 0.03682146238741728,
+        "45": 0.09385836107077748
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_C_6.R",
+      "native_weights": {
+        "37": 0.37675320594868766,
+        "38": 0.6232467940513123
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_C_8.R",
+      "native_weights": {
+        "38": 0.9734360319195371,
+        "39": 0.026563968080462918
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_C_9.R",
+      "native_weights": {
+        "38": 0.27854124127012303,
+        "39": 0.721458758729877
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_C_1.R",
+      "native_weights": {
+        "36": 0.754928259907848,
+        "37": 0.004487303288095852,
+        "44": 0.23916284974862081,
+        "45": 0.0014215870554353898
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_C_2.R",
+      "native_weights": {
+        "36": 0.545220923771048,
+        "37": 0.2636264290913101,
+        "44": 0.128850545761014,
+        "45": 0.06230210137662794
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_E_6.R",
+      "native_weights": {
+        "37": 0.2668645087569947,
+        "38": 0.3892241675466304,
+        "45": 0.13988616138183113,
+        "46": 0.20402516231454376
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_E_7.R",
+      "native_weights": {
+        "37": 0.31870444149103494,
+        "38": 0.33980099826726584,
+        "45": 0.16527704483960629,
+        "46": 0.17621751540209293
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_E_8.R",
+      "native_weights": {
+        "37": 0.05353887832402289,
+        "38": 0.605934950647363,
+        "45": 0.02764535670093653,
+        "46": 0.3128808143276775
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_E_10.R",
+      "native_weights": {
+        "38": 0.4561752846054037,
+        "39": 0.18514316514513895,
+        "46": 0.25513324672227733,
+        "47": 0.10354830352718003
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_E_5.R",
+      "native_weights": {
+        "37": 0.5642629859483796,
+        "38": 0.06035807938510588,
+        "45": 0.3391054997864383,
+        "46": 0.036273434880076096
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_E_3.R",
+      "native_weights": {
+        "36": 0.14735083863197518,
+        "37": 0.4543094744527464,
+        "44": 0.09755618851845327,
+        "45": 0.30078349839682517
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_E_2.R",
+      "native_weights": {
+        "36": 0.3479286982022691,
+        "37": 0.23118775055776355,
+        "44": 0.25286359313608253,
+        "45": 0.16801995810388484
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_E_4.R",
+      "native_weights": {
+        "36": 0.1404043219696545,
+        "37": 0.46221536512563,
+        "44": 0.0925856134345869,
+        "45": 0.3047946994701286
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_E_12.R",
+      "native_weights": {
+        "39": 0.6114832144230604,
+        "47": 0.3885167855769396
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_E_9.R",
+      "native_weights": {
+        "38": 0.3618372023166451,
+        "39": 0.2725982055007186,
+        "46": 0.20849225574665384,
+        "47": 0.15707233643598242
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_E_11.R",
+      "native_weights": {
+        "38": 0.004131767553962994,
+        "39": 0.6079472325465305,
+        "46": 0.002618615245127687,
+        "47": 0.3853023846543789
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_D_1.R",
+      "native_weights": {
+        "36": 0.5078997049617868,
+        "37": 0.13153340330838145,
+        "44": 0.28639714703542474,
+        "45": 0.07416974469440694
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_D_9.L",
+      "native_weights": {
+        "38": 0.04985059943251221,
+        "39": 0.07033333036847503,
+        "46": 0.3649353001054701,
+        "47": 0.5148807700935427
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_D_10.L",
+      "native_weights": {
+        "38": 0.0945228758578524,
+        "39": 0.1728043396646753,
+        "46": 0.25906205814557287,
+        "47": 0.47361072633189943
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_D_6.L",
+      "native_weights": {
+        "37": 0.06284970030282859,
+        "38": 0.15812903657461283,
+        "45": 0.22156544837134504,
+        "46": 0.5574558147512135
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_D_8.L",
+      "native_weights": {
+        "38": 0.17832001339780837,
+        "39": 0.005263402646903695,
+        "46": 0.7930096264993935,
+        "47": 0.02340695745589439
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_D_11.L",
+      "native_weights": {
+        "39": 0.2667367570102215,
+        "47": 0.7332632429897785
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_D_7.L",
+      "native_weights": {
+        "37": 0.08373928067236439,
+        "38": 0.14083266633600697,
+        "45": 0.28914469610164845,
+        "46": 0.4862833568899802
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_D_5.L",
+      "native_weights": {
+        "37": 0.22363527364484162,
+        "38": 0.04317800082811027,
+        "45": 0.614536193223133,
+        "46": 0.11865053230391509
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_D_3.L",
+      "native_weights": {
+        "36": 0.06938645164345704,
+        "37": 0.2368200168492893,
+        "44": 0.157213763515292,
+        "45": 0.5365797679919616
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_D_4.L",
+      "native_weights": {
+        "36": 0.06184909602455832,
+        "37": 0.24115025142379068,
+        "44": 0.14227377270571664,
+        "45": 0.5547268798459344
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_D_2.L",
+      "native_weights": {
+        "36": 0.20586201159834455,
+        "37": 0.1401826461535733,
+        "44": 0.38903811758073,
+        "45": 0.26491722466735224
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_D_9.R",
+      "native_weights": {
+        "38": 0.3660688769014067,
+        "39": 0.5133506733982378,
+        "46": 0.050193050385377094,
+        "47": 0.07038739931497846
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_D_10.R",
+      "native_weights": {
+        "38": 0.2574745351625298,
+        "39": 0.4754192894148017,
+        "46": 0.09383765567359627,
+        "47": 0.17326851974907218
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_D_6.R",
+      "native_weights": {
+        "37": 0.22247721666961112,
+        "38": 0.5570014562222442,
+        "45": 0.06294074844831017,
+        "46": 0.1575805786598346
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_D_8.R",
+      "native_weights": {
+        "38": 0.7941594616717459,
+        "39": 0.022261145597064328,
+        "46": 0.1785737772998486,
+        "47": 0.005005615431341148
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_D_11.R",
+      "native_weights": {
+        "39": 0.733263224363327,
+        "47": 0.266736775636673
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_D_7.R",
+      "native_weights": {
+        "37": 0.2864203948722432,
+        "38": 0.48868776744145653,
+        "45": 0.08310273596059133,
+        "46": 0.14178910172570897
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_D_5.R",
+      "native_weights": {
+        "37": 0.6112906418751202,
+        "38": 0.12290252670541194,
+        "45": 0.22131127821216678,
+        "46": 0.04449555320730114
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_D_3.R",
+      "native_weights": {
+        "36": 0.15785482942335724,
+        "37": 0.5360276433897722,
+        "44": 0.06964022284880092,
+        "45": 0.23647730433806965
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_D_4.R",
+      "native_weights": {
+        "36": 0.13757990761888933,
+        "37": 0.5601275815139919,
+        "44": 0.05960861301728043,
+        "45": 0.2426838978498384
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_D_2.R",
+      "native_weights": {
+        "36": 0.3920056494775179,
+        "37": 0.2619898141470786,
+        "44": 0.20739552573083975,
+        "45": 0.13860901064456366
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "上半身2",
+      "native_weights": {
+        "109": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "肩.L",
+      "native_weights": {
+        "89": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "首",
+      "native_weights": {
+        "2": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "Breast_2.L",
+      "native_weights": {
+        "109": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "Breast_1.L",
+      "native_weights": {
+        "109": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "Breast_1.R",
+      "native_weights": {
+        "109": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "上半身1",
+      "native_weights": {
+        "108": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "Breast_3.L",
+      "native_weights": {
+        "109": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "Breast_3.R",
+      "native_weights": {
+        "109": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "腕.L",
+      "native_weights": {
+        "67": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "Breast_2.R",
+      "native_weights": {
+        "109": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "肩.R",
+      "native_weights": {
+        "70": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "腕.R",
+      "native_weights": {
+        "64": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "EarRing_1.L",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "EarRing_5.L",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "EarRing_4.L",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "EarRing_3.L",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "EarRing_2.L",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "EarRing_1.R",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "EarRing_5.R",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "EarRing_4.R",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "EarRing_3.R",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "EarRing_2.R",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "Hairpin",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "ひざD.L",
+      "native_weights": {
+        "88": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "Armor_2",
+      "native_weights": {
+        "84": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "Armor_1",
+      "native_weights": {
+        "84": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "人指２.R",
+      "native_weights": {
+        "72": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "人指１.R",
+      "native_weights": {
+        "71": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "人指３.R",
+      "native_weights": {
+        "73": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "中指２.R",
+      "native_weights": {
+        "75": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "中指１.R",
+      "native_weights": {
+        "74": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "中指３.R",
+      "native_weights": {
+        "76": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "薬指２.R",
+      "native_weights": {
+        "78": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "薬指１.R",
+      "native_weights": {
+        "77": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "薬指３.R",
+      "native_weights": {
+        "79": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "小指２.R",
+      "native_weights": {
+        "81": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "小指１.R",
+      "native_weights": {
+        "80": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "小指３.R",
+      "native_weights": {
+        "82": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "親指０.R",
+      "native_weights": {
+        "110": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "親指２.R",
+      "native_weights": {
+        "112": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "親指１.R",
+      "native_weights": {
+        "111": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "手首.R",
+      "native_weights": {
+        "85": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "Armor_5",
+      "native_weights": {
+        "103": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "Armor_3",
+      "native_weights": {
+        "84": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "Armor_4",
+      "native_weights": {
+        "64": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "BHair_A_1.R",
+      "native_weights": {
+        "68": 0.8183533350626626,
+        "15": 0.18164666493733736
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_B_1.R",
+      "native_weights": {
+        "68": 0.8416508038838704,
+        "15": 0.15834919611612966
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_B_1.L",
+      "native_weights": {
+        "68": 0.8397582144964308,
+        "15": 0.1602417855035692
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_A_21.R",
+      "native_weights": {
+        "17": 0.25720830397172423,
+        "18": 0.7427916960282758
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_A_20.R",
+      "native_weights": {
+        "17": 0.3608705347234554,
+        "18": 0.6391294652765446
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_A_22.R",
+      "native_weights": {
+        "18": 1.0
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_A_18.R",
+      "native_weights": {
+        "16": 0.05537838406033013,
+        "17": 0.9446216159396699
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_A_19.R",
+      "native_weights": {
+        "16": 0.053096850713094335,
+        "17": 0.9469031492869057
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_A_3.R",
+      "native_weights": {
+        "68": 0.5900249708266484,
+        "15": 0.4099750291733516
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_A_2.R",
+      "native_weights": {
+        "68": 0.583537147158668,
+        "15": 0.416462852841332
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_A_9.R",
+      "native_weights": {
+        "15": 0.206759643554687,
+        "16": 0.793240356445313
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_A_8.R",
+      "native_weights": {
+        "15": 0.21972484588622998,
+        "16": 0.78027515411377
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_A_17.R",
+      "native_weights": {
+        "16": 0.5642305215199788,
+        "17": 0.4357694784800213
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_A_6.R",
+      "native_weights": {
+        "15": 0.8018124818801877,
+        "16": 0.19818751811981233
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_A_10.R",
+      "native_weights": {
+        "16": 0.5502466095818412,
+        "17": 0.44975339041815876
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_A_7.R",
+      "native_weights": {
+        "15": 0.7868618488311765,
+        "16": 0.21313815116882356
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_A_4.R",
+      "native_weights": {
+        "68": 0.2612940016246975,
+        "15": 0.7387059983753025
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_A_5.R",
+      "native_weights": {
+        "68": 0.25369866689046205,
+        "15": 0.746301333109538
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_A_11.R",
+      "native_weights": {
+        "16": 0.6630371411641436,
+        "17": 0.33696285883585636
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_A_12.R",
+      "native_weights": {
+        "16": 0.15291410022311758,
+        "17": 0.8470858997768824
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_A_13.R",
+      "native_weights": {
+        "16": 0.15884211328294562,
+        "17": 0.8411578867170544
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_A_15.R",
+      "native_weights": {
+        "17": 0.6892460693012588,
+        "18": 0.3107539306987413
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_A_14.R",
+      "native_weights": {
+        "17": 0.7272965908050539,
+        "18": 0.27270340919494607
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_A_16.R",
+      "native_weights": {
+        "17": 0.2590896433049984,
+        "18": 0.7409103566950016
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_B_12.R",
+      "native_weights": {
+        "17": 0.7834978103637698,
+        "18": 0.21650218963623022
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_B_11.R",
+      "native_weights": {
+        "16": 0.4822204907735188,
+        "17": 0.5177795092264812
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_B_13.R",
+      "native_weights": {
+        "17": 0.6895912343805489,
+        "18": 0.3104087656194511
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_B_10.R",
+      "native_weights": {
+        "16": 0.485764980316162,
+        "17": 0.514235019683838
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_B_9.R",
+      "native_weights": {
+        "15": 0.12216932773590039,
+        "16": 0.8778306722640996
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_B_8.R",
+      "native_weights": {
+        "15": 0.16970522403716992,
+        "16": 0.8302947759628301
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_B_6.R",
+      "native_weights": {
+        "15": 0.7019270181655881,
+        "16": 0.29807298183441194
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_B_14.R",
+      "native_weights": {
+        "17": 0.46828731623562925,
+        "18": 0.5317126837643708
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_B_7.R",
+      "native_weights": {
+        "15": 0.6907493591308591,
+        "16": 0.30925064086914095
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_B_4.R",
+      "native_weights": {
+        "68": 0.22063284828549323,
+        "15": 0.7793671517145068
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_B_5.R",
+      "native_weights": {
+        "68": 0.21702023914882096,
+        "15": 0.782979760851179
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_B_2.R",
+      "native_weights": {
+        "68": 0.5782079242524645,
+        "15": 0.4217920757475355
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_B_3.R",
+      "native_weights": {
+        "68": 0.6000482014247348,
+        "15": 0.3999517985752652
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_A_1.L",
+      "native_weights": {
+        "68": 0.8174473444620767,
+        "15": 0.1825526555379233
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_A_21.L",
+      "native_weights": {
+        "17": 0.25243180448358726,
+        "18": 0.7475681955164127
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_A_20.L",
+      "native_weights": {
+        "17": 0.41108473864468686,
+        "18": 0.5889152613553131
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_A_22.L",
+      "native_weights": {
+        "18": 1.0
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_A_18.L",
+      "native_weights": {
+        "16": 0.06764568222893641,
+        "17": 0.9323543177710636
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_A_19.L",
+      "native_weights": {
+        "16": 0.049019893010457616,
+        "17": 0.9509801069895424
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_A_3.L",
+      "native_weights": {
+        "68": 0.5893880526224771,
+        "15": 0.41061194737752293
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_A_2.L",
+      "native_weights": {
+        "68": 0.5784100123814173,
+        "15": 0.42158998761858274
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_A_9.L",
+      "native_weights": {
+        "15": 0.19658215045928906,
+        "16": 0.8034178495407109
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_A_8.L",
+      "native_weights": {
+        "15": 0.21726615428924512,
+        "16": 0.7827338457107549
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_A_17.L",
+      "native_weights": {
+        "16": 0.5405085351732041,
+        "17": 0.4594914648267959
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_A_10.L",
+      "native_weights": {
+        "16": 0.5907618734571667,
+        "17": 0.4092381265428333
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_A_6.L",
+      "native_weights": {
+        "15": 0.7978630781173703,
+        "16": 0.20213692188262972
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_A_7.L",
+      "native_weights": {
+        "15": 0.765992474555969,
+        "16": 0.23400752544403108
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_A_4.L",
+      "native_weights": {
+        "68": 0.25903526941935195,
+        "15": 0.740964730580648
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_A_5.L",
+      "native_weights": {
+        "68": 0.24880824770246213,
+        "15": 0.7511917522975379
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_A_11.L",
+      "native_weights": {
+        "16": 0.6627324952019583,
+        "17": 0.3372675047980417
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_A_12.L",
+      "native_weights": {
+        "16": 0.18617415428161643,
+        "17": 0.8138258457183836
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_A_13.L",
+      "native_weights": {
+        "16": 0.15717781914605056,
+        "17": 0.8428221808539494
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_A_14.L",
+      "native_weights": {
+        "17": 0.7558851458809595,
+        "18": 0.2441148541190405
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_A_15.L",
+      "native_weights": {
+        "17": 0.6021842739798808,
+        "18": 0.39781572602011916
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_A_16.L",
+      "native_weights": {
+        "17": 0.2570365342226897,
+        "18": 0.7429634657773103
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_B_11.L",
+      "native_weights": {
+        "16": 0.3240105575985379,
+        "17": 0.6759894424014621
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_B_10.L",
+      "native_weights": {
+        "16": 0.5545083416832817,
+        "17": 0.44549165831671833
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_B_13.L",
+      "native_weights": {
+        "17": 0.6936465176669037,
+        "18": 0.30635348233309634
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_B_12.L",
+      "native_weights": {
+        "17": 0.7532208182594995,
+        "18": 0.24677918174050045
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_B_8.L",
+      "native_weights": {
+        "15": 0.21176106929779004,
+        "16": 0.78823893070221
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_B_9.L",
+      "native_weights": {
+        "15": 0.1273132085800166,
+        "16": 0.8726867914199834
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_B_7.L",
+      "native_weights": {
+        "15": 0.661476922035217,
+        "16": 0.33852307796478304
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_B_6.L",
+      "native_weights": {
+        "15": 0.7712513923645017,
+        "16": 0.22874860763549837
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_B_14.L",
+      "native_weights": {
+        "17": 0.46247532150962156,
+        "18": 0.5375246784903784
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_B_4.L",
+      "native_weights": {
+        "68": 0.2616266523088726,
+        "15": 0.7383733476911274
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_B_5.L",
+      "native_weights": {
+        "68": 0.22650305430094375,
+        "15": 0.7734969456990562
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_B_2.L",
+      "native_weights": {
+        "68": 0.5964577311561219,
+        "15": 0.40354226884387806
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_B_3.L",
+      "native_weights": {
+        "68": 0.6003337360563731,
+        "15": 0.3996662639436269
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_B_15.L",
+      "native_weights": {
+        "15": 0.07361598014831494,
+        "16": 0.9263840198516851
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_B_17.L",
+      "native_weights": {
+        "16": 0.3468172815110949,
+        "17": 0.6531827184889051
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_B_16.L",
+      "native_weights": {
+        "16": 0.512696345647176,
+        "17": 0.487303654352824
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_B_18.L",
+      "native_weights": {
+        "17": 0.863475864583796,
+        "18": 0.136524135416204
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_B_17.R",
+      "native_weights": {
+        "16": 0.34933855798509394,
+        "17": 0.650661442014906
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_B_16.R",
+      "native_weights": {
+        "16": 0.527371671464708,
+        "17": 0.472628328535292
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_B_15.R",
+      "native_weights": {
+        "15": 0.07470316886901807,
+        "16": 0.9252968311309819
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "BHair_B_18.R",
+      "native_weights": {
+        "17": 0.7654088843952529,
+        "18": 0.23459111560474716
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "SHair_4.L",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "SHair_3.L",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "SHair_2.L",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "SHair_1.L",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "SHair_5.L",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "FHair_5.L",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "SHair_1.R",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "FHair_5.R",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "FHair_6.L",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "FHair_7.L",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "FHair_6.R",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "FHair_7.R",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "SHair_3.R",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "SHair_2.R",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "SHair_4.R",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "SHair_5.R",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "FHair_1.L",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "FHair_2.L",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "FHair_1.R",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "FHair_2.R",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "FHair_4.L",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "FHair_3.L",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "FHair_3.R",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "FHair_4.R",
+      "native_weights": {
+        "68": 1.0
+      },
+      "method": "native_hair"
+    },
+    {
+      "source_bone": "DressTie_A_1.R",
+      "native_weights": {
+        "108": 0.5313063034644494,
+        "31": 0.46869369653555054
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Piao_B_12.R",
+      "native_weights": {
+        "38": 0.3110310296355119,
+        "39": 0.6022907857956061,
+        "46": 0.029518187935399846,
+        "47": 0.057159996633482174
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_B_11.R",
+      "native_weights": {
+        "37": 0.431080560697238,
+        "38": 0.4019997683037118,
+        "45": 0.08637321379555343,
+        "46": 0.08054645720349672
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_B_10.R",
+      "native_weights": {
+        "37": 0.533901894979251,
+        "38": 0.2889120927526826,
+        "45": 0.11497124395575711,
+        "46": 0.062214768312309314
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_B_13.R",
+      "native_weights": {
+        "38": 0.23843426116409702,
+        "39": 0.683391311684223,
+        "46": 0.02022016130692042,
+        "47": 0.0579542658447596
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "DressTie_A_4.R",
+      "native_weights": {
+        "108": 0.07118228765634438,
+        "31": 0.9288177123436556
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_A_2.R",
+      "native_weights": {
+        "108": 0.3503713607788088,
+        "31": 0.6496286392211912
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_A_6.R",
+      "native_weights": {
+        "31": 0.633306867332869,
+        "35": 0.2519177173177109,
+        "43": 0.11477541534942014
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_A_3.R",
+      "native_weights": {
+        "108": 0.047046074500451174,
+        "31": 0.9529539254995488
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_A_5.R",
+      "native_weights": {
+        "31": 0.871106968131117,
+        "35": 0.08034581065245917,
+        "43": 0.04854722121642383
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Piao_B_2.R",
+      "native_weights": {
+        "108": 0.37936214300302384,
+        "31": 0.6206378569969762
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_B_3.R",
+      "native_weights": {
+        "108": 0.21735671850351224,
+        "31": 0.7826432814964878
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_B_1.R",
+      "native_weights": {
+        "108": 0.9749601804293115,
+        "31": 0.02503981957068842
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_B_5.R",
+      "native_weights": {
+        "31": 0.49403068070770617,
+        "35": 0.31953903949168305,
+        "43": 0.18643027980061078
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_B_4.R",
+      "native_weights": {
+        "31": 0.5017453162900866,
+        "35": 0.3143199590298037,
+        "43": 0.18393472468010974
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_B_14.R",
+      "native_weights": {
+        "39": 1.0
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_B_6.R",
+      "native_weights": {
+        "35": 0.5142862881460749,
+        "36": 0.15709727528304226,
+        "43": 0.25172336141897855,
+        "44": 0.07689307515190423
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_B_7.R",
+      "native_weights": {
+        "35": 0.39047097079125315,
+        "36": 0.2894235957446965,
+        "43": 0.18384009155580391,
+        "44": 0.13626534190824635
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_B_9.R",
+      "native_weights": {
+        "36": 0.4075236474739124,
+        "37": 0.327675181849141,
+        "44": 0.14678034652067357,
+        "45": 0.11802082415627309
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_B_8.R",
+      "native_weights": {
+        "36": 0.4997958504110506,
+        "37": 0.2200172505825826,
+        "44": 0.1945452913674613,
+        "45": 0.08564160763890544
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "DressTie_A_1.L",
+      "native_weights": {
+        "108": 0.5313044694753795,
+        "31": 0.46869553052462065
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Piao_B_12.L",
+      "native_weights": {
+        "38": 0.02951803650715766,
+        "39": 0.057159887291403436,
+        "46": 0.3110304585832113,
+        "47": 0.6022916176182276
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_B_11.L",
+      "native_weights": {
+        "37": 0.0878362667589369,
+        "38": 0.07966995119760609,
+        "45": 0.43653988972335395,
+        "46": 0.39595389232010314
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_B_10.L",
+      "native_weights": {
+        "37": 0.11653948244458306,
+        "38": 0.061241905718983525,
+        "45": 0.538981793704761,
+        "46": 0.2832368181316724
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_B_13.L",
+      "native_weights": {
+        "38": 0.0202198583047466,
+        "39": 0.05795427082370952,
+        "46": 0.23843167424409994,
+        "47": 0.6833941966274439
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "DressTie_A_4.L",
+      "native_weights": {
+        "108": 0.07118412164541443,
+        "31": 0.9288158783545857
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_A_2.L",
+      "native_weights": {
+        "108": 0.35037044378427384,
+        "31": 0.6496295562157262
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_A_6.L",
+      "native_weights": {
+        "31": 0.633306867332869,
+        "35": 0.11477537436826904,
+        "43": 0.251917758298862
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_A_3.L",
+      "native_weights": {
+        "108": 0.04704424051138123,
+        "31": 0.9529557594886187
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "DressTie_A_5.L",
+      "native_weights": {
+        "31": 0.871106327220958,
+        "35": 0.048547362979030985,
+        "43": 0.08034630980001091
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Piao_B_2.L",
+      "native_weights": {
+        "108": 0.37935389005220876,
+        "31": 0.6206461099477912
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_B_3.L",
+      "native_weights": {
+        "108": 0.21734204659095213,
+        "31": 0.7826579534090479
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_B_1.L",
+      "native_weights": {
+        "108": 0.9749473425058215,
+        "31": 0.025052657494178506
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_B_5.L",
+      "native_weights": {
+        "31": 0.4940293988873884,
+        "35": 0.18643051649129216,
+        "43": 0.31954008462131944
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_B_4.L",
+      "native_weights": {
+        "31": 0.5017433935596098,
+        "35": 0.18393520709309602,
+        "43": 0.3143213993472941
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_B_14.L",
+      "native_weights": {
+        "47": 1.0
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_B_6.L",
+      "native_weights": {
+        "35": 0.2517220796906611,
+        "36": 0.0768940216040948,
+        "43": 0.5142844510267006,
+        "44": 0.1570994476785434
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_B_7.L",
+      "native_weights": {
+        "35": 0.18383885785469253,
+        "36": 0.13626616582742493,
+        "43": 0.39046908564467286,
+        "44": 0.2894258906732097
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_B_9.L",
+      "native_weights": {
+        "36": 0.14531927957679436,
+        "37": 0.11887403548215227,
+        "44": 0.4047297613853921,
+        "45": 0.3310769235556613
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_B_8.L",
+      "native_weights": {
+        "36": 0.19316792465380422,
+        "37": 0.08655215822526222,
+        "44": 0.49740789194681506,
+        "45": 0.22287202517411844
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Dress_A_5.R",
+      "native_weights": {
+        "107": 0.12406579653421955,
+        "31": 0.8759342034657804
+      },
+      "method": "fitted_front_cloth"
+    },
+    {
+      "source_bone": "Dress_A_4.R",
+      "native_weights": {
+        "107": 0.4216737747192383,
+        "31": 0.5783262252807617
+      },
+      "method": "fitted_front_cloth"
+    },
+    {
+      "source_bone": "Dress_A_3.R",
+      "native_weights": {
+        "109": 0.16886631647745787,
+        "108": 0.831133683522542
+      },
+      "method": "fitted_front_cloth"
+    },
+    {
+      "source_bone": "Dress_A_2.R",
+      "native_weights": {
+        "109": 0.4479422171910603,
+        "108": 0.5520577828089397
+      },
+      "method": "fitted_front_cloth"
+    },
+    {
+      "source_bone": "Dress_A_1.R",
+      "native_weights": {
+        "109": 0.9937320152918493,
+        "108": 0.006267984708150739
+      },
+      "method": "fitted_front_cloth"
+    },
+    {
+      "source_bone": "Dress_A_6_1.R",
+      "native_weights": {
+        "31": 0.12944706626560387,
+        "48": 0.6265778262375781,
+        "52": 0.243975107496818
+      },
+      "method": "fitted_front_cloth"
+    },
+    {
+      "source_bone": "Dress_B_1_1.R",
+      "native_weights": {
+        "31": 0.08011515244193723,
+        "48": 0.5888781638869206,
+        "52": 0.33100668367114217
+      },
+      "method": "fitted_front_cloth"
+    },
+    {
+      "source_bone": "Dress_B_1_2.R",
+      "native_weights": {
+        "48": 0.3789510158968632,
+        "49": 0.25761177792920015,
+        "52": 0.2163571289904251,
+        "53": 0.14708007718351143
+      },
+      "method": "fitted_front_cloth"
+    },
+    {
+      "source_bone": "Dress_B_1_3.R",
+      "native_weights": {
+        "48": 0.15459949088909106,
+        "49": 0.47122173104119414,
+        "52": 0.09243510217287611,
+        "53": 0.28174367589683863
+      },
+      "method": "fitted_front_cloth"
+    },
+    {
+      "source_bone": "Dress_A_6_3.R",
+      "native_weights": {
+        "48": 0.280308064392737,
+        "49": 0.4636669869755394,
+        "52": 0.09646272096788827,
+        "53": 0.15956222766383543
+      },
+      "method": "fitted_front_cloth"
+    },
+    {
+      "source_bone": "Dress_A_6_2.R",
+      "native_weights": {
+        "48": 0.556105598203848,
+        "49": 0.18555224498857037,
+        "52": 0.19370862314939394,
+        "53": 0.06463353365818768
+      },
+      "method": "fitted_front_cloth"
+    },
+    {
+      "source_bone": "Dress_C_1_1.R",
+      "native_weights": {
+        "31": 0.20814022810562804,
+        "48": 0.6451673269916401,
+        "52": 0.14669244490273184
+      },
+      "method": "fitted_front_cloth"
+    },
+    {
+      "source_bone": "Dress_C_1_2.R",
+      "native_weights": {
+        "48": 0.7337094391080228,
+        "49": 0.11604046501790606,
+        "52": 0.12973218712285295,
+        "53": 0.02051790875121815
+      },
+      "method": "fitted_front_cloth"
+    },
+    {
+      "source_bone": "Dress_C_1_3.R",
+      "native_weights": {
+        "48": 0.5087701248546899,
+        "49": 0.3713878338614643,
+        "52": 0.06927398622374589,
+        "53": 0.050568055060099995
+      },
+      "method": "fitted_front_cloth"
+    },
+    {
+      "source_bone": "Dress_C_1_5.R",
+      "native_weights": {
+        "48": 0.0009391418010770018,
+        "49": 0.909918716956101,
+        "52": 9.191018145561408e-05,
+        "53": 0.08905023106136638
+      },
+      "method": "fitted_front_cloth"
+    },
+    {
+      "source_bone": "Dress_C_1_4.R",
+      "native_weights": {
+        "48": 0.22686364208470228,
+        "49": 0.6857999890564835,
+        "52": 0.0217094732930127,
+        "53": 0.06562689556580152
+      },
+      "method": "fitted_front_cloth"
+    },
+    {
+      "source_bone": "Dress_A_6_5.R",
+      "native_weights": {
+        "49": 0.538790430095979,
+        "50": 0.21551699331185384,
+        "53": 0.17549450649103662,
+        "54": 0.07019807010113058
+      },
+      "method": "fitted_front_cloth"
+    },
+    {
+      "source_bone": "Dress_B_1_5.R",
+      "native_weights": {
+        "49": 0.3846403010987237,
+        "50": 0.24188154704342335,
+        "53": 0.22928928849071295,
+        "54": 0.14418886336713999
+      },
+      "method": "fitted_front_cloth"
+    },
+    {
+      "source_bone": "Dress_B_1_4.R",
+      "native_weights": {
+        "49": 0.5568508817350073,
+        "50": 0.06573934935329315,
+        "53": 0.3375590430105521,
+        "54": 0.03985072590114735
+      },
+      "method": "fitted_front_cloth"
+    },
+    {
+      "source_bone": "Dress_A_6_4.R",
+      "native_weights": {
+        "49": 0.7403314472137698,
+        "50": 0.014064420794565652,
+        "53": 0.2410252629817714,
+        "54": 0.004578869009893155
+      },
+      "method": "fitted_front_cloth"
+    },
+    {
+      "source_bone": "Dress_A_5.L",
+      "native_weights": {
+        "107": 0.12406380971272701,
+        "31": 0.875936190287273
+      },
+      "method": "fitted_front_cloth"
+    },
+    {
+      "source_bone": "Dress_A_4.L",
+      "native_weights": {
+        "107": 0.42167178789774573,
+        "31": 0.5783282121022543
+      },
+      "method": "fitted_front_cloth"
+    },
+    {
+      "source_bone": "Dress_A_3.L",
+      "native_weights": {
+        "109": 0.16886432965596543,
+        "108": 0.8311356703440345
+      },
+      "method": "fitted_front_cloth"
+    },
+    {
+      "source_bone": "Dress_A_2.L",
+      "native_weights": {
+        "109": 0.4479422171910603,
+        "108": 0.5520577828089397
+      },
+      "method": "fitted_front_cloth"
+    },
+    {
+      "source_bone": "Dress_A_1.L",
+      "native_weights": {
+        "109": 0.9749009211858108,
+        "108": 0.025099078814189137
+      },
+      "method": "fitted_front_cloth"
+    },
+    {
+      "source_bone": "Dress_A_6_1.L",
+      "native_weights": {
+        "31": 0.12944602966308605,
+        "48": 0.24397495208621575,
+        "52": 0.6265790182506982
+      },
+      "method": "fitted_front_cloth"
+    },
+    {
+      "source_bone": "Dress_B_1_1.L",
+      "native_weights": {
+        "31": 0.08011567074319614,
+        "48": 0.33100594030737684,
+        "52": 0.588878388949427
+      },
+      "method": "fitted_front_cloth"
+    },
+    {
+      "source_bone": "Dress_B_1_2.L",
+      "native_weights": {
+        "48": 0.21635682405727227,
+        "49": 0.14707986988924818,
+        "52": 0.3789513208300161,
+        "53": 0.25761198522346346
+      },
+      "method": "fitted_front_cloth"
+    },
+    {
+      "source_bone": "Dress_B_1_3.L",
+      "native_weights": {
+        "48": 0.09243539072600565,
+        "49": 0.28174291392140033,
+        "52": 0.15460028605677562,
+        "53": 0.4712214092958184
+      },
+      "method": "fitted_front_cloth"
+    },
+    {
+      "source_bone": "Dress_A_6_3.L",
+      "native_weights": {
+        "48": 0.09646230206520107,
+        "49": 0.1595620256848062,
+        "52": 0.28030776081488135,
+        "53": 0.4636679114351114
+      },
+      "method": "fitted_front_cloth"
+    },
+    {
+      "source_bone": "Dress_A_6_2.L",
+      "native_weights": {
+        "48": 0.1937082041580472,
+        "49": 0.06463339385598955,
+        "52": 0.5561060171951947,
+        "53": 0.1855523847907685
+      },
+      "method": "fitted_front_cloth"
+    },
+    {
+      "source_bone": "Dress_C_1_1.L",
+      "native_weights": {
+        "31": 0.20813970980436913,
+        "48": 0.14669214759705546,
+        "52": 0.6451681425985754
+      },
+      "method": "fitted_front_cloth"
+    },
+    {
+      "source_bone": "Dress_C_1_2.L",
+      "native_weights": {
+        "48": 0.12973181185626975,
+        "49": 0.020517849400599912,
+        "52": 0.733709814374606,
+        "53": 0.11604052436852431
+      },
+      "method": "fitted_front_cloth"
+    },
+    {
+      "source_bone": "Dress_C_1_3.L",
+      "native_weights": {
+        "48": 0.06927366635743153,
+        "49": 0.05056797135329867,
+        "52": 0.5087697222404616,
+        "53": 0.37138864004880834
+      },
+      "method": "fitted_front_cloth"
+    },
+    {
+      "source_bone": "Dress_C_1_5.L",
+      "native_weights": {
+        "48": 9.174875742322538e-05,
+        "49": 0.08904998891228312,
+        "52": 0.0009374970237525773,
+        "53": 0.9099207653065411
+      },
+      "method": "fitted_front_cloth"
+    },
+    {
+      "source_bone": "Dress_C_1_4.L",
+      "native_weights": {
+        "48": 0.02170938909138118,
+        "49": 0.06562651410614576,
+        "52": 0.22686408752660517,
+        "53": 0.6858000092758679
+      },
+      "method": "fitted_front_cloth"
+    },
+    {
+      "source_bone": "Dress_A_6_5.L",
+      "native_weights": {
+        "49": 0.17549416837149767,
+        "50": 0.07019784942712483,
+        "53": 0.5387910165682045,
+        "54": 0.21551696563317302
+      },
+      "method": "fitted_front_cloth"
+    },
+    {
+      "source_bone": "Dress_B_1_5.L",
+      "native_weights": {
+        "49": 0.22928889555912685,
+        "50": 0.14418876735437441,
+        "53": 0.3846404456776233,
+        "54": 0.2418818914088755
+      },
+      "method": "fitted_front_cloth"
+    },
+    {
+      "source_bone": "Dress_B_1_4.L",
+      "native_weights": {
+        "49": 0.33755872719062613,
+        "50": 0.039850583820807486,
+        "53": 0.55685144590762,
+        "54": 0.06573924308094645
+      },
+      "method": "fitted_front_cloth"
+    },
+    {
+      "source_bone": "Dress_A_6_4.L",
+      "native_weights": {
+        "49": 0.24102488223093765,
+        "50": 0.004578799621482552,
+        "53": 0.7403320763172901,
+        "54": 0.01406424183028969
+      },
+      "method": "fitted_front_cloth"
+    },
+    {
+      "source_bone": "Piao_A_1.R",
+      "native_weights": {
+        "108": 1.0
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_A_1.L",
+      "native_weights": {
+        "108": 1.0
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_A_3.L",
+      "native_weights": {
+        "108": 0.3148992611811714,
+        "31": 0.6851007388188286
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_A_10.L",
+      "native_weights": {
+        "49": 0.1596871585707103,
+        "50": 0.21311960284310233,
+        "53": 0.26865045517084624,
+        "54": 0.3585427834153411
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_A_9.L",
+      "native_weights": {
+        "49": 0.36624737918728395,
+        "50": 0.007589369114698943,
+        "53": 0.6134513284727552,
+        "54": 0.012711923225261976
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_A_8.L",
+      "native_weights": {
+        "48": 0.0018821281246515435,
+        "49": 0.3725854701496986,
+        "52": 0.0031440160152551087,
+        "53": 0.6223883857103947
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_A_2.L",
+      "native_weights": {
+        "108": 0.6003660788902869,
+        "31": 0.399633921109713
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_A_5.L",
+      "native_weights": {
+        "31": 0.6100411653518679,
+        "48": 0.14839865325504772,
+        "52": 0.24156018139308436
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_A_6.R",
+      "native_weights": {
+        "48": 0.5168680491454158,
+        "49": 0.10661726830832625,
+        "52": 0.3121298994450313,
+        "53": 0.06438478310122674
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_A_7.R",
+      "native_weights": {
+        "48": 0.5701562347504279,
+        "49": 0.05304598858030826,
+        "52": 0.3447253452657645,
+        "53": 0.032072431403499344
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_A_5.R",
+      "native_weights": {
+        "31": 0.6100417613983157,
+        "48": 0.24155964874222538,
+        "52": 0.14839858985945895
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_A_4.R",
+      "native_weights": {
+        "31": 0.6516165971755985,
+        "48": 0.21572109401981465,
+        "52": 0.1326623088045869
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_A_9.R",
+      "native_weights": {
+        "49": 0.6134510547480984,
+        "50": 0.01271191755314642,
+        "53": 0.3662476529119408,
+        "54": 0.007589374786814498
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_A_3.R",
+      "native_weights": {
+        "108": 0.31490384615384637,
+        "31": 0.6850961538461536
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_A_2.R",
+      "native_weights": {
+        "108": 0.600365161895752,
+        "31": 0.39963483810424805
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_A_7.L",
+      "native_weights": {
+        "48": 0.34472569056252167,
+        "49": 0.032071741517389535,
+        "52": 0.5701576425314582,
+        "53": 0.053044925388630565
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_A_6.L",
+      "native_weights": {
+        "48": 0.31212935747823434,
+        "49": 0.0643849897918968,
+        "52": 0.5168678898810977,
+        "53": 0.1066177628487712
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_A_4.L",
+      "native_weights": {
+        "31": 0.6516160011291507,
+        "48": 0.13266243519355309,
+        "52": 0.21572156367729622
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_A_8.R",
+      "native_weights": {
+        "48": 0.0031446726216675077,
+        "49": 0.6223874590204357,
+        "52": 0.0018825233649116839,
+        "53": 0.3725853449929851
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_A_10.R",
+      "native_weights": {
+        "49": 0.2686501956864534,
+        "50": 0.3585428007558646,
+        "53": 0.15968716970241661,
+        "54": 0.21311983385526542
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "NeckLace_2",
+      "native_weights": {
+        "109": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "NeckLace_1",
+      "native_weights": {
+        "109": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "Piao_A_11.L",
+      "native_weights": {
+        "49": 0.04253549493752788,
+        "50": 0.32800585225320983,
+        "53": 0.07225734872219076,
+        "54": 0.5572013040870715
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "Piao_A_11.R",
+      "native_weights": {
+        "49": 0.07225746228617905,
+        "50": 0.5572008179940534,
+        "53": 0.042535629726226126,
+        "54": 0.3280060899935414
+      },
+      "method": "native_front_or_back_cloth"
+    },
+    {
+      "source_bone": "上半身",
+      "native_weights": {
+        "107": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "下半身",
+      "native_weights": {
+        "31": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "腕捩1.R",
+      "native_weights": {
+        "64": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "腕捩2.R",
+      "native_weights": {
+        "64": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "手捩3.L",
+      "native_weights": {
+        "103": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "手捩.L",
+      "native_weights": {
+        "103": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "手捩2.L",
+      "native_weights": {
+        "103": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "手捩1.L",
+      "native_weights": {
+        "103": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "親指０.L",
+      "native_weights": {
+        "113": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "手首.L",
+      "native_weights": {
+        "104": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "手捩1.R",
+      "native_weights": {
+        "84": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "ひじ.R",
+      "native_weights": {
+        "84": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "手捩2.R",
+      "native_weights": {
+        "84": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "手捩3.R",
+      "native_weights": {
+        "84": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "足D.L",
+      "native_weights": {
+        "105": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "Bip001_Leg_L_F",
+      "native_weights": {
+        "31": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "Bip001_Leg_L_M",
+      "native_weights": {
+        "31": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "Bip001_Leg_L_B",
+      "native_weights": {
+        "31": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "Bip001_Leg_R_B",
+      "native_weights": {
+        "31": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "足D.R",
+      "native_weights": {
+        "86": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "腕捩1.L",
+      "native_weights": {
+        "67": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "腕捩2.L",
+      "native_weights": {
+        "67": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "ひじ.L",
+      "native_weights": {
+        "103": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "腕捩.L",
+      "native_weights": {
+        "67": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "腕捩3.L",
+      "native_weights": {
+        "67": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "Bip001_Leg_R_F",
+      "native_weights": {
+        "31": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "Bip001_Leg_R_M",
+      "native_weights": {
+        "31": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "腕捩.R",
+      "native_weights": {
+        "64": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "腕捩3.R",
+      "native_weights": {
+        "64": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "中指１.L",
+      "native_weights": {
+        "93": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "中指２.L",
+      "native_weights": {
+        "94": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "薬指１.L",
+      "native_weights": {
+        "96": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "薬指２.L",
+      "native_weights": {
+        "97": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "中指０.L",
+      "native_weights": {
+        "104": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "中指３.L",
+      "native_weights": {
+        "95": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "小指１.L",
+      "native_weights": {
+        "99": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "小指０.L",
+      "native_weights": {
+        "104": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "薬指０.L",
+      "native_weights": {
+        "104": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "人指１.L",
+      "native_weights": {
+        "90": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "人指０.L",
+      "native_weights": {
+        "104": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "人指２.L",
+      "native_weights": {
+        "91": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "人指３.L",
+      "native_weights": {
+        "92": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "親指１.L",
+      "native_weights": {
+        "114": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "親指２.L",
+      "native_weights": {
+        "115": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "薬指３.L",
+      "native_weights": {
+        "98": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "小指２.L",
+      "native_weights": {
+        "100": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "小指３.L",
+      "native_weights": {
+        "101": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "手捩.R",
+      "native_weights": {
+        "84": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "中指０.R",
+      "native_weights": {
+        "85": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "小指０.R",
+      "native_weights": {
+        "85": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "薬指０.R",
+      "native_weights": {
+        "85": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "人指０.R",
+      "native_weights": {
+        "85": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "足薬指１.L",
+      "native_weights": {
+        "102": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "足小指１.L",
+      "native_weights": {
+        "102": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "足中指１.L",
+      "native_weights": {
+        "102": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "足首D.L",
+      "native_weights": {
+        "102": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "足親指１.L",
+      "native_weights": {
+        "102": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "足親指０.L",
+      "native_weights": {
+        "102": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "足人指１.L",
+      "native_weights": {
+        "102": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "足薬指２.L",
+      "native_weights": {
+        "102": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "足小指２.L",
+      "native_weights": {
+        "102": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "足人指２.L",
+      "native_weights": {
+        "102": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "足中指２.L",
+      "native_weights": {
+        "102": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "足先EX.L",
+      "native_weights": {
+        "106": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "ひざD.R",
+      "native_weights": {
+        "69": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "足首D.R",
+      "native_weights": {
+        "83": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "足薬指１.R",
+      "native_weights": {
+        "83": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "足小指１.R",
+      "native_weights": {
+        "83": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "足中指１.R",
+      "native_weights": {
+        "83": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "足親指１.R",
+      "native_weights": {
+        "83": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "足親指０.R",
+      "native_weights": {
+        "83": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "足人指１.R",
+      "native_weights": {
+        "83": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "足薬指２.R",
+      "native_weights": {
+        "83": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "足小指２.R",
+      "native_weights": {
+        "83": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "足人指２.R",
+      "native_weights": {
+        "83": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "足中指２.R",
+      "native_weights": {
+        "83": 1.0
+      },
+      "method": "anatomical_ancestor"
+    },
+    {
+      "source_bone": "足先EX.R",
+      "native_weights": {
+        "87": 1.0
+      },
+      "method": "anatomical"
+    },
+    {
+      "source_bone": "Dress_4_10",
+      "native_weights": {
+        "31": 0.5790871497123475,
+        "35": 0.11931480037448186,
+        "43": 0.3015980499131707
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_4_11",
+      "native_weights": {
+        "31": 0.8014534929747226,
+        "35": 0.050829108653866924,
+        "43": 0.1477173983714105
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_5_10",
+      "native_weights": {
+        "31": 0.5787641309922744,
+        "35": 0.10717100128498162,
+        "43": 0.314064867722744
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_5_11",
+      "native_weights": {
+        "31": 0.6669636234160394,
+        "35": 0.08026984728599389,
+        "43": 0.25276652929796656
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_4_8",
+      "native_weights": {
+        "31": 0.4386246383831067,
+        "35": 0.24454640227762656,
+        "43": 0.3168289593392667
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_3_8",
+      "native_weights": {
+        "31": 0.5649409806856547,
+        "35": 0.19341238690833149,
+        "43": 0.24164663240601378
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_2_11",
+      "native_weights": {
+        "31": 0.9701115649233586,
+        "35": 0.00841167014646784,
+        "43": 0.02147676493017357
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_2_12",
+      "native_weights": {
+        "108": 0.11255891506488547,
+        "31": 0.8874410849351145
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_2_10",
+      "native_weights": {
+        "31": 0.825099232376263,
+        "35": 0.05286534773905452,
+        "43": 0.12203541988468244
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_5_8",
+      "native_weights": {
+        "31": 0.3234767965091174,
+        "35": 0.28522612614663906,
+        "43": 0.3912970773442435
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_1_14",
+      "native_weights": {
+        "108": 0.4329916513883152,
+        "31": 0.5670083486116848
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_1_0",
+      "native_weights": {
+        "108": 0.43149695029625545,
+        "31": 0.5685030497037445
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_4_12",
+      "native_weights": {
+        "31": 0.9041856232509822,
+        "35": 0.025546024389165044,
+        "43": 0.07026835235985279
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_4_13",
+      "native_weights": {
+        "31": 0.981045492233769,
+        "35": 0.006017086070875206,
+        "43": 0.01293742169535583
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_5_12",
+      "native_weights": {
+        "31": 0.777068784159999,
+        "35": 0.05530591385069451,
+        "43": 0.16762530198930645
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_5_13",
+      "native_weights": {
+        "31": 0.8328395043649984,
+        "35": 0.050769111622563465,
+        "43": 0.1163913840124381
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_3_9",
+      "native_weights": {
+        "31": 0.6191280118880735,
+        "35": 0.13447424802462682,
+        "43": 0.2463977400872996
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_2_9",
+      "native_weights": {
+        "31": 0.7241014049899197,
+        "35": 0.09862022695551043,
+        "43": 0.17727836805456992
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_2_8",
+      "native_weights": {
+        "31": 0.6820897440756524,
+        "35": 0.14595857350680844,
+        "43": 0.1719516824175392
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_1_12",
+      "native_weights": {
+        "108": 0.24704716755793676,
+        "31": 0.7529528324420633
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_1_11",
+      "native_weights": {
+        "108": 0.0994064624492943,
+        "31": 0.9005935375507057
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_5_0",
+      "native_weights": {
+        "31": 0.8551707370306859,
+        "35": 0.07241437255132845,
+        "43": 0.07241489041798561
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_5_14",
+      "native_weights": {
+        "31": 0.8654310677641186,
+        "35": 0.05181005403011979,
+        "43": 0.08275887820576172
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_4_0",
+      "native_weights": {
+        "31": 0.9978777157363075,
+        "35": 0.0010611385113941925,
+        "43": 0.0010611457522983023
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_4_14",
+      "native_weights": {
+        "108": 0.022005704733042197,
+        "31": 0.9779942952669578
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_5_9",
+      "native_weights": {
+        "31": 0.38411779301140914,
+        "35": 0.22184605195165683,
+        "43": 0.394036155036934
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_4_9",
+      "native_weights": {
+        "31": 0.4983702833934499,
+        "35": 0.16562799543877033,
+        "43": 0.33600172116777977
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_3_10",
+      "native_weights": {
+        "31": 0.7362825434695011,
+        "35": 0.07451720852968549,
+        "43": 0.1892002480008134
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_1_10",
+      "native_weights": {
+        "31": 0.9008996768664292,
+        "35": 0.03199815764330278,
+        "43": 0.06710216549026804
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_1_13",
+      "native_weights": {
+        "108": 0.35293986247136067,
+        "31": 0.6470601375286393
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_0_14",
+      "native_weights": {
+        "108": 0.5003228921156664,
+        "31": 0.49967710788433356
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_0_13",
+      "native_weights": {
+        "108": 0.44583782782921444,
+        "31": 0.5541621721707856
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_0_0",
+      "native_weights": {
+        "108": 0.49163895386915957,
+        "31": 0.5083610461308404
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_0_8",
+      "native_weights": {
+        "31": 0.8422230700010898,
+        "35": 0.07355764962168052,
+        "43": 0.0842192803772297
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_0_9",
+      "native_weights": {
+        "31": 0.9095109457610759,
+        "35": 0.035224442571717564,
+        "43": 0.0552646116672065
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_1_8",
+      "native_weights": {
+        "31": 0.7718799755137457,
+        "35": 0.10633272829418214,
+        "43": 0.12178729619207218
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_1_9",
+      "native_weights": {
+        "31": 0.8136673178724068,
+        "35": 0.07065524500834439,
+        "43": 0.11567743711924897
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_2_14",
+      "native_weights": {
+        "108": 0.3198987153860241,
+        "31": 0.6801012846139759
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_2_13",
+      "native_weights": {
+        "108": 0.23282549931452856,
+        "31": 0.7671745006854714
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_3_14",
+      "native_weights": {
+        "108": 0.17926476551936266,
+        "31": 0.8207352344806373
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_3_13",
+      "native_weights": {
+        "108": 0.10964012145996138,
+        "31": 0.8903598785400386
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_2_0",
+      "native_weights": {
+        "108": 0.30872697096604595,
+        "31": 0.691273029033954
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_0_10",
+      "native_weights": {
+        "31": 0.9943463007609054,
+        "35": 0.0019216199509307459,
+        "43": 0.003732079288163926
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_0_11",
+      "native_weights": {
+        "108": 0.18580568753756044,
+        "31": 0.8141943124624396
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_1_7",
+      "native_weights": {
+        "31": 0.7718799755137457,
+        "35": 0.12178704709054448,
+        "43": 0.10633297739570984
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_0_12",
+      "native_weights": {
+        "108": 0.3302735915550822,
+        "31": 0.6697264084449178
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_3_12",
+      "native_weights": {
+        "108": 0.012668866377610999,
+        "31": 0.987331133622389
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_3_0",
+      "native_weights": {
+        "108": 0.16088819503784224,
+        "31": 0.8391118049621578
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_3_11",
+      "native_weights": {
+        "31": 0.8560442975772328,
+        "35": 0.03818359757753367,
+        "43": 0.10577210484523356
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_4_1",
+      "native_weights": {
+        "108": 0.02200753872211214,
+        "31": 0.9779924612778879
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_3_1",
+      "native_weights": {
+        "108": 0.17926568251389763,
+        "31": 0.8207343174861024
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_1_1",
+      "native_weights": {
+        "108": 0.43298981739924525,
+        "31": 0.5670101826007548
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_4_5",
+      "native_weights": {
+        "31": 0.5790858678920296,
+        "35": 0.3015985214922509,
+        "43": 0.11931561061571941
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_4_4",
+      "native_weights": {
+        "31": 0.8014560566153581,
+        "35": 0.14771516559942552,
+        "43": 0.050828777785216404
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_5_5",
+      "native_weights": {
+        "31": 0.5787622082617978,
+        "35": 0.31406584619376293,
+        "43": 0.10717194554443935
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_5_4",
+      "native_weights": {
+        "31": 0.666966187056675,
+        "35": 0.25276401285901545,
+        "43": 0.08026980008430952
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_4_7",
+      "native_weights": {
+        "31": 0.43855542008594817,
+        "35": 0.31687450592563965,
+        "43": 0.24457007398841216
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_3_7",
+      "native_weights": {
+        "31": 0.5649409806856547,
+        "35": 0.24164627179555925,
+        "43": 0.193412747518786
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_2_4",
+      "native_weights": {
+        "31": 0.9701122058335174,
+        "35": 0.021476270992747362,
+        "43": 0.00841152317373517
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_2_3",
+      "native_weights": {
+        "108": 0.11255983205942055,
+        "31": 0.8874401679405794
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_2_5",
+      "native_weights": {
+        "31": 0.825099232376263,
+        "35": 0.12203526676899124,
+        "43": 0.05286550085474573
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_5_7",
+      "native_weights": {
+        "31": 0.32347743741927626,
+        "35": 0.39129595687326924,
+        "43": 0.2852266057074545
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_4_3",
+      "native_weights": {
+        "31": 0.9041849823408232,
+        "35": 0.07026864213650517,
+        "43": 0.025546375522671548
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_4_2",
+      "native_weights": {
+        "31": 0.9810467740540867,
+        "35": 0.012936488184178748,
+        "43": 0.006016737761734537
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_5_3",
+      "native_weights": {
+        "31": 0.7770668614295224,
+        "35": 0.167626278491771,
+        "43": 0.055306860078706596
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_5_2",
+      "native_weights": {
+        "31": 0.8328395043649983,
+        "35": 0.11639072704138993,
+        "43": 0.05076976859361164
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_3_6",
+      "native_weights": {
+        "31": 0.6191273709779147,
+        "35": 0.2463979738068955,
+        "43": 0.1344746552151898
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_2_6",
+      "native_weights": {
+        "31": 0.7241007640797608,
+        "35": 0.17727856403175876,
+        "43": 0.09862067188848046
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_2_7",
+      "native_weights": {
+        "31": 0.6820897440756524,
+        "35": 0.17195138634054113,
+        "43": 0.1459588695838065
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_1_3",
+      "native_weights": {
+        "108": 0.24704716755793676,
+        "31": 0.7529528324420632
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_1_4",
+      "native_weights": {
+        "108": 0.09940737944382938,
+        "31": 0.9005926205561706
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_5_1",
+      "native_weights": {
+        "31": 0.8654336314047539,
+        "35": 0.08275668749509509,
+        "43": 0.051809681100150926
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_5_6",
+      "native_weights": {
+        "31": 0.3841184339215681,
+        "35": 0.3940356417429169,
+        "43": 0.221845924335515
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_4_6",
+      "native_weights": {
+        "31": 0.4983241378620109,
+        "35": 0.3359493807513935,
+        "43": 0.16572648138659554
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_3_5",
+      "native_weights": {
+        "31": 0.7362793389187068,
+        "35": 0.18920231127445997,
+        "43": 0.0745183498068333
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_1_5",
+      "native_weights": {
+        "31": 0.9008996768664291,
+        "35": 0.06710208242533677,
+        "43": 0.03199824070823406
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_1_2",
+      "native_weights": {
+        "108": 0.35293986247136067,
+        "31": 0.6470601375286393
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_0_1",
+      "native_weights": {
+        "108": 0.5003219751211314,
+        "31": 0.4996780248788686
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_0_2",
+      "native_weights": {
+        "108": 0.44583782782921444,
+        "31": 0.5541621721707856
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_0_7",
+      "native_weights": {
+        "31": 0.8422224290909309,
+        "35": 0.08421949060648838,
+        "43": 0.07355808030258072
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_0_6",
+      "native_weights": {
+        "31": 0.9095090230305993,
+        "35": 0.055265712620938975,
+        "43": 0.03522526434846171
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_1_6",
+      "native_weights": {
+        "31": 0.8136660360520889,
+        "35": 0.11567805414466611,
+        "43": 0.07065590980324499
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_2_1",
+      "native_weights": {
+        "108": 0.31989779839148913,
+        "31": 0.6801022016085109
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_2_2",
+      "native_weights": {
+        "108": 0.23282549931452856,
+        "31": 0.7671745006854714
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_3_2",
+      "native_weights": {
+        "108": 0.10963920446542641,
+        "31": 0.8903607955345736
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_0_5",
+      "native_weights": {
+        "31": 0.9943443780304287,
+        "35": 0.0037333443987579876,
+        "43": 0.0019222775708133092
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_0_4",
+      "native_weights": {
+        "108": 0.18580477054302547,
+        "31": 0.8141952294569745
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_0_3",
+      "native_weights": {
+        "108": 0.3302726745605471,
+        "31": 0.6697273254394529
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_3_3",
+      "native_weights": {
+        "108": 0.012667949383075916,
+        "31": 0.9873320506169241
+      },
+      "method": "native_coat_chain"
+    },
+    {
+      "source_bone": "Dress_3_4",
+      "native_weights": {
+        "31": 0.8560436566670739,
+        "35": 0.10577239074056437,
+        "43": 0.03818395259236172
+      },
+      "method": "native_coat_chain"
+    }
+  ],
+  "objects": [
+    {
+      "name": "NeuvilletteBody",
+      "part": "Body",
+      "material_index": 0,
+      "material": "Face_",
+      "vertices": 1498,
+      "triangles": 2396,
+      "diffuse_source": "F:\\GenshinMod\\.cache\\NeuvilletteCartethyiaBig\\..\\..\\Models\\cartethyiaBig\\textures\\Face_D.png"
+    },
+    {
+      "name": "Cart_Body_02",
+      "part": "Body",
+      "material_index": 2,
+      "material": "Face_Mouthin",
+      "vertices": 490,
+      "triangles": 730,
+      "diffuse_source": "F:\\GenshinMod\\.cache\\NeuvilletteCartethyiaBig\\..\\..\\Models\\cartethyiaBig\\textures\\Face_D.png"
+    },
+    {
+      "name": "Cart_Body_03",
+      "part": "Body",
+      "material_index": 3,
+      "material": "Face_Eyebrow",
+      "vertices": 258,
+      "triangles": 288,
+      "diffuse_source": "F:\\GenshinMod\\.cache\\NeuvilletteCartethyiaBig\\..\\..\\Models\\cartethyiaBig\\textures\\Face_D.png"
+    },
+    {
+      "name": "Cart_Body_04",
+      "part": "Body",
+      "material_index": 4,
+      "material": "Face_Eyelash",
+      "vertices": 682,
+      "triangles": 780,
+      "diffuse_source": "F:\\GenshinMod\\.cache\\NeuvilletteCartethyiaBig\\..\\..\\Models\\cartethyiaBig\\textures\\Face_D.png"
+    },
+    {
+      "name": "Cart_Body_05",
+      "part": "Body",
+      "material_index": 5,
+      "material": "Face_Eyewhite",
+      "vertices": 196,
+      "triangles": 200,
+      "diffuse_source": "F:\\GenshinMod\\.cache\\NeuvilletteCartethyiaBig\\..\\..\\Models\\cartethyiaBig\\textures\\Face_D.png"
+    },
+    {
+      "name": "Cart_Body_06",
+      "part": "Body",
+      "material_index": 6,
+      "material": "Eye_",
+      "vertices": 290,
+      "triangles": 504,
+      "diffuse_source": "F:\\GenshinMod\\.cache\\NeuvilletteCartethyiaBig\\..\\..\\Models\\cartethyiaBig\\textures\\Eye_D.png"
+    },
+    {
+      "name": "NeuvilletteDress",
+      "part": "Dress",
+      "material_index": 8,
+      "material": "Cloth",
+      "vertices": 5829,
+      "triangles": 6926,
+      "diffuse_source": "F:\\GenshinMod\\.cache\\NeuvilletteCartethyiaBig\\..\\..\\Models\\cartethyiaBig\\textures\\Cloth_D.png"
+    },
+    {
+      "name": "Cart_Dress_09",
+      "part": "Dress",
+      "material_index": 9,
+      "material": "Cloth_Metal",
+      "vertices": 533,
+      "triangles": 748,
+      "diffuse_source": "F:\\GenshinMod\\.cache\\NeuvilletteCartethyiaBig\\..\\..\\Models\\cartethyiaBig\\textures\\Cloth_Metal.png"
+    },
+    {
+      "name": "Cart_Body_10",
+      "part": "Body",
+      "material_index": 10,
+      "material": "Up_",
+      "vertices": 8755,
+      "triangles": 14938,
+      "diffuse_source": "F:\\GenshinMod\\.cache\\NeuvilletteCartethyiaBig\\..\\..\\Models\\cartethyiaBig\\textures\\Up_D.png"
+    },
+    {
+      "name": "Cart_Dress_11",
+      "part": "Dress",
+      "material_index": 11,
+      "material": "Up_Cloth",
+      "vertices": 2700,
+      "triangles": 3470,
+      "diffuse_source": "F:\\GenshinMod\\.cache\\NeuvilletteCartethyiaBig\\..\\..\\Models\\cartethyiaBig\\textures\\Up_D.png"
+    },
+    {
+      "name": "Cart_Dress_12",
+      "part": "Dress",
+      "material_index": 12,
+      "material": "Up_Dress",
+      "vertices": 2784,
+      "triangles": 3754,
+      "diffuse_source": "F:\\GenshinMod\\.cache\\NeuvilletteCartethyiaBig\\..\\..\\Models\\cartethyiaBig\\textures\\Up_D.png"
+    },
+    {
+      "name": "Cart_Body_13",
+      "part": "Body",
+      "material_index": 13,
+      "material": "Up_Belt",
+      "vertices": 1032,
+      "triangles": 1054,
+      "diffuse_source": "F:\\GenshinMod\\.cache\\NeuvilletteCartethyiaBig\\..\\..\\Models\\cartethyiaBig\\textures\\Up_D.png"
+    },
+    {
+      "name": "Cart_Body_14",
+      "part": "Body",
+      "material_index": 14,
+      "material": "Up_Metal",
+      "vertices": 416,
+      "triangles": 380,
+      "diffuse_source": "F:\\GenshinMod\\.cache\\NeuvilletteCartethyiaBig\\..\\..\\Models\\cartethyiaBig\\textures\\Up_Metal.png"
+    },
+    {
+      "name": "Cart_Body_15",
+      "part": "Body",
+      "material_index": 15,
+      "material": "Up_Skin",
+      "vertices": 10059,
+      "triangles": 18014,
+      "diffuse_source": "F:\\GenshinMod\\.cache\\NeuvilletteCartethyiaBig\\..\\..\\Models\\cartethyiaBig\\textures\\Up_Skin.png"
+    },
+    {
+      "name": "Cart_Body_16",
+      "part": "Body",
+      "material_index": 16,
+      "material": "Down_",
+      "vertices": 2186,
+      "triangles": 2660,
+      "diffuse_source": "F:\\GenshinMod\\.cache\\NeuvilletteCartethyiaBig\\..\\..\\Models\\cartethyiaBig\\textures\\Down_D.png"
+    },
+    {
+      "name": "Cart_Body_17",
+      "part": "Body",
+      "material_index": 17,
+      "material": "Down_Metal",
+      "vertices": 7108,
+      "triangles": 6634,
+      "diffuse_source": "F:\\GenshinMod\\.cache\\NeuvilletteCartethyiaBig\\..\\..\\Models\\cartethyiaBig\\textures\\Down_Metal.png"
+    },
+    {
+      "name": "Cart_Body_18",
+      "part": "Body",
+      "material_index": 18,
+      "material": "Down_Ear",
+      "vertices": 480,
+      "triangles": 320,
+      "diffuse_source": "F:\\GenshinMod\\.cache\\NeuvilletteCartethyiaBig\\..\\..\\Models\\cartethyiaBig\\textures\\Down_D.png"
+    },
+    {
+      "name": "Cart_Body_19",
+      "part": "Body",
+      "material_index": 19,
+      "material": "Down_Hairpin",
+      "vertices": 3116,
+      "triangles": 2984,
+      "diffuse_source": "F:\\GenshinMod\\.cache\\NeuvilletteCartethyiaBig\\..\\..\\Models\\cartethyiaBig\\textures\\Down_D.png"
+    },
+    {
+      "name": "Cart_Body_20",
+      "part": "Body",
+      "material_index": 20,
+      "material": "Down_Horn",
+      "vertices": 268,
+      "triangles": 350,
+      "diffuse_source": "F:\\GenshinMod\\.cache\\NeuvilletteCartethyiaBig\\..\\..\\Models\\cartethyiaBig\\textures\\Down_D.png"
+    },
+    {
+      "name": "Cart_Body_21",
+      "part": "Body",
+      "material_index": 21,
+      "material": "Down_Flower",
+      "vertices": 4369,
+      "triangles": 3709,
+      "diffuse_source": "F:\\GenshinMod\\.cache\\NeuvilletteCartethyiaBig\\..\\..\\Models\\cartethyiaBig\\textures\\Down_D.png"
+    },
+    {
+      "name": "Cart_Body_22",
+      "part": "Body",
+      "material_index": 22,
+      "material": "Down_Glove",
+      "vertices": 6301,
+      "triangles": 6778,
+      "diffuse_source": "F:\\GenshinMod\\.cache\\NeuvilletteCartethyiaBig\\..\\..\\Models\\cartethyiaBig\\textures\\Down_D.png"
+    },
+    {
+      "name": "NeuvilletteHead",
+      "part": "Head",
+      "material_index": 23,
+      "material": "Hair_Back",
+      "vertices": 9258,
+      "triangles": 10424,
+      "diffuse_source": "F:\\GenshinMod\\.cache\\NeuvilletteCartethyiaBig\\..\\..\\Models\\cartethyiaBig\\textures\\Hair_D.png"
+    },
+    {
+      "name": "Cart_Body_25",
+      "part": "Body",
+      "material_index": 25,
+      "material": "Hair_Bangs",
+      "vertices": 6420,
+      "triangles": 6515,
+      "diffuse_source": "F:\\GenshinMod\\.cache\\NeuvilletteCartethyiaBig\\..\\..\\Models\\cartethyiaBig\\textures\\Bangs_D.png"
+    },
+    {
+      "name": "Cart_Dress_27",
+      "part": "Dress",
+      "material_index": 27,
+      "material": "Alpha",
+      "vertices": 1569,
+      "triangles": 2054,
+      "diffuse_source": "F:\\GenshinMod\\.cache\\NeuvilletteCartethyiaBig\\..\\..\\Models\\cartethyiaBig\\textures\\Alpha_D.png"
+    }
+  ],
+  "excluded_overlay_materials": [
+    "Face+",
+    "Eye_Hi",
+    "Hair_Back+",
+    "Hair_Bangs+",
+    "Star",
+    "Facial"
+  ],
+  "four_weight_truncated_source_vertices": 840,
+  "train_fit": "DressTie transforms keep rear train above ground at native character scale; source files unchanged.",
+  "physics": "Native Neuvillette hair and coat chains only; no new MMD rigid bodies or collisions.",
+  "preview_rig": "Estimated pivots from reference weight transitions, not extracted game skeleton matrices."
+}

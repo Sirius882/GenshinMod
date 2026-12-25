@@ -1,0 +1,201 @@
+{
+  "version": "0.7.10",
+  "date": "2026-11-05",
+  "status": "deployed_candidate_pending_user_observation",
+  "feedback": "裙子的下表面是错误的黑色，尝试修复。",
+  "images": [
+    "C:\\Users\\qhd\\Pictures\\Screenshots\\Snipaste_2026-11-05_21-28-02.png",
+    "C:\\Users\\qhd\\Pictures\\Screenshots\\Snipaste_2026-11-05_21-30-25.png"
+  ],
+  "scope": "Skirt material37 only,13200 indices at227670.",
+  "hypothesis": "One-sided native color can leave the underside covered by the inverted outline hull; current color CustomShader inherits native culling and the material was drawn in outline passes too. No actual game draw trace obtained, so this is a candidate cause rather than confirmed unique cause.",
+  "mesh_audit": {
+    "vertices": 2456,
+    "faces": 4400,
+    "inward_faces": 1004,
+    "normal_vs_winding_mismatch": 0,
+    "degenerate": 0,
+    "coincident_faces": 0,
+    "normal_length_range": [
+      0.9996745359440842,
+      1.0003354984291288
+    ],
+    "vertex_colors_min": [
+      113,
+      20,
+      21,
+      0
+    ],
+    "vertex_colors_max": [
+      253,
+      253,
+      253,
+      0
+    ],
+    "dark_uv_vertices": 0
+  },
+  "fix": {
+    "native_color_cull": "none",
+    "skipped_outline_VS_filters": [
+      37730.0,
+      37730.3
+    ],
+    "unknown_non_color_passes": "original draw retained",
+    "foreground_opacity": 0.7,
+    "transparency": 0.3
+  },
+  "synthetic_gpu": {
+    "D3D11_WARP": true,
+    "actual_composite_shader_sha256": "5185c7bb40d00fa19de32ec51327fbf4c2422d4b8e67552a1aef24a8bd8642cd",
+    "opacity": 0.7,
+    "both_windings_HDR_cases": [
+      {
+        "winding": 0,
+        "foreground": [
+          0.8,
+          0.25,
+          0.4
+        ],
+        "background": [
+          0.1,
+          0.2,
+          0.3
+        ],
+        "decoded": [
+          0.5898632407188416,
+          0.23499999940395355,
+          0.3699316382408142
+        ],
+        "expected": [
+          0.58986328125,
+          0.235,
+          0.369931640625
+        ]
+      },
+      {
+        "winding": 1,
+        "foreground": [
+          0.8,
+          0.25,
+          0.4
+        ],
+        "background": [
+          0.1,
+          0.2,
+          0.3
+        ],
+        "decoded": [
+          0.5898632407188416,
+          0.23499999940395355,
+          0.3699316382408142
+        ],
+        "expected": [
+          0.58986328125,
+          0.235,
+          0.369931640625
+        ]
+      },
+      {
+        "winding": 0,
+        "foreground": [
+          1,
+          0.1,
+          0.1
+        ],
+        "background": [
+          0.02,
+          0.03,
+          20
+        ],
+        "decoded": [
+          0.7060000150216319,
+          0.07898291015813391,
+          6.069983935817618
+        ],
+        "expected": [
+          0.706,
+          0.07898291015625,
+          6.069982910156251
+        ]
+      },
+      {
+        "winding": 1,
+        "foreground": [
+          1,
+          0.1,
+          0.1
+        ],
+        "background": [
+          0.02,
+          0.03,
+          20
+        ],
+        "decoded": [
+          0.7060000150216319,
+          0.07898291015813391,
+          6.069983935817618
+        ],
+        "expected": [
+          0.706,
+          0.07898291015625,
+          6.069982910156251
+        ]
+      },
+      {
+        "winding": 0,
+        "foreground": [
+          20,
+          2,
+          0.05
+        ],
+        "background": [
+          0.01,
+          0.01,
+          0.01
+        ],
+        "decoded": [
+          14.003000301620716,
+          1.402658232920634,
+          0.037980772003692626
+        ],
+        "expected": [
+          14.003,
+          1.402658203125,
+          0.03798077392578125
+        ]
+      },
+      {
+        "winding": 1,
+        "foreground": [
+          20,
+          2,
+          0.05
+        ],
+        "background": [
+          0.01,
+          0.01,
+          0.01
+        ],
+        "decoded": [
+          14.003000301620716,
+          1.402658232920634,
+          0.037980772003692626
+        ],
+        "expected": [
+          14.003,
+          1.402658203125,
+          0.03798077392578125
+        ]
+      }
+    ],
+    "old_one_sided_color_missing_reproduced": true,
+    "native_normals_and_material_metadata_preserved": true,
+    "continuous_pixels_no_dither": true,
+    "limits": "Synthetic native MRT fixture, no game shader execution or real depth/stencil/outline identification. Game underside appearance remains unverified."
+  },
+  "other_39_material_commands_preserved": true,
+  "all_geometry_weights_uv_indices_textures_and_composite_shader_identical": true,
+  "authoring_project_changed": false,
+  "game_verified": false,
+  "limits": "Skirt outline silhouette is intentionally omitted for recognized outline filters. Unknown outline variants may still need matching. Native backface lighting, depth/stencil and final game/HDR appearance not verified; native shading normals have not been flipped or brightened."
+}

@@ -1,0 +1,12 @@
+{
+  "date": "2026-10-16",
+  "version": "0.2",
+  "status": "arm_idle_pose_rejected_by_user",
+  "feedback": "手臂有问题。该姿势下应该如图所示手臂自然下垂，而非如此撑开。",
+  "screenshots": [
+    "C:/Users/qhd/Videos/Captures/原神 2026_10_16 15_51_59.png",
+    "C:/Users/qhd/Videos/Captures/原神 2026_10_16 15_52_17.png"
+  ],
+  "previous_commit": "7bf971d",
+  "other_appearance_not_marked_accepted": true
+}

@@ -1,12 +1,12 @@
 {
-  "date": "2026-10-14",
-  "status": "source_mouth_morphs_restored_runtime_bridge_pending",
+  "date": "2026-10-16",
+  "status": "abandoned_at_user_request_after_game_failure",
   "source_pmx": "Models/deniaRed/deniaRed.pmx",
   "source_scale": 0.08,
   "axis_mapping": "v0.8 PMX dx,dy,dz -> editor .08dx,.08dy,-.08dz; v0.10 additionally reflects local X, so mouth deltas use -.08dx,.08dy,-.08dz.",
   "mouth_morph_count": 57,
   "source_mouth_vertices": 1108,
-  "runtime_binding": "Denia lips, jaw and oral geometry are restored; exported rest vertices use head group 4; native per-frame animation transfer not implemented",
+  "runtime_binding": "v0.21 static actual Denia face, head group 4; native speech bridge removed.",
   "objects": [
     {
       "object": "DeniaRed_Body_04",
@@ -137026,9 +137026,9 @@
     "editor_open_A_preview_inspected": true,
     "source_ids_rechecked_after_face_restore": true
   },
-  "candidate": "v0.10",
+  "candidate": "v0.20",
   "source_morph_collection": "TravelerGirlBody",
-  "game_test": "speech and jaw not implemented; not accepted",
+  "game_test": "v0.19 user reported no effect; v0.20 resource flow revised, game speech/jaw not yet accepted",
   "source_restore_checks_candidate": "v0.8",
   "appearance_transform": {
     "local_xyz_scale": [
@@ -137042,6 +137042,10 @@
       1
     ],
     "source_ids": "unchanged",
-    "native_runtime_bridge": "still unimplemented"
-  }
+    "native_runtime_bridge": "Historical v0.10 appearance reflection had no runtime speech bridge; current v0.20 runtime state is recorded at top-level runtime_binding."
+  },
+  "source_mapping_date": "2026-10-14",
+  "source_morph_authoring_candidate": "v0.10",
+  "user_feedback": "口型没做好，不做了。",
+  "runtime_enabled": false
 }

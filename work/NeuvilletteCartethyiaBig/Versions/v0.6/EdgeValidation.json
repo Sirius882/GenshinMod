@@ -1,0 +1,12 @@
+{
+  "version": "0.6",
+  "date": "2026-10-17",
+  "status": "v04_edge_changes_reverted_at_user_request",
+  "user_feedback": "v0.4 edge drawing became stranger; revert and compare supplied Neuvillette.ini",
+  "rasterizer_state_merge_count": 0,
+  "geometry_custom_shaders_keep_v03_cull_none": true,
+  "coverage_mask_source": "cf0fc79 / v0.3, three files byte identical",
+  "historical_report": "Versions/v0.5/EdgeValidation.json",
+  "render_validation": "RenderValidation.json",
+  "actual_game_aa_verified": false
+}

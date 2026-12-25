@@ -1,0 +1,53 @@
+{
+  "date": "2026-10-16",
+  "version": "0.5",
+  "status": "offline_pass_pending_game_observation",
+  "target": "Neuvillette default outfit",
+  "source_pmx": "Models/cartethyiaBig/cartethyiaBig.pmx",
+  "source_files_unchanged": 55,
+  "geometry_uniform_scale": 0.73,
+  "source_vertex_max_error": 5.960464477539063e-08,
+  "export_vertices": 70867,
+  "triangles": 85977,
+  "material_draws": 24,
+  "source_palette": 529,
+  "native_palette": 116,
+  "coplanar_triangles_removed": 10633,
+  "package_report": "NaturalPackageValidation.json",
+  "binding_report": "NaturalBinding.json",
+  "pose_report": "NaturalPoseValidation.json",
+  "retarget_shader_report": "RetargetValidation.json",
+  "editor_report": "EditorValidation.json",
+  "pose_cases": 26,
+  "max_edge_ratio": 1.9324639543264432,
+  "edges_above_2x": 0,
+  "unchanged_material_assets_verified_by_hash": 14,
+  "material_shader_validation": "FabricComposite and cutout implementation unchanged; rasterizer state preservation inspected in GIMI source; actual in-game AA/shadows remain unverified.",
+  "texture_validation": "13 unchanged DDS plus three continuous-alpha masks validated in EdgeValidation.json",
+  "actual_game_tested": false,
+  "known_limits": [
+    "Original long train extends below feet; no compression was applied.",
+    "No game facial animation or new cloth collision physics.",
+    "Current game execution, shadows and all real actions require user observation."
+  ],
+  "arm_rest_alignment": "ArmRestAlignment.json",
+  "arm_rest_basis_corrected_source_bones": 65,
+  "arm_ornament_changed_blend_records": 507,
+  "geometry_buffers_byte_identical_to_v02": true,
+  "game_acceptance": "pending_user_front_strip_observation; earlier action and edge acceptance not inferred",
+  "cloth_binding_report": "ClothBinding.json",
+  "edge_report": "EdgeValidation.json",
+  "waist_changed_export_blend_records": 310,
+  "waist_changed_materials": [
+    12
+  ],
+  "front_strip_binding_report": "FrontStripBinding.json",
+  "front_strip_contact_report": "FrontStripValidation.json",
+  "front_strip_changed_export_blend_records": 2312,
+  "front_strip_changed_materials": [
+    11,
+    16
+  ],
+  "front_free_hem_roots_reparented": 8,
+  "geometry_and_textures_byte_identical_to_v04": true
+}

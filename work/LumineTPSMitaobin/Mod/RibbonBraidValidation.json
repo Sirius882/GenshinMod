@@ -1,6 +1,6 @@
 {
   "status": "offline_checks_passed_pending_game_observation",
-  "version": "0.7.1",
+  "version": "0.7.4",
   "date": "2026-10-15",
   "geometry_normals_tangents_indices_uv_dds_preserved": false,
   "legacy_blend_preserved_as_fallback": true,
@@ -29,7 +29,7 @@
           0,
           0
         ],
-        "head_relative_same_motion_max_error": 2.862881842702336e-08
+        "head_relative_same_motion_max_error": 6.528567553232278e-08
       },
       {
         "angles_degrees": [
@@ -37,7 +37,7 @@
           0,
           0
         ],
-        "head_relative_same_motion_max_error": 5.960464477539063e-08
+        "head_relative_same_motion_max_error": 8.940696716308594e-08
       },
       {
         "angles_degrees": [
@@ -45,7 +45,7 @@
           30,
           0
         ],
-        "head_relative_same_motion_max_error": 3.771856427192688e-08
+        "head_relative_same_motion_max_error": 8.940696716308594e-08
       },
       {
         "angles_degrees": [
@@ -53,7 +53,7 @@
           0,
           -35
         ],
-        "head_relative_same_motion_max_error": 5.4016709327697754e-08
+        "head_relative_same_motion_max_error": 7.147900760173798e-08
       },
       {
         "angles_degrees": [
@@ -61,7 +61,7 @@
           -25,
           30
         ],
-        "head_relative_same_motion_max_error": 4.470348358154297e-08
+        "head_relative_same_motion_max_error": 8.940696716308594e-08
       }
     ],
     "singular_attachment_fallback_case": true,
@@ -114,10 +114,10 @@
   "current_game_draw_verified": false,
   "game_motion_tested": false,
   "collision_system_added": false,
-  "limits": "Both braids reuse native cape simulation with identical linear transforms and separate head-relative roots. No new hair/body collision constraints. Smooth raised rest shape reduces torso proximity; game draw and full motion still require user observation.",
+  "limits": "Native same-direction motion retained after right root translation. No new hair/shoulder collision constraints. Current motion and shoulder clearance require user game observation.",
   "indices_uv_weights_dds_preserved": true,
   "binding_records_changed_since_v07": 0,
-  "geometry_update": "BraidLiftValidation.json",
+  "geometry_update": "RootClearanceValidation.json",
   "same_direction_motion": true,
   "right_reflection_removed": true,
   "binding_records_changed_vs_v062": 16130,
@@ -134,5 +134,8 @@
       "material": 24,
       "records": 2540
     }
-  ]
+  ],
+  "motion_parameters_unchanged_since_v071": false,
+  "right_motion_pivot_translated": true,
+  "motion_linear_basis_preserved": true
 }

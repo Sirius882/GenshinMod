@@ -1,0 +1,33 @@
+{
+  "candidate": "v0.15",
+  "restored_hair_from_git": "1225a91",
+  "hair_mesh_exact_v013": true,
+  "all_other_28_meshes_exact_v014": true,
+  "virtual_editor_bones_restored": 12,
+  "max_editor_bone_matrix_error": 0.0,
+  "native_editor_bones_preserved": true,
+  "fur_backing_brooch_geometry_preserved": true,
+  "game_motion_tested": false,
+  "hair_fingerprint": "8c3d19446c22288b03a22a38d8e8b2fbcd0eef26e3ffb7009359eefbd997693d",
+  "saved_blend_reopen": {
+    "mesh_count": 29,
+    "all_fingerprints_match": true
+  },
+  "saved_blend_sha256": "957d14ec632a3ce3d84f2f9bbd0d8fd2d8f92c44455096aab46c9ab2a44b7135",
+  "status": "selective_rollback_offline_verified_pending_game_observation",
+  "date": "2026-10-15",
+  "runtime_files_restored_exactly_from_v013": {
+    "HairBlend.buf": "c93c8b5484e1d60f27d39f47ad615f3a112d714a42b0894b1b21e4cd1fa7204f",
+    "TravelerGirlBlend.buf": "e5d623a9837a1d6440e9205781cc371ec318099c7b8c7007f5429d4015b6d5b6",
+    "HairTransforms.buf": "7d9ac34105189ee2f0d33f3c5fdd3982d7127d3c24e560b3e7217ca95ce62bf9",
+    "HairRibbonSkinning.hlsl": "bb104386adb68e7fa14a4a8effbf8fcd8a7b73d300e59fd25ee35211b943be1d"
+  },
+  "changed_HairBlend.buf_records": 10690,
+  "changed_TravelerGirlBlend.buf_records": 10689,
+  "position_normals_tangents_exact_v014": true,
+  "position_sha256": "ea84c8469db7faad22c6f1cf706f6510f157a7e6420ec60cb331ef9e2c1de8b0",
+  "executable_ini_unchanged": true,
+  "retained_v014_fur_binding_sha256": "7a524e7b7400ae6d5876c12aea749b86544cf6a6ad91155754e83488189a04b4",
+  "historical_shader_tests_not_rerun": true,
+  "known_limits": "Restored v0.13 may retain reported neck motion discontinuity and running intersections. No new collision solver. No actual game draw or motion verification."
+}

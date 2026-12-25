@@ -1,0 +1,766 @@
+{
+  "poses": 29,
+  "worst": {
+    "Body": 1.96668,
+    "Fallback": 1.93483
+  },
+  "shared_root_vertices": 53,
+  "pivots": "Approximated from the MavuikaMod bind pose. The live palette uses D3D11 WARP with the shipped CS.",
+  "game_tested": false,
+  "results": [
+    {
+      "case": "rest",
+      "Body": {
+        "max_ratio": 1.00051,
+        "over_2": 0,
+        "over_1_6": 0,
+        "worst": "CrownBraid",
+        "edge": [
+          55387,
+          55426
+        ],
+        "hair_max_ratio": 1.0002
+      },
+      "Fallback": {
+        "max_ratio": 1.00051,
+        "over_2": 0,
+        "over_1_6": 0,
+        "worst": "CrownBraid",
+        "edge": [
+          55387,
+          55426
+        ],
+        "hair_max_ratio": 1.0002
+      },
+      "split_seam_max_m": 0.0
+    },
+    {
+      "case": "bend-30",
+      "Body": {
+        "max_ratio": 1.42067,
+        "over_2": 0,
+        "over_1_6": 0,
+        "worst": "SkirtRibbons",
+        "edge": [
+          106682,
+          106713
+        ],
+        "hair_max_ratio": 1.01587
+      },
+      "Fallback": {
+        "max_ratio": 1.42067,
+        "over_2": 0,
+        "over_1_6": 0,
+        "worst": "SkirtRibbons",
+        "edge": [
+          106682,
+          106713
+        ],
+        "hair_max_ratio": 1.01587
+      },
+      "split_seam_max_m": 0.0
+    },
+    {
+      "case": "twist-35",
+      "Body": {
+        "max_ratio": 1.39922,
+        "over_2": 0,
+        "over_1_6": 0,
+        "worst": "Veil",
+        "edge": [
+          77478,
+          77559
+        ],
+        "hair_max_ratio": 1.39922
+      },
+      "Fallback": {
+        "max_ratio": 1.39922,
+        "over_2": 0,
+        "over_1_6": 0,
+        "worst": "Veil",
+        "edge": [
+          77478,
+          77559
+        ],
+        "hair_max_ratio": 1.39922
+      },
+      "split_seam_max_m": 0.0
+    },
+    {
+      "case": "turn-50",
+      "Body": {
+        "max_ratio": 1.61306,
+        "over_2": 0,
+        "over_1_6": 3,
+        "worst": "Veil",
+        "edge": [
+          77841,
+          78229
+        ],
+        "hair_max_ratio": 1.61306
+      },
+      "Fallback": {
+        "max_ratio": 1.61306,
+        "over_2": 0,
+        "over_1_6": 3,
+        "worst": "Veil",
+        "edge": [
+          77841,
+          78229
+        ],
+        "hair_max_ratio": 1.61306
+      },
+      "split_seam_max_m": 0.0
+    },
+    {
+      "case": "nod-24",
+      "Body": {
+        "max_ratio": 1.34942,
+        "over_2": 0,
+        "over_1_6": 0,
+        "worst": "SkinBoots",
+        "edge": [
+          19898,
+          19918
+        ],
+        "hair_max_ratio": 1.1158
+      },
+      "Fallback": {
+        "max_ratio": 1.34942,
+        "over_2": 0,
+        "over_1_6": 0,
+        "worst": "SkinBoots",
+        "edge": [
+          19898,
+          19918
+        ],
+        "hair_max_ratio": 1.1158
+      },
+      "split_seam_max_m": 0.0
+    },
+    {
+      "case": "wrist-28",
+      "Body": {
+        "max_ratio": 1.51743,
+        "over_2": 0,
+        "over_1_6": 0,
+        "worst": "SkinBoots",
+        "edge": [
+          21036,
+          22255
+        ],
+        "hair_max_ratio": 1.0002
+      },
+      "Fallback": {
+        "max_ratio": 1.51743,
+        "over_2": 0,
+        "over_1_6": 0,
+        "worst": "SkinBoots",
+        "edge": [
+          21036,
+          22255
+        ],
+        "hair_max_ratio": 1.0002
+      },
+      "split_seam_max_m": 0.0
+    },
+    {
+      "case": "leg-32",
+      "Body": {
+        "max_ratio": 1.47734,
+        "over_2": 0,
+        "over_1_6": 0,
+        "worst": "Coat",
+        "edge": [
+          85392,
+          85551
+        ],
+        "hair_max_ratio": 1.0002
+      },
+      "Fallback": {
+        "max_ratio": 1.44921,
+        "over_2": 0,
+        "over_1_6": 0,
+        "worst": "SkinBoots",
+        "edge": [
+          11275,
+          11287
+        ],
+        "hair_max_ratio": 1.0002
+      },
+      "split_seam_max_m": 0.0
+    },
+    {
+      "case": "stride-1",
+      "Body": {
+        "max_ratio": 1.65752,
+        "over_2": 0,
+        "over_1_6": 14,
+        "worst": "Coat",
+        "edge": [
+          85393,
+          85553
+        ],
+        "hair_max_ratio": 1.20063
+      },
+      "Fallback": {
+        "max_ratio": 1.57963,
+        "over_2": 0,
+        "over_1_6": 0,
+        "worst": "SkinBoots",
+        "edge": [
+          12462,
+          12463
+        ],
+        "hair_max_ratio": 1.20063
+      },
+      "split_seam_max_m": 0.0
+    },
+    {
+      "case": "run-1",
+      "Body": {
+        "max_ratio": 1.96668,
+        "over_2": 0,
+        "over_1_6": 166,
+        "worst": "Coat",
+        "edge": [
+          85393,
+          85553
+        ],
+        "hair_max_ratio": 1.45027
+      },
+      "Fallback": {
+        "max_ratio": 1.81956,
+        "over_2": 0,
+        "over_1_6": 47,
+        "worst": "SkinBoots",
+        "edge": [
+          11275,
+          11287
+        ],
+        "hair_max_ratio": 1.45027
+      },
+      "split_seam_max_m": 0.0
+    },
+    {
+      "case": "turn_sway-1",
+      "Body": {
+        "max_ratio": 1.4481,
+        "over_2": 0,
+        "over_1_6": 0,
+        "worst": "Veil",
+        "edge": [
+          77841,
+          78229
+        ],
+        "hair_max_ratio": 1.4481
+      },
+      "Fallback": {
+        "max_ratio": 1.4481,
+        "over_2": 0,
+        "over_1_6": 0,
+        "worst": "Veil",
+        "edge": [
+          77841,
+          78229
+        ],
+        "hair_max_ratio": 1.4481
+      },
+      "split_seam_max_m": 0.0
+    },
+    {
+      "case": "bend30",
+      "Body": {
+        "max_ratio": 1.46111,
+        "over_2": 0,
+        "over_1_6": 0,
+        "worst": "Veil",
+        "edge": [
+          78032,
+          78247
+        ],
+        "hair_max_ratio": 1.46111
+      },
+      "Fallback": {
+        "max_ratio": 1.46111,
+        "over_2": 0,
+        "over_1_6": 0,
+        "worst": "Veil",
+        "edge": [
+          78032,
+          78247
+        ],
+        "hair_max_ratio": 1.46111
+      },
+      "split_seam_max_m": 0.0
+    },
+    {
+      "case": "twist35",
+      "Body": {
+        "max_ratio": 1.39922,
+        "over_2": 0,
+        "over_1_6": 0,
+        "worst": "Veil",
+        "edge": [
+          78178,
+          78259
+        ],
+        "hair_max_ratio": 1.39922
+      },
+      "Fallback": {
+        "max_ratio": 1.39922,
+        "over_2": 0,
+        "over_1_6": 0,
+        "worst": "Veil",
+        "edge": [
+          78178,
+          78259
+        ],
+        "hair_max_ratio": 1.39922
+      },
+      "split_seam_max_m": 0.0
+    },
+    {
+      "case": "turn50",
+      "Body": {
+        "max_ratio": 1.74177,
+        "over_2": 0,
+        "over_1_6": 145,
+        "worst": "CrownBraid",
+        "edge": [
+          56818,
+          56819
+        ],
+        "hair_max_ratio": 1.63364
+      },
+      "Fallback": {
+        "max_ratio": 1.74177,
+        "over_2": 0,
+        "over_1_6": 145,
+        "worst": "CrownBraid",
+        "edge": [
+          56818,
+          56819
+        ],
+        "hair_max_ratio": 1.63364
+      },
+      "split_seam_max_m": 0.0
+    },
+    {
+      "case": "nod24",
+      "Body": {
+        "max_ratio": 1.60297,
+        "over_2": 0,
+        "over_1_6": 1,
+        "worst": "Locks",
+        "edge": [
+          75154,
+          75322
+        ],
+        "hair_max_ratio": 1.60297
+      },
+      "Fallback": {
+        "max_ratio": 1.60297,
+        "over_2": 0,
+        "over_1_6": 1,
+        "worst": "Locks",
+        "edge": [
+          75154,
+          75322
+        ],
+        "hair_max_ratio": 1.60297
+      },
+      "split_seam_max_m": 0.0
+    },
+    {
+      "case": "wrist28",
+      "Body": {
+        "max_ratio": 1.46724,
+        "over_2": 0,
+        "over_1_6": 0,
+        "worst": "SkinBoots",
+        "edge": [
+          8764,
+          8765
+        ],
+        "hair_max_ratio": 1.0002
+      },
+      "Fallback": {
+        "max_ratio": 1.46724,
+        "over_2": 0,
+        "over_1_6": 0,
+        "worst": "SkinBoots",
+        "edge": [
+          8764,
+          8765
+        ],
+        "hair_max_ratio": 1.0002
+      },
+      "split_seam_max_m": 0.0
+    },
+    {
+      "case": "leg32",
+      "Body": {
+        "max_ratio": 1.47734,
+        "over_2": 0,
+        "over_1_6": 0,
+        "worst": "Coat",
+        "edge": [
+          87967,
+          88126
+        ],
+        "hair_max_ratio": 1.0002
+      },
+      "Fallback": {
+        "max_ratio": 1.44921,
+        "over_2": 0,
+        "over_1_6": 0,
+        "worst": "SkinBoots",
+        "edge": [
+          12014,
+          12025
+        ],
+        "hair_max_ratio": 1.0002
+      },
+      "split_seam_max_m": 0.0
+    },
+    {
+      "case": "stride1",
+      "Body": {
+        "max_ratio": 1.65752,
+        "over_2": 0,
+        "over_1_6": 14,
+        "worst": "Coat",
+        "edge": [
+          87968,
+          88127
+        ],
+        "hair_max_ratio": 1.20063
+      },
+      "Fallback": {
+        "max_ratio": 1.57963,
+        "over_2": 0,
+        "over_1_6": 0,
+        "worst": "SkinBoots",
+        "edge": [
+          11723,
+          11725
+        ],
+        "hair_max_ratio": 1.20063
+      },
+      "split_seam_max_m": 0.0
+    },
+    {
+      "case": "run1",
+      "Body": {
+        "max_ratio": 1.96667,
+        "over_2": 0,
+        "over_1_6": 164,
+        "worst": "Coat",
+        "edge": [
+          87968,
+          88127
+        ],
+        "hair_max_ratio": 1.45027
+      },
+      "Fallback": {
+        "max_ratio": 1.81956,
+        "over_2": 0,
+        "over_1_6": 47,
+        "worst": "SkinBoots",
+        "edge": [
+          12014,
+          12025
+        ],
+        "hair_max_ratio": 1.45027
+      },
+      "split_seam_max_m": 0.0
+    },
+    {
+      "case": "turn_sway1",
+      "Body": {
+        "max_ratio": 1.55373,
+        "over_2": 0,
+        "over_1_6": 0,
+        "worst": "CrownBraid",
+        "edge": [
+          56818,
+          56819
+        ],
+        "hair_max_ratio": 1.46519
+      },
+      "Fallback": {
+        "max_ratio": 1.55373,
+        "over_2": 0,
+        "over_1_6": 0,
+        "worst": "CrownBraid",
+        "edge": [
+          56818,
+          56819
+        ],
+        "hair_max_ratio": 1.46519
+      },
+      "split_seam_max_m": 0.0
+    },
+    {
+      "case": "elbow30",
+      "Body": {
+        "max_ratio": 1.2462,
+        "over_2": 0,
+        "over_1_6": 0,
+        "worst": "Sleeve",
+        "edge": [
+          96473,
+          97324
+        ],
+        "hair_max_ratio": 1.0002
+      },
+      "Fallback": {
+        "max_ratio": 1.2462,
+        "over_2": 0,
+        "over_1_6": 0,
+        "worst": "Sleeve",
+        "edge": [
+          96473,
+          97324
+        ],
+        "hair_max_ratio": 1.0002
+      },
+      "split_seam_max_m": 0.0
+    },
+    {
+      "case": "elbow64",
+      "Body": {
+        "max_ratio": 1.53101,
+        "over_2": 0,
+        "over_1_6": 0,
+        "worst": "Sleeve",
+        "edge": [
+          96473,
+          97324
+        ],
+        "hair_max_ratio": 1.0002
+      },
+      "Fallback": {
+        "max_ratio": 1.53101,
+        "over_2": 0,
+        "over_1_6": 0,
+        "worst": "Sleeve",
+        "edge": [
+          96473,
+          97324
+        ],
+        "hair_max_ratio": 1.0002
+      },
+      "split_seam_max_m": 0.0
+    },
+    {
+      "case": "elbow92",
+      "Body": {
+        "max_ratio": 1.73895,
+        "over_2": 0,
+        "over_1_6": 64,
+        "worst": "Sleeve",
+        "edge": [
+          95010,
+          95022
+        ],
+        "hair_max_ratio": 1.0002
+      },
+      "Fallback": {
+        "max_ratio": 1.73895,
+        "over_2": 0,
+        "over_1_6": 64,
+        "worst": "Sleeve",
+        "edge": [
+          95010,
+          95022
+        ],
+        "hair_max_ratio": 1.0002
+      },
+      "split_seam_max_m": 0.0
+    },
+    {
+      "case": "lift30",
+      "Body": {
+        "max_ratio": 1.24979,
+        "over_2": 0,
+        "over_1_6": 0,
+        "worst": "SkinBoots",
+        "edge": [
+          9728,
+          9854
+        ],
+        "hair_max_ratio": 1.0002
+      },
+      "Fallback": {
+        "max_ratio": 1.24979,
+        "over_2": 0,
+        "over_1_6": 0,
+        "worst": "SkinBoots",
+        "edge": [
+          9728,
+          9854
+        ],
+        "hair_max_ratio": 1.0002
+      },
+      "split_seam_max_m": 0.0
+    },
+    {
+      "case": "lift60",
+      "Body": {
+        "max_ratio": 1.52552,
+        "over_2": 0,
+        "over_1_6": 0,
+        "worst": "SkinBoots",
+        "edge": [
+          9728,
+          9854
+        ],
+        "hair_max_ratio": 1.0002
+      },
+      "Fallback": {
+        "max_ratio": 1.52552,
+        "over_2": 0,
+        "over_1_6": 0,
+        "worst": "SkinBoots",
+        "edge": [
+          9728,
+          9854
+        ],
+        "hair_max_ratio": 1.0002
+      },
+      "split_seam_max_m": 0.0
+    },
+    {
+      "case": "lift105",
+      "Body": {
+        "max_ratio": 1.93483,
+        "over_2": 0,
+        "over_1_6": 28,
+        "worst": "SkinBoots",
+        "edge": [
+          9729,
+          9731
+        ],
+        "hair_max_ratio": 1.0002
+      },
+      "Fallback": {
+        "max_ratio": 1.93483,
+        "over_2": 0,
+        "over_1_6": 28,
+        "worst": "SkinBoots",
+        "edge": [
+          9729,
+          9731
+        ],
+        "hair_max_ratio": 1.0002
+      },
+      "split_seam_max_m": 0.0
+    },
+    {
+      "case": "idle",
+      "Body": {
+        "max_ratio": 1.23373,
+        "over_2": 0,
+        "over_1_6": 0,
+        "worst": "SkinBoots",
+        "edge": [
+          8232,
+          8233
+        ],
+        "hair_max_ratio": 1.0002
+      },
+      "Fallback": {
+        "max_ratio": 1.23373,
+        "over_2": 0,
+        "over_1_6": 0,
+        "worst": "SkinBoots",
+        "edge": [
+          8232,
+          8233
+        ],
+        "hair_max_ratio": 1.0002
+      },
+      "split_seam_max_m": 0.0
+    },
+    {
+      "case": "grip",
+      "Body": {
+        "max_ratio": 1.94373,
+        "over_2": 0,
+        "over_1_6": 18,
+        "worst": "SkinBoots",
+        "edge": [
+          21435,
+          21687
+        ],
+        "hair_max_ratio": 1.0002
+      },
+      "Fallback": {
+        "max_ratio": 1.58143,
+        "over_2": 0,
+        "over_1_6": 0,
+        "worst": "SkinBoots",
+        "edge": [
+          6228,
+          6473
+        ],
+        "hair_max_ratio": 1.0002
+      },
+      "split_seam_max_m": 0.0
+    },
+    {
+      "case": "cast",
+      "Body": {
+        "max_ratio": 1.63842,
+        "over_2": 0,
+        "over_1_6": 8,
+        "worst": "SkinBoots",
+        "edge": [
+          9731,
+          9855
+        ],
+        "hair_max_ratio": 1.36995
+      },
+      "Fallback": {
+        "max_ratio": 1.63842,
+        "over_2": 0,
+        "over_1_6": 8,
+        "worst": "SkinBoots",
+        "edge": [
+          9731,
+          9855
+        ],
+        "hair_max_ratio": 1.36995
+      },
+      "split_seam_max_m": 0.0
+    },
+    {
+      "case": "ride",
+      "Body": {
+        "max_ratio": 1.92892,
+        "over_2": 0,
+        "over_1_6": 164,
+        "worst": "SkinBoots",
+        "edge": [
+          11254,
+          11291
+        ],
+        "hair_max_ratio": 1.47694
+      },
+      "Fallback": {
+        "max_ratio": 1.92892,
+        "over_2": 0,
+        "over_1_6": 104,
+        "worst": "SkinBoots",
+        "edge": [
+          11254,
+          11291
+        ],
+        "hair_max_ratio": 1.47694
+      },
+      "split_seam_max_m": 0.0
+    }
+  ]
+}

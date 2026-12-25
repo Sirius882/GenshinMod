@@ -1,0 +1,35 @@
+{
+  "backend": "D3D11 WARP",
+  "shader_profiles": [
+    "vs_5_0",
+    "ps_5_0"
+  ],
+  "results": {
+    "Glass": {
+      "sha256": "78a2edb3149eabc9bfb912529dcceb9b8aa14ed327e8b13015c97868a1b13bdb",
+      "opacity": 0.4,
+      "hdr_cases": 6,
+      "scene_cases": 18,
+      "max_decoded_error": 1.1597720437350745e-06,
+      "both_windings": true,
+      "uncovered_pixels_preserved": true,
+      "linear_target_and_alpha_checked": true,
+      "uniform_coverage": true,
+      "white_scene_regression_checked": true
+    },
+    "Gauze": {
+      "sha256": "1c6500f03818c9dc8eecf851795d5d1e0910ccff73bcc1ddbdebe573358adee4",
+      "opacity": 0.921568627,
+      "hdr_cases": 6,
+      "scene_cases": 18,
+      "max_decoded_error": 1.0547828490636846e-06,
+      "both_windings": true,
+      "uncovered_pixels_preserved": true,
+      "linear_target_and_alpha_checked": true,
+      "uniform_coverage": true,
+      "white_scene_regression_checked": true
+    }
+  },
+  "game_verified": false,
+  "limits": "Synthetic six-target draw. INI routing, native shaders, depth, sorting and in-game appearance are outside this test."
+}

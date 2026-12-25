@@ -1,0 +1,62 @@
+{
+  "date": "2026-11-06",
+  "character": "Wanderer",
+  "outfit": "Default",
+  "source_ini_sha256": "21d8e3988c59d1bcbe657fe1d8aa17c1d342d92125fda4730e288ea4fa12b4ed",
+  "original_package": "E:\\GIMI\\Mods\\DISABLED_WandererMod",
+  "original_preserved_files": 22,
+  "original_preserved_hashes": {
+    "DISABLED_Backup_43Wanderer.txt": "f085ec76c9dd1876c5acf07cd87258e81d07328d072d8b01b0a98531571e793c",
+    "preview.png": "459dad1765915ddb5d0be785eb41722ebc7b3f9084638f182255c6609c591222",
+    "Wanderer.ini": "21d8e3988c59d1bcbe657fe1d8aa17c1d342d92125fda4730e288ea4fa12b4ed",
+    "WandererBlend.buf": "65f04448d66e7d61636723b6edb290325fd3bae7fb56c9c31609046a75e4e3d6",
+    "WandererBody.ib": "6b0ae8ec613471afd91e4c0f1b31e77a484a2a6196dace5ea6ce17a83e2069ee",
+    "WandererBodyDiffuse.dds": "fc711ec3ed2727b2797478b40fd484e1df94587499b734c4b4ad9e36ab193a23",
+    "WandererBodyLightMap.dds": "6209cbd26923fe19de1a2543f84d245da88b18d5147f88efb1ddb00a05545d74",
+    "WandererBodyNormalMap.dds": "ab99b3cee7798202154bef14efdaf69559a6c3ca0d242343a7d383c46c40a5c3",
+    "WandererFaceHeadDiffuse.dds": "fcdde830f49e8d61ecd174a255c1bb34b5a5894545817a702cf82683978a670e",
+    "WandererHatBlend.buf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "WandererHatHead.ib": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "WandererHatHeadDiffuse.dds": "cf3fb84380a71db073cebd11dd7427c8e210115365e60b3458c010bf3172a800",
+    "WandererHatHeadLightMap.dds": "cbdf14cc14ddafeccce302af97b7807461b326eb8a135b472c4a41a4133109e3",
+    "WandererHatHeadNormalMap.dds": "eefb3a3d1d8d7bfed306f39c794e900525b2ecabef47f60710718bf9da0dc362",
+    "WandererHatPosition.buf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "WandererHatTexcoord.buf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "WandererHead.ib": "3cc63c70a3b2b6468398546087fea57a69e564c29aa27e4f4a4a5849bfde293d",
+    "WandererHeadDiffuse.dds": "a5d7354cfeb86842d4d5b0223c140700fd2e3f86e296edc39f677fcb12a995d6",
+    "WandererHeadLightMap.dds": "e5600914e97e8c65c4be2e75d6b06e379ef22ee1591d66f70b306f60f6c108fc",
+    "WandererHeadNormalMap.dds": "f6cfa491164cd0b50e2e1b6f26be43fddb114a1bb2c16d23589676f6c30acf0f",
+    "WandererPosition.buf": "e01adfbcbe0636b1d11ac3c8ed43e1b167d910d18651ff58e2ebce7ed2464353",
+    "WandererTexcoord.buf": "32bcccaae74fe55a42590e05afcfb3e57e72b7b5f3b7040906f693a5a183c5ac"
+  },
+  "deployed_to": "E:\\GIMI\\Mods\\WandererInvisible",
+  "deployed_sha256": {
+    "WandererInvisible.ini": "993839f6f95bc71db5e879e9449d84e481bed8bab9968de7576d911a77627108"
+  },
+  "checks": {
+    "ini_sections_and_hash_provenance": "PASS",
+    "no_explicit_redraw_or_external_assets": "PASS",
+    "face_resource_identity_protection": "PASS_STATIC",
+    "recursive_disabled_exclusion": "PASS",
+    "existing_matching_packages": [
+      "E:\\GIMI\\Mods\\WandererMod\\Wanderer.ini",
+      "E:\\GIMI\\Mods\\Texture++ Core 4K\\Base_4X\\Base_4X.ini"
+    ],
+    "original_package_byte_preservation": "PASS",
+    "deployment_byte_match": "PASS"
+  },
+  "game_acceptance": "PENDING_USER_OBSERVATION",
+  "not_verified": [
+    "default outfit in game",
+    "face, eyes and mouth in motion",
+    "hat during flight",
+    "outline and ground shadow",
+    "other outfits and cutscene models"
+  ],
+  "outside_scope": [
+    "weapons",
+    "gliders",
+    "skill effects",
+    "companions"
+  ]
+}

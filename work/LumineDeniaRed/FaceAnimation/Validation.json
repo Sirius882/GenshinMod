@@ -1,0 +1,47 @@
+{
+  "candidate": "v0.20",
+  "date": "2026-10-16",
+  "status": "historical_offline_mapping_only_abandoned_by_user",
+  "native_vertices": 877,
+  "mapped_vertices": 1379,
+  "counts": {
+    "skin": 855,
+    "nose_outline": 14,
+    "cavity": 150,
+    "lower_teeth": 60,
+    "upper_teeth": 78,
+    "inner_lip": 52,
+    "tongue": 170
+  },
+  "native_to_denia_displacement": "(-nativeZ, -nativeX, nativeY) * anatomical scale",
+  "scale": [
+    0.7303304076194763,
+    0.845070481300354,
+    0.9964047074317932
+  ],
+  "anchors": [
+    130,
+    239,
+    463
+  ],
+  "neutral_exactly_preserves_rest": true,
+  "rigid_translation_invariant": true,
+  "body_hair_eyes_unchanged": true,
+  "normals_uv_and_tangents_unchanged": true,
+  "lip_max_speech_displacement_m": 0.00724010681733489,
+  "captured_expression_upper_lower_lips_do_not_cross": true,
+  "central_lip_gap_min_m": 0.00043756766851732465,
+  "skin_edge_length_ratio_max": 5.55851936340332,
+  "closest_surface_distance_max_m": 0.02280563534212695,
+  "position_sha256": "ea84c8469db7faad22c6f1cf706f6510f157a7e6420ec60cb331ef9e2c1de8b0",
+  "native_neutral_sha256": "2c5db5fb88edd60c11356a6baf8c682baef233c4876afa246e3bc33418bb7add",
+  "map_sha256": "d965a85653c71cd3cbc3ec626fb21405e6e7ee8e01563f35e03b58fcf7a6fe92",
+  "latency_frames": 1,
+  "game_tested": false,
+  "limits": "Two captured expressions validate the transfer, not all phonemes. Rest normals retained; eyes/brows remain the accepted static Denia geometry.",
+  "mapping_unchanged_from_v019": true,
+  "previous_candidate_game_result": "v0.19/v0.20 unsuccessful according to user",
+  "runtime_flow_validation": "../Mod/MouthAnimationValidation.json",
+  "runtime_enabled": false,
+  "runtime_removed_in": "v0.21"
+}

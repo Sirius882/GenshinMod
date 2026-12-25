@@ -1,0 +1,14 @@
+{
+  "version": "0.8",
+  "date": "2026-11-05",
+  "affected_material": 11,
+  "support_material": 16,
+  "changed_vertices_before_export": 2110,
+  "full_support_below_source_height": 1.24,
+  "blend_back_to_existing_attachment_by_source_height": 1.32,
+  "max_source_support_distance": 0.13943515717983246,
+  "vertices_requiring_four_weight_limit": 352,
+  "source_geometry_unchanged": true,
+  "skirt_and_blue_lining_weights_unchanged": true,
+  "actual_game_tested": false
+}

@@ -1,0 +1,169 @@
+{
+  "candidate": "v0.20",
+  "date": "2026-10-16",
+  "status": "abandoned_user_request_after_no_visible_effect",
+  "native_vertices": 877,
+  "mapped_vertices": 1379,
+  "counts": {
+    "skin": 855,
+    "nose_outline": 14,
+    "cavity": 150,
+    "lower_teeth": 60,
+    "upper_teeth": 78,
+    "inner_lip": 52,
+    "tongue": 170
+  },
+  "native_to_denia_displacement": "(-nativeZ, -nativeX, nativeY) * anatomical scale",
+  "scale": [
+    0.7303304076194763,
+    0.845070481300354,
+    0.9964047074317932
+  ],
+  "anchors": [
+    130,
+    239,
+    463
+  ],
+  "neutral_exactly_preserves_rest": true,
+  "rigid_translation_invariant": true,
+  "body_hair_eyes_unchanged": true,
+  "normals_uv_and_tangents_unchanged": true,
+  "lip_max_speech_displacement_m": 0.00724010681733489,
+  "captured_expression_upper_lower_lips_do_not_cross": true,
+  "central_lip_gap_min_m": 0.00043756766851732465,
+  "skin_edge_length_ratio_max": 5.55851936340332,
+  "closest_surface_distance_max_m": 0.02280563534212695,
+  "position_sha256": "ea84c8469db7faad22c6f1cf706f6510f157a7e6420ec60cb331ef9e2c1de8b0",
+  "native_neutral_sha256": "2c5db5fb88edd60c11356a6baf8c682baef233c4876afa246e3bc33418bb7add",
+  "map_sha256": "d965a85653c71cd3cbc3ec626fb21405e6e7ee8e01563f35e03b58fcf7a6fe92",
+  "latency_frames": 1,
+  "game_tested": false,
+  "limits": "Two captured expressions validate the transfer, not all phonemes. Rest normals retained; eyes/brows remain the accepted static Denia geometry.",
+  "direct3d": {
+    "D3DCompile": "PASS",
+    "profile": "cs_5_0",
+    "compiler_diagnostics": "",
+    "execution": "D3D11 WARP, not an in-game draw",
+    "cases": [
+      {
+        "case": "neutral",
+        "max_absolute_error": 0.0,
+        "finite": true
+      },
+      {
+        "case": "speech",
+        "max_absolute_error": 1.1920928955078125e-07,
+        "finite": true
+      },
+      {
+        "case": "neutral_after_speech",
+        "max_absolute_error": 0.0,
+        "finite": true
+      },
+      {
+        "case": "repeat_speech_no_accumulation",
+        "max_absolute_error": 1.1920928955078125e-07,
+        "finite": true
+      },
+      {
+        "case": "uniform_translation",
+        "max_absolute_error": 1.1920928955078125e-07,
+        "finite": true
+      },
+      {
+        "case": "wrong_native_buffer_size",
+        "max_absolute_error": 0.0,
+        "finite": true
+      }
+    ]
+  },
+  "blender_preview": [
+    {
+      "object": "DeniaRed_Body_04",
+      "source_vertices": 325,
+      "max_speech_delta_m": 0.008066981490440495,
+      "all_preview_vertices_match_runtime": true
+    },
+    {
+      "object": "DeniaRed_Body_06",
+      "source_vertices": 161,
+      "max_speech_delta_m": 0.006681688433769458,
+      "all_preview_vertices_match_runtime": true
+    },
+    {
+      "object": "DeniaRed_Body_11",
+      "source_vertices": 1261,
+      "max_speech_delta_m": 0.007352675537519879,
+      "all_preview_vertices_match_runtime": true
+    }
+  ],
+  "gimi_dll_unchanged_sha256": "ea97846af4610b9af42beddccd7f22a5e73e85b25669cd4391ea8000962fdd7d",
+  "gimi_binary_or_game_files_modified": false,
+  "native_resource_types_present_in_installed_gimi": true,
+  "present_cache_first_frame_and_missing_sample_fallback": "pass",
+  "previous_candidate_game_result": {
+    "candidate": "v0.19",
+    "result": "user_reported_no_visible_change",
+    "exact_failed_stage": "not established by the two pre-v0.19 captures"
+  },
+  "resource_flow": {
+    "candidate": "v0.20",
+    "execution": "D3D11 WARP resource flow; not GIMI INI execution in game",
+    "D3DCompile": "PASS",
+    "cases": [
+      {
+        "case": "neutral",
+        "max_error": 0.0,
+        "dynamic_vb_raw_copy_and_uav_vb_roundtrip": true
+      },
+      {
+        "case": "speech",
+        "max_error": 1.1920928955078125e-07,
+        "dynamic_vb_raw_copy_and_uav_vb_roundtrip": true
+      },
+      {
+        "case": "neutral_after_speech",
+        "max_error": 0.0,
+        "dynamic_vb_raw_copy_and_uav_vb_roundtrip": true
+      },
+      {
+        "case": "repeat_speech",
+        "max_error": 1.1920928955078125e-07,
+        "dynamic_vb_raw_copy_and_uav_vb_roundtrip": true
+      },
+      {
+        "case": "rigid_translation",
+        "max_error": 1.1920928955078125e-07,
+        "dynamic_vb_raw_copy_and_uav_vb_roundtrip": true
+      },
+      {
+        "case": "wrong_native_size",
+        "max_error": 0.0,
+        "dynamic_vb_raw_copy_and_uav_vb_roundtrip": true
+      }
+    ],
+    "explicit_raw_views": true,
+    "raw_buffer_structure_stride": 40,
+    "map_typed_stride": 16,
+    "native_write_discard_then_copy": true,
+    "output_bind_flags": [
+      "vertex_buffer",
+      "shader_resource",
+      "unordered_access"
+    ]
+  },
+  "runtime_identification": {
+    "face_texture": "cdabcf6f",
+    "mouth_index_buffer": "3049e662",
+    "dynamic_vb_hash_used_for_gate": false,
+    "capture": "ref vb0 during native face/IB match",
+    "transfer": "copy completed native resource and dispatch at Present",
+    "views": "explicit raw SRV/UAV; map stride 16; output VB/SRV/UAV flags explicit"
+  },
+  "blender_preview_v019": "Historical preview proves mapping only; v0.19 user game feedback was no visible change.",
+  "runtime_enabled": false,
+  "user_feedback_date": "2026-10-16",
+  "user_feedback": "口型没做好，不做了。",
+  "runtime_assets_removed_in": "v0.21",
+  "historical_validation_only": true
+}

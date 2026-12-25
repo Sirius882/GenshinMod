@@ -1,0 +1,9 @@
+{
+  "version": "0.2",
+  "current_report": "NaturalPoseValidation.json",
+  "case_count": 12,
+  "max_edge_ratio": 1.6870932434801376,
+  "edges_above_2x": 0,
+  "historical_report": "Versions/v0.1/PoseValidation.json",
+  "actual_game_tested": false
+}

@@ -1,9 +1,9 @@
 {
-  "date": "2026-10-15",
-  "candidate": "v0.12",
+  "date": "2026-11-05",
+  "candidate": "v0.25",
   "source": "F:\\GenshinMod\\work\\LumineDeniaRed\\Mod",
   "destination": "E:\\GIMI\\Mods\\LumineDeniaRed",
-  "file_count": 27,
+  "file_count": 46,
   "files": [
     {
       "path": "AccessoryFitValidation.json",
@@ -11,9 +11,59 @@
       "sha256": "c7526961394725ed1bded69cd2b5857dd4dcbe3fdce984552c5b3e84e7eeb18b"
     },
     {
+      "path": "ChestOrnamentValidation.json",
+      "size": 15066,
+      "sha256": "dafbeff75ea38b5997b2a74b1a68b6a04e5045f02e3a9877a706595516c0faca"
+    },
+    {
+      "path": "ClaspBindingValidation.json",
+      "size": 64887,
+      "sha256": "ec571c92eef2224260c92e64b59192b95802e7acec3112fc597f1a77a0947fab"
+    },
+    {
+      "path": "FurUpdateValidation.json",
+      "size": 1125,
+      "sha256": "7f19260069986cfe767bd30924efbbe140b1fb87ac091b03246d6f2517e95016"
+    },
+    {
+      "path": "HDRValidation.json",
+      "size": 18249,
+      "sha256": "0293cc2db25432e495ab5db219a7ae2900e640650d25f9db2de98c102022baeb"
+    },
+    {
+      "path": "HairBlend.buf",
+      "size": 2514816,
+      "sha256": "803bde6621b0a9f373b80a813761a95ac5c2d01c90cc4826083cdc00807d66fa"
+    },
+    {
+      "path": "HairFurValidation.json",
+      "size": 4567,
+      "sha256": "4f14ea0ebb6df7ae89199872bc88f2cec7692a2406e8f90bc100289f6e966d5a"
+    },
+    {
+      "path": "HairRibbonSkinning.hlsl",
+      "size": 2953,
+      "sha256": "6178f2d115c186a3028620481be0b7d4493995fc28eb0b5262d235a8eeeb1f58"
+    },
+    {
+      "path": "HairRibbonValidation.json",
+      "size": 6696,
+      "sha256": "38aa995b7b58aeccdbe1ca9d17a68a214ac6d97714a35d6f8b28fe6076db3faf"
+    },
+    {
+      "path": "HairRollbackValidation.json",
+      "size": 1767,
+      "sha256": "d7ffd026a8eeca0e61952bdcfc15e08d9518b6e619a4dbc07cfeb10d744107af"
+    },
+    {
+      "path": "HairTransforms.buf",
+      "size": 640,
+      "sha256": "0b40dfb344b5fbb21c2f2baac277813e752503faac184d7e80c1fcbbe0078aa3"
+    },
+    {
       "path": "LumineDeniaRed.ini",
-      "size": 9214,
-      "sha256": "8b11ff8023d4edbdb8ac1434a14ca8cd20fcf714d6155cd816c3c0a1c3709487"
+      "size": 11459,
+      "sha256": "a679934c8b16f5289c6fe2d77ab829151040292293bb1cc1435bb0da23294968"
     },
     {
       "path": "MirrorBindingValidation.json",
@@ -21,14 +71,34 @@
       "sha256": "abff0f21460b981ad6b591b42fb0245b4b1111d648a94ea8e6f20f09f1a2a761"
     },
     {
+      "path": "MouthAnimationValidation.json",
+      "size": 5521,
+      "sha256": "df2fcffa87444d77c7974c0b073febde87c7068d20cb84f236bb34421df6cf32"
+    },
+    {
       "path": "README.md",
-      "size": 11159,
-      "sha256": "1a1f654d8fe1d4eeb29398184be7757f0d40750fbecb79861928b5ec8abc3e6d"
+      "size": 16697,
+      "sha256": "50a842b16bb33aef83d1f924c9608d7ebadc04f23e272d693d1aad4cb356a625"
     },
     {
       "path": "RibbonBindingValidation.json",
       "size": 32388,
       "sha256": "2b6d496ea5e471f4614f4ea662cb455a4373d877dd94f7550edd5d8fb3192941"
+    },
+    {
+      "path": "ShadingValidation.json",
+      "size": 4547,
+      "sha256": "9e9493fa24560128c8696d092bf0db745e25c20ccf22efd04d51a534dc2698e0"
+    },
+    {
+      "path": "SkirtBindingValidation.json",
+      "size": 33013,
+      "sha256": "84d87a756795bc1f1c01147e22ee909c8df3d0505a566a69b294ae1b81bd44a5"
+    },
+    {
+      "path": "SkirtHairValidation.json",
+      "size": 66778,
+      "sha256": "100889eb25439672b1b6f157fdd23c2732d99aa552995080937253bde8c70f05"
     },
     {
       "path": "TasselBindingValidation.json",
@@ -49,6 +119,31 @@
       "path": "Textures/LightMapSkin.dds",
       "size": 5636,
       "sha256": "9a3a97ad83e039019d458ee64e762ba772bae936c8bfa2395ef32cb6bd7834e4"
+    },
+    {
+      "path": "Textures/LightMapSpecBangs01.dds",
+      "size": 5592532,
+      "sha256": "90325efd2500db8fb3ba59653f589d698feb8e2a48c55e5fdb9253c9440a189a"
+    },
+    {
+      "path": "Textures/LightMapSpecCloth.dds",
+      "size": 5592532,
+      "sha256": "14db2dc695ecbd11295609becc8bf08cc6aa5ebc5d5e6b7fdf0930d56341f99c"
+    },
+    {
+      "path": "Textures/LightMapSpecDown01.dds",
+      "size": 5592532,
+      "sha256": "ebb7ec5137cdeaab39ae81c1cb96502627b86a8d876f44c9c4c8810f3c76195a"
+    },
+    {
+      "path": "Textures/LightMapSpecHair01.dds",
+      "size": 5592532,
+      "sha256": "de3db9e1e8aa6d099a0045fcdf7b05517d416cc4a30229013e2092f18f06ee8a"
+    },
+    {
+      "path": "Textures/LightMapSpecUp01.dds",
+      "size": 5592532,
+      "sha256": "3ed0c9378f84af6e6c49b6899a565bcedef104f4e0f93439ab270182e0e78305"
     },
     {
       "path": "Textures/T_R2T1DaniyaMd10011Bangs01_DH.dds",
@@ -108,7 +203,7 @@
     {
       "path": "TravelerGirlBlend.buf",
       "size": 2514816,
-      "sha256": "84b2464e5333ac514c99e5128dede90981199623e2cd74e838f43f6adba25163"
+      "sha256": "e67daf716201993a3d015b6f7054d80bc3eb50177905389ae8f22a04e1fb787d"
     },
     {
       "path": "TravelerGirlBody.ib",
@@ -128,7 +223,7 @@
     {
       "path": "TravelerGirlPosition.buf",
       "size": 3143520,
-      "sha256": "1ed3f897d624c056d7c25d9406fa80ddef49d841bed250ccd1a1a7371f2041be"
+      "sha256": "ea84c8469db7faad22c6f1cf706f6510f157a7e6420ec60cb331ef9e2c1de8b0"
     },
     {
       "path": "TravelerGirlTexcoord.buf",
@@ -137,123 +232,30 @@
     },
     {
       "path": "Validation.json",
-      "size": 17827,
-      "sha256": "898b974dbd07e04b3cea0ef3841a6b552cf22e1afab4c29f4ce507a247cf99bc"
+      "size": 30676,
+      "sha256": "553a05fe5fe4836f76b28b5a5094f1fc722412bd1b1a84a29ae6fea5c4341868"
     }
   ],
-  "old_mod": "DISABLED_LumineMod, excluded by DISABLED*",
-  "game_test": "41 moderate editor poses pass. Large opposed folds have recorded residual intersections. Native game animation pending user observation.",
-  "version_storage": "Git; failed v0.7 retained at b723d51; current candidate replaces same live directory",
-  "external_ini_sha256_at_deployment": {
-    "E:\\GIMI\\Core\\Debugger\\Debugger.ini": "1eef00cacaa067b2b634d52f4a8d4a2ad0c6fad1747e729dbdc87c44bda4a47b",
-    "E:\\GIMI\\Core\\Debugger\\debug_cb.ini": "05e9d30843159f4a3b760f25231395ab2eb15baf5a826bae8403df28d5f3ceff",
-    "E:\\GIMI\\Core\\GIMI\\API.ini": "da64c2ab637dc4c4b4dfa40e9449647c6416689cc53df3477f5dc92e945be999",
-    "E:\\GIMI\\Core\\GIMI\\d3dx_patch.ini": "dc860fd5f5c44cbb14bd86cdf60c722c2538cccf80075bd60ee556097e3e0488",
-    "E:\\GIMI\\Core\\GIMI\\help.ini": "a2392d4e951fc93478154604a4de42b2ab7729127610fcf4b937accaaa743cdb",
-    "E:\\GIMI\\Core\\GIMI\\KeyBindings.ini": "83f7430eedddf62cf39faa91e4ddeb6b89b6d7ad49b2658d961da79d86816a3b",
-    "E:\\GIMI\\Core\\GIMI\\main.ini": "947031efaca73838d1d22bd27f597579b43f796303157bca9dd44e21cfefe509",
-    "E:\\GIMI\\Core\\GIMI\\Libraries\\FixDash.ini": "8103fa1be223664b754e28af9c39e8b0fb4d0268ecfd0cd0aa800b1d7f030e88",
-    "E:\\GIMI\\Core\\GIMI\\Libraries\\HealthBar.ini": "2180cbf0594e2289d411f36454086a4e54e26b1ce3d77be62daa66966bf909f8",
-    "E:\\GIMI\\Core\\GIMI\\Libraries\\Help.ini": "2b69869aac5bd851982d393ca5e821129f760eedecfdb7882b012dcb99b883c2",
-    "E:\\GIMI\\Core\\GIMI\\Libraries\\Includes.ini": "58434e09cfd0efa14eca3e58009b5dbbc09de515985aa8b9c37b76fa337b15ce",
-    "E:\\GIMI\\Core\\GIMI\\Libraries\\Mouse.ini": "c1896c0c2e423b4eecd786899ce39fedd5f24f0a720ffbe4f82099473f1b2262",
-    "E:\\GIMI\\Core\\GIMI\\Libraries\\Offset.ini": "3bedea66ceb046ce5c5a525b167a56e98b82ce75535893dec9d0131d8999be96",
-    "E:\\GIMI\\Core\\GIMI\\Libraries\\ORFix.ini": "76617cdcbceb5cb7804f8d3892653a75886ab73b27d200df15eaf07d14f621aa",
-    "E:\\GIMI\\Core\\GIMI\\Libraries\\ORFixAPI.ini": "f16aebae9ebeb5e456c615e008711e46570d246e57dfa8f95673107a2735730b",
-    "E:\\GIMI\\Core\\GIMI\\Libraries\\Region.ini": "b6369604a52a7822ac54a52915560eb9623334e404e4c5c7f0a4637665bdbabb",
-    "E:\\GIMI\\Core\\GIMI\\Libraries\\Tracking.ini": "326f61522af6145e46d66e767d1d1f2b4da98a0412689402ad9dc4e741d6a902",
-    "E:\\GIMI\\Core\\GIMI\\Libraries\\TexFx\\Config.ini": "aedaae74d1faa35c0eecf91f1de15f3bd661d282ba38f460eb9deaffce882dca",
-    "E:\\GIMI\\Core\\GIMI\\Libraries\\TexFx\\DISABLED_Includes.ini": "41c8f5e0578eb0769b9d6794b0b8d94deb1c8b68cfd16d0eb1f1a6f258d319fb",
-    "E:\\GIMI\\Core\\GIMI\\Libraries\\TexFx\\DISABLED_Keybindings.ini": "9548d5c26c8841e87287bbfbbada5be37c976aaa71d349a2bd25d78fb4a6a77f",
-    "E:\\GIMI\\Core\\GIMI\\Libraries\\TexFx\\Main.ini": "93cc2a062fd42f8624e97c555d97fe765903992d98f72b4cc25ca59647f9868f",
-    "E:\\GIMI\\Core\\GIMI\\Libraries\\TexFx\\hic_sunt_dracones\\DiffusePixelShaderRegex.ini": "609c00f5c6c491d24d431e9d58914b844ca85583c9a8f395943edd34201dec7c",
-    "E:\\GIMI\\Core\\GIMI\\Libraries\\TexFx\\hic_sunt_dracones\\LegacyCommands.ini": "ba7e6b9f95ddf7d9e33cfa922d6d2e0ca849fb2f1ef78df60bd42d822af60f0d",
-    "E:\\GIMI\\Core\\GIMI\\Libraries\\TexFx\\hic_sunt_dracones\\OutlinePixelShaderRegex.ini": "205db9fe070caf492bc09a60b8b88cdc6ddcb3c1b0b4a8d37db31eaca168efa5",
-    "E:\\GIMI\\Core\\GIMI\\Libraries\\TexFx\\hic_sunt_dracones\\TransparencyAnchors.ini": "5cc67a1a346260e1f8a69187274170a066cb0e617eb8300537977fe20cf7cf17",
-    "E:\\GIMI\\Core\\GIMI\\Libraries\\TexFx\\hic_sunt_dracones\\TransparencyDriver.ini": "e0998380734bf5c5b49a1dec929627ebae0c2d83e294c7e7a336790cbf15c250",
-    "E:\\GIMI\\Mods\\DISABLED_LumineMod\\TravelerGirl.ini": "cd4e92f5dbc49485bbe669eec2c7f05c18fc6bffa826e3dcb1e337cf4009d003",
-    "E:\\GIMI\\Mods\\DISABLED_LumineTPS\\WarfareLumine.ini": "05dea3fe58a249c408f6d51a4bd4a9856c20d012b2cb565b10ae8078fc1335fd",
-    "E:\\GIMI\\Mods\\LumineTPSMitaobin\\LumineTPSMitaobin.ini": "535741e214c369d13812c4c67937bd6712869b3e1d1fb664ab9e032d11c72baf",
-    "E:\\GIMI\\Mods\\Texture++ Core 4K\\Base_4X\\Base_4X.ini": "00c869337d32ec47e45020a0c8c629f50104d6c5462cbcece92b1e941496c2e7",
-    "E:\\GIMI\\Mods\\Texture++ Core 4K\\Core_4X\\Core_4X.ini": "ad91cdc953e7e0b21b69fb5a611d76ef982698c339fa655ddd34121d1e917008",
-    "E:\\GIMI\\Mods\\TexFx-main\\d3dx_overrides.ini": "7f02e090c60d3e6125f00dacf4ee085f0d62e62d0ea5c58ba4fe082809a873f2",
-    "E:\\GIMI\\Mods\\TexFx-main\\DISABLED_Config.ini": "702c8cff80f2195e4254135a1ee108376c2dbbcd091209611a7fc3871e99018d",
-    "E:\\GIMI\\Mods\\TexFx-main\\DISABLED_Includes.ini": "cb8d1493a0d4414c6074d8fe4b7bf01c80a36db9698c68eba6cfe1af6af8306e",
-    "E:\\GIMI\\Mods\\TexFx-main\\DISABLED_Keybindings.ini": "9a8d27886cb2b63e74622b11ec2745674deefc246ae4831cc9557e0d8d09362d",
-    "E:\\GIMI\\Mods\\TexFx-main\\DISABLED_Main.ini": "26ed15337e2010f7d8a4f691ec777544d8b4207dfb35a52f17908ec8ed1d06a4",
-    "E:\\GIMI\\Mods\\TexFx-main\\denn_die_todten_reiten_schnell\\DISABLED_PremadeEffects.ini": "1d3d0e3d1225e321aa583f5017b50bb0e742c7a05738a087afafa82c719b5e5f",
-    "E:\\GIMI\\Mods\\TexFx-main\\hic_sunt_dracones\\DISABLED_ComponentFriendlyBuiltinShaders.ini": "fd7d8438ce9f49def3dd3cb39810c8c4181af16c7e66d56b140cf7ca139cbd25",
-    "E:\\GIMI\\Mods\\TexFx-main\\hic_sunt_dracones\\DISABLED_DefaultCustomShader.ini": "1af33bcfffc22d333c010d989aa160befe6abb141b380e49224c62eba1270c7a",
-    "E:\\GIMI\\Mods\\TexFx-main\\hic_sunt_dracones\\DISABLED_Diffuse2SidedRegex.ini": "3560f92dce1980b0bc3af4a360ed71174fdcec7b6687964763e088cf686fd511",
-    "E:\\GIMI\\Mods\\TexFx-main\\hic_sunt_dracones\\DISABLED_Diffuse2SidedRegex53.ini": "62ffa0c8f8519bdd0f1b1d7c7440022def76d40275923adbb8b515851603274d",
-    "E:\\GIMI\\Mods\\TexFx-main\\hic_sunt_dracones\\DISABLED_DiffusePixelShaderRegex.ini": "5745cf0216e8aea528079bc9f273105d3740bd5c077435e0d285b6da0e986308",
-    "E:\\GIMI\\Mods\\TexFx-main\\hic_sunt_dracones\\DISABLED_DiffusePixelShaderRegex53.ini": "2390acb1a0db505bca9f05632b0abf026b4428b34ec7fb602d93b81e06f2cf2e",
-    "E:\\GIMI\\Mods\\TexFx-main\\hic_sunt_dracones\\DISABLED_OutlinePixelShaderRegex.ini": "8243f5bcc45299444bb7ce51b8722f10b5008474d3aadb8c0c9cc6e74c9f51f7",
-    "E:\\GIMI\\Mods\\TexFx-main\\hic_sunt_dracones\\DISABLED_OutlinePixelShaderRegex53.ini": "f4ade4de7c2d256023039d3b553199639cff55b3526f11f5adda68f3987d97c2",
-    "E:\\GIMI\\Mods\\TexFx-main\\hic_sunt_dracones\\DISABLED_UncensorWithToggles.ini": "bea5194b65b1b6dbc0fc2c3482186b667de0e20403eb6a739a7adffe79ae49fc"
-  },
-  "external_concurrent_changes": [],
-  "mouth_preparation": "Denia source geometry, 57 mouth morphs and source IDs restored; native speech/jaw transfer not implemented",
-  "finalized_date": "2026-10-15",
-  "current_fix": "Pink cloth and lining follow the white skirt surface; unsupported tails inherit upstream pink weights; all ten tassels follow new anchors. Other geometry unchanged.",
-  "face_acceptance": {
-    "date": "2026-10-14",
-    "candidate": "v0.8",
-    "repository_commit": "dda7e50",
-    "state": "accepted_by_user_for_face_geometry_and_rendering",
-    "user_feedback": "可以了。",
-    "evidence": {
-      "path": "C:\\Users\\qhd\\Videos\\Captures\\原神 2026_10_14 13_56_46.png",
-      "sha256": "6ef5274273521597590e37d6ebf14b5095118e9bf20e44152f197a4a6c032102"
-    },
-    "accepted_scope": "DeniaRed face shape, removal of obstructing native face, retained body/sleeve rendering",
-    "outstanding_scope": [
-      "bear and neck/chest/back ornament clipping (new task)",
-      "native speech/jaw deformation transfer remains unimplemented"
-    ],
-    "evidence_boundary": "User game observation; no claim of all-motion collision or speech acceptance"
-  },
-  "accessory_validation": "AccessoryFitValidation.json",
-  "external_ini_hashes": {
-    "E:\\GIMI\\Core\\Debugger\\Debugger.ini": "1eef00cacaa067b2b634d52f4a8d4a2ad0c6fad1747e729dbdc87c44bda4a47b",
-    "E:\\GIMI\\Core\\Debugger\\debug_cb.ini": "05e9d30843159f4a3b760f25231395ab2eb15baf5a826bae8403df28d5f3ceff",
-    "E:\\GIMI\\Core\\GIMI\\API.ini": "da64c2ab637dc4c4b4dfa40e9449647c6416689cc53df3477f5dc92e945be999",
-    "E:\\GIMI\\Core\\GIMI\\d3dx_patch.ini": "dc860fd5f5c44cbb14bd86cdf60c722c2538cccf80075bd60ee556097e3e0488",
-    "E:\\GIMI\\Core\\GIMI\\help.ini": "a2392d4e951fc93478154604a4de42b2ab7729127610fcf4b937accaaa743cdb",
-    "E:\\GIMI\\Core\\GIMI\\KeyBindings.ini": "83f7430eedddf62cf39faa91e4ddeb6b89b6d7ad49b2658d961da79d86816a3b",
-    "E:\\GIMI\\Core\\GIMI\\main.ini": "45e9e62077c1a3619d81accb46c0678178fd1b324edc0bbc07e7c50152450057",
-    "E:\\GIMI\\Core\\GIMI\\Libraries\\FixDash.ini": "8103fa1be223664b754e28af9c39e8b0fb4d0268ecfd0cd0aa800b1d7f030e88",
-    "E:\\GIMI\\Core\\GIMI\\Libraries\\HealthBar.ini": "2180cbf0594e2289d411f36454086a4e54e26b1ce3d77be62daa66966bf909f8",
-    "E:\\GIMI\\Core\\GIMI\\Libraries\\Help.ini": "2b69869aac5bd851982d393ca5e821129f760eedecfdb7882b012dcb99b883c2",
-    "E:\\GIMI\\Core\\GIMI\\Libraries\\Includes.ini": "58434e09cfd0efa14eca3e58009b5dbbc09de515985aa8b9c37b76fa337b15ce",
-    "E:\\GIMI\\Core\\GIMI\\Libraries\\Mouse.ini": "c1896c0c2e423b4eecd786899ce39fedd5f24f0a720ffbe4f82099473f1b2262",
-    "E:\\GIMI\\Core\\GIMI\\Libraries\\Offset.ini": "3bedea66ceb046ce5c5a525b167a56e98b82ce75535893dec9d0131d8999be96",
-    "E:\\GIMI\\Core\\GIMI\\Libraries\\ORFix.ini": "890116a18bd3cf3ac78f70cc457f7ebd71eafb9e8ec24b87fff260b28bf6c7c9",
-    "E:\\GIMI\\Core\\GIMI\\Libraries\\ORFixAPI.ini": "f16aebae9ebeb5e456c615e008711e46570d246e57dfa8f95673107a2735730b",
-    "E:\\GIMI\\Core\\GIMI\\Libraries\\Region.ini": "b6369604a52a7822ac54a52915560eb9623334e404e4c5c7f0a4637665bdbabb",
-    "E:\\GIMI\\Core\\GIMI\\Libraries\\Tracking.ini": "326f61522af6145e46d66e767d1d1f2b4da98a0412689402ad9dc4e741d6a902",
-    "E:\\GIMI\\Core\\GIMI\\Libraries\\TexFx\\Config.ini": "aedaae74d1faa35c0eecf91f1de15f3bd661d282ba38f460eb9deaffce882dca",
-    "E:\\GIMI\\Core\\GIMI\\Libraries\\TexFx\\DISABLED_Includes.ini": "41c8f5e0578eb0769b9d6794b0b8d94deb1c8b68cfd16d0eb1f1a6f258d319fb",
-    "E:\\GIMI\\Core\\GIMI\\Libraries\\TexFx\\DISABLED_Keybindings.ini": "9548d5c26c8841e87287bbfbbada5be37c976aaa71d349a2bd25d78fb4a6a77f",
-    "E:\\GIMI\\Core\\GIMI\\Libraries\\TexFx\\Main.ini": "93cc2a062fd42f8624e97c555d97fe765903992d98f72b4cc25ca59647f9868f",
-    "E:\\GIMI\\Core\\GIMI\\Libraries\\TexFx\\hic_sunt_dracones\\DiffusePixelShaderRegex.ini": "609c00f5c6c491d24d431e9d58914b844ca85583c9a8f395943edd34201dec7c",
-    "E:\\GIMI\\Core\\GIMI\\Libraries\\TexFx\\hic_sunt_dracones\\LegacyCommands.ini": "ba7e6b9f95ddf7d9e33cfa922d6d2e0ca849fb2f1ef78df60bd42d822af60f0d",
-    "E:\\GIMI\\Core\\GIMI\\Libraries\\TexFx\\hic_sunt_dracones\\OutlinePixelShaderRegex.ini": "205db9fe070caf492bc09a60b8b88cdc6ddcb3c1b0b4a8d37db31eaca168efa5",
-    "E:\\GIMI\\Core\\GIMI\\Libraries\\TexFx\\hic_sunt_dracones\\TransparencyAnchors.ini": "5cc67a1a346260e1f8a69187274170a066cb0e617eb8300537977fe20cf7cf17",
-    "E:\\GIMI\\Core\\GIMI\\Libraries\\TexFx\\hic_sunt_dracones\\TransparencyDriver.ini": "e0998380734bf5c5b49a1dec929627ebae0c2d83e294c7e7a336790cbf15c250",
-    "E:\\GIMI\\Mods\\DISABLED_LumineMod\\TravelerGirl.ini": "cd4e92f5dbc49485bbe669eec2c7f05c18fc6bffa826e3dcb1e337cf4009d003",
-    "E:\\GIMI\\Mods\\DISABLED_LumineTPS\\WarfareLumine.ini": "05dea3fe58a249c408f6d51a4bd4a9856c20d012b2cb565b10ae8078fc1335fd",
-    "E:\\GIMI\\Mods\\LumineTPSMitaobin\\LumineTPSMitaobin.ini": "87ca70674abeac019ec09b1e75db4ebe9234b60575092326b895f33c5228f530"
-  },
-  "saved_authoring_reopen": "pass; 29 mesh fingerprints including geometry, UV, normals, shape keys, source IDs and weights",
-  "mirror_validation": "MirrorBindingValidation.json",
-  "authoring_process": {
-    "pid": 6248,
-    "port": 9878,
-    "other_process_preserved": 7108,
-    "previous_process_exited": 33888
-  },
-  "authoring_blend_sha256": "ff158c73b13919608eb0668f345b3984c81ae5e62cf8f09b732f1f3561e6ab9e",
-  "tassel_validation": "TasselBindingValidation.json",
-  "ribbon_validation": "RibbonBindingValidation.json"
+  "changed_this_deployment": [
+    "HDRValidation.json",
+    "LumineDeniaRed.ini",
+    "README.md",
+    "Textures/LightMapSpecBangs01.dds",
+    "Textures/LightMapSpecCloth.dds",
+    "Textures/LightMapSpecDown01.dds",
+    "Textures/LightMapSpecHair01.dds",
+    "Textures/LightMapSpecUp01.dds"
+  ],
+  "removed_this_deployment": [],
+  "repo_live_byte_equal": true,
+  "game_acceptance": "pending_HDR_material_test",
+  "original_lumine_disabled": true,
+  "gimi_dll_or_game_files_changed": false,
+  "hard_line_solved": true,
+  "acceptance": {
+    "date": "2026-10-17",
+    "source": "direct_user_game_observation",
+    "quote": "效果可以了。记入单独的经验文档",
+    "scope": "v0.23 shading result accepted in observed game conditions; not exhaustive lighting/pose/version coverage"
+  }
 }

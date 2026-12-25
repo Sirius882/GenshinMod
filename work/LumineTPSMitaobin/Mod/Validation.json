@@ -1,7 +1,7 @@
 {
-  "date": "2026-10-15",
-  "version": "0.7.1",
-  "status": "braid_lift_same_direction_pending_game_observation",
+  "date": "2026-12-18",
+  "version": "0.7.11",
+  "status": "skirt_scene_background_fix_pending_game",
   "target": "LumineTPS / original WarfareLumine target, separate from ordinary TravelerGirl",
   "source_pmx": "Models/mitaobin/mitaobin.pmx",
   "source_pmx_sha256": "adbff656b33a07d981ebc212b1baa535ba13391d61ec0ee560b086daf236ce2c",
@@ -53,16 +53,23 @@
       "vertices": 73003,
       "palette_size": 118,
       "active_groups": {
-        "7": 32682,
-        "78": 2725,
-        "77": 5731,
-        "76": 8445,
-        "81": 2677,
-        "80": 5284,
-        "79": 8010,
+        "7": 22611,
+        "122": 2309,
+        "121": 3526,
+        "120": 3155,
+        "119": 2999,
+        "118": 2505,
+        "127": 2198,
+        "126": 3381,
+        "124": 2886,
+        "125": 3000,
+        "123": 2491,
+        "76": 3062,
+        "79": 2665,
+        "77": 366,
         "57": 8509,
         "9": 1617,
-        "56": 9367,
+        "56": 8811,
         "3": 601,
         "0": 2390,
         "4": 384,
@@ -74,7 +81,7 @@
         "31": 2186,
         "50": 2541,
         "43": 454,
-        "55": 9395,
+        "55": 9347,
         "27": 598,
         "10": 224,
         "23": 116,
@@ -106,7 +113,7 @@
         "38": 126,
         "45": 161,
         "44": 119,
-        "2": 9635,
+        "2": 8586,
         "114": 1641,
         "115": 1524,
         "49": 4320,
@@ -115,34 +122,41 @@
         "25": 3712,
         "8": 1291,
         "29": 2282,
+        "104": 2121,
+        "106": 2002,
+        "108": 1381,
+        "110": 1608,
+        "100": 764,
+        "109": 486,
+        "102": 741,
+        "96": 629,
+        "97": 466,
         "98": 515,
         "99": 357,
-        "96": 547,
-        "97": 461,
-        "100": 447,
         "103": 329,
         "101": 219,
         "105": 439,
         "107": 445,
-        "109": 440,
-        "111": 636,
-        "110": 724,
-        "104": 517,
-        "106": 570,
-        "108": 481,
-        "102": 442
+        "111": 636
       },
       "weighted_group_totals": {
-        "7": 27137.18266440672,
-        "78": 225.60880428351845,
-        "77": 664.8173397264234,
-        "76": 1517.848185884719,
-        "81": 223.92458181795348,
-        "80": 567.3637036445214,
-        "79": 1109.2131571402724,
+        "7": 19555.631619947762,
+        "122": 1296.101332904771,
+        "121": 1033.2657610899696,
+        "120": 1222.3013967177249,
+        "119": 979.8053858796998,
+        "118": 954.7004559397355,
+        "127": 1246.17720980593,
+        "126": 1002.273664545668,
+        "124": 930.7808352565967,
+        "125": 1153.2686221124022,
+        "123": 982.0501213609878,
+        "76": 706.336334154722,
+        "79": 300.202007822694,
+        "77": 83.06372520145487,
         "57": 4212.437866814784,
         "9": 293.8316595205106,
-        "56": 1400.9325725086965,
+        "56": 1361.67400272144,
         "3": 269.9291539871483,
         "0": 771.6920070160413,
         "4": 150.78311012062477,
@@ -154,7 +168,7 @@
         "31": 1119.8977038995363,
         "50": 2270.8338370164856,
         "43": 372.80684889666736,
-        "55": 6809.477692126995,
+        "55": 6399.8524428864475,
         "27": 319.5210670251399,
         "10": 61.7890045135282,
         "23": 68.67579585313797,
@@ -186,7 +200,7 @@
         "38": 68.62634915113449,
         "45": 130.9674307149835,
         "44": 68.94591015577316,
-        "2": 2305.756410177275,
+        "2": 1382.0681438058982,
         "114": 848.2895922418684,
         "115": 732.2514352174476,
         "49": 2263.542809665203,
@@ -195,22 +209,22 @@
         "25": 1918.053321838379,
         "8": 909.5970043241978,
         "29": 1459.10194170475,
+        "104": 458.0718435598494,
+        "106": 908.226984177774,
+        "108": 128.4168364919639,
+        "110": 321.9329167122679,
+        "100": 126.49772341904686,
+        "109": 45.0091001834553,
+        "102": 148.08398449114995,
+        "96": 86.22140215022901,
+        "97": 47.489046379731846,
         "98": 265.45677063414996,
         "99": 176.48186878123877,
-        "96": 76.75248762092033,
-        "97": 47.38044400121446,
-        "100": 71.83676570962639,
         "103": 69.09348844059053,
         "101": 16.12847542908976,
         "105": 42.72257418828745,
         "107": 276.39106775717323,
-        "109": 41.695540144650295,
-        "111": 248.66840771289665,
-        "110": 223.23121240108333,
-        "104": 50.092136180838864,
-        "106": 223.69746850157367,
-        "108": 35.69783698453434,
-        "102": 126.9938590785425
+        "111": 248.66840771289665
       },
       "texcoord_stride": 36,
       "bounds_game_xyz": [
@@ -223,7 +237,7 @@
           1.558426856994629
         ],
         [
-          -0.3259761929512024,
+          -0.4195348918437958,
           0.18091553449630737
         ]
       ],
@@ -346,7 +360,7 @@
       "reset_max_error": 0.0
     }
   ],
-  "runtime_test": "Smooth raised geometry, five same-motion math poses and six software D3D11 compute cases passed. Current game draw and motions await user observation.",
+  "runtime_test": "WARP passed for 6 HDR and 18 background cases. No new game verification.",
   "outfit_coverage": [
     {
       "target": "LumineTPS Bangs/Body/Eyes",
@@ -358,7 +372,7 @@
     }
   ],
   "native_physics": {
-    "hair": "v0.7.1 virtual left118-122/right123-127 both reuse cape58-62 relative to attachment71, rebased to head7 with identical linear transforms and separate roots. No right reflection. Smooth 30-degree raised rest shape. Incompatible VS falls back to v0.6.2 weights; no new collision solver.",
+    "hair": "v0.7.4 keeps v0.7.3 braid angles and v0.7.1 same-direction native cape dynamics. Right root +0.035Y, right motion transform conjugated by that translation. Linear motion basis, weights and native simulation unchanged; no new collision solver.",
     "cloth": "Native TPS skirt pairs exchanged; v0.5.1 lowered hem and outward/backward shape retained by exact X reflection; no added collision solver",
     "source_mmd_simulation": "not exported"
   },
@@ -371,7 +385,7 @@
     "v0.5 uses reference native skirt groups; actual native motion and collisions remain game-test pending.",
     "No new runtime cloth/body collision solver added."
   ],
-  "additional_binary_checks": "9578 rear braid/soft hair ribbon position and frame records changed. All weights, indices, UV, DDS, nonhair and upper root records preserved. INI commands unchanged; comment updated.",
+  "additional_binary_checks": "10042 right hair/accessory position-frame records updated; right transform pivot translated without changing linear basis. All weights/IB/UV/DDS and left/nonhair geometry preserved.",
   "render_fix": "RenderFix.json",
   "game_feedback_history": [
     {
@@ -431,6 +445,74 @@
       "date": "2026-10-15",
       "result": "braid_body_clipping",
       "feedback": "用户要求辫子中后段平滑抬高约30度；右辫取消镜像，改为与左辫同向、相同的物理运动。"
+    },
+    {
+      "version": "0.7.3",
+      "date": "2026-10-15",
+      "result": "angles_accepted_right_braid_shoulder_clipping",
+      "feedback": "很好，但是右辫会和肩膀穿模；要求抬起右辫辫根头上发簇，辫子随辫根点位平移。"
+    },
+    {
+      "version": "0.7.4",
+      "date": "2026-10-15",
+      "result": "user_accepted",
+      "feedback": "非常好。下一项仅调整裙布纱质透明度，其他部件不变。"
+    },
+    {
+      "version": "0.7.5",
+      "date": "2026-10-15",
+      "result": "skirt_transparency_HDR_color_error",
+      "feedback": "透明度调整后颜色极其鲜艳，HDR下强烈发光；截图20:19:39。"
+    },
+    {
+      "version": "0.7.6",
+      "date": "2026-10-15",
+      "result": "rejected_moire",
+      "feedback": "覆盖透明的摩尔纹太严重；要求保留平滑透明并修正颜色和反光亮度。"
+    },
+    {
+      "version": "0.7.7",
+      "date": "2026-10-16",
+      "result": "rejected_opaque",
+      "feedback": "这一版像初版一样完全不透明；同时要求右侧裙摆最右侧约10度、向右前右后平滑减小。"
+    },
+    {
+      "date": "2026-10-16",
+      "version": "0.7.8",
+      "feedback": "这个半透明方案很好，记录到文档。",
+      "result": "skirt_transparency_user_accepted",
+      "scope": "Current LumineTPS mitaobin skirt material37 continuous30% transparency visual appearance."
+    },
+    {
+      "version": "0.7.8",
+      "date": "2026-10-16",
+      "result": "new_parameters_and_accessory_clipping_request",
+      "feedback": "调节为15%透明；Mitaobin_BodyB_30需保持裙内，与附近裙面顶点绑定联动。"
+    },
+    {
+      "date": "2026-11-04",
+      "version": "0.7.9",
+      "result": "parameter_restore_requested",
+      "feedback": "透明度改回30%吧"
+    },
+    {
+      "version": "0.7.9",
+      "date": "2026-11-05",
+      "result": "black_skirt_underside",
+      "feedback": "裙子的下表面是错误的黑色，尝试修复。",
+      "images": [
+        "C:\\Users\\qhd\\Pictures\\Screenshots\\Snipaste_2026-11-05_21-28-02.png",
+        "C:\\Users\\qhd\\Pictures\\Screenshots\\Snipaste_2026-11-05_21-30-25.png"
+      ]
+    },
+    {
+      "version": "0.7.10",
+      "date": "2026-12-17",
+      "result": "white_skirt_over_snow_and_plants",
+      "images": [
+        "原神 2026_12_17 19_02_22.png",
+        "原神 2026_12_17 19_02_33.png"
+      ]
     }
   ],
   "render_changes": [
@@ -438,15 +520,32 @@
     "Diffuse alpha zero; PMX opacity moved into independent TexFx red-channel masks.",
     "Matte LightMap channels and head normal alpha revised, separate face map.",
     "ORFix GIMI API kept once per draw; original ps-t0/1/2 saved/restored between materials.",
-    "TexFx t69/t70 and instance parameters cleared; Component draws only opacity batches."
+    "TexFx t69/t70 and instance parameters cleared; Component draws only opacity batches.",
+    "v0.7.6: material37 uses native deferred coverage transparency; other six TexFx material draws unchanged.",
+    "v0.7.7: material37 continuous RGBM radiance decode/blend/re-encode and native MRT2 color blend; no dither. Unsupported RGBM layouts fall back to opaque.",
+    "v0.7.8: native MRT test directly activates material37 continuous blend inside GIMI VS-dispatched draw; removed the later PS callback flag dependency. Existing RGBM radiance handling retained; no screen-door dither.",
+    "v0.7.9: skirt material37 transparency0.15, foreground0.85 in MRT2 factors and RGBM composite; accepted continuous rendering algorithm unchanged.",
+    "2026-11-04: restore material37 transparency30 percent,opacity0.7 in shader and four MRT blend factors; v0.7.9 pendant geometry and runtime/fallback weights preserved.",
+    "v0.7.10: material37 native color cull=none; skip only recognized outline VS37730.0/37730.3. Accepted30% RGBM blend,all geometry,weights,UV,indices,textures and other material commands preserved.",
+    "v0.7.11: use o3 before/after material 37 and the RGB peak to gate background RGBM expansion. Keep 30% transparency and two-sided rendering."
   ],
   "head_face_validation": "HeadFaceValidation.json",
   "head_native_face_hash": "a0bde18c",
-  "skirt_binding": "v0.5.1 no-lift rest geometry reflected exactly; native skirt groups exchanged by verified left/right pairs; zero direct thigh weights",
+  "skirt_binding": "Existing native cloth groups unchanged; right side smoothly raised up to10deg, angular cos^3 falloff and quintic waist transition; no direct thigh weights added.",
   "skirt_validation": "SkirtNaturalValidation.json",
   "mirror_validation": "MirrorValidation.json",
   "hair_fix_validation": "HairFixValidation.json",
   "hair_clearance_validation": "HairClearanceValidation.json",
   "ribbon_braid_validation": "RibbonBraidValidation.json",
-  "braid_lift_validation": "BraidLiftValidation.json"
+  "braid_lift_validation": "BraidLiftValidation.json",
+  "right_braid_lift_validation": "RightBraidLiftValidation.json",
+  "braid_balance_validation": "BraidBalanceValidation.json",
+  "root_clearance_validation": "RootClearanceValidation.json",
+  "skirt_transparency_validation": "SkirtTransparencyValidation.json",
+  "right_skirt_lift_validation": "RightSkirtLiftValidation.json",
+  "skirt_transparency_user_accepted": false,
+  "skirt_transparency_acceptance": "Historical v0.7.8 record; current0.7.9 pending user observation",
+  "pendant_skirt_binding_validation": "PendantSkirtBindingValidation.json",
+  "skirt_transparency_prior_acceptance": "SkirtTransparencyAcceptance.json: v0.7.8 at30 percent, accepted rendering path retained.",
+  "skirt_underside_validation": "SkirtUndersideValidation.json"
 }

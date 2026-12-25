@@ -1,0 +1,13 @@
+{
+  "version": "0.8",
+  "current_report": "FrontLayerValidation.json",
+  "case_count": 30,
+  "checked_materials": [
+    11,
+    16
+  ],
+  "white_blue_intersections": 0,
+  "max_edge_ratio": 1.7942685123344493,
+  "edges_above_2x": 0,
+  "actual_game_tested": false
+}

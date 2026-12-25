@@ -1,0 +1,7 @@
+Mod/** -text whitespace=cr-at-eol
+*.json text eol=lf
+Binding.json -text !eol whitespace=cr-at-eol
+scripts/*.py text eol=lf
+*.npz binary
+*.blend binary
+*.png binary

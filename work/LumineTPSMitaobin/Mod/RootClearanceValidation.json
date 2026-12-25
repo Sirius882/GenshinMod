@@ -1,0 +1,61 @@
+{
+  "version": "0.7.4",
+  "right_root_translation_game_xyz": [
+    0.0,
+    0.035,
+    0.0
+  ],
+  "smooth_upper_hair_y_range": [
+    1.335,
+    1.445
+  ],
+  "right_root_before": [
+    0.09646597504615784,
+    1.2998793125152588,
+    -0.07314510643482208
+  ],
+  "right_root_after": [
+    0.09646597504615784,
+    1.3348793125152587,
+    -0.07314510643482208
+  ],
+  "source_changed_vertices": {
+    "LumineTPSBodyB": 8483,
+    "Mitaobin_BodyB_19": 309,
+    "Mitaobin_BodyB_24": 1246
+  },
+  "runtime_changed_records": 10042,
+  "runtime_draw_changes": [
+    {
+      "material": 15,
+      "records_changed": 8469
+    },
+    {
+      "material": 19,
+      "records_changed": 303
+    },
+    {
+      "material": 24,
+      "records_changed": 1270
+    }
+  ],
+  "source_braid_translated_vertices": 5975,
+  "max_braid_edge_length_error": 5.960636563322186e-08,
+  "exported_position_agreement_max_error": 5.959906990149477e-08,
+  "min_smooth_jacobian_determinant": 0.4034182717438054,
+  "left_and_nonhair_preserved": true,
+  "indices_uv_weights_preserved": true,
+  "right_motion_pivot_translated": true,
+  "motion_linear_basis_preserved": true,
+  "braid_angles_preserved": true,
+  "body_position_before_sha256": "8c799b3408b14335edce60f19c5f6b33fa96d059ac7a88e8e6967c24007456e3",
+  "body_position_sha256": "fe4b187d4d737f528ed9851fca7ea69b8508dfd91d0070bd3a156e73a27c8c97",
+  "unchanged_motion_files_sha256": {
+    "BraidBlend.buf": "15653974ecc0225a6f04afea8ecd98a5ac1970f574abfda105bd82b3f11fbad1",
+    "LumineTPSBodyBlend.buf": "80f181e2feaaa456230d0c7ac59dcd49e7919154482ddc250b03b39699c73a36",
+    "RibbonSkinning.hlsl": "2902fc5fb1bcdad0fa21a0c4df17743e91fb92528f5b0d6bef74939cb12afd45",
+    "LumineTPSMitaobin.ini": "ce313928ec715a4fb85357ebcb773af6f1d3b25eae5b3737625d66c07f2fc1b9"
+  },
+  "game_motion_tested": false,
+  "new_collision_system": false
+}

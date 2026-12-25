@@ -1,0 +1,601 @@
+{
+  "version": "0.8",
+  "date": "2026-11-05",
+  "baseline_git_commit": "50892cb",
+  "actual_exported_IB_topology_matches_editor": true,
+  "source_vertex_max_error": 5.960464477539063e-08,
+  "changed_vertices": {
+    "16": 0,
+    "11": 2110
+  },
+  "case_count": 30,
+  "cases": [
+    {
+      "case": "identity",
+      "white_blue_intersections_v07": 0,
+      "white_blue_intersections_v08": 0,
+      "parts": [
+        {
+          "material": 16,
+          "max_edge_ratio": 1.017299747289034,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        },
+        {
+          "material": 11,
+          "max_edge_ratio": 1.0000263173334927,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        }
+      ]
+    },
+    {
+      "case": "bend_back",
+      "white_blue_intersections_v07": 0,
+      "white_blue_intersections_v08": 0,
+      "parts": [
+        {
+          "material": 16,
+          "max_edge_ratio": 1.5802670161342642,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        },
+        {
+          "material": 11,
+          "max_edge_ratio": 1.5307170550509697,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        }
+      ]
+    },
+    {
+      "case": "bend_forward",
+      "white_blue_intersections_v07": 0,
+      "white_blue_intersections_v08": 0,
+      "parts": [
+        {
+          "material": 16,
+          "max_edge_ratio": 1.0997417596070822,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        },
+        {
+          "material": 11,
+          "max_edge_ratio": 1.32332232090093,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        }
+      ]
+    },
+    {
+      "case": "twist_left",
+      "white_blue_intersections_v07": 0,
+      "white_blue_intersections_v08": 0,
+      "parts": [
+        {
+          "material": 16,
+          "max_edge_ratio": 1.424146740759371,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        },
+        {
+          "material": 11,
+          "max_edge_ratio": 1.5789166611143086,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        }
+      ]
+    },
+    {
+      "case": "twist_right",
+      "white_blue_intersections_v07": 214,
+      "white_blue_intersections_v08": 0,
+      "parts": [
+        {
+          "material": 16,
+          "max_edge_ratio": 1.4206467466425894,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        },
+        {
+          "material": 11,
+          "max_edge_ratio": 1.5789078247454396,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        }
+      ]
+    },
+    {
+      "case": "cloth_in",
+      "white_blue_intersections_v07": 0,
+      "white_blue_intersections_v08": 0,
+      "parts": [
+        {
+          "material": 16,
+          "max_edge_ratio": 1.268261771021967,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        },
+        {
+          "material": 11,
+          "max_edge_ratio": 1.2583900102653314,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        }
+      ]
+    },
+    {
+      "case": "cloth_out",
+      "white_blue_intersections_v07": 284,
+      "white_blue_intersections_v08": 0,
+      "parts": [
+        {
+          "material": 16,
+          "max_edge_ratio": 1.3951950496777812,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        },
+        {
+          "material": 11,
+          "max_edge_ratio": 1.4371798289711761,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        }
+      ]
+    },
+    {
+      "case": "bend_in",
+      "white_blue_intersections_v07": 0,
+      "white_blue_intersections_v08": 0,
+      "parts": [
+        {
+          "material": 16,
+          "max_edge_ratio": 1.7942685123344493,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        },
+        {
+          "material": 11,
+          "max_edge_ratio": 1.7252246637308473,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        }
+      ]
+    },
+    {
+      "case": "bend_out",
+      "white_blue_intersections_v07": 284,
+      "white_blue_intersections_v08": 0,
+      "parts": [
+        {
+          "material": 16,
+          "max_edge_ratio": 1.3951950496777812,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        },
+        {
+          "material": 11,
+          "max_edge_ratio": 1.5169945690235922,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        }
+      ]
+    },
+    {
+      "case": "twist_in",
+      "white_blue_intersections_v07": 0,
+      "white_blue_intersections_v08": 0,
+      "parts": [
+        {
+          "material": 16,
+          "max_edge_ratio": 1.624867921630012,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        },
+        {
+          "material": 11,
+          "max_edge_ratio": 1.7912198310918723,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        }
+      ]
+    },
+    {
+      "case": "twist_out",
+      "white_blue_intersections_v07": 284,
+      "white_blue_intersections_v08": 0,
+      "parts": [
+        {
+          "material": 16,
+          "max_edge_ratio": 1.6184214237909442,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        },
+        {
+          "material": 11,
+          "max_edge_ratio": 1.7912075375012455,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        }
+      ]
+    },
+    {
+      "case": "front_axis_0_-40",
+      "white_blue_intersections_v07": 296,
+      "white_blue_intersections_v08": 0,
+      "parts": [
+        {
+          "material": 16,
+          "max_edge_ratio": 1.405790380149441,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        },
+        {
+          "material": 11,
+          "max_edge_ratio": 1.442300398019712,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        }
+      ]
+    },
+    {
+      "case": "front_axis_0_-20",
+      "white_blue_intersections_v07": 178,
+      "white_blue_intersections_v08": 0,
+      "parts": [
+        {
+          "material": 16,
+          "max_edge_ratio": 1.2035404505211778,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        },
+        {
+          "material": 11,
+          "max_edge_ratio": 1.2219273832409032,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        }
+      ]
+    },
+    {
+      "case": "front_axis_0_0",
+      "white_blue_intersections_v07": 0,
+      "white_blue_intersections_v08": 0,
+      "parts": [
+        {
+          "material": 16,
+          "max_edge_ratio": 1.017299747289034,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        },
+        {
+          "material": 11,
+          "max_edge_ratio": 1.0000263173334927,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        }
+      ]
+    },
+    {
+      "case": "front_axis_0_20",
+      "white_blue_intersections_v07": 0,
+      "white_blue_intersections_v08": 0,
+      "parts": [
+        {
+          "material": 16,
+          "max_edge_ratio": 1.1102873719071593,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        },
+        {
+          "material": 11,
+          "max_edge_ratio": 1.1118290495193293,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        }
+      ]
+    },
+    {
+      "case": "front_axis_0_40",
+      "white_blue_intersections_v07": 0,
+      "white_blue_intersections_v08": 0,
+      "parts": [
+        {
+          "material": 16,
+          "max_edge_ratio": 1.2995070598461795,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        },
+        {
+          "material": 11,
+          "max_edge_ratio": 1.2898531709963603,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        }
+      ]
+    },
+    {
+      "case": "front_axis_1_-40",
+      "white_blue_intersections_v07": 123,
+      "white_blue_intersections_v08": 0,
+      "parts": [
+        {
+          "material": 16,
+          "max_edge_ratio": 1.233661205426316,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        },
+        {
+          "material": 11,
+          "max_edge_ratio": 1.2401751769910987,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        }
+      ]
+    },
+    {
+      "case": "front_axis_1_-20",
+      "white_blue_intersections_v07": 46,
+      "white_blue_intersections_v08": 0,
+      "parts": [
+        {
+          "material": 16,
+          "max_edge_ratio": 1.1107109244573954,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        },
+        {
+          "material": 11,
+          "max_edge_ratio": 1.1208706391854562,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        }
+      ]
+    },
+    {
+      "case": "front_axis_1_0",
+      "white_blue_intersections_v07": 0,
+      "white_blue_intersections_v08": 0,
+      "parts": [
+        {
+          "material": 16,
+          "max_edge_ratio": 1.017299747289034,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        },
+        {
+          "material": 11,
+          "max_edge_ratio": 1.0000263173334927,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        }
+      ]
+    },
+    {
+      "case": "front_axis_1_20",
+      "white_blue_intersections_v07": 46,
+      "white_blue_intersections_v08": 0,
+      "parts": [
+        {
+          "material": 16,
+          "max_edge_ratio": 1.1107109244573954,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        },
+        {
+          "material": 11,
+          "max_edge_ratio": 1.120872114014625,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        }
+      ]
+    },
+    {
+      "case": "front_axis_1_40",
+      "white_blue_intersections_v07": 123,
+      "white_blue_intersections_v08": 0,
+      "parts": [
+        {
+          "material": 16,
+          "max_edge_ratio": 1.233661205426316,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        },
+        {
+          "material": 11,
+          "max_edge_ratio": 1.240176396552903,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        }
+      ]
+    },
+    {
+      "case": "front_axis_2_-40",
+      "white_blue_intersections_v07": 0,
+      "white_blue_intersections_v08": 0,
+      "parts": [
+        {
+          "material": 16,
+          "max_edge_ratio": 1.317426619281126,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        },
+        {
+          "material": 11,
+          "max_edge_ratio": 1.561164423896488,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        }
+      ]
+    },
+    {
+      "case": "front_axis_2_-20",
+      "white_blue_intersections_v07": 0,
+      "white_blue_intersections_v08": 0,
+      "parts": [
+        {
+          "material": 16,
+          "max_edge_ratio": 1.147067015525403,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        },
+        {
+          "material": 11,
+          "max_edge_ratio": 1.259938686919249,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        }
+      ]
+    },
+    {
+      "case": "front_axis_2_0",
+      "white_blue_intersections_v07": 0,
+      "white_blue_intersections_v08": 0,
+      "parts": [
+        {
+          "material": 16,
+          "max_edge_ratio": 1.017299747289034,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        },
+        {
+          "material": 11,
+          "max_edge_ratio": 1.0000263173334927,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        }
+      ]
+    },
+    {
+      "case": "front_axis_2_20",
+      "white_blue_intersections_v07": 0,
+      "white_blue_intersections_v08": 0,
+      "parts": [
+        {
+          "material": 16,
+          "max_edge_ratio": 1.147067015525403,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        },
+        {
+          "material": 11,
+          "max_edge_ratio": 1.2599387338132157,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        }
+      ]
+    },
+    {
+      "case": "front_axis_2_40",
+      "white_blue_intersections_v07": 0,
+      "white_blue_intersections_v08": 0,
+      "parts": [
+        {
+          "material": 16,
+          "max_edge_ratio": 1.317426619281126,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        },
+        {
+          "material": 11,
+          "max_edge_ratio": 1.5611645229473792,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        }
+      ]
+    },
+    {
+      "case": "upper_twist_-25_front_-30",
+      "white_blue_intersections_v07": 226,
+      "white_blue_intersections_v08": 0,
+      "parts": [
+        {
+          "material": 16,
+          "max_edge_ratio": 1.4192019387922188,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        },
+        {
+          "material": 11,
+          "max_edge_ratio": 1.5789078247454396,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        }
+      ]
+    },
+    {
+      "case": "upper_twist_25_front_-30",
+      "white_blue_intersections_v07": 226,
+      "white_blue_intersections_v08": 0,
+      "parts": [
+        {
+          "material": 16,
+          "max_edge_ratio": 1.4192060327054898,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        },
+        {
+          "material": 11,
+          "max_edge_ratio": 1.5789166611143086,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        }
+      ]
+    },
+    {
+      "case": "upper_twist_-25_front_30",
+      "white_blue_intersections_v07": 0,
+      "white_blue_intersections_v08": 0,
+      "parts": [
+        {
+          "material": 16,
+          "max_edge_ratio": 1.4252408339307017,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        },
+        {
+          "material": 11,
+          "max_edge_ratio": 1.5789078247454396,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        }
+      ]
+    },
+    {
+      "case": "upper_twist_25_front_30",
+      "white_blue_intersections_v07": 0,
+      "white_blue_intersections_v08": 0,
+      "parts": [
+        {
+          "material": 16,
+          "max_edge_ratio": 1.425244918836542,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        },
+        {
+          "material": 11,
+          "max_edge_ratio": 1.5789166611143086,
+          "edges_above_2x": 0,
+          "upper_torso_penetration_samples": 0
+        }
+      ]
+    }
+  ],
+  "max_edge_ratio": 1.7942685123344493,
+  "white_blue_intersections_v07": 2330,
+  "white_blue_intersections_v08": 0,
+  "actual_game_tested": false,
+  "limits": "Triangle edge intersection checks cover the overlapping front white/blue surfaces below source height 1.32 m. Torso rays cover 1.17 to 1.50 m. Other extreme short-skirt occlusion and unknown real game animations are not excluded.",
+  "saved_editor_project_reopened": true,
+  "changed_export_weight_records": {
+    "11": 2110
+  },
+  "preview_views_checked": [
+    "front",
+    "right",
+    "three_quarter"
+  ],
+  "geometry_normals_uv_indices_unchanged": true,
+  "blue_short_skirt_and_other_material_weights_unchanged": true,
+  "v06_render_slot_configuration_unchanged": true
+}

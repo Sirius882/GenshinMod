@@ -1,0 +1,522 @@
+{
+  "bottles": {
+    "958": {
+      "vertices": 538,
+      "weights": {
+        "90": 0.72093,
+        "91": 0.27907
+      }
+    },
+    "960": {
+      "vertices": 538,
+      "weights": {
+        "90": 0.72093,
+        "91": 0.27907
+      }
+    },
+    "962": {
+      "vertices": 538,
+      "weights": {
+        "18": 1.0
+      }
+    }
+  },
+  "finger_pivots": {
+    "70": [
+      [
+        0.3806886,
+        1.0112171,
+        0.0268846
+      ],
+      [
+        0.3825446,
+        1.001417,
+        0.0344724
+      ],
+      [
+        0.3849869,
+        0.9836218,
+        0.0452521
+      ],
+      [
+        0.4126691,
+        0.9787165,
+        0.0145898
+      ],
+      [
+        0.4245132,
+        0.9506943,
+        0.0124606
+      ],
+      [
+        0.431931,
+        0.9348612,
+        0.0113062
+      ],
+      [
+        0.4125027,
+        0.9769722,
+        -0.0001967
+      ],
+      [
+        0.4271265,
+        0.9497783,
+        -0.0007777
+      ],
+      [
+        0.4359532,
+        0.9343492,
+        -0.0011455
+      ],
+      [
+        0.4104131,
+        0.9769034,
+        -0.0146438
+      ],
+      [
+        0.4258401,
+        0.950684,
+        -0.0124383
+      ],
+      [
+        0.4340003,
+        0.9377612,
+        -0.0114604
+      ],
+      [
+        0.4051213,
+        0.977078,
+        -0.0283353
+      ],
+      [
+        0.4147564,
+        0.955066,
+        -0.0264281
+      ],
+      [
+        0.4198905,
+        0.9438549,
+        -0.0255511
+      ]
+    ],
+    "47": [
+      [
+        -0.3806885,
+        1.0112171,
+        0.0268845
+      ],
+      [
+        -0.3825445,
+        1.0014169,
+        0.0344723
+      ],
+      [
+        -0.3849867,
+        0.9836219,
+        0.0452518
+      ],
+      [
+        -0.4126694,
+        0.9787163,
+        0.01459
+      ],
+      [
+        -0.4245128,
+        0.950694,
+        0.0124608
+      ],
+      [
+        -0.4319311,
+        0.9348606,
+        0.0113063
+      ],
+      [
+        -0.4125023,
+        0.9769721,
+        -0.0001966
+      ],
+      [
+        -0.4271265,
+        0.9497783,
+        -0.0007776
+      ],
+      [
+        -0.4359537,
+        0.9343484,
+        -0.0011455
+      ],
+      [
+        -0.4104134,
+        0.9769034,
+        -0.0146439
+      ],
+      [
+        -0.4258401,
+        0.9506839,
+        -0.0124383
+      ],
+      [
+        -0.4339997,
+        0.9377601,
+        -0.0114602
+      ],
+      [
+        -0.4051214,
+        0.977078,
+        -0.0283358
+      ],
+      [
+        -0.4147565,
+        0.9550659,
+        -0.0264286
+      ],
+      [
+        -0.4198909,
+        0.9438548,
+        -0.0255513
+      ]
+    ]
+  },
+  "arms": [
+    {
+      "side": 1,
+      "shoulder": [
+        0.12325386965274811,
+        1.409382060241699,
+        0.015740274548530584
+      ],
+      "elbow": [
+        0.2420455719460332,
+        1.2271214966257284,
+        -0.007791892041505339
+      ],
+      "wrist": [
+        0.3785414864224168,
+        1.0321273330880372,
+        -0.00686334840561158
+      ],
+      "upper_degrees": 22.515577253292495,
+      "lower_degrees": 18.470425026935555
+    },
+    {
+      "side": -1,
+      "shoulder": [
+        -0.1232533814907074,
+        1.4093822338104247,
+        0.015739900290966048
+      ],
+      "elbow": [
+        -0.24204515083655334,
+        1.2271221901531106,
+        -0.007791769805524967
+      ],
+      "wrist": [
+        -0.37854072483259704,
+        1.032128513015905,
+        -0.006863228485823993
+      ],
+      "upper_degrees": 22.515629194602344,
+      "lower_degrees": 18.47048107342143
+    }
+  ],
+  "braid_vertices": 10046,
+  "hair": {
+    "boundary_vertices": 56,
+    "rear_vertices": 3661,
+    "veil_vertices": 1928,
+    "flowers": 7809
+  },
+  "materials": [
+    {
+      "id": 20,
+      "name": "HeadFlowers",
+      "part": "Body",
+      "section": "Head",
+      "offset": 0,
+      "vertices": 3171,
+      "first": 0,
+      "count": 14340
+    },
+    {
+      "id": 18,
+      "name": "VeilComb",
+      "part": "Body",
+      "section": "Head",
+      "offset": 3171,
+      "vertices": 2590,
+      "first": 14340,
+      "count": 7512
+    },
+    {
+      "id": 15,
+      "name": "SkinBoots",
+      "part": "Body",
+      "section": "Body",
+      "offset": 5761,
+      "vertices": 17058,
+      "first": 0,
+      "count": 73914
+    },
+    {
+      "id": 9,
+      "name": "Face",
+      "part": "Body",
+      "section": "Body",
+      "offset": 22819,
+      "vertices": 3043,
+      "first": 73914,
+      "count": 16746
+    },
+    {
+      "id": 0,
+      "name": "Sclera",
+      "part": "Body",
+      "section": "Body",
+      "offset": 25862,
+      "vertices": 126,
+      "first": 90660,
+      "count": 402
+    },
+    {
+      "id": 8,
+      "name": "LidWhite",
+      "part": "Body",
+      "section": "Body",
+      "offset": 25988,
+      "vertices": 170,
+      "first": 91062,
+      "count": 528
+    },
+    {
+      "id": 1,
+      "name": "Iris",
+      "part": "Body",
+      "section": "Body",
+      "offset": 26158,
+      "vertices": 914,
+      "first": 91590,
+      "count": 4176
+    },
+    {
+      "id": 3,
+      "name": "EyeLight",
+      "part": "Body",
+      "section": "Body",
+      "offset": 27072,
+      "vertices": 148,
+      "first": 95766,
+      "count": 432
+    },
+    {
+      "id": 4,
+      "name": "Teeth",
+      "part": "Body",
+      "section": "Body",
+      "offset": 27220,
+      "vertices": 112,
+      "first": 96198,
+      "count": 468
+    },
+    {
+      "id": 5,
+      "name": "Tongue",
+      "part": "Body",
+      "section": "Body",
+      "offset": 27332,
+      "vertices": 203,
+      "first": 96666,
+      "count": 1026
+    },
+    {
+      "id": 6,
+      "name": "BrowMouth",
+      "part": "Body",
+      "section": "Body",
+      "offset": 27535,
+      "vertices": 707,
+      "first": 97692,
+      "count": 2628
+    },
+    {
+      "id": 7,
+      "name": "Lashes",
+      "part": "Body",
+      "section": "Body",
+      "offset": 28242,
+      "vertices": 2428,
+      "first": 100320,
+      "count": 9360
+    },
+    {
+      "id": 21,
+      "name": "Bangs",
+      "part": "Body",
+      "section": "Body",
+      "offset": 30670,
+      "vertices": 17293,
+      "first": 109680,
+      "count": 83028
+    },
+    {
+      "id": 23,
+      "name": "CrownBraid",
+      "part": "Body",
+      "section": "Body",
+      "offset": 47963,
+      "vertices": 17051,
+      "first": 192708,
+      "count": 88497
+    },
+    {
+      "id": 10,
+      "name": "BraidFlowers",
+      "part": "Body",
+      "section": "Body",
+      "offset": 65014,
+      "vertices": 7809,
+      "first": 281205,
+      "count": 40608
+    },
+    {
+      "id": 23,
+      "name": "Locks",
+      "part": "Body",
+      "section": "Body",
+      "offset": 72823,
+      "vertices": 3661,
+      "first": 321813,
+      "count": 17091
+    },
+    {
+      "id": 29,
+      "name": "Veil",
+      "part": "Body",
+      "section": "Body",
+      "offset": 76484,
+      "vertices": 1928,
+      "first": 338904,
+      "count": 10254
+    },
+    {
+      "id": 11,
+      "name": "Coat",
+      "part": "Body",
+      "section": "Dress",
+      "offset": 78412,
+      "vertices": 15220,
+      "first": 0,
+      "count": 55380
+    },
+    {
+      "id": 12,
+      "name": "BeltLoop",
+      "part": "Body",
+      "section": "Dress",
+      "offset": 93632,
+      "vertices": 88,
+      "first": 55380,
+      "count": 336
+    },
+    {
+      "id": 14,
+      "name": "Lining",
+      "part": "Body",
+      "section": "Dress",
+      "offset": 93720,
+      "vertices": 942,
+      "first": 55716,
+      "count": 4662
+    },
+    {
+      "id": 13,
+      "name": "Sleeve",
+      "part": "Body",
+      "section": "Dress",
+      "offset": 94662,
+      "vertices": 2772,
+      "first": 60378,
+      "count": 10530
+    },
+    {
+      "id": 17,
+      "name": "BowPendants",
+      "part": "Body",
+      "section": "Dress",
+      "offset": 97434,
+      "vertices": 4107,
+      "first": 70908,
+      "count": 13122
+    },
+    {
+      "id": 19,
+      "name": "BackClasps",
+      "part": "Body",
+      "section": "Dress",
+      "offset": 101541,
+      "vertices": 2818,
+      "first": 84030,
+      "count": 9210
+    },
+    {
+      "id": 25,
+      "name": "BottleCaps",
+      "part": "Body",
+      "section": "Dress",
+      "offset": 104359,
+      "vertices": 1002,
+      "first": 93240,
+      "count": 2664
+    },
+    {
+      "id": 26,
+      "name": "BeltLiquid",
+      "part": "Body",
+      "section": "Dress",
+      "offset": 105361,
+      "vertices": 136,
+      "first": 95904,
+      "count": 384
+    },
+    {
+      "id": 27,
+      "name": "WristLiquid",
+      "part": "Body",
+      "section": "Dress",
+      "offset": 105497,
+      "vertices": 68,
+      "first": 96288,
+      "count": 192
+    },
+    {
+      "id": 16,
+      "name": "Star",
+      "part": "Body",
+      "section": "Dress",
+      "offset": 105565,
+      "vertices": 110,
+      "first": 96480,
+      "count": 486
+    },
+    {
+      "id": 28,
+      "name": "Glass",
+      "part": "Body",
+      "section": "Dress",
+      "offset": 105675,
+      "vertices": 408,
+      "first": 96966,
+      "count": 1152
+    },
+    {
+      "id": 29,
+      "name": "SkirtRibbons",
+      "part": "Body",
+      "section": "Dress",
+      "offset": 106083,
+      "vertices": 1809,
+      "first": 98118,
+      "count": 7314
+    }
+  ],
+  "source_scale": 0.091
+}

@@ -1,0 +1,82 @@
+{
+  "version": "0.7.8",
+  "date": "2026-10-16",
+  "material": 37,
+  "source_vertices_changed": 1095,
+  "runtime_records_changed": 1058,
+  "right_side_game_positive_x": true,
+  "max_lift_angle_deg": 9.999846787421925,
+  "waist_y": 1.015,
+  "center_z": 0.008,
+  "hinge_radius": 0.0,
+  "angular_profile": "10 * max(cos(azimuth),0)^3; quintic height falloff below waist",
+  "angle_samples": [
+    {
+      "azimuth_from_right_deg": -90,
+      "lift_angle_deg": 2.2958450216584676e-48
+    },
+    {
+      "azimuth_from_right_deg": -75,
+      "lift_angle_deg": 0.17337588530253686
+    },
+    {
+      "azimuth_from_right_deg": -60,
+      "lift_angle_deg": 1.2500000000000007
+    },
+    {
+      "azimuth_from_right_deg": -45,
+      "lift_angle_deg": 3.5355339059327386
+    },
+    {
+      "azimuth_from_right_deg": -30,
+      "lift_angle_deg": 6.495190528383291
+    },
+    {
+      "azimuth_from_right_deg": -15,
+      "lift_angle_deg": 9.012210650134381
+    },
+    {
+      "azimuth_from_right_deg": 0,
+      "lift_angle_deg": 10.0
+    },
+    {
+      "azimuth_from_right_deg": 15,
+      "lift_angle_deg": 9.012210650134381
+    },
+    {
+      "azimuth_from_right_deg": 30,
+      "lift_angle_deg": 6.495190528383291
+    },
+    {
+      "azimuth_from_right_deg": 45,
+      "lift_angle_deg": 3.5355339059327386
+    },
+    {
+      "azimuth_from_right_deg": 60,
+      "lift_angle_deg": 1.2500000000000007
+    },
+    {
+      "azimuth_from_right_deg": 75,
+      "lift_angle_deg": 0.17337588530253686
+    },
+    {
+      "azimuth_from_right_deg": 90,
+      "lift_angle_deg": 2.2958450216584676e-48
+    }
+  ],
+  "max_vertical_rise": 0.0401865053592696,
+  "max_horizontal_offset": 0.04444410328682392,
+  "source_edge_length_ratio": [
+    0.8729006238954933,
+    1.2769778368056663
+  ],
+  "min_jacobian": 0.7875767453661278,
+  "export_agreement_max_error": 5.473143582790385e-08,
+  "left_skirt_and_waist_unchanged": true,
+  "other_material_geometry_unchanged": true,
+  "indices_uv_weights_unchanged": true,
+  "braid_geometry_and_motion_unchanged": true,
+  "body_position_before_sha256": "fe4b187d4d737f528ed9851fca7ea69b8508dfd91d0070bd3a156e73a27c8c97",
+  "body_position_after_sha256": "1a95001cc33dc5ade0a3533e294172633526faf08dcd385dd7f018dcb18761f0",
+  "game_verified": false
+}

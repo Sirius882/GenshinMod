@@ -1,0 +1,77 @@
+{
+  "version": "0.7",
+  "source_palette": 529,
+  "native_palette": 116,
+  "export_vertices": 70867,
+  "triangles": 85977,
+  "draws": 24,
+  "native_vertex_stage_resource": "vs-t0",
+  "compute_dispatch": [
+    9,
+    1,
+    1
+  ],
+  "source_rig_rows": 2116,
+  "output_bone_rows": 1587,
+  "buffer_index_weight_checks": "PASS",
+  "bounds_game_xyz": [
+    [
+      -0.7394565343856812,
+      0.7269924283027649
+    ],
+    [
+      -0.7112571001052856,
+      1.9794671535491943
+    ],
+    [
+      -0.8458869457244873,
+      0.2413155883550644
+    ]
+  ],
+  "actual_game_execution": "pending",
+  "source_scale": 0.73,
+  "geometry_fit": "uniform scale only, no bone-length or per-axis deformation",
+  "known_limit": "Long source train remains below the feet in rest pose; not shortened or compressed to fit Neuvillette.",
+  "arm_rest_basis": "fourth metadata row .zw = planar cos/sin, zero pair = identity",
+  "geometry_buffers_byte_identical_to_v02": true,
+  "source_rig_fourth_row": "source anchor index / upper attachment weight / arm rest cos / arm rest sin",
+  "waist_changed_blend_records": 310,
+  "cloth_bones": 278,
+  "lower_cloth_without_upper_rotation": 245,
+  "native_rasterizer_state_preserved_material_draws": 0,
+  "front_strip_changed_blend_records": 2312,
+  "front_strip_changed_materials": [
+    11,
+    16
+  ],
+  "front_free_hem_roots_reparented": 8,
+  "runtime_files_changed_from_v04": "See Versions/v0.5 for binding changes; this release compares against v0.5.",
+  "runtime_files_changed_from_v05": [
+    "NeuvilletteCartethyiaBig.ini",
+    "Textures\\Cloth_Metal_Cutout.dds",
+    "Textures\\Down_Metal_Cutout.dds",
+    "Textures\\Up_Skin_Cutout.dds"
+  ],
+  "runtime_files_added_from_v05": [
+    "Textures/BodyNormalMap.dds"
+  ],
+  "render_validation": "RenderValidation.json",
+  "body_texture_input_slots": [
+    "NormalMap",
+    "Diffuse",
+    "LightMap"
+  ],
+  "head_dress_texture_input_slots": [
+    "Diffuse",
+    "LightMap"
+  ],
+  "front_strip_seam_report": "FrontStripSeamValidation.json",
+  "runtime_files_changed_from_v06": [
+    "NeuvilletteBlend.buf",
+    "NeuvilletteCartethyiaBig.ini version comment only"
+  ],
+  "front_strip_seam_changed_records": {
+    "16": 392,
+    "11": 1308
+  }
+}

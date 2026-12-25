@@ -1,0 +1,380 @@
+{
+  "version": "0.7",
+  "date": "2026-11-05",
+  "baseline_git_commit": "bb7bc0f",
+  "method": "Common longitudinal support field for front/back white cloth and blue lining. Existing source positions and thickness unchanged. Fade into original weights outside source-scaled heights 0.98 to 1.30 m.",
+  "changed_vertices": {
+    "16": 392,
+    "11": 1308
+  },
+  "cases": [
+    {
+      "case": "identity",
+      "parts": [
+        {
+          "material": 16,
+          "v06": {
+            "max_edge_ratio": 1.017299747289034,
+            "edges_above_2x": 0,
+            "torso_penetrating_samples": 0
+          },
+          "repaired": {
+            "max_edge_ratio": 1.017299747289034,
+            "edges_above_2x": 0,
+            "torso_penetrating_samples": 0
+          }
+        },
+        {
+          "material": 11,
+          "v06": {
+            "max_edge_ratio": 1.0000263173334927,
+            "edges_above_2x": 0,
+            "torso_penetrating_samples": 0
+          },
+          "repaired": {
+            "max_edge_ratio": 1.0000263173334927,
+            "edges_above_2x": 0,
+            "torso_penetrating_samples": 0
+          }
+        }
+      ]
+    },
+    {
+      "case": "bend_back",
+      "parts": [
+        {
+          "material": 16,
+          "v06": {
+            "max_edge_ratio": 1.8676501515607111,
+            "edges_above_2x": 0,
+            "torso_penetrating_samples": 0
+          },
+          "repaired": {
+            "max_edge_ratio": 1.5802670161342642,
+            "edges_above_2x": 0,
+            "torso_penetrating_samples": 0
+          }
+        },
+        {
+          "material": 11,
+          "v06": {
+            "max_edge_ratio": 1.812999884848259,
+            "edges_above_2x": 0,
+            "torso_penetrating_samples": 0
+          },
+          "repaired": {
+            "max_edge_ratio": 1.5431511331707066,
+            "edges_above_2x": 0,
+            "torso_penetrating_samples": 0
+          }
+        }
+      ]
+    },
+    {
+      "case": "bend_forward",
+      "parts": [
+        {
+          "material": 16,
+          "v06": {
+            "max_edge_ratio": 1.22944138590999,
+            "edges_above_2x": 0,
+            "torso_penetrating_samples": 0
+          },
+          "repaired": {
+            "max_edge_ratio": 1.0997417596070822,
+            "edges_above_2x": 0,
+            "torso_penetrating_samples": 0
+          }
+        },
+        {
+          "material": 11,
+          "v06": {
+            "max_edge_ratio": 1.6062461842582634,
+            "edges_above_2x": 0,
+            "torso_penetrating_samples": 0
+          },
+          "repaired": {
+            "max_edge_ratio": 1.1940765967516995,
+            "edges_above_2x": 0,
+            "torso_penetrating_samples": 0
+          }
+        }
+      ]
+    },
+    {
+      "case": "twist_left",
+      "parts": [
+        {
+          "material": 16,
+          "v06": {
+            "max_edge_ratio": 1.7097429546765628,
+            "edges_above_2x": 0,
+            "torso_penetrating_samples": 0
+          },
+          "repaired": {
+            "max_edge_ratio": 1.424146740759371,
+            "edges_above_2x": 0,
+            "torso_penetrating_samples": 0
+          }
+        },
+        {
+          "material": 11,
+          "v06": {
+            "max_edge_ratio": 1.9324639543264432,
+            "edges_above_2x": 0,
+            "torso_penetrating_samples": 0
+          },
+          "repaired": {
+            "max_edge_ratio": 1.4057955539117137,
+            "edges_above_2x": 0,
+            "torso_penetrating_samples": 0
+          }
+        }
+      ]
+    },
+    {
+      "case": "twist_right",
+      "parts": [
+        {
+          "material": 16,
+          "v06": {
+            "max_edge_ratio": 1.706192576493583,
+            "edges_above_2x": 0,
+            "torso_penetrating_samples": 0
+          },
+          "repaired": {
+            "max_edge_ratio": 1.4206467466425894,
+            "edges_above_2x": 0,
+            "torso_penetrating_samples": 0
+          }
+        },
+        {
+          "material": 11,
+          "v06": {
+            "max_edge_ratio": 1.9324444686103877,
+            "edges_above_2x": 0,
+            "torso_penetrating_samples": 0
+          },
+          "repaired": {
+            "max_edge_ratio": 1.4054106637871957,
+            "edges_above_2x": 0,
+            "torso_penetrating_samples": 0
+          }
+        }
+      ]
+    },
+    {
+      "case": "cloth_in",
+      "parts": [
+        {
+          "material": 16,
+          "v06": {
+            "max_edge_ratio": 1.2011726854565088,
+            "edges_above_2x": 0,
+            "torso_penetrating_samples": 0
+          },
+          "repaired": {
+            "max_edge_ratio": 1.268261771021967,
+            "edges_above_2x": 0,
+            "torso_penetrating_samples": 0
+          }
+        },
+        {
+          "material": 11,
+          "v06": {
+            "max_edge_ratio": 1.5188894135033777,
+            "edges_above_2x": 0,
+            "torso_penetrating_samples": 0
+          },
+          "repaired": {
+            "max_edge_ratio": 1.492471684504977,
+            "edges_above_2x": 0,
+            "torso_penetrating_samples": 0
+          }
+        }
+      ]
+    },
+    {
+      "case": "cloth_out",
+      "parts": [
+        {
+          "material": 16,
+          "v06": {
+            "max_edge_ratio": 1.1936277185661996,
+            "edges_above_2x": 0,
+            "torso_penetrating_samples": 0
+          },
+          "repaired": {
+            "max_edge_ratio": 1.3951950496777812,
+            "edges_above_2x": 0,
+            "torso_penetrating_samples": 0
+          }
+        },
+        {
+          "material": 11,
+          "v06": {
+            "max_edge_ratio": 1.5909608156166115,
+            "edges_above_2x": 0,
+            "torso_penetrating_samples": 0
+          },
+          "repaired": {
+            "max_edge_ratio": 1.5909608156166115,
+            "edges_above_2x": 0,
+            "torso_penetrating_samples": 0
+          }
+        }
+      ]
+    },
+    {
+      "case": "bend_in",
+      "parts": [
+        {
+          "material": 16,
+          "v06": {
+            "max_edge_ratio": 2.1913930842972444,
+            "edges_above_2x": 24,
+            "torso_penetrating_samples": 0
+          },
+          "repaired": {
+            "max_edge_ratio": 1.7942685123344493,
+            "edges_above_2x": 0,
+            "torso_penetrating_samples": 0
+          }
+        },
+        {
+          "material": 11,
+          "v06": {
+            "max_edge_ratio": 2.1153913941105014,
+            "edges_above_2x": 20,
+            "torso_penetrating_samples": 0
+          },
+          "repaired": {
+            "max_edge_ratio": 1.7423504292094683,
+            "edges_above_2x": 0,
+            "torso_penetrating_samples": 0
+          }
+        }
+      ]
+    },
+    {
+      "case": "bend_out",
+      "parts": [
+        {
+          "material": 16,
+          "v06": {
+            "max_edge_ratio": 1.380486836520417,
+            "edges_above_2x": 0,
+            "torso_penetrating_samples": 0
+          },
+          "repaired": {
+            "max_edge_ratio": 1.3951950496777812,
+            "edges_above_2x": 0,
+            "torso_penetrating_samples": 0
+          }
+        },
+        {
+          "material": 11,
+          "v06": {
+            "max_edge_ratio": 1.9528758908202468,
+            "edges_above_2x": 0,
+            "torso_penetrating_samples": 0
+          },
+          "repaired": {
+            "max_edge_ratio": 1.5909608156166115,
+            "edges_above_2x": 0,
+            "torso_penetrating_samples": 0
+          }
+        }
+      ]
+    },
+    {
+      "case": "twist_in",
+      "parts": [
+        {
+          "material": 16,
+          "v06": {
+            "max_edge_ratio": 2.050737550553753,
+            "edges_above_2x": 1,
+            "torso_penetrating_samples": 0
+          },
+          "repaired": {
+            "max_edge_ratio": 1.624867921630012,
+            "edges_above_2x": 0,
+            "torso_penetrating_samples": 0
+          }
+        },
+        {
+          "material": 11,
+          "v06": {
+            "max_edge_ratio": 2.282296020316141,
+            "edges_above_2x": 2,
+            "torso_penetrating_samples": 0
+          },
+          "repaired": {
+            "max_edge_ratio": 1.5928378530244325,
+            "edges_above_2x": 0,
+            "torso_penetrating_samples": 0
+          }
+        }
+      ]
+    },
+    {
+      "case": "twist_out",
+      "parts": [
+        {
+          "material": 16,
+          "v06": {
+            "max_edge_ratio": 2.0430403225004476,
+            "edges_above_2x": 1,
+            "torso_penetrating_samples": 0
+          },
+          "repaired": {
+            "max_edge_ratio": 1.6184214237909442,
+            "edges_above_2x": 0,
+            "torso_penetrating_samples": 0
+          }
+        },
+        {
+          "material": 11,
+          "v06": {
+            "max_edge_ratio": 2.2822688593385467,
+            "edges_above_2x": 2,
+            "torso_penetrating_samples": 0
+          },
+          "repaired": {
+            "max_edge_ratio": 1.5918190012662912,
+            "edges_above_2x": 0,
+            "torso_penetrating_samples": 0
+          }
+        }
+      ]
+    }
+  ],
+  "all_edges_checked_including_under_1mm": true,
+  "max_before": 2.282296020316141,
+  "max_after": 1.7942685123344493,
+  "torso_penetrating_samples_after": 0,
+  "source_geometry_unchanged": true,
+  "source_vertex_max_error": 5.960464477539063e-08,
+  "actual_game_tested": false,
+  "limit": "CPU source-rig synthetic cases; front torso ray samples are not full triangle collision or actual game animation acceptance.",
+  "changed_export_weight_records": {
+    "16": 392,
+    "11": 1308
+  },
+  "saved_editor_project_reopened": true,
+  "preview_views_checked": [
+    "front",
+    "right",
+    "three_quarter"
+  ],
+  "runtime_files_changed": [
+    "NeuvilletteBlend.buf",
+    "NeuvilletteCartethyiaBig.ini version comment only"
+  ],
+  "skin_shader_and_metadata_byte_unchanged": true,
+  "render_slots_and_all_textures_byte_unchanged": true,
+  "game_result": "user reported still broken",
+  "superseded_by": "FrontLayerValidation.json",
+  "missing_v07_check": "White/blue inter-layer triangle intersection; edge stretch and upper-torso rays alone were insufficient."
+}
