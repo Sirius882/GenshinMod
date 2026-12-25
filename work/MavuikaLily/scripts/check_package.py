@@ -21,7 +21,8 @@ TARGETS = {
 FX_FLAG = "$lily_outline_fx"
 HAIR_STREAM_HASHES = {"039618b0", "64424fcd", "8403fb71", "890ec94f",
                       "834cea18", "8b254dde", "02c6dd96", "ddeec9b7"}
-HIDDEN_IBS = ("f6c93dd3", "5bee95b2", "8f86c652")
+HIDDEN_IBS = ("f6c93dd3", "5bee95b2", "59eb991a", "b7d843db", "8f86c652")
+HIDDEN_TEXTURES = ("8b904bb1",)
 SLOT = re.compile(r"(?:ps|vs|cs)-[tu]\d+")
 ORFIX = r"commandlist\global\orfix\orfix"
 # ORFix can rewrite different slots on Mavuika's normal, outline, tattoo and LOD passes.
@@ -381,14 +382,18 @@ def validate(mod_dir=WORK / "Mod"):
     marker = [("hash", "886b5d38f494fda4"), ("allow_duplicate_hash", "true"),
               ("filter_index", "037730.1"), ("pre " + FX_FLAG, "1"), ("post " + FX_FLAG, "0")]
     require([lines for name, lines in sections.items() if name.startswith("shaderoverride")] == [marker],
-            "FX marker must retain ORFix's filter and affect one shader draw only")
+            "unexpected ShaderOverride hooks")
     require(not HAIR_STREAM_HASHES.intersection(by_hash), "unexpected native hair stream override")
     require(not any(p.suffix.lower() in {".buf", ".ib"} and p.name.lower().startswith("hair")
                     for p in mod.rglob("*")), "obsolete separate hair buffers in runtime package")
     for h in HIDDEN_IBS:
         require(set(overrides[h]) == {-1} and override(h) == [("hash", h), ("handling", "skip")],
                 f"native hair or helmet {h} must be skipped without redraw")
-    report["skill_fx"] = {"hidden_ibs": HIDDEN_IBS, "outline_marker": marker[0][1],
+    for h in HIDDEN_TEXTURES:
+        require(set(overrides[h]) == {-1} and override(h) == [("hash", h), ("handling", "skip")],
+                f"native flame hair texture {h} must be skipped without redraw")
+    report["skill_fx"] = {"hidden_ibs": HIDDEN_IBS, "hidden_textures": HIDDEN_TEXTURES,
+                          "outline_marker": marker[0][1],
                           "ordinary_reflection_preserved": True, "body_hair_materials": {}}
     for prefix, (palette, hp, hb, ht, hl, hi, parts) in TARGETS.items():
         pos = buffer(sections, files, dict(override(hp)).get("vb0", ""), prefix + "Position.buf", 40)

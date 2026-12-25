@@ -30,6 +30,15 @@
     "5bee95b2": [
       "textureoverridelilyhair2off"
     ],
+    "59eb991a": [
+      "textureoverridelilyhair2v54off"
+    ],
+    "b7d843db": [
+      "textureoverridelilyhairflameoff"
+    ],
+    "8b904bb1": [
+      "textureoverridelilyhairflametexoff"
+    ],
     "3a7e93c8": [
       "textureoverridelilyfacecapture",
       "textureoverridelilyfacehide"
@@ -680,7 +689,12 @@
     "hidden_ibs": [
       "f6c93dd3",
       "5bee95b2",
+      "59eb991a",
+      "b7d843db",
       "8f86c652"
+    ],
+    "hidden_textures": [
+      "8b904bb1"
     ],
     "outline_marker": "886b5d38f494fda4",
     "ordinary_reflection_preserved": true,
@@ -699,7 +713,7 @@
     "BodyTexcoord.buf": "55faff611b52d6eebef81b8d2f41a4cbb6bb188bf326d29a75fcec6f8289d12d",
     "Gauze.hlsl": "1c6500f03818c9dc8eecf851795d5d1e0910ccff73bcc1ddbdebe573358adee4",
     "Glass.hlsl": "78a2edb3149eabc9bfb912529dcceb9b8aa14ed327e8b13015c97868a1b13bdb",
-    "MavuikaLily.ini": "9fa803b93a83ffe2ceb20d3ff0386d334116d332503ce751326117637a15d766",
+    "MavuikaLily.ini": "5112b8a1c0231596982d0eef877c4a779f90976db02f8541176be77ee34a3209",
     "Skirt.hlsl": "c9fa53a1757e46603d73cfa12a9f3bf7c24f609b876c44b70b7bd10de3e5ef12",
     "Textures/Cloth.dds": "92e8e67c507bbb58fe9ede3aa417cdd1bb727b87f6e5325c215b38dcc547951b",
     "Textures/Eye.dds": "450e4d1f4d24838061a22b553c257ce2c43a51fec6b11a4eba9a8a49650366d8",

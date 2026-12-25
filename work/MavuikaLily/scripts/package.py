@@ -78,6 +78,12 @@ for part,(_,hp,hb,ht,hl,hi,sections) in TARGETS.items():
 target('HelmetOff','8f86c652','handling = skip')
 target('HairOff','f6c93dd3','handling = skip')
 target('Hair2Off','5bee95b2','handling = skip')
+# Mavuika Hair2 IB changed from 5bee95b2 to 59eb991a in 5.4; skip both until verified in game.
+target('Hair2V54Off','59eb991a','handling = skip')
+# Mavuika skill long flaming back hair (FrameAnalysis 000369: ib=b7d843db, ps-t3=8b904bb1).
+# Skipping b7d843db alone left the visible flaming hair rendered in game; skipping 8b904bb1 hid it.
+target('HairFlameOff','b7d843db','handling = skip')
+target('HairFlameTexOff','8b904bb1','handling = skip')
 target('FaceCapture','3a7e93c8','match_priority = -2','ResourceLilyOriginalFace = ref this')
 target('FaceHide','3a7e93c8','match_priority = 2','this = ref ResourceLilyOriginalFace','handling = skip')
 resource('OriginalFace')
